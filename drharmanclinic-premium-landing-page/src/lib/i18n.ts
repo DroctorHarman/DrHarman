@@ -25,7 +25,7 @@ type Dict = {
   };
   about: { title: string; lead: string; body: string; creds: string[] };
   services: { title: string; lead: string; items: Record<string, { title: string; desc: string }> };
-  hours: { title: string; lead: string; closed: string; address: string; addressValue: string; directions: string };
+  hours: { title: string; lead: string; daysSummary: string; closed: string; address: string; addressValue: string; directions: string };
   book: {
     title: string;
     lead: string;
@@ -41,6 +41,7 @@ type Dict = {
     success: string;
     error: string;
     required: string;
+    closedDay: string;
     emergency: string;
   };
   contact: { title: string; lead: string; name: string; contact: string; message: string; send: string; sent: string };
@@ -100,7 +101,7 @@ export const dict: Record<Lang, Dict> = {
       stat1label: "Years of surgical practice",
       stat2: "10",
       stat2label: "Core surgical services",
-      stat3: "6",
+      stat3: "5",
       stat3label: "Clinic days per week",
     },
     about: {
@@ -119,6 +120,7 @@ export const dict: Record<Lang, Dict> = {
     hours: {
       title: "Clinic hours & location",
       lead: "Walk-in consultations are available, but booking ahead reduces waiting.",
+      daysSummary: "Open Saturday–Wednesday, 16:00–19:30 · Closed Thursday & Friday",
       closed: "Closed",
       address: "Address",
       addressValue: "Erbil, Koya Street — inside CMC Private Hospital, Kurdistan Region, Iraq",
@@ -139,6 +141,7 @@ export const dict: Record<Lang, Dict> = {
       success: "Thank you. Your request was received — the clinic will call you to confirm.",
       error: "Something went wrong. Please call the clinic instead.",
       required: "Please fill in your name, phone and service.",
+      closedDay: "The clinic is closed on Thursdays and Fridays. Please choose a date from Saturday to Wednesday.",
       emergency: "For emergencies, go to the nearest hospital or call the clinic directly.",
     },
     contact: { title: "Send a message", lead: "Questions about a procedure, report or follow-up?", name: "Your name", contact: "Phone or email", message: "Message", send: "Send message", sent: "Message sent. Thank you!" },
@@ -157,7 +160,7 @@ export const dict: Record<Lang, Dict> = {
       stat1label: "ساڵ ئەزموونی نەشتەرگەری",
       stat2: "١٠",
       stat2label: "خزمەتگوزاری سەرەکی",
-      stat3: "٦",
+      stat3: "٥",
       stat3label: "ڕۆژی کارکردن لە هەفتەدا",
     },
     about: {
@@ -176,6 +179,7 @@ export const dict: Record<Lang, Dict> = {
     hours: {
       title: "کاتژمێری کارکردن و شوێن",
       lead: "دەتوانیت ڕاستەوخۆ سەردانمان بکەیت، بەڵام گرتنی نۆرە چاوەڕوانی کەم دەکاتەوە.",
+      daysSummary: "کراوەیە شەممە–چوارشەممە، ١٦:٠٠–١٩:٣٠ · پێنجشەممە و هەینی داخراوە",
       closed: "داخراوە",
       address: "ناونیشان",
       addressValue: "هەولێر، شەقامی کۆیە — لەناو نەخۆشخانەی تایبەتی CMC",
@@ -196,6 +200,7 @@ export const dict: Record<Lang, Dict> = {
       success: "سوپاس. داواکارییەکەت وەرگیرا — پەیوەندیت پێوە دەکەین.",
       error: "هەڵەیەک ڕوویدا. تکایە پەیوەندی بە نۆرینگە بکە.",
       required: "تکایە ناو، ژمارە و خزمەتگوزاری پڕ بکەرەوە.",
+      closedDay: "نۆرینگە ڕۆژانی پێنجشەممە و هەینی داخراوە. تکایە ڕێکەوتێک لە شەممە بۆ چوارشەممە هەڵبژێرە.",
       emergency: "لە کاتی فریاگوزاریدا ڕاستەوخۆ سەردانی نزیکترین نەخۆشخانە بکە.",
     },
     contact: { title: "نامە بنێرە", lead: "پرسیارت هەیە دەربارەی نەشتەرگەری یان ئەنجامی تاقیگە؟", name: "ناو", contact: "ژمارە یان ئیمەیل", message: "نامە", send: "ناردنی نامە", sent: "نامەکەت نێردرا. سوپاس!" },
@@ -214,7 +219,7 @@ export const dict: Record<Lang, Dict> = {
       stat1label: "سنة من الممارسة الجراحية",
       stat2: "١٠",
       stat2label: "خدمات جراحية أساسية",
-      stat3: "٦",
+      stat3: "٥",
       stat3label: "أيام عمل أسبوعياً",
     },
     about: {
@@ -233,6 +238,7 @@ export const dict: Record<Lang, Dict> = {
     hours: {
       title: "أوقات الدوام والموقع",
       lead: "المراجعة المباشرة متاحة، لكن الحجز المسبق يقلل الانتظار.",
+      daysSummary: "مفتوح السبت–الأربعاء، 16:00–19:30 · مغلق الخميس والجمعة",
       closed: "مغلق",
       address: "العنوان",
       addressValue: "أربيل، شارع كويه — داخل مستشفى CMC الأهلي",
@@ -253,6 +259,7 @@ export const dict: Record<Lang, Dict> = {
       success: "شكراً لك. تم استلام طلبك وسنتصل بك للتأكيد.",
       error: "حدث خطأ. يرجى الاتصال بالعيادة.",
       required: "يرجى إدخال الاسم والهاتف والخدمة.",
+      closedDay: "العيادة مغلقة يومي الخميس والجمعة. يرجى اختيار تاريخ من السبت إلى الأربعاء.",
       emergency: "في الحالات الطارئة توجه إلى أقرب مستشفى.",
     },
     contact: { title: "أرسل رسالة", lead: "لديك سؤال عن عملية أو تقرير أو متابعة؟", name: "الاسم", contact: "هاتف أو بريد", message: "الرسالة", send: "إرسال", sent: "تم إرسال الرسالة. شكراً!" },

@@ -2,7 +2,7 @@
 
 import Image from "next/image";
 import { useMemo, useState } from "react";
-import { clinic, SERVICE_KEYS } from "@/lib/clinic";
+import { clinic, isClinicOpenOn, SERVICE_KEYS } from "@/lib/clinic";
 import { dayNames, dict, isRtl, LANGS, type Lang } from "@/lib/i18n";
 
 function Section({ id, children, className = "" }: { id?: string; children: React.ReactNode; className?: string }) {
@@ -144,6 +144,7 @@ export default function SiteClient() {
           <div>
             <p className="text-sm font-semibold uppercase tracking-widest text-teal-700">{t.hours.title}</p>
             <h2 className="mt-3 text-3xl font-bold text-slate-900">{t.hours.lead}</h2>
+            <p className="mt-3 text-sm font-medium text-slate-600">{t.hours.daysSummary}</p>
             <div className="mt-6 rounded-2xl border border-slate-200 bg-white">
               {clinic.hours.map((h) => (
                 <div key={h.day} className="flex items-center justify-between border-b border-slate-100 px-5 py-3 last:border-0">
@@ -204,6 +205,7 @@ function BookingForm({ lang }: { lang: Lang }) {
   const [state, setState] = useState<"idle" | "sending" | "done" | "error">("idle");
   const [err, setErr] = useState("");
   const [form, setForm] = useState({ fullName: "", phone: "", city: "", service: "", preferredDate: "", preferredTime: "", notes: "" });
+  const dateClosed = Boolean(form.preferredDate) && !isClinicOpenOn(form.preferredDate);
 
   const set = (k: keyof typeof form) => (e: React.ChangeEvent<HTMLInputElement | HTMLTextAreaElement | HTMLSelectElement>) =>
     setForm({ ...form, [k]: e.target.value });
@@ -214,6 +216,10 @@ function BookingForm({ lang }: { lang: Lang }) {
       setErr(t.book.required);
       return;
     }
+    if (dateClosed) {
+      setErr(t.book.closedDay);
+      return;
+    }
     setErr("");
     setState("sending");
     try {
@@ -222,7 +228,15 @@ function BookingForm({ lang }: { lang: Lang }) {
         headers: { "Content-Type": "application/json" },
         body: JSON.stringify({ ...form, language: lang }),
       });
-      if (!res.ok) throw new Error();
+      if (!res.ok) {
+        const data = (await res.json().catch(() => null)) as { error?: string } | null;
+        if (data?.error === "closed_day") {
+          setErr(t.book.closedDay);
+          setState("idle");
+          return;
+        }
+        throw new Error();
+      }
       setState("done");
       setForm({ fullName: "", phone: "", city: "", service: "", preferredDate: "", preferredTime: "", notes: "" });
     } catch {
@@ -255,13 +269,29 @@ function BookingForm({ lang }: { lang: Lang }) {
               </option>
             ))}
           </select>
-          <input type="date" className={field(rtl)} value={form.preferredDate} onChange={set("preferredDate")} />
-          <select className={field(rtl)} value={form.preferredTime} onChange={set("preferredTime")}>
+          <input
+            type="date"
+            aria-label={t.book.date}
+            aria-invalid={dateClosed}
+            aria-describedby={dateClosed ? "booking-date-closed" : undefined}
+            className={field(rtl)}
+            value={form.preferredDate}
+            onChange={(e) => {
+              setForm({ ...form, preferredDate: e.target.value });
+              if (err === t.book.closedDay) setErr("");
+            }}
+          />
+          <select aria-label={t.book.time} className={field(rtl)} value={form.preferredTime} onChange={set("preferredTime")}>
             <option value="">{t.book.time}</option>
             {["16:00", "16:30", "17:00", "17:30", "18:00", "18:30", "19:00"].map((x) => (
               <option key={x} value={x}>{x}</option>
             ))}
           </select>
+          {dateClosed && (
+            <p id="booking-date-closed" role="alert" className="sm:col-span-2 -mt-2 text-sm font-medium text-amber-700">
+              {t.book.closedDay}
+            </p>
+          )}
           <textarea rows={4} className={`sm:col-span-2 ${field(rtl)}`} placeholder={t.book.notes} value={form.notes} onChange={set("notes")} />
           {err && <p className="sm:col-span-2 text-sm text-red-600">{err}</p>}
           {state === "error" && <p className="sm:col-span-2 text-sm text-red-600">{t.book.error}</p>}

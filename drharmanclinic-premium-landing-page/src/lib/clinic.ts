@@ -19,10 +19,44 @@ export const clinic = {
     { day: "Monday", open: "16:00", close: "19:30" },
     { day: "Tuesday", open: "16:00", close: "19:30" },
     { day: "Wednesday", open: "16:00", close: "19:30" },
-    { day: "Thursday", open: "16:00", close: "19:30" },
+    { day: "Thursday", open: null, close: null },
     { day: "Friday", open: null, close: null },
   ],
 };
+
+const WEEKDAY_BY_INDEX = [
+  "Sunday",
+  "Monday",
+  "Tuesday",
+  "Wednesday",
+  "Thursday",
+  "Friday",
+  "Saturday",
+] as const;
+
+export type ClinicDay = (typeof clinic.hours)[number]["day"];
+
+/** Returns the weekday for a YYYY-MM-DD string, or null if the date is invalid. */
+export function getClinicDayForDate(dateStr: string): ClinicDay | null {
+  if (!/^\d{4}-\d{2}-\d{2}$/.test(dateStr)) return null;
+  const [year, month, day] = dateStr.split("-").map(Number);
+  const date = new Date(Date.UTC(year, month - 1, day));
+  if (
+    date.getUTCFullYear() !== year ||
+    date.getUTCMonth() !== month - 1 ||
+    date.getUTCDate() !== day
+  ) {
+    return null;
+  }
+  return WEEKDAY_BY_INDEX[date.getUTCDay()];
+}
+
+/** True when the clinic sees patients on the given YYYY-MM-DD date (Saturday–Wednesday). */
+export function isClinicOpenOn(dateStr: string): boolean {
+  const day = getClinicDayForDate(dateStr);
+  if (!day) return false;
+  return Boolean(clinic.hours.find((h) => h.day === day)?.open);
+}
 
 export const SERVICE_KEYS = [
   "laparoscopy",
