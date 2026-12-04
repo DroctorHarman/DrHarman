@@ -1,0 +1,134 @@
+{
+  "$schema": "https://tr.designtokens.org/format/",
+  "meta": {
+    "name": "Dr. Harman Saber Nanekeli Clinic — 'CMC Calm Authority'",
+    "version": "1.0.0",
+    "target": "Tailwind CSS v4 (@theme) + Next.js 16 App Router",
+    "wcagTarget": "WCAG 2.2 AA",
+    "timezone": "Asia/Baghdad (GMT+3)"
+  },
+  "color": {
+    "bg": {
+      "canvas": { "value": "#F8F7F4", "usage": "60% — warm porcelain page background (calmer than #FFFFFF glare)" },
+      "surface": { "value": "#FFFFFF", "usage": "Cards, form panels, elevated nav" },
+      "subtle": { "value": "#EFF3F1", "usage": "Alternating section bands, hours widget, chip backgrounds" },
+      "dark": { "value": "#0E2A28", "usage": "Hero panel / footer / trust band (deep pine, not pure black)" }
+    },
+    "text": {
+      "primary": { "value": "#14201F", "contrastOnCanvas": "15.2:1 (AAA)", "contrastOnSurface": "16.0:1 (AAA)" },
+      "secondary": { "value": "#445250", "contrastOnCanvas": "7.4:1 (AAA)", "contrastOnSurface": "7.8:1 (AAA)" },
+      "muted": { "value": "#5B6866", "contrastOnSurface": "5.7:1 (AA body — replaces slate-400 which fails at 2.56:1)" },
+      "onDark": { "value": "#F5F8F7", "contrastOnDark": "14.8:1 (AAA)" },
+      "onDarkMuted": { "value": "#BCCDC9", "contrastOnDark": "8.9:1 (AAA)" }
+    },
+    "brand": {
+      "50": { "value": "#EFF6F4" },
+      "100": { "value": "#D7EAE5" },
+      "200": { "value": "#AED5CD" },
+      "500": { "value": "#22736B" },
+      "600": { "value": "#175C55", "usage": "Primary interactive / links on light (contrast 7.0:1 on white)" },
+      "700": { "value": "#0F4C48", "usage": "30% — primary brand, headings accent, primary button fill (contrast 9.7:1 on white)" },
+      "800": { "value": "#0B3B38", "usage": "Primary button hover" },
+      "900": { "value": "#0E2A28" }
+    },
+    "accent": {
+      "seal": { "value": "#8A5A16", "usage": "10% max — credential/board seal text & hairlines only (contrast 5.9:1 on canvas); never body copy" },
+      "sealBg": { "value": "#FBF5E9" }
+    },
+    "semantic": {
+      "error": { "value": "#B42318", "contrastOnSurface": "7.2:1 (AA/AAA)" },
+      "errorBg": { "value": "#FEF3F2" },
+      "success": { "value": "#157347", "contrastOnSurface": "5.6:1 (AA)" },
+      "successBg": { "value": "#ECFDF3" },
+      "warning": { "value": "#92400E", "contrastOnWarningBg": "6.4:1 (AA)" },
+      "warningBg": { "value": "#FFFBEB" },
+      "focus": { "value": "#22736B", "usage": "2px solid outline + 2px offset; 3:1 against adjacent colors" }
+    },
+    "border": {
+      "default": { "value": "#D8E0DD", "usage": "Card hairlines" },
+      "input": { "value": "#8A9995", "usage": "Form borders — 3:1 non-text contrast against white (WCAG 1.4.11)" },
+      "dark": { "value": "#294845" }
+    }
+  },
+  "typography": {
+    "en": {
+      "headingFont": "'Source Serif 4', 'Iowan Old Style', 'Georgia', serif",
+      "bodyFont": "'Inter', system-ui, -apple-system, 'Segoe UI', sans-serif",
+      "h1": { "size": "clamp(2.125rem, 5vw, 3.5rem)", "lineHeight": "1.12", "weight": "600", "tracking": "-0.02em" },
+      "h2": { "size": "clamp(1.625rem, 3vw, 2.25rem)", "lineHeight": "1.2", "weight": "600", "tracking": "-0.015em" },
+      "h3": { "size": "1.25rem", "lineHeight": "1.35", "weight": "600", "tracking": "-0.01em" },
+      "body": { "size": "1.0625rem", "lineHeight": "1.65", "weight": "400", "tracking": "0" },
+      "bodyLg": { "size": "1.1875rem", "lineHeight": "1.6", "weight": "400" },
+      "small": { "size": "0.9375rem", "lineHeight": "1.5", "note": "15px minimum for helper text; never below 14px (0.875rem)" },
+      "eyebrow": { "size": "0.8125rem", "lineHeight": "1.4", "weight": "600", "tracking": "0.08em", "transform": "uppercase" }
+    },
+    "ar": {
+      "headingFont": "'Noto Naskh Arabic', 'Geeza Pro', 'Tahoma', serif",
+      "bodyFont": "'Noto Sans Arabic', 'Segoe UI', 'Tahoma', sans-serif",
+      "h1": { "size": "clamp(2rem, 5vw, 3.125rem)", "lineHeight": "1.45", "weight": "600", "tracking": "0" },
+      "h2": { "size": "clamp(1.625rem, 3vw, 2.125rem)", "lineHeight": "1.5", "weight": "600", "tracking": "0" },
+      "h3": { "size": "1.25rem", "lineHeight": "1.6", "weight": "600", "tracking": "0" },
+      "body": { "size": "1.0625rem", "lineHeight": "1.85", "weight": "400", "tracking": "0" },
+      "small": { "size": "0.9375rem", "lineHeight": "1.75", "tracking": "0" },
+      "eyebrow": { "size": "0.875rem", "lineHeight": "1.7", "weight": "600", "tracking": "0", "transform": "none" }
+    },
+    "ku": {
+      "headingFont": "'Noto Naskh Arabic', 'Noto Kufi Arabic', 'Tahoma', serif",
+      "bodyFont": "'Noto Sans Arabic', 'Noto Kufi Arabic', 'Tahoma', sans-serif",
+      "h1": { "size": "clamp(1.9375rem, 5vw, 3rem)", "lineHeight": "1.5", "weight": "600", "tracking": "0" },
+      "h2": { "size": "clamp(1.5625rem, 3vw, 2rem)", "lineHeight": "1.55", "weight": "600", "tracking": "0" },
+      "h3": { "size": "1.25rem", "lineHeight": "1.65", "weight": "600", "tracking": "0" },
+      "body": { "size": "1.0625rem", "lineHeight": "1.9", "weight": "400", "tracking": "0" },
+      "small": { "size": "0.9375rem", "lineHeight": "1.8", "tracking": "0" },
+      "eyebrow": { "size": "0.875rem", "lineHeight": "1.7", "weight": "600", "tracking": "0", "transform": "none" },
+      "requiredGlyphs": ["ڕ (U+0695)", "ڵ (U+06B5)", "ێ (U+06CE)", "ۆ (U+06C6)", "ە (U+06D5)", "ڤ (U+06A4)", "گ (U+06AF)", "چ (U+0686)", "پ (U+067E)", "ژ (U+0698)"]
+    },
+    "rules": {
+      "numerals": "Western Arabic numerals (0–9) in all 3 locales; wrap times, dates, phone, DOI and Latin acronyms in dir=\"ltr\" + unicode-bidi: isolate",
+      "measure": "60–68ch max for EN prose; 50–58ch for AR/KU prose",
+      "alignment": "text-align: start always; never justify; never negative letter-spacing or uppercase in AR/KU"
+    }
+  },
+  "space": {
+    "unit": "8px",
+    "scale": { "1": "4px", "2": "8px", "3": "12px", "4": "16px", "5": "20px", "6": "24px", "8": "32px", "10": "40px", "12": "48px", "16": "64px", "20": "80px", "24": "96px" },
+    "sectionY": { "mobile": "64px", "desktop": "96px" },
+    "containerPx": { "mobile": "20px", "tablet": "32px", "desktop": "40px" },
+    "containerMax": "1200px",
+    "readingMax": "680px",
+    "cardPadding": { "mobile": "20px", "desktop": "28px" },
+    "formGap": "20px"
+  },
+  "radius": {
+    "sm": "8px",
+    "md": "12px",
+    "lg": "16px",
+    "xl": "24px",
+    "pill": "9999px"
+  },
+  "shadow": {
+    "card": "0 1px 2px rgba(14, 42, 40, 0.04), 0 4px 16px rgba(14, 42, 40, 0.04)",
+    "elevated": "0 8px 30px rgba(14, 42, 40, 0.10)",
+    "stickyBar": "0 -4px 20px rgba(14, 42, 40, 0.10)"
+  },
+  "sizing": {
+    "tapTargetMin": "44px",
+    "inputHeight": "52px",
+    "buttonHeightPrimary": "52px",
+    "buttonHeightHeader": "44px",
+    "stickyMobileBarHeight": "68px"
+  },
+  "breakpoints": {
+    "sm": "640px",
+    "md": "768px",
+    "lg": "1024px",
+    "xl": "1280px"
+  },
+  "motion": {
+    "fast": "120ms",
+    "base": "180ms",
+    "slow": "280ms",
+    "easing": "cubic-bezier(0.2, 0, 0, 1)",
+    "reducedMotion": "@media (prefers-reduced-motion: reduce) { animation: none; transition: none; scroll-behavior: auto; }"
+  }
+}
