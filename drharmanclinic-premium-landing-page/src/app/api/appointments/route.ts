@@ -2,6 +2,7 @@ import { NextResponse } from "next/server";
 import { desc } from "drizzle-orm";
 import { db } from "@/db";
 import { appointments } from "@/db/schema";
+import { getClinicDayForDate, isClinicOpenOn } from "@/lib/clinic";
 
 export const dynamic = "force-dynamic";
 
@@ -27,6 +28,16 @@ export async function POST(request: Request) {
       return NextResponse.json({ error: "missing_fields" }, { status: 400 });
     }
 
+    const preferredDate = str(body.preferredDate);
+    if (preferredDate) {
+      if (!getClinicDayForDate(preferredDate)) {
+        return NextResponse.json({ error: "invalid_date" }, { status: 400 });
+      }
+      if (!isClinicOpenOn(preferredDate)) {
+        return NextResponse.json({ error: "closed_day" }, { status: 400 });
+      }
+    }
+
     const [row] = await db
       .insert(appointments)
       .values({
@@ -34,7 +45,7 @@ export async function POST(request: Request) {
         phone: phone.slice(0, 40),
         city: str(body.city).slice(0, 80) || null,
         service: service.slice(0, 120),
-        preferredDate: str(body.preferredDate) || null,
+        preferredDate: preferredDate || null,
         preferredTime: str(body.preferredTime) || null,
         notes: str(body.notes) || null,
         language: str(body.language) || "en",
