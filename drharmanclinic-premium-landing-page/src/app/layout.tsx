@@ -5,7 +5,7 @@ import "./globals.css";
 export const metadata: Metadata = {
   title: "Dr. Harman Saber Nanekeli's Clinic | General & Laparoscopic Surgeon, Erbil",
   description:
-    "Specialist general and laparoscopic surgeon in Erbil, Kurdistan Region of Iraq. Gallbladder, hernia, thyroid, breast, colorectal laser surgery and weight-loss surgery. Book an appointment online.",
+    "Board-certified Senior Specialist in General & Laparoscopic Surgery in Erbil (MBChB, FICMS-GS, FICS, FMAS, DMAS, FGIE, FLBS). Gallbladder, hernia, thyroid, breast, colorectal laser and bariatric surgery at CMC Private Hospital.",
   openGraph: {
     title: "Dr. Harman Saber Nanekeli's Clinic — Erbil",
     description: "Specialist General & Laparoscopic Surgeon, CMC Private Hospital, Erbil.",

@@ -9,7 +9,7 @@ export const LANGS: { code: Lang; label: string }[] = [
 export const isRtl = (lang: Lang) => lang !== "en";
 
 type Dict = {
-  nav: { about: string; services: string; hours: string; book: string; contact: string };
+  nav: { about: string; qualifications: string; services: string; hours: string; book: string; contact: string };
   hero: {
     badge: string;
     title: string;
@@ -24,6 +24,20 @@ type Dict = {
     stat3label: string;
   };
   about: { title: string; lead: string; body: string; creds: string[] };
+  qual: {
+    title: string;
+    lead: string;
+    degrees: string;
+    fellowships: string;
+    memberships: string;
+    appointments: string;
+    publication: string;
+    present: string;
+    inProgress: string;
+    orcidSource: string;
+    readArticle: string;
+    viewAll: string;
+  };
   services: { title: string; lead: string; items: Record<string, { title: string; desc: string }> };
   hours: { title: string; lead: string; daysSummary: string; closed: string; address: string; addressValue: string; directions: string };
   book: {
@@ -89,7 +103,7 @@ const services = {
 
 export const dict: Record<Lang, Dict> = {
   en: {
-    nav: { about: "About", services: "Services", hours: "Hours", book: "Book", contact: "Contact" },
+    nav: { about: "About", qualifications: "Qualifications", services: "Services", hours: "Hours", book: "Book", contact: "Contact" },
     hero: {
       badge: "Specialist General & Laparoscopic Surgeon — Erbil",
       title: "Dr. Harman Saber Nanekeli's Clinic",
@@ -106,15 +120,29 @@ export const dict: Record<Lang, Dict> = {
     },
     about: {
       title: "About the doctor",
-      lead: "Dr. Harman Saber Nanekeli — Specialist General Surgeon",
+      lead: "Dr. Harman Saber Nanekeli — Senior Specialist in General & Laparoscopic Surgery",
       body:
-        "Dr. Harman holds a Bachelor of Medicine and Surgery from Erbil and an Iraqi Board (doctorate) in General Surgery from Baghdad. He is a fellow of the Iraqi Council for Medical Specialties and practises the full spectrum of general surgery, with particular expertise in laparoscopic procedures, endocrine surgery and laser treatment of anorectal disease. He continues to train internationally, most recently completing a course on the use of laser in rectal disease and surgery in Egypt.",
+        "Board-certified Senior Specialist in General and Laparoscopic Surgery based in Erbil with over 15 years of clinical, surgical and academic experience across governmental and private healthcare. He runs his private surgical practice at CMC Private Hospital, where he previously served as Head of Surgical Departments. After earning his MBChB from Hawler Medical University (2007) and the Iraqi Board in General Surgery (FICMS-GS, 2016), he completed fellowships and a diploma at World Laparoscopy Hospital in India (FMAS, DMAS, FLBS, FGIE, 2023), was elected Fellow of the International College of Surgeons (FICS), and is currently a Fellow in Intra-Abdominal Solid Organ Transplant with the Kurdistan Higher Council of Medical Specialties (2025–present). He also holds advanced training in laser proctology (Egypt).",
       creds: [
-        "MBChB — Medicine & General Surgery, Erbil",
-        "Iraqi Board (Doctorate) in General Surgery, Baghdad",
-        "Fellow, Iraqi Council for Medical Specialties",
-        "Advanced laser proctology training (Egypt)",
+        "MBChB — Hawler Medical University, Erbil (2007)",
+        "FICMS-GS — Iraqi Board in General Surgery, Baghdad (2016)",
+        "FICS — Fellow, International College of Surgeons (2021)",
+        "FMAS · DMAS · FLBS · FGIE — World Laparoscopy Hospital, India (2023)",
       ],
+    },
+    qual: {
+      title: "Qualifications & Fellowships",
+      lead: "Degrees, board certification, international fellowships and professional memberships — as listed on the doctor's public ORCID record.",
+      degrees: "Degrees & Board Certification",
+      fellowships: "Fellowships & Diplomas",
+      memberships: "Professional Memberships",
+      appointments: "Clinical Appointments",
+      publication: "Selected Publication",
+      present: "Present",
+      inProgress: "In progress",
+      orcidSource: "Verified against public ORCID record",
+      readArticle: "Read article (DOI)",
+      viewAll: "View all qualifications & fellowships",
     },
     services: { title: "Surgical services", lead: "Diagnosis, consultation and surgery across general and laparoscopic surgery.", items: services.en },
     hours: {
@@ -148,7 +176,7 @@ export const dict: Record<Lang, Dict> = {
     footer: { rights: "All rights reserved.", disclaimer: "This website is for information only and does not replace a medical consultation." },
   },
   ku: {
-    nav: { about: "دەربارە", services: "خزمەتگوزاری", hours: "کاتژمێر", book: "نۆرە", contact: "پەیوەندی" },
+    nav: { about: "دەربارە", qualifications: "بڕوانامەکان", services: "خزمەتگوزاری", hours: "کاتژمێر", book: "نۆرە", contact: "پەیوەندی" },
     hero: {
       badge: "پسپۆڕی نەشتەرگەری گشتی و نازووری — هەولێر",
       title: "نۆرینگەی د. هەرمان صابر نانەکەلی",
@@ -165,15 +193,29 @@ export const dict: Record<Lang, Dict> = {
     },
     about: {
       title: "دەربارەی دکتۆر",
-      lead: "د. هەرمان صابر نانەکەلی — پسپۆڕی نەشتەرگەری گشتی",
+      lead: "د. هەرمان صابر نانەکەلی — پسپۆڕی باڵای نەشتەرگەری گشتی و نازووری",
       body:
-        "بەکالۆریۆس لە پزیشکی و نەشتەرگەری گشتی - هەولێر، بۆرد (دکتۆرا) لە نەشتەرگەری گشتی - بەغداد، هاوەڵی ئەنجوومەنی عێراقی بۆ پسپۆڕییە پزیشکییەکان. پسپۆڕ لە نەشتەرگەری بە نازوور، ڕژێنەکان و چارەسەری نەخۆشییەکانی قوون بە لەیزەر.",
+        "پسپۆڕی باڵای نەشتەرگەری گشتی و نازووری لە هەولێر، خاوەنی زیاتر لە ١٥ ساڵ ئەزموونی کلینیکی، نەشتەرگەری و ئەکادیمی لە بواری تەندروستی حوکومی و تایبەت. نۆرینگەی تایبەتی لە نەخۆشخانەی تایبەتی CMC بەڕێوە دەبات و پێشتر سەرۆکی بەشە نەشتەرگەرییەکانی هەمان نەخۆشخانە بووە. بەکالۆریۆسی لە زانکۆی هەولێری پزیشکی وەرگرتووە (٢٠٠٧) و بۆردی عێراقی لە نەشتەرگەری گشتی تەواوکردووە (٢٠١٦). دواتر هاوبەشی و دیپلۆمی لە نەخۆشخانەی جیهانی نەشتەرگەری بە نازوور لە هیندستان وەرگرتووە (FMAS, DMAS, FLBS, FGIE لە ٢٠٢٣)، هاوەڵی کۆلێژی نێودەوڵەتی نەشتەرگەرانە (FICS) و لە ئێستادا وەک هاوەڵ لە پیچاندنی ئەندامە ڕێکخراوەکانی ناو سک لە ئەنجوومەنی باڵای پسپۆڕییە پزیشکییەکانی کوردستان بەردەوامە (٢٠٢٥ – ئێستا). هەروەها خولی پێشکەوتووی لەیزەری نەخۆشییەکانی قوونی لە میسر تەواوکردووە.",
       creds: [
-        "بەکالۆریۆس لە پزیشکی و نەشتەرگەری - هەولێر",
-        "بۆرد (دکتۆرا) لە نەشتەرگەری گشتی - بەغداد",
-        "هاوەڵی ئەنجوومەنی عێراقی بۆ پسپۆڕییە پزیشکییەکان",
-        "خولی بەکارهێنانی لەیزەر لە نەشتەرگەری ڕیخۆڵەی کۆتایی - میسر",
+        "بەکالۆریۆسی پزیشکی و نەشتەرگەری — زانکۆی هەولێری پزیشکی (٢٠٠٧)",
+        "بۆردی عێراقی (دکتۆرا) لە نەشتەرگەری گشتی — بەغداد (٢٠١٦)",
+        "هاوەڵی کۆلێژی نێودەوڵەتی نەشتەرگەران — FICS (٢٠٢١)",
+        "FMAS · DMAS · FLBS · FGIE — نەخۆشخانەی جیهانی نازوور، هیندستان (٢٠٢٣)",
       ],
+    },
+    qual: {
+      title: "بڕوانامە و هاوبەشییەکان",
+      lead: "دەرەجە زانستییەکان، بۆرد، هاوبەشییە نێودەوڵەتییەکان و ئەندامەتییە پیشەیییەکان — بەپێی تۆماری گشتی دکتۆر لە ORCID.",
+      degrees: "دەرەجە زانستییەکان و بۆرد",
+      fellowships: "هاوبەشی و دیپلۆمەکان",
+      memberships: "ئەندامەتییە پیشەیییەکان",
+      appointments: "پۆست و ئەزموونە کلینیکییەکان",
+      publication: "بڵاوکراوەی زانستی",
+      present: "ئێستا",
+      inProgress: "بەردەوامە",
+      orcidSource: "بەپێی تۆماری گشتی ORCID",
+      readArticle: "خوێندنەوەی وتارەکە (DOI)",
+      viewAll: "بینینی هەموو بڕوانامە و هاوبەشییەکان",
     },
     services: { title: "خزمەتگوزارییەکان", lead: "پشکنین، ڕاوێژ و نەشتەرگەری لە بواری نەشتەرگەری گشتی و نازووری.", items: services.ku },
     hours: {
@@ -207,7 +249,7 @@ export const dict: Record<Lang, Dict> = {
     footer: { rights: "هەموو مافەکان پارێزراون.", disclaimer: "ئەم ماڵپەڕە تەنها بۆ زانیارییە و جێگرەوەی پشکنینی پزیشکی نییە." },
   },
   ar: {
-    nav: { about: "عن الطبيب", services: "الخدمات", hours: "الأوقات", book: "حجز", contact: "اتصل" },
+    nav: { about: "عن الطبيب", qualifications: "المؤهلات", services: "الخدمات", hours: "الأوقات", book: "حجز", contact: "اتصل" },
     hero: {
       badge: "اخصائي الجراحة العامة والتنظيرية — أربيل",
       title: "عيادة د. هەرمان صابر نانەکەلی",
@@ -224,15 +266,29 @@ export const dict: Record<Lang, Dict> = {
     },
     about: {
       title: "عن الطبيب",
-      lead: "د. هەرمان صابر نانەکەلی — اختصاصي الجراحة العامة",
+      lead: "د. هەرمان صابر نانەکەلی — أخصائي أقدم في الجراحة العامة والتنظيرية",
       body:
-        "بكالوريوس في الطب والجراحة العامة - أربيل، بورد (دكتوراه) في الجراحة العامة - بغداد، زميل المجلس العراقي للاختصاصات الطبية. خبرة واسعة في الجراحة التنظيرية وجراحة الغدد وعلاج أمراض الشرج والمستقيم بالليزر.",
+        "أخصائي أقدم في الجراحة العامة والتنظيرية في أربيل بخبرة تزيد عن ١٥ عاماً في العمل السريري والجراحي والتدريب الأكاديمي في القطاعين الحكومي والأهلي. يدير عيادته الخاصة في مستشفى CMC الأهلي حيث شغل سابقاً منصب رئيس الأقسام الجراحية. حصل على بكالوريوس الطب والجراحة من جامعة هولير الطبية (2007) وأكمل البورد العراقي في الجراحة العامة (FICMS-GS، 2016)، ثم نال زمالات ودبلوماً من مستشفى وورلد لاباروسكوبي في الهند (FMAS وDMAS وFLBS وFGIE عام 2023)، وزمالة الكلية الدولية للجراحين (FICS)، وهو حالياً زميل في زراعة الأعضاء الصلبة داخل البطن لدى المجلس الكردستاني الأعلى للاختصاصات الطبية (2025 – حتى الآن)، إلى جانب تدريب متقدم في علاج أمراض الشرج بالليزر في مصر.",
       creds: [
-        "بكالوريوس في الطب والجراحة العامة - أربيل",
-        "بورد (دكتوراه) في الجراحة العامة - بغداد",
-        "زميل المجلس العراقي للاختصاصات الطبية",
-        "دورة استخدام الليزر في أمراض وجراحة المستقيم - مصر",
+        "بكالوريوس الطب والجراحة — جامعة هولير الطبية، أربيل (2007)",
+        "البورد العراقي (دكتوراه) في الجراحة العامة — بغداد (2016)",
+        "زميل الكلية الدولية للجراحين — FICS (2021)",
+        "FMAS · DMAS · FLBS · FGIE — مستشفى وورلد لاباروسكوبي، الهند (2023)",
       ],
+    },
+    qual: {
+      title: "المؤهلات والزمالات",
+      lead: "الشهادات الجامعية، البورد، الزمالات الدولية والعضويات المهنية — وفقاً لسجل الطبيب العلني في ORCID.",
+      degrees: "الشهادات والبورد",
+      fellowships: "الزمالات والدبلومات",
+      memberships: "العضويات المهنية",
+      appointments: "المناصب والخبرات السريرية",
+      publication: "منشور علمي مختار",
+      present: "حتى الآن",
+      inProgress: "قيد الإنجاز",
+      orcidSource: "وفقاً لسجل ORCID العلني",
+      readArticle: "قراءة البحث (DOI)",
+      viewAll: "عرض جميع المؤهلات والزمالات",
     },
     services: { title: "الخدمات الجراحية", lead: "تشخيص واستشارة وعمليات في الجراحة العامة والتنظيرية.", items: services.ar },
     hours: {
