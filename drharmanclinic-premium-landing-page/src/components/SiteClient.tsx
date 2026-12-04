@@ -4,6 +4,15 @@ import Image from "next/image";
 import { useMemo, useState } from "react";
 import { clinic, isClinicOpenOn, SERVICE_KEYS } from "@/lib/clinic";
 import { dayNames, dict, isRtl, LANGS, type Lang } from "@/lib/i18n";
+import {
+  APPOINTMENTS,
+  DEGREES,
+  FELLOWSHIPS,
+  MEMBERSHIPS,
+  POST_NOMINALS,
+  PUBLICATION,
+  type CredentialItem,
+} from "@/lib/qualifications";
 
 function Section({ id, children, className = "" }: { id?: string; children: React.ReactNode; className?: string }) {
   return (
@@ -31,13 +40,14 @@ export default function SiteClient() {
               <span className="block text-[11px] font-normal text-slate-500">Erbil · CMC Private Hospital</span>
             </span>
           </a>
-          <nav className="mx-auto hidden items-center gap-6 text-sm font-medium text-slate-600 md:flex">
+          <nav className="mx-auto hidden items-center gap-5 text-sm font-medium text-slate-600 lg:flex">
             <a href="#about" className="hover:text-teal-700">{t.nav.about}</a>
+            <a href="#qualifications" className="hover:text-teal-700">{t.nav.qualifications}</a>
             <a href="#services" className="hover:text-teal-700">{t.nav.services}</a>
             <a href="#hours" className="hover:text-teal-700">{t.nav.hours}</a>
             <a href="#contact" className="hover:text-teal-700">{t.nav.contact}</a>
           </nav>
-          <div className="ms-auto flex items-center gap-2 md:ms-0">
+          <div className="ms-auto flex items-center gap-2 lg:ms-0">
             <div className="flex overflow-hidden rounded-lg border border-slate-200 text-xs">
               {LANGS.map((l) => (
                 <button
@@ -98,6 +108,9 @@ export default function SiteClient() {
           <div>
             <p className="text-sm font-semibold uppercase tracking-widest text-teal-700">{t.about.title}</p>
             <h2 className="mt-3 text-3xl font-bold text-slate-900 sm:text-4xl">{t.about.lead}</h2>
+            <p dir="ltr" className={`mt-3 text-sm font-semibold tracking-wide text-teal-700 ${rtl ? "text-right" : "text-left"}`}>
+              {POST_NOMINALS.join(" · ")}
+            </p>
             <p className="mt-5 leading-relaxed text-slate-600">{t.about.body}</p>
             <ul className="mt-7 space-y-3">
               {t.about.creds.map((c) => (
@@ -107,7 +120,13 @@ export default function SiteClient() {
                 </li>
               ))}
             </ul>
-            <div className="mt-7 flex flex-wrap gap-3 text-sm">
+            <div className="mt-7">
+              <a href="#qualifications" className="inline-flex items-center gap-2 rounded-lg bg-teal-700 px-4 py-2.5 text-sm font-semibold text-white shadow-sm hover:bg-teal-800">
+                {t.qual.viewAll}
+                <span aria-hidden="true">{rtl ? "←" : "→"}</span>
+              </a>
+            </div>
+            <div className="mt-4 flex flex-wrap gap-3 text-sm">
               <a href={clinic.orcidUrl} target="_blank" rel="noreferrer" className="rounded-lg border border-slate-200 px-4 py-2 font-medium text-slate-700 hover:border-teal-500 hover:text-teal-700">
                 ORCID {clinic.orcid}
               </a>
@@ -121,6 +140,11 @@ export default function SiteClient() {
           </div>
         </div>
       </Section>
+
+      {/* Qualifications & Fellowships (from ORCID) */}
+      <div className="border-t border-slate-100">
+        <QualificationsSection lang={lang} />
+      </div>
 
       {/* Services */}
       <div className="bg-slate-50">
@@ -192,6 +216,153 @@ export default function SiteClient() {
         </div>
       </footer>
     </div>
+  );
+}
+
+function PeriodBadge({ start, end, presentLabel }: { start: string; end: string | "present"; presentLabel: string }) {
+  const label = start === end ? start : `${start} – ${end === "present" ? presentLabel : end}`;
+  return (
+    <span dir="ltr" className="inline-flex shrink-0 items-center rounded-full bg-slate-100 px-3 py-1 text-xs font-semibold text-slate-700">
+      {label}
+    </span>
+  );
+}
+
+function CredentialCard({ item, lang }: { item: CredentialItem; lang: Lang }) {
+  const t = dict[lang];
+  return (
+    <article className="flex h-full flex-col rounded-2xl border border-slate-200 bg-white p-6 shadow-sm transition hover:border-teal-300">
+      <div className="flex flex-wrap items-center gap-2">
+        <span dir="ltr" className="rounded-lg bg-teal-50 px-2.5 py-1 font-mono text-xs font-bold text-teal-800">
+          {item.abbr}
+        </span>
+        <PeriodBadge start={item.start} end={item.end} presentLabel={t.qual.present} />
+        {item.inProgress && (
+          <span className="rounded-full bg-amber-50 px-2.5 py-1 text-xs font-semibold text-amber-800 ring-1 ring-amber-200">
+            {t.qual.inProgress}
+          </span>
+        )}
+      </div>
+      <h4 className="mt-4 text-base font-semibold leading-snug text-slate-900">{item.title[lang]}</h4>
+      <p className="mt-2 text-sm leading-relaxed text-slate-700">{item.org[lang]}</p>
+      <p className="mt-1 text-xs text-slate-500">{item.location[lang]}</p>
+      {item.note && <p className="mt-3 border-t border-slate-100 pt-3 text-xs leading-relaxed text-slate-500">{item.note[lang]}</p>}
+    </article>
+  );
+}
+
+function QualificationsSection({ lang }: { lang: Lang }) {
+  const t = dict[lang];
+  const rtl = isRtl(lang);
+
+  return (
+    <Section id="qualifications">
+      <div className="flex flex-col gap-6 lg:flex-row lg:items-end lg:justify-between">
+        <div className="max-w-3xl">
+          <p className="text-sm font-semibold uppercase tracking-widest text-teal-700">{t.qual.title}</p>
+          <h2 className="mt-3 text-3xl font-bold text-slate-900 sm:text-4xl">{t.qual.lead}</h2>
+        </div>
+        <a
+          href={clinic.orcidUrl}
+          target="_blank"
+          rel="noreferrer"
+          className="inline-flex w-fit shrink-0 items-center gap-2 rounded-xl border border-slate-200 bg-white px-4 py-2.5 text-sm font-medium text-slate-700 hover:border-teal-500 hover:text-teal-700"
+        >
+          <span className="grid h-5 w-5 place-items-center rounded-full bg-[#a6ce39] text-[10px] font-black text-white">iD</span>
+          <span dir="ltr">ORCID {clinic.orcid}</span>
+          <span aria-hidden="true">↗</span>
+        </a>
+      </div>
+
+      <div dir="ltr" className={`mt-7 flex flex-wrap gap-2 ${rtl ? "justify-end" : "justify-start"}`}>
+        {POST_NOMINALS.map((p) => (
+          <span key={p} className="rounded-full border border-teal-200 bg-teal-50 px-3.5 py-1.5 font-mono text-xs font-bold text-teal-800">
+            {p}
+          </span>
+        ))}
+      </div>
+
+      <div className="mt-12">
+        <h3 className="text-xl font-bold text-slate-900">{t.qual.degrees}</h3>
+        <div className="mt-5 grid gap-5 md:grid-cols-2">
+          {DEGREES.map((item) => (
+            <CredentialCard key={item.abbr} item={item} lang={lang} />
+          ))}
+        </div>
+      </div>
+
+      <div className="mt-12">
+        <h3 className="text-xl font-bold text-slate-900">{t.qual.fellowships}</h3>
+        <div className="mt-5 grid gap-5 sm:grid-cols-2 lg:grid-cols-3">
+          {FELLOWSHIPS.map((item) => (
+            <CredentialCard key={item.abbr} item={item} lang={lang} />
+          ))}
+        </div>
+      </div>
+
+      <div className="mt-12 grid gap-6 lg:grid-cols-2">
+        <div className="rounded-2xl border border-slate-200 bg-white p-6 sm:p-7">
+          <h3 className="text-xl font-bold text-slate-900">{t.qual.memberships}</h3>
+          <ul className="mt-4 divide-y divide-slate-100">
+            {MEMBERSHIPS.map((m) => (
+              <li key={m.org.en} className="flex flex-col gap-2 py-4 first:pt-1 last:pb-0 sm:flex-row sm:items-start sm:justify-between">
+                <div>
+                  <p className="font-semibold text-slate-900">{m.org[lang]}</p>
+                  <p className="mt-0.5 text-sm text-slate-600">
+                    {m.role[lang]} · {m.location[lang]}
+                  </p>
+                </div>
+                <PeriodBadge start={m.start} end={m.end} presentLabel={t.qual.present} />
+              </li>
+            ))}
+          </ul>
+        </div>
+
+        <div className="rounded-2xl border border-slate-200 bg-white p-6 sm:p-7">
+          <h3 className="text-xl font-bold text-slate-900">{t.qual.appointments}</h3>
+          <ul className="mt-4 divide-y divide-slate-100">
+            {APPOINTMENTS.map((a) => (
+              <li key={`${a.role.en}-${a.start}`} className="flex flex-col gap-2 py-4 first:pt-1 last:pb-0 sm:flex-row sm:items-start sm:justify-between">
+                <div>
+                  <p className="font-semibold text-slate-900">{a.role[lang]}</p>
+                  <p className="mt-0.5 text-sm text-slate-600">{a.org[lang]}</p>
+                  <p className="text-xs text-slate-500">{a.location[lang]}</p>
+                </div>
+                <PeriodBadge start={a.start} end={a.end} presentLabel={t.qual.present} />
+              </li>
+            ))}
+          </ul>
+        </div>
+      </div>
+
+      <div className="mt-10 rounded-2xl border border-teal-100 bg-teal-50/60 p-6 sm:p-7">
+        <p className="text-sm font-semibold uppercase tracking-widest text-teal-700">{t.qual.publication}</p>
+        <div dir="ltr" className={`mt-3 flex flex-col gap-4 lg:flex-row lg:items-center lg:justify-between ${rtl ? "text-right" : "text-left"}`}>
+          <div>
+            <h4 className="max-w-3xl text-base font-semibold leading-relaxed text-slate-900">{PUBLICATION.title}</h4>
+            <p className="mt-2 text-sm text-slate-600">{PUBLICATION.authors}</p>
+            <p className="mt-1 text-sm font-medium text-slate-700">
+              {PUBLICATION.journal} · {PUBLICATION.year} · DOI: {PUBLICATION.doi}
+            </p>
+          </div>
+          <a
+            href={PUBLICATION.url}
+            target="_blank"
+            rel="noreferrer"
+            className="inline-flex w-fit shrink-0 items-center gap-2 rounded-xl bg-teal-700 px-4 py-2.5 text-sm font-semibold text-white hover:bg-teal-800"
+          >
+            {t.qual.readArticle}
+            <span aria-hidden="true">↗</span>
+          </a>
+        </div>
+      </div>
+
+      <p className="mt-6 text-xs text-slate-500">
+        <a href={clinic.orcidUrl} target="_blank" rel="noreferrer" className="underline decoration-slate-300 underline-offset-2 hover:text-teal-700">
+          {t.qual.orcidSource} (0009-0005-2460-2297)
+        </a>
+      </p>
+    </Section>
   );
 }
 
