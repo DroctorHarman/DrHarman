@@ -17,6 +17,9 @@ export const metadata: Metadata = {
   authors: [{ name: "Dr. Harman Saber Nanekeli", url: "https://orcid.org/0009-0005-2460-2297" }],
   creator: "Dr. Harman Saber Nanekeli",
   publisher: "Dr. Harman Saber Nanekeli's Clinic — CMC Private Hospital",
+  verification: {
+    google: "nyPLehKEiiOjca28ayfBITVGKoN5enbQVAYpHRLdyfo",
+  },
   formatDetection: {
     telephone: true,
     address: false,
