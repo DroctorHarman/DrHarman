@@ -1,9 +1,16 @@
 "use client";
 
 import Image from "next/image";
-import { useMemo, useState } from "react";
-import { clinic, isClinicOpenOn, SERVICE_KEYS } from "@/lib/clinic";
-import { dayNames, dict, isRtl, LANGS, type Lang } from "@/lib/i18n";
+import { useEffect, useMemo, useRef, useState } from "react";
+import { clinic, isClinicOpenOn, whatsappUrl } from "@/lib/clinic";
+import {
+  dayNames,
+  dict,
+  isRtl,
+  LANG_COOKIE,
+  LANGS,
+  type Lang,
+} from "@/lib/i18n";
 import {
   APPOINTMENTS,
   DEGREES,
@@ -13,216 +20,690 @@ import {
   PUBLICATION,
   type CredentialItem,
 } from "@/lib/qualifications";
+import {
+  ANY_TIME,
+  getClinicStatus,
+  isPastDate,
+  normalizePhone,
+  SERVICE_ORDER,
+  TIME_SLOTS,
+  todayInIraq,
+  UNSURE_KEY,
+  type BookingServiceKey,
+  type ClinicStatus,
+} from "@/lib/validation";
 
 function Section({ id, children, className = "" }: { id?: string; children: React.ReactNode; className?: string }) {
   return (
-    <section id={id} className={`mx-auto w-full max-w-6xl px-5 py-16 sm:py-24 ${className}`}>
+    <section id={id} className={`mx-auto w-full max-w-6xl px-5 py-16 sm:px-8 sm:py-20 lg:py-24 ${className}`}>
       {children}
     </section>
   );
 }
 
-export default function SiteClient() {
-  const [lang, setLang] = useState<Lang>("en");
+function Arrow({ className = "" }: { className?: string }) {
+  return (
+    <span aria-hidden="true" className={`flip-rtl inline-block ${className}`}>
+      →
+    </span>
+  );
+}
+
+export default function SiteClient({ initialLang = "en" }: { initialLang?: Lang }) {
+  const [lang, setLangState] = useState<Lang>(initialLang);
+  const [menuOpen, setMenuOpen] = useState(false);
+  const [selectedService, setSelectedService] = useState<BookingServiceKey | "">("");
+  const bookingRef = useRef<HTMLDivElement>(null);
+  const menuButtonRef = useRef<HTMLButtonElement>(null);
+
   const t = dict[lang];
   const rtl = isRtl(lang);
-  const serviceList = useMemo(() => SERVICE_KEYS.map((k) => ({ key: k, ...t.services.items[k] })), [t]);
+
+  useEffect(() => {
+    if (!menuOpen) return;
+    function onKeyDown(e: KeyboardEvent) {
+      if (e.key === "Escape") {
+        setMenuOpen(false);
+        menuButtonRef.current?.focus();
+      }
+    }
+    document.addEventListener("keydown", onKeyDown);
+    return () => document.removeEventListener("keydown", onKeyDown);
+  }, [menuOpen]);
+
+  function setLang(code: Lang) {
+    setLangState(code);
+    // Keep <html lang> and <html dir> accurate immediately for screen readers and bidi layout.
+    document.documentElement.lang = code;
+    document.documentElement.dir = isRtl(code) ? "rtl" : "ltr";
+    const secure = window.location.protocol === "https:" ? "; secure" : "";
+    document.cookie = `${LANG_COOKIE}=${encodeURIComponent(code)}; path=/; max-age=31536000; samesite=lax${secure}`;
+  }
+
+  function chooseService(key: BookingServiceKey) {
+    setSelectedService(key);
+    setMenuOpen(false);
+  }
+
+  const navLinks = [
+    { href: "#services", label: t.nav.services },
+    { href: "#about", label: t.nav.about },
+    { href: "#hours", label: t.nav.hours },
+    { href: "#qualifications", label: t.nav.qualifications },
+    { href: "#contact", label: t.nav.contact },
+  ];
 
   return (
-    <div dir={rtl ? "rtl" : "ltr"} className={rtl ? "font-sans [text-wrap:balance]" : ""}>
+    <div dir={rtl ? "rtl" : "ltr"} className="pb-safe-sticky text-ink">
+      <a
+        href="#main"
+        className="sr-only focus:not-sr-only focus:fixed focus:start-4 focus:top-4 focus:z-[70] focus:rounded-xl focus:bg-white focus:px-4 focus:py-3 focus:text-sm focus:font-semibold focus:text-pine-800 focus:shadow-lg"
+      >
+        {t.a11y.skip}
+      </a>
+
       {/* Header */}
-      <header className="sticky top-0 z-50 border-b border-teal-900/10 bg-white/85 backdrop-blur">
-        <div className="mx-auto flex max-w-6xl items-center gap-4 px-5 py-3">
-          <a href="#top" className="flex items-center gap-3">
-            <span className="grid h-10 w-10 place-items-center rounded-xl bg-teal-700 text-lg font-bold text-white">H</span>
-            <span className="hidden text-sm font-semibold leading-tight text-teal-900 sm:block">
-              {clinic.doctor[lang]}
-              <span className="block text-[11px] font-normal text-slate-500">Erbil · CMC Private Hospital</span>
+      <header className="sticky top-0 z-50 border-b border-line bg-white/95 backdrop-blur">
+        <div className="mx-auto flex min-h-16 max-w-6xl items-center gap-3 px-5 py-2 sm:px-8">
+          <a href="#top" className="flex min-h-11 min-w-0 items-center gap-3">
+            <span
+              dir="ltr"
+              className="grid h-10 w-10 shrink-0 place-items-center rounded-xl bg-pine-800 font-mono text-xs font-bold tracking-wide text-white"
+            >
+              HSN
+            </span>
+            <span className="hidden min-w-0 text-sm font-semibold leading-tight text-pine-950 md:block">
+              <span className="block truncate">{clinic.doctor[lang]}</span>
+              <span className="block truncate text-xs font-normal text-ink-2">{t.brand.tagline}</span>
             </span>
           </a>
-          <nav className="mx-auto hidden items-center gap-5 text-sm font-medium text-slate-600 lg:flex">
-            <a href="#about" className="hover:text-teal-700">{t.nav.about}</a>
-            <a href="#qualifications" className="hover:text-teal-700">{t.nav.qualifications}</a>
-            <a href="#services" className="hover:text-teal-700">{t.nav.services}</a>
-            <a href="#hours" className="hover:text-teal-700">{t.nav.hours}</a>
-            <a href="#contact" className="hover:text-teal-700">{t.nav.contact}</a>
+
+          <nav aria-label={t.a11y.openMenu} className="mx-auto hidden items-center gap-1 text-sm font-medium text-ink-2 lg:flex xl:gap-2">
+            {navLinks.map((link) => (
+              <a
+                key={link.href}
+                href={link.href}
+                className="inline-flex min-h-11 items-center whitespace-nowrap rounded-lg px-3 transition-colors hover:bg-pine-50 hover:text-pine-800"
+              >
+                {link.label}
+              </a>
+            ))}
           </nav>
-          <div className="ms-auto flex items-center gap-2 lg:ms-0">
-            <div className="flex overflow-hidden rounded-lg border border-slate-200 text-xs">
-              {LANGS.map((l) => (
-                <button
-                  key={l.code}
-                  onClick={() => setLang(l.code)}
-                  className={`px-2.5 py-1.5 transition ${lang === l.code ? "bg-teal-700 text-white" : "bg-white text-slate-600 hover:bg-slate-50"}`}
-                >
-                  {l.label}
-                </button>
-              ))}
-            </div>
-            <a href="#book" className="rounded-lg bg-teal-700 px-4 py-2 text-sm font-semibold text-white shadow-sm hover:bg-teal-800">
+
+          <div className="ms-auto flex shrink-0 items-center gap-2 lg:ms-0">
+            <LanguageSwitcher lang={lang} onChange={setLang} label={t.a11y.language} className="hidden xl:flex" />
+            <a
+              href="#book"
+              className="hidden min-h-11 items-center rounded-xl bg-pine-800 px-4 py-2 text-sm font-semibold text-white shadow-sm transition-colors hover:bg-pine-900 sm:inline-flex"
+            >
               {t.nav.book}
             </a>
+            <button
+              ref={menuButtonRef}
+              type="button"
+              aria-expanded={menuOpen}
+              aria-controls="mobile-nav"
+              aria-label={menuOpen ? t.a11y.closeMenu : t.a11y.openMenu}
+              onClick={() => setMenuOpen((v) => !v)}
+              className="tap-target inline-flex items-center justify-center rounded-xl border border-line bg-white text-pine-800 lg:hidden"
+            >
+              <svg aria-hidden="true" viewBox="0 0 24 24" className="h-6 w-6" fill="none" stroke="currentColor" strokeWidth="1.8" strokeLinecap="round">
+                {menuOpen ? <path d="M6 6l12 12M18 6L6 18" /> : <path d="M4 7h16M4 12h16M4 17h16" />}
+              </svg>
+            </button>
           </div>
         </div>
+
+        {menuOpen && (
+          <div id="mobile-nav" className="border-t border-line bg-white px-5 pb-6 pt-3 sm:px-8 lg:hidden">
+            <nav className="mx-auto max-w-6xl">
+              <ul className="divide-y divide-slate-100">
+                {navLinks.map((link) => (
+                  <li key={link.href}>
+                    <a
+                      href={link.href}
+                      onClick={() => setMenuOpen(false)}
+                      className="flex min-h-12 items-center justify-between py-2 text-base font-semibold text-ink hover:text-pine-800"
+                    >
+                      {link.label}
+                      <Arrow />
+                    </a>
+                  </li>
+                ))}
+              </ul>
+              <div className="mt-4 flex flex-col gap-3">
+                <LanguageSwitcher lang={lang} onChange={setLang} label={t.a11y.language} fullWidth />
+                <div className="grid grid-cols-3 gap-2.5 sm:hidden">
+                  <a
+                    href={`tel:${clinic.phoneHref}`}
+                    className="inline-flex min-h-12 items-center justify-center gap-1.5 rounded-xl border-2 border-pine-800 px-2 text-sm font-semibold text-pine-800"
+                  >
+                    <PhoneIcon className="h-4 w-4" />
+                    {t.nav.callShort}
+                  </a>
+                  <a
+                    href={whatsappUrl(t.contact.whatsappPrefill)}
+                    target="_blank"
+                    rel="noreferrer"
+                    className="inline-flex min-h-12 items-center justify-center gap-1.5 rounded-xl border-2 border-emerald-700 px-2 text-sm font-semibold text-emerald-800"
+                  >
+                    <WhatsAppIcon className="h-4 w-4" />
+                    {t.contact.whatsapp}
+                  </a>
+                  <a
+                    href="#book"
+                    onClick={() => setMenuOpen(false)}
+                    className="inline-flex min-h-12 items-center justify-center rounded-xl bg-pine-800 px-2 text-sm font-semibold text-white"
+                  >
+                    {t.nav.book}
+                  </a>
+                </div>
+              </div>
+            </nav>
+          </div>
+        )}
       </header>
 
-      {/* Hero */}
-      <div id="top" className="relative isolate overflow-hidden bg-slate-900">
-        <Image src="/images/hero.jpg" alt="" fill priority className="object-cover opacity-35" />
-        <div className="absolute inset-0 bg-gradient-to-b from-teal-950/80 via-slate-900/80 to-slate-900" />
-        <div className="relative mx-auto max-w-6xl px-5 py-24 sm:py-32">
-          <span className="inline-block rounded-full border border-teal-300/40 bg-teal-400/10 px-4 py-1.5 text-xs font-medium text-teal-200">
-            {t.hero.badge}
-          </span>
-          <h1 className="mt-6 max-w-3xl text-4xl font-bold leading-tight text-white sm:text-6xl">{t.hero.title}</h1>
-          <p className="mt-6 max-w-2xl text-lg leading-relaxed text-slate-300">{t.hero.subtitle}</p>
-          <div className="mt-9 flex flex-wrap gap-3">
-            <a href="#book" className="rounded-xl bg-teal-500 px-6 py-3 font-semibold text-slate-950 shadow-lg shadow-teal-900/40 hover:bg-teal-400">
-              {t.hero.cta}
-            </a>
-            <a href={`tel:${clinic.phoneHref}`} className="rounded-xl border border-white/25 px-6 py-3 font-semibold text-white hover:bg-white/10">
-              {t.hero.call} · {clinic.phone}
-            </a>
-          </div>
-          <dl className="mt-14 grid max-w-3xl grid-cols-1 gap-6 sm:grid-cols-3">
-            {[
-              [t.hero.stat1, t.hero.stat1label],
-              [t.hero.stat2, t.hero.stat2label],
-              [t.hero.stat3, t.hero.stat3label],
-            ].map(([v, l]) => (
-              <div key={l} className="rounded-2xl border border-white/10 bg-white/5 p-5">
-                <dt className="text-3xl font-bold text-teal-300">{v}</dt>
-                <dd className="mt-1 text-sm text-slate-300">{l}</dd>
+      <main id="main">
+        {/* Hero — deep-pine panel + real verified portrait & credential seal */}
+        <div id="top" className="on-dark relative overflow-hidden bg-gradient-to-br from-pine-950 via-pine-900 to-pine-800">
+          <div aria-hidden="true" className="pointer-events-none absolute -end-24 -top-24 h-80 w-80 rounded-full bg-pine-500/20 blur-3xl" />
+          <div className="relative mx-auto grid max-w-6xl gap-12 px-5 py-14 sm:px-8 sm:py-18 lg:grid-cols-12 lg:items-center lg:py-20">
+            <div className="lg:col-span-7">
+              <p className="inline-flex items-center rounded-full border border-pine-100/30 bg-white/5 px-4 py-2 text-sm font-medium text-pine-100">
+                {t.hero.badge}
+              </p>
+              <h1 className="mt-6 text-3xl font-bold leading-tight text-on-dark sm:text-5xl sm:leading-[1.15]">
+                {t.hero.title}
+              </h1>
+              <p className="mt-6 max-w-2xl text-base leading-relaxed text-on-dark-2 sm:text-lg">{t.hero.subtitle}</p>
+
+              <div className="mt-8 grid grid-cols-2 gap-3 sm:flex sm:flex-wrap">
+                <a
+                  href="#book"
+                  className="col-span-2 inline-flex min-h-[52px] items-center justify-center gap-2 rounded-xl bg-white px-6 py-3 text-base font-semibold text-pine-950 shadow-lg shadow-black/10 transition-colors hover:bg-pine-50 sm:col-span-1"
+                >
+                  {t.hero.cta}
+                  <Arrow />
+                </a>
+                <a
+                  href={`tel:${clinic.phoneHref}`}
+                  className="inline-flex min-h-[52px] items-center justify-center gap-2 rounded-xl border-2 border-white/35 px-4 py-3 text-base font-semibold text-on-dark transition-colors hover:bg-white/10 sm:px-5"
+                >
+                  <PhoneIcon />
+                  <span>{t.hero.call}</span>
+                </a>
+                <a
+                  href={whatsappUrl(t.contact.whatsappPrefill)}
+                  target="_blank"
+                  rel="noreferrer"
+                  className="inline-flex min-h-[52px] items-center justify-center gap-2 rounded-xl border-2 border-emerald-300/50 bg-emerald-500/15 px-4 py-3 text-base font-semibold text-on-dark transition-colors hover:bg-emerald-500/25 sm:px-5"
+                >
+                  <WhatsAppIcon />
+                  <span>{t.contact.whatsapp}</span>
+                </a>
               </div>
-            ))}
-          </dl>
-        </div>
-      </div>
-
-      {/* About */}
-      <Section id="about">
-        <div className="grid items-center gap-12 lg:grid-cols-2">
-          <div className="relative aspect-[4/3] overflow-hidden rounded-3xl shadow-xl ring-1 ring-slate-200">
-            <Image src="/images/clinic.jpg" alt="Clinic" fill className="object-cover" />
-          </div>
-          <div>
-            <p className="text-sm font-semibold uppercase tracking-widest text-teal-700">{t.about.title}</p>
-            <h2 className="mt-3 text-3xl font-bold text-slate-900 sm:text-4xl">{t.about.lead}</h2>
-            <p dir="ltr" className={`mt-3 text-sm font-semibold tracking-wide text-teal-700 ${rtl ? "text-right" : "text-left"}`}>
-              {POST_NOMINALS.join(" · ")}
-            </p>
-            <p className="mt-5 leading-relaxed text-slate-600">{t.about.body}</p>
-            <ul className="mt-7 space-y-3">
-              {t.about.creds.map((c) => (
-                <li key={c} className="flex items-start gap-3 text-slate-700">
-                  <span className="mt-1 grid h-5 w-5 shrink-0 place-items-center rounded-full bg-teal-100 text-xs text-teal-700">✓</span>
-                  <span>{c}</span>
-                </li>
-              ))}
-            </ul>
-            <div className="mt-7">
-              <a href="#qualifications" className="inline-flex items-center gap-2 rounded-lg bg-teal-700 px-4 py-2.5 text-sm font-semibold text-white shadow-sm hover:bg-teal-800">
-                {t.qual.viewAll}
-                <span aria-hidden="true">{rtl ? "←" : "→"}</span>
-              </a>
-            </div>
-            <div className="mt-4 flex flex-wrap gap-3 text-sm">
-              <a href={clinic.orcidUrl} target="_blank" rel="noreferrer" className="rounded-lg border border-slate-200 px-4 py-2 font-medium text-slate-700 hover:border-teal-500 hover:text-teal-700">
-                ORCID {clinic.orcid}
-              </a>
-              <a href={clinic.instagramUrl} target="_blank" rel="noreferrer" className="rounded-lg border border-slate-200 px-4 py-2 font-medium text-slate-700 hover:border-teal-500 hover:text-teal-700">
-                Instagram @{clinic.instagram}
-              </a>
-              <a href={clinic.facebookUrl} target="_blank" rel="noreferrer" className="rounded-lg border border-slate-200 px-4 py-2 font-medium text-slate-700 hover:border-teal-500 hover:text-teal-700">
-                Facebook
-              </a>
-            </div>
-          </div>
-        </div>
-      </Section>
-
-      {/* Qualifications & Fellowships (from ORCID) */}
-      <div className="border-t border-slate-100">
-        <QualificationsSection lang={lang} />
-      </div>
-
-      {/* Services */}
-      <div className="bg-slate-50">
-        <Section id="services">
-          <p className="text-sm font-semibold uppercase tracking-widest text-teal-700">{t.services.title}</p>
-          <h2 className="mt-3 max-w-2xl text-3xl font-bold text-slate-900 sm:text-4xl">{t.services.lead}</h2>
-          <div className="mt-10 grid gap-5 sm:grid-cols-2 lg:grid-cols-3">
-            {serviceList.map((s) => (
-              <div key={s.key} className="group rounded-2xl border border-slate-200 bg-white p-6 transition hover:-translate-y-1 hover:border-teal-300 hover:shadow-lg">
-                <h3 className="text-lg font-semibold text-slate-900 group-hover:text-teal-700">{s.title}</h3>
-                <p className="mt-2 text-sm leading-relaxed text-slate-600">{s.desc}</p>
+              <div className="mt-4 space-y-1.5 text-sm text-on-dark-2">
+                <p>{t.hero.hoursLine}</p>
+                <a href={`tel:${clinic.phoneHref}`} className="inline-flex min-h-11 items-center font-semibold text-pine-100 underline-offset-4 hover:underline">
+                  <bdi dir="ltr" className="ltr-isolate">{clinic.phone}</bdi>
+                </a>
               </div>
-            ))}
+
+              <dl className="mt-8 grid grid-cols-3 gap-2.5 sm:gap-3">
+                {[
+                  [t.hero.stat1, t.hero.stat1label],
+                  [t.hero.stat2, t.hero.stat2label],
+                  [t.hero.stat3, t.hero.stat3label],
+                ].map(([value, label]) => (
+                  <div key={label} className="rounded-2xl border border-white/15 bg-white/5 p-3.5 sm:p-4">
+                    <dt dir="ltr" className="ltr-isolate text-xl font-bold text-pine-100 sm:text-2xl">
+                      {value}
+                    </dt>
+                    <dd className="mt-1 text-xs leading-snug text-on-dark-2 sm:text-sm">{label}</dd>
+                  </div>
+                ))}
+              </dl>
+            </div>
+
+            <div className="lg:col-span-5">
+              <figure className="mx-auto w-full max-w-[340px] sm:max-w-[360px]">
+                <div className="relative rounded-t-[10.5rem] rounded-b-3xl border border-white/25 bg-white/10 p-2 shadow-2xl shadow-black/25">
+                  <Image
+                    src={clinic.portrait}
+                    alt={t.hero.portraitAlt}
+                    width={592}
+                    height={980}
+                    priority
+                    sizes="(max-width: 640px) 340px, 360px"
+                    className="h-auto w-full rounded-t-[9.75rem] rounded-b-2xl object-cover"
+                  />
+                </div>
+                <figcaption className="mt-4 rounded-2xl border border-white/15 bg-white/[0.06] px-5 py-4 text-center">
+                  <p dir="ltr" className="ltr-isolate block text-sm font-bold text-seal-bg">
+                    {t.brand.sealTitle}
+                  </p>
+                  <p className="mt-1 text-sm text-on-dark-2">{t.brand.sealSub}</p>
+                  <a
+                    href="#qualifications"
+                    className="mt-1.5 inline-flex min-h-11 items-center justify-center gap-2 text-sm font-semibold text-pine-100 underline decoration-pine-100/50 underline-offset-4 hover:text-white"
+                  >
+                    {t.qual.viewAll}
+                    <Arrow />
+                  </a>
+                </figcaption>
+              </figure>
+            </div>
+          </div>
+        </div>
+
+        {/* Services FIRST — answer "Can he treat my problem?" before the long CV */}
+        <ServicesSection lang={lang} onSelect={chooseService} selected={selectedService} />
+
+        {/* About — broken clinic.jpg replaced with verified CMC appointment summary */}
+        <Section id="about">
+          <div className="grid items-start gap-10 lg:grid-cols-2 lg:gap-12">
+            <div className="rounded-3xl border border-pine-100 bg-pine-50 p-6 sm:p-8">
+              <p className="eyebrow text-sm font-semibold uppercase tracking-widest text-pine-700">{t.qual.appointments}</p>
+              <ul className="mt-5 space-y-5">
+                {APPOINTMENTS.map((a) => (
+                  <li key={`${a.role.en}-${a.start}`} className="border-b border-pine-100 pb-5 last:border-0 last:pb-0">
+                    <div className="flex flex-wrap items-start justify-between gap-2">
+                      <p className="font-semibold text-pine-950">{a.role[lang]}</p>
+                      <PeriodBadge start={a.start} end={a.end} presentLabel={t.qual.present} />
+                    </div>
+                    <p className="mt-1 text-sm text-ink-2">{a.org[lang]}</p>
+                  </li>
+                ))}
+              </ul>
+              <p className="mt-5 text-sm text-ink-2">
+                <a href={clinic.orcidUrl} target="_blank" rel="noreferrer" className="font-medium text-pine-700 underline underline-offset-4">
+                  {t.qual.orcidSource} <bdi dir="ltr" className="ltr-isolate">0009-0005-2460-2297</bdi> ↗
+                </a>
+              </p>
+            </div>
+
+            <div>
+              <p className="eyebrow text-sm font-semibold uppercase tracking-widest text-pine-700">{t.about.title}</p>
+              <h2 className="mt-3 text-3xl font-bold text-ink sm:text-4xl">{t.about.lead}</h2>
+              <p dir="ltr" className="ltr-isolate mt-3 block text-sm font-semibold text-pine-700">
+                {POST_NOMINALS.join(" · ")}
+              </p>
+              <p className="mt-5 leading-relaxed text-ink-2">{t.about.body}</p>
+              <ul className="mt-6 space-y-3">
+                {t.about.creds.map((c) => (
+                  <li key={c} className="flex items-start gap-3 text-ink">
+                    <span aria-hidden="true" className="mt-1 grid h-5 w-5 shrink-0 place-items-center rounded-full bg-pine-100 text-xs text-pine-800">
+                      ✓
+                    </span>
+                    <span>{c}</span>
+                  </li>
+                ))}
+              </ul>
+              <div className="mt-7">
+                <a
+                  href="#qualifications"
+                  className="inline-flex min-h-[52px] items-center gap-2 rounded-xl bg-pine-800 px-5 py-3 text-base font-semibold text-white shadow-sm transition-colors hover:bg-pine-900"
+                >
+                  {t.qual.viewAll}
+                  <Arrow />
+                </a>
+              </div>
+              <div className="mt-4 flex flex-wrap gap-2 text-sm">
+                <ExternalPill href={clinic.orcidUrl} label={`ORCID ${clinic.orcid}`} ltr />
+                <ExternalPill href={clinic.instagramUrl} label={`Instagram @${clinic.instagram}`} ltr />
+                <ExternalPill href={clinic.facebookUrl} label="Facebook" />
+              </div>
+            </div>
           </div>
         </Section>
-      </div>
 
-      {/* Hours */}
-      <Section id="hours">
-        <div className="grid gap-10 lg:grid-cols-2">
-          <div>
-            <p className="text-sm font-semibold uppercase tracking-widest text-teal-700">{t.hours.title}</p>
-            <h2 className="mt-3 text-3xl font-bold text-slate-900">{t.hours.lead}</h2>
-            <p className="mt-3 text-sm font-medium text-slate-600">{t.hours.daysSummary}</p>
-            <div className="mt-6 rounded-2xl border border-slate-200 bg-white">
-              {clinic.hours.map((h) => (
-                <div key={h.day} className="flex items-center justify-between border-b border-slate-100 px-5 py-3 last:border-0">
-                  <span className="font-medium text-slate-700">{dayNames[lang][h.day]}</span>
-                  <span className={h.open ? "font-mono text-sm text-teal-700" : "text-sm text-slate-400"}>
-                    {h.open ? `${h.open} – ${h.close}` : t.hours.closed}
-                  </span>
-                </div>
-              ))}
-            </div>
-          </div>
-          <div className="rounded-2xl bg-teal-900 p-8 text-teal-50">
-            <h3 className="text-xl font-semibold">{t.hours.address}</h3>
-            <p className="mt-3 leading-relaxed text-teal-100">{t.hours.addressValue}</p>
-            <a href={`tel:${clinic.phoneHref}`} className="mt-6 block text-2xl font-bold tracking-wide text-white">
-              {clinic.phone}
-            </a>
-            <a href={clinic.mapsUrl} target="_blank" rel="noreferrer" className="mt-6 inline-block rounded-xl bg-teal-500 px-5 py-3 font-semibold text-slate-950 hover:bg-teal-400">
-              {t.hours.directions}
-            </a>
-          </div>
+        {/* Hours & Location */}
+        <div className="border-y border-line bg-subtle">
+          <HoursSection lang={lang} />
         </div>
-      </Section>
 
-      {/* Booking + contact */}
-      <div className="bg-slate-50">
+        {/* Booking + Contact */}
         <Section id="book">
-          <div className="grid gap-10 lg:grid-cols-5">
-            <div className="lg:col-span-3">
-              <BookingForm lang={lang} />
+          <div className="grid items-start gap-8 lg:grid-cols-5">
+            <div ref={bookingRef} data-booking-card className="lg:col-span-3">
+              <BookingForm
+                lang={lang}
+                selectedService={selectedService}
+                onServiceChange={setSelectedService}
+              />
             </div>
-            <div className="lg:col-span-2" id="contact">
+            <div id="contact" className="scroll-mt-24 lg:col-span-2">
               <ContactForm lang={lang} />
             </div>
           </div>
         </Section>
-      </div>
 
-      <footer className="bg-slate-900 py-10 text-slate-400">
-        <div className="mx-auto max-w-6xl px-5 text-sm">
-          <p className="font-semibold text-white">{clinic.doctor[lang]}</p>
-          <p className="mt-2">{t.hours.addressValue} · {clinic.phone}</p>
-          <p className="mt-4 text-xs">{t.footer.disclaimer}</p>
-          <p className="mt-1 text-xs">© {new Date().getFullYear()} · {t.footer.rights}</p>
+        {/* Full ORCID CV retained below the conversion path */}
+        <div className="border-t border-line bg-white">
+          <QualificationsSection lang={lang} />
+        </div>
+      </main>
+
+      <footer className="on-dark bg-pine-950 py-12 text-on-dark-2">
+        <div className="mx-auto max-w-6xl px-5 sm:px-8">
+          <div className="grid gap-8 md:grid-cols-3">
+            <div>
+              <p className="text-base font-semibold text-on-dark">{clinic.doctor[lang]}</p>
+              <p dir="ltr" className="ltr-isolate mt-2 block text-sm text-pine-100">
+                {POST_NOMINALS.join(" · ")}
+              </p>
+              <p className="mt-3 text-sm leading-relaxed">{t.hours.addressValue}</p>
+            </div>
+            <div>
+              <p className="text-sm font-semibold text-on-dark">{t.hours.title}</p>
+              <p className="mt-3 text-sm">{t.hours.daysSummary}</p>
+              <a
+                href={`tel:${clinic.phoneHref}`}
+                className="mt-3 inline-flex min-h-11 items-center gap-2 font-semibold text-on-dark hover:text-pine-100"
+              >
+                <PhoneIcon />
+                <bdi dir="ltr" className="ltr-isolate">{clinic.phone}</bdi>
+              </a>
+              <ul className="mt-2 flex flex-wrap gap-x-4 gap-y-1 text-sm">
+                {navLinks.map((link) => (
+                  <li key={link.href}>
+                    <a href={link.href} className="inline-flex min-h-11 items-center underline-offset-4 hover:text-on-dark hover:underline">
+                      {link.label}
+                    </a>
+                  </li>
+                ))}
+              </ul>
+            </div>
+            <div>
+              <LanguageSwitcher lang={lang} onChange={setLang} label={t.a11y.language} dark />
+              <div className="mt-4 flex flex-wrap gap-2 text-sm">
+                <ExternalPill href={whatsappUrl(t.contact.whatsappPrefill)} label={t.contact.whatsapp} dark />
+                <ExternalPill href={clinic.orcidUrl} label={`ORCID ${clinic.orcid}`} dark ltr />
+                <ExternalPill href={clinic.instagramUrl} label={`@${clinic.instagram}`} dark ltr />
+                <ExternalPill href={clinic.facebookUrl} label="Facebook" dark />
+              </div>
+            </div>
+          </div>
+          <div className="mt-10 border-t border-white/10 pt-6 text-sm leading-relaxed">
+            <p>{t.footer.disclaimer}</p>
+            <p className="mt-2">© {new Date().getFullYear()} · {t.footer.rights}</p>
+          </div>
         </div>
       </footer>
+
+      <StickyMobileCta lang={lang} bookingRef={bookingRef} />
     </div>
+  );
+}
+
+function PhoneIcon({ className = "h-5 w-5" }: { className?: string }) {
+  return (
+    <svg aria-hidden="true" viewBox="0 0 24 24" className={`${className} shrink-0`} fill="none" stroke="currentColor" strokeWidth="1.8" strokeLinecap="round" strokeLinejoin="round">
+      <path d="M22 16.92v3a2 2 0 0 1-2.18 2 19.79 19.79 0 0 1-8.63-3.07 19.5 19.5 0 0 1-6-6 19.79 19.79 0 0 1-3.07-8.67A2 2 0 0 1 4.11 2h3a2 2 0 0 1 2 1.72c.12.9.34 1.78.65 2.63a2 2 0 0 1-.45 2.11L8.04 9.73a16 16 0 0 0 6.23 6.23l1.27-1.27a2 2 0 0 1 2.11-.45c.85.31 1.73.53 2.63.65A2 2 0 0 1 22 16.92z" />
+    </svg>
+  );
+}
+
+function WhatsAppIcon({ className = "h-5 w-5" }: { className?: string }) {
+  return (
+    <svg aria-hidden="true" viewBox="0 0 24 24" className={`${className} shrink-0`} fill="currentColor">
+      <path d="M12.04 2c-5.46 0-9.91 4.45-9.91 9.91 0 1.75.46 3.45 1.32 4.95L2.05 22l5.25-1.38a9.87 9.87 0 0 0 4.74 1.21c5.46 0 9.91-4.45 9.91-9.91 0-2.65-1.03-5.14-2.9-7.01A9.82 9.82 0 0 0 12.04 2zm0 18.15a8.2 8.2 0 0 1-4.19-1.15l-.3-.18-3.12.82.83-3.04-.2-.31a8.26 8.26 0 0 1-1.26-4.38c0-4.54 3.7-8.24 8.24-8.24 2.2 0 4.27.86 5.82 2.42a8.18 8.18 0 0 1 2.41 5.83c0 4.54-3.69 8.23-8.23 8.23zm4.52-6.16c-.25-.12-1.47-.72-1.69-.81-.23-.08-.39-.12-.56.13-.16.24-.64.8-.78.97-.14.16-.29.18-.54.06-.25-.12-1.05-.39-1.99-1.23-.74-.66-1.23-1.47-1.38-1.72-.14-.25-.02-.38.11-.51.11-.11.25-.29.37-.43.12-.14.16-.25.25-.41.08-.17.04-.31-.02-.43-.06-.12-.56-1.34-.76-1.84-.2-.48-.41-.42-.56-.43h-.48c-.17 0-.43.06-.66.31-.23.25-.86.85-.86 2.07 0 1.22.89 2.4 1.01 2.56.12.17 1.75 2.67 4.23 3.74.59.26 1.05.41 1.41.52.59.19 1.13.16 1.56.1.48-.07 1.47-.6 1.67-1.18.21-.58.21-1.07.15-1.18-.06-.11-.22-.17-.47-.29z" />
+    </svg>
+  );
+}
+
+function LanguageSwitcher({
+  lang,
+  onChange,
+  label,
+  className = "",
+  fullWidth = false,
+  dark = false,
+}: {
+  lang: Lang;
+  onChange: (code: Lang) => void;
+  label: string;
+  className?: string;
+  fullWidth?: boolean;
+  dark?: boolean;
+}) {
+  return (
+    <div>
+      <p className={`mb-1.5 text-xs font-semibold ${dark ? "text-on-dark-2" : "sr-only"}`}>{label}</p>
+      <div
+        role="group"
+        aria-label={label}
+        className={`${fullWidth ? "grid grid-cols-3" : "inline-flex"} overflow-hidden rounded-xl border ${
+          dark ? "border-white/20" : "border-line bg-white"
+        } text-xs font-semibold ${className}`}
+      >
+        {LANGS.map((l) => {
+          const active = lang === l.code;
+          return (
+            <button
+              key={l.code}
+              type="button"
+              aria-pressed={active}
+              onClick={() => onChange(l.code)}
+              className={`tap-target inline-flex items-center justify-center px-3 transition-colors ${
+                active
+                  ? dark
+                    ? "bg-white text-pine-950"
+                    : "bg-pine-800 text-white"
+                  : dark
+                    ? "text-on-dark hover:bg-white/10"
+                    : "text-ink-2 hover:bg-pine-50 hover:text-pine-800"
+              }`}
+            >
+              {l.label}
+            </button>
+          );
+        })}
+      </div>
+    </div>
+  );
+}
+
+function ExternalPill({ href, label, dark = false, ltr = false }: { href: string; label: string; dark?: boolean; ltr?: boolean }) {
+  return (
+    <a
+      href={href}
+      target="_blank"
+      rel="noreferrer"
+      className={`inline-flex min-h-11 items-center gap-1.5 rounded-xl border px-4 py-2 font-medium transition-colors ${
+        dark
+          ? "border-white/20 text-on-dark hover:border-pine-100 hover:bg-white/5"
+          : "border-line bg-white text-ink-2 hover:border-pine-500 hover:text-pine-800"
+      }`}
+    >
+      {ltr ? (
+        <bdi dir="ltr" className="ltr-isolate">
+          {label}
+        </bdi>
+      ) : (
+        label
+      )}
+      <span aria-hidden="true">↗</span>
+    </a>
+  );
+}
+
+function ServicesSection({
+  lang,
+  onSelect,
+  selected,
+}: {
+  lang: Lang;
+  onSelect: (key: BookingServiceKey) => void;
+  selected: BookingServiceKey | "";
+}) {
+  const t = dict[lang];
+  const [showAll, setShowAll] = useState(false);
+  const serviceList = useMemo(
+    () => SERVICE_ORDER.map((key) => ({ key, ...t.services.items[key] })),
+    [t],
+  );
+
+  return (
+    <div className="border-b border-line bg-white">
+      <Section id="services">
+        <p className="eyebrow text-sm font-semibold uppercase tracking-widest text-pine-700">{t.services.title}</p>
+        <h2 className="mt-3 max-w-3xl text-3xl font-bold text-ink sm:text-4xl">{t.services.lead}</h2>
+        <div className="mt-8 grid gap-4 sm:grid-cols-2 lg:grid-cols-3">
+          {serviceList.map((s, idx) => {
+            const isSelected = selected === s.key;
+            return (
+              <a
+                key={s.key}
+                href="#book"
+                onClick={() => onSelect(s.key)}
+                aria-label={`${s.title} — ${t.services.cardCta}`}
+                className={`group flex h-full flex-col rounded-2xl border bg-white p-6 transition-colors hover:border-pine-500 hover:bg-pine-50/50 ${
+                  isSelected ? "border-pine-700 ring-2 ring-pine-100" : "border-line"
+                } ${!showAll && idx >= 6 ? "hidden sm:flex" : "flex"}`}
+              >
+                <h3 className="text-lg font-semibold text-ink group-hover:text-pine-800">{s.title}</h3>
+                <p className="mt-2 flex-1 text-[15px] leading-relaxed text-ink-2">{s.desc}</p>
+                <span className="mt-4 inline-flex items-center gap-2 text-sm font-semibold text-pine-700">
+                  {t.services.cardCta}
+                  <Arrow />
+                </span>
+              </a>
+            );
+          })}
+        </div>
+
+        <div className="mt-4 sm:hidden">
+          <button
+            type="button"
+            onClick={() => setShowAll((v) => !v)}
+            aria-expanded={showAll}
+            className="min-h-12 w-full rounded-xl border border-line bg-white px-4 py-3 text-sm font-semibold text-pine-800"
+          >
+            {showAll ? t.services.showLess : t.services.showMore}
+          </button>
+        </div>
+
+        <div className="mt-6 flex flex-col gap-4 rounded-2xl border border-pine-100 bg-pine-50 p-6 sm:flex-row sm:items-center sm:justify-between">
+          <div>
+            <h3 className="text-lg font-semibold text-pine-950">{t.services.unsureTitle}</h3>
+            <p className="mt-1 max-w-2xl text-[15px] leading-relaxed text-ink-2">{t.services.unsureBody}</p>
+          </div>
+          <a
+            href="#book"
+            onClick={() => onSelect(UNSURE_KEY)}
+            className="inline-flex min-h-[52px] shrink-0 items-center justify-center gap-2 rounded-xl bg-pine-800 px-5 py-3 text-sm font-semibold text-white hover:bg-pine-900"
+          >
+            {t.nav.bookLong}
+            <Arrow />
+          </a>
+        </div>
+      </Section>
+    </div>
+  );
+}
+
+function HoursSection({ lang }: { lang: Lang }) {
+  const t = dict[lang];
+  const [status, setStatus] = useState<ClinicStatus | null>(null);
+
+  useEffect(() => {
+    const update = () => setStatus(getClinicStatus());
+    update();
+    const id = window.setInterval(update, 60_000);
+    return () => window.clearInterval(id);
+  }, []);
+
+  const statusText = status
+    ? status.isOpen
+      ? t.hours.openNow
+      : t.hours.closedNext.replace("{day}", dayNames[lang][status.nextDayKey])
+    : null;
+
+  return (
+    <Section id="hours">
+      <div className="grid gap-10 lg:grid-cols-2">
+        <div>
+          <p className="eyebrow text-sm font-semibold uppercase tracking-widest text-pine-700">{t.hours.title}</p>
+          <h2 className="mt-3 text-3xl font-bold text-ink">{t.hours.lead}</h2>
+          <p className="mt-3 text-base font-semibold text-pine-800">{t.hours.daysSummary}</p>
+          <p className="mt-1 text-sm text-ink-2">{t.hours.timezone}</p>
+
+          {statusText && (
+            <p
+              className={`mt-5 inline-flex items-center gap-2.5 rounded-full px-4 py-2 text-sm font-semibold ${
+                status?.isOpen ? "bg-emerald-50 text-emerald-800 ring-1 ring-emerald-200" : "bg-white text-ink-2 ring-1 ring-line"
+              }`}
+            >
+              <span aria-hidden="true" className={`h-2.5 w-2.5 rounded-full ${status?.isOpen ? "bg-emerald-600" : "bg-slate-500"}`} />
+              {statusText}
+            </p>
+          )}
+
+          <table className="mt-6 w-full overflow-hidden rounded-2xl border border-line bg-white text-sm">
+            <caption className="sr-only">{t.hours.daysSummary}</caption>
+            <tbody>
+              {clinic.hours.map((h) => (
+                <tr key={h.day} className="border-b border-slate-100 last:border-0">
+                  <th scope="row" className="px-5 py-3.5 text-start font-semibold text-ink">
+                    {dayNames[lang][h.day]}
+                  </th>
+                  <td className="px-5 py-3.5 text-end">
+                    {h.open ? (
+                      <bdi dir="ltr" className="ltr-isolate font-semibold text-pine-800">
+                        {h.open} – {h.close}
+                      </bdi>
+                    ) : (
+                      <span className="font-semibold text-ink-2">{t.hours.closed}</span>
+                    )}
+                  </td>
+                </tr>
+              ))}
+            </tbody>
+          </table>
+        </div>
+
+        <div className="on-dark flex flex-col justify-between rounded-3xl bg-pine-950 p-7 text-on-dark sm:p-8">
+          <div>
+            <h3 className="text-xl font-semibold">{t.hours.address}</h3>
+            <p className="mt-3 leading-relaxed text-on-dark-2">{t.hours.addressValue}</p>
+            <a
+              href={clinic.hospitalWebsite}
+              target="_blank"
+              rel="noreferrer"
+              className="mt-2 inline-flex min-h-11 items-center gap-1.5 text-sm font-medium text-pine-100 underline underline-offset-4 hover:text-white"
+            >
+              <bdi dir="ltr" className="ltr-isolate">www.cmcph.net</bdi>
+              <span aria-hidden="true">↗</span>
+            </a>
+            <a
+              href={`tel:${clinic.phoneHref}`}
+              className="mt-6 inline-flex min-h-11 items-center gap-3 text-2xl font-bold tracking-wide text-on-dark hover:text-pine-100"
+            >
+              <PhoneIcon />
+              <bdi dir="ltr" className="ltr-isolate">{clinic.phone}</bdi>
+            </a>
+          </div>
+          <a
+            href={clinic.mapsUrl}
+            target="_blank"
+            rel="noreferrer"
+            className="mt-8 inline-flex min-h-[52px] w-fit items-center justify-center gap-2 rounded-xl bg-white px-6 py-3 text-base font-semibold text-pine-950 transition-colors hover:bg-pine-50"
+          >
+            {t.hours.directions}
+            <span aria-hidden="true">↗</span>
+          </a>
+        </div>
+      </div>
+    </Section>
   );
 }
 
 function PeriodBadge({ start, end, presentLabel }: { start: string; end: string | "present"; presentLabel: string }) {
   const label = start === end ? start : `${start} – ${end === "present" ? presentLabel : end}`;
   return (
-    <span dir="ltr" className="inline-flex shrink-0 items-center rounded-full bg-slate-100 px-3 py-1 text-xs font-semibold text-slate-700">
+    <span dir="ltr" className="ltr-isolate inline-flex shrink-0 items-center rounded-full bg-slate-100 px-3 py-1 text-xs font-semibold text-slate-700">
       {label}
     </span>
   );
@@ -231,59 +712,41 @@ function PeriodBadge({ start, end, presentLabel }: { start: string; end: string 
 function CredentialCard({ item, lang }: { item: CredentialItem; lang: Lang }) {
   const t = dict[lang];
   return (
-    <article className="flex h-full flex-col rounded-2xl border border-slate-200 bg-white p-6 shadow-sm transition hover:border-teal-300">
+    <article className="flex h-full flex-col rounded-2xl border border-line bg-white p-6 shadow-sm transition-colors hover:border-pine-500">
       <div className="flex flex-wrap items-center gap-2">
-        <span dir="ltr" className="rounded-lg bg-teal-50 px-2.5 py-1 font-mono text-xs font-bold text-teal-800">
+        <span dir="ltr" className="ltr-isolate rounded-lg bg-pine-50 px-2.5 py-1 font-mono text-xs font-bold text-pine-800">
           {item.abbr}
         </span>
         <PeriodBadge start={item.start} end={item.end} presentLabel={t.qual.present} />
         {item.inProgress && (
-          <span className="rounded-full bg-amber-50 px-2.5 py-1 text-xs font-semibold text-amber-800 ring-1 ring-amber-200">
+          <span className="rounded-full bg-amber-50 px-2.5 py-1 text-xs font-semibold text-amber-900 ring-1 ring-amber-200">
             {t.qual.inProgress}
           </span>
         )}
       </div>
-      <h4 className="mt-4 text-base font-semibold leading-snug text-slate-900">{item.title[lang]}</h4>
-      <p className="mt-2 text-sm leading-relaxed text-slate-700">{item.org[lang]}</p>
-      <p className="mt-1 text-xs text-slate-500">{item.location[lang]}</p>
-      {item.note && <p className="mt-3 border-t border-slate-100 pt-3 text-xs leading-relaxed text-slate-500">{item.note[lang]}</p>}
+      <h4 className="mt-4 text-base font-semibold leading-snug text-ink">{item.title[lang]}</h4>
+      <p className="mt-2 text-sm leading-relaxed text-ink">{item.org[lang]}</p>
+      <p className="mt-1 text-sm text-ink-2">{item.location[lang]}</p>
+      {item.note && <p className="mt-3 border-t border-slate-100 pt-3 text-sm leading-relaxed text-ink-2">{item.note[lang]}</p>}
     </article>
   );
 }
 
 function QualificationsSection({ lang }: { lang: Lang }) {
   const t = dict[lang];
-  const rtl = isRtl(lang);
 
   return (
     <Section id="qualifications">
       <div className="flex flex-col gap-6 lg:flex-row lg:items-end lg:justify-between">
         <div className="max-w-3xl">
-          <p className="text-sm font-semibold uppercase tracking-widest text-teal-700">{t.qual.title}</p>
-          <h2 className="mt-3 text-3xl font-bold text-slate-900 sm:text-4xl">{t.qual.lead}</h2>
+          <p className="eyebrow text-sm font-semibold uppercase tracking-widest text-pine-700">{t.qual.title}</p>
+          <h2 className="mt-3 text-3xl font-bold text-ink sm:text-4xl">{t.qual.lead}</h2>
         </div>
-        <a
-          href={clinic.orcidUrl}
-          target="_blank"
-          rel="noreferrer"
-          className="inline-flex w-fit shrink-0 items-center gap-2 rounded-xl border border-slate-200 bg-white px-4 py-2.5 text-sm font-medium text-slate-700 hover:border-teal-500 hover:text-teal-700"
-        >
-          <span className="grid h-5 w-5 place-items-center rounded-full bg-[#a6ce39] text-[10px] font-black text-white">iD</span>
-          <span dir="ltr">ORCID {clinic.orcid}</span>
-          <span aria-hidden="true">↗</span>
-        </a>
-      </div>
-
-      <div dir="ltr" className={`mt-7 flex flex-wrap gap-2 ${rtl ? "justify-end" : "justify-start"}`}>
-        {POST_NOMINALS.map((p) => (
-          <span key={p} className="rounded-full border border-teal-200 bg-teal-50 px-3.5 py-1.5 font-mono text-xs font-bold text-teal-800">
-            {p}
-          </span>
-        ))}
+        <ExternalPill href={clinic.orcidUrl} label={`ORCID ${clinic.orcid}`} ltr />
       </div>
 
       <div className="mt-12">
-        <h3 className="text-xl font-bold text-slate-900">{t.qual.degrees}</h3>
+        <h3 className="text-xl font-bold text-ink">{t.qual.degrees}</h3>
         <div className="mt-5 grid gap-5 md:grid-cols-2">
           {DEGREES.map((item) => (
             <CredentialCard key={item.abbr} item={item} lang={lang} />
@@ -292,7 +755,7 @@ function QualificationsSection({ lang }: { lang: Lang }) {
       </div>
 
       <div className="mt-12">
-        <h3 className="text-xl font-bold text-slate-900">{t.qual.fellowships}</h3>
+        <h3 className="text-xl font-bold text-ink">{t.qual.fellowships}</h3>
         <div className="mt-5 grid gap-5 sm:grid-cols-2 lg:grid-cols-3">
           {FELLOWSHIPS.map((item) => (
             <CredentialCard key={item.abbr} item={item} lang={lang} />
@@ -301,14 +764,14 @@ function QualificationsSection({ lang }: { lang: Lang }) {
       </div>
 
       <div className="mt-12 grid gap-6 lg:grid-cols-2">
-        <div className="rounded-2xl border border-slate-200 bg-white p-6 sm:p-7">
-          <h3 className="text-xl font-bold text-slate-900">{t.qual.memberships}</h3>
+        <div className="rounded-2xl border border-line bg-white p-6 sm:p-7">
+          <h3 className="text-xl font-bold text-ink">{t.qual.memberships}</h3>
           <ul className="mt-4 divide-y divide-slate-100">
             {MEMBERSHIPS.map((m) => (
               <li key={m.org.en} className="flex flex-col gap-2 py-4 first:pt-1 last:pb-0 sm:flex-row sm:items-start sm:justify-between">
                 <div>
-                  <p className="font-semibold text-slate-900">{m.org[lang]}</p>
-                  <p className="mt-0.5 text-sm text-slate-600">
+                  <p className="font-semibold text-ink">{m.org[lang]}</p>
+                  <p className="mt-0.5 text-sm text-ink-2">
                     {m.role[lang]} · {m.location[lang]}
                   </p>
                 </div>
@@ -318,15 +781,15 @@ function QualificationsSection({ lang }: { lang: Lang }) {
           </ul>
         </div>
 
-        <div className="rounded-2xl border border-slate-200 bg-white p-6 sm:p-7">
-          <h3 className="text-xl font-bold text-slate-900">{t.qual.appointments}</h3>
+        <div className="rounded-2xl border border-line bg-white p-6 sm:p-7">
+          <h3 className="text-xl font-bold text-ink">{t.qual.appointments}</h3>
           <ul className="mt-4 divide-y divide-slate-100">
             {APPOINTMENTS.map((a) => (
               <li key={`${a.role.en}-${a.start}`} className="flex flex-col gap-2 py-4 first:pt-1 last:pb-0 sm:flex-row sm:items-start sm:justify-between">
                 <div>
-                  <p className="font-semibold text-slate-900">{a.role[lang]}</p>
-                  <p className="mt-0.5 text-sm text-slate-600">{a.org[lang]}</p>
-                  <p className="text-xs text-slate-500">{a.location[lang]}</p>
+                  <p className="font-semibold text-ink">{a.role[lang]}</p>
+                  <p className="mt-0.5 text-sm text-ink-2">{a.org[lang]}</p>
+                  <p className="text-sm text-ink-2">{a.location[lang]}</p>
                 </div>
                 <PeriodBadge start={a.start} end={a.end} presentLabel={t.qual.present} />
               </li>
@@ -335,13 +798,13 @@ function QualificationsSection({ lang }: { lang: Lang }) {
         </div>
       </div>
 
-      <div className="mt-10 rounded-2xl border border-teal-100 bg-teal-50/60 p-6 sm:p-7">
-        <p className="text-sm font-semibold uppercase tracking-widest text-teal-700">{t.qual.publication}</p>
-        <div dir="ltr" className={`mt-3 flex flex-col gap-4 lg:flex-row lg:items-center lg:justify-between ${rtl ? "text-right" : "text-left"}`}>
+      <div className="mt-10 rounded-2xl border border-pine-100 bg-pine-50 p-6 sm:p-7">
+        <p className="eyebrow text-sm font-semibold uppercase tracking-widest text-pine-700">{t.qual.publication}</p>
+        <div dir="ltr" className="mt-3 flex flex-col gap-5 text-left lg:flex-row lg:items-center lg:justify-between">
           <div>
-            <h4 className="max-w-3xl text-base font-semibold leading-relaxed text-slate-900">{PUBLICATION.title}</h4>
-            <p className="mt-2 text-sm text-slate-600">{PUBLICATION.authors}</p>
-            <p className="mt-1 text-sm font-medium text-slate-700">
+            <h4 className="max-w-3xl text-base font-semibold leading-relaxed text-ink">{PUBLICATION.title}</h4>
+            <p className="mt-2 text-sm text-ink-2">{PUBLICATION.authors}</p>
+            <p className="mt-1 text-sm font-medium text-ink">
               {PUBLICATION.journal} · {PUBLICATION.year} · DOI: {PUBLICATION.doi}
             </p>
           </div>
@@ -349,187 +812,772 @@ function QualificationsSection({ lang }: { lang: Lang }) {
             href={PUBLICATION.url}
             target="_blank"
             rel="noreferrer"
-            className="inline-flex w-fit shrink-0 items-center gap-2 rounded-xl bg-teal-700 px-4 py-2.5 text-sm font-semibold text-white hover:bg-teal-800"
+            className="inline-flex min-h-[52px] w-fit shrink-0 items-center gap-2 rounded-xl bg-pine-800 px-5 py-3 text-sm font-semibold text-white hover:bg-pine-900"
           >
             {t.qual.readArticle}
             <span aria-hidden="true">↗</span>
           </a>
         </div>
       </div>
-
-      <p className="mt-6 text-xs text-slate-500">
-        <a href={clinic.orcidUrl} target="_blank" rel="noreferrer" className="underline decoration-slate-300 underline-offset-2 hover:text-teal-700">
-          {t.qual.orcidSource} (0009-0005-2460-2297)
-        </a>
-      </p>
     </Section>
   );
 }
 
-function field(rtl: boolean) {
-  return `w-full rounded-xl border border-slate-200 bg-white px-4 py-3 text-sm text-slate-900 outline-none transition focus:border-teal-500 focus:ring-2 focus:ring-teal-200 ${rtl ? "text-right" : ""}`;
+function inputClass(invalid = false) {
+  return `min-h-[52px] w-full rounded-xl border bg-white px-4 py-3 text-base text-ink outline-none transition placeholder:text-slate-500 focus:ring-2 focus:ring-pine-100 ${
+    invalid ? "border-red-700 focus:border-red-700" : "border-line-input focus:border-pine-700"
+  }`;
 }
 
-function BookingForm({ lang }: { lang: Lang }) {
-  const t = dict[lang];
-  const rtl = isRtl(lang);
-  const [state, setState] = useState<"idle" | "sending" | "done" | "error">("idle");
-  const [err, setErr] = useState("");
-  const [form, setForm] = useState({ fullName: "", phone: "", city: "", service: "", preferredDate: "", preferredTime: "", notes: "" });
-  const dateClosed = Boolean(form.preferredDate) && !isClinicOpenOn(form.preferredDate);
+function Label({ htmlFor, children, required, requiredText, optionalText }: {
+  htmlFor: string;
+  children: React.ReactNode;
+  required?: boolean;
+  requiredText?: string;
+  optionalText?: string;
+}) {
+  return (
+    <label htmlFor={htmlFor} className="mb-1.5 flex flex-wrap items-center gap-2 text-[15px] font-semibold text-ink">
+      <span>{children}</span>
+      {required ? (
+        <span className="text-xs font-medium text-ink-2">({requiredText})</span>
+      ) : optionalText ? (
+        <span className="text-xs font-medium text-ink-2">({optionalText})</span>
+      ) : null}
+    </label>
+  );
+}
 
-  const set = (k: keyof typeof form) => (e: React.ChangeEvent<HTMLInputElement | HTMLTextAreaElement | HTMLSelectElement>) =>
-    setForm({ ...form, [k]: e.target.value });
+function FieldError({ id, message }: { id: string; message?: string }) {
+  if (!message) return null;
+  return (
+    <p id={id} className="mt-1.5 flex items-start gap-1.5 text-sm font-medium text-red-700">
+      <span aria-hidden="true">⚠</span>
+      <span>{message}</span>
+    </p>
+  );
+}
+
+function Honeypot({ id, value, onChange }: { id: string; value: string; onChange: (v: string) => void }) {
+  return (
+    <div aria-hidden="true" className="absolute -start-[9999px] top-0 h-px w-px overflow-hidden">
+      <label htmlFor={id}>Website</label>
+      <input
+        id={id}
+        name="website"
+        type="text"
+        tabIndex={-1}
+        autoComplete="off"
+        value={value}
+        onChange={(e) => onChange(e.target.value)}
+      />
+    </div>
+  );
+}
+
+type BookingFields = {
+  fullName: string;
+  phone: string;
+  preferredDate: string;
+  preferredTime: string;
+  notes: string;
+  consent: boolean;
+  website: string;
+};
+
+type Confirmation = {
+  reference: string | null;
+  firstName: string;
+  fullName: string;
+  phone: string;
+  serviceKey: BookingServiceKey;
+  preferredDate: string;
+  preferredTime: string;
+};
+
+function BookingForm({
+  lang,
+  selectedService,
+  onServiceChange,
+}: {
+  lang: Lang;
+  selectedService: BookingServiceKey | "";
+  onServiceChange: (key: BookingServiceKey | "") => void;
+}) {
+  const t = dict[lang];
+  const [state, setState] = useState<"idle" | "sending" | "done">("idle");
+  const [formError, setFormError] = useState("");
+  const [fieldErrors, setFieldErrors] = useState<Record<string, string>>({});
+  const [form, setForm] = useState<BookingFields>({
+    fullName: "",
+    phone: "",
+    preferredDate: "",
+    preferredTime: ANY_TIME,
+    notes: "",
+    consent: false,
+    website: "",
+  });
+  const [confirmation, setConfirmation] = useState<Confirmation | null>(null);
+  const startedAt = useRef<number>(0);
+  const successHeadingRef = useRef<HTMLHeadingElement>(null);
+  const nameRef = useRef<HTMLInputElement>(null);
+  const phoneRef = useRef<HTMLInputElement>(null);
+  const serviceRef = useRef<HTMLSelectElement>(null);
+  const dateRef = useRef<HTMLInputElement>(null);
+  const consentRef = useRef<HTMLInputElement>(null);
+
+  useEffect(() => {
+    startedAt.current = Date.now();
+  }, []);
+
+  function focusField(name: string) {
+    if (name === "fullName") nameRef.current?.focus();
+    else if (name === "phone") phoneRef.current?.focus();
+    else if (name === "service") serviceRef.current?.focus();
+    else if (name === "preferredDate") dateRef.current?.focus();
+    else if (name === "consent") consentRef.current?.focus();
+  }
+
+  useEffect(() => {
+    if (state === "done") successHeadingRef.current?.focus();
+  }, [state]);
+
+  const minDate = todayInIraq();
+  const update = <K extends keyof BookingFields>(key: K, value: BookingFields[K]) => {
+    setForm((prev) => ({ ...prev, [key]: value }));
+    setFieldErrors((prev) => {
+      if (!prev[key]) return prev;
+      const next = { ...prev };
+      delete next[key];
+      return next;
+    });
+    if (formError) setFormError("");
+  };
+
+  function validate(): Record<string, string> {
+    const errors: Record<string, string> = {};
+    if (form.fullName.trim().length < 2) errors.fullName = t.book.nameRequired;
+    if (!form.phone.trim()) errors.phone = t.book.phoneRequired;
+    else if (!normalizePhone(form.phone)) errors.phone = t.book.phoneInvalid;
+    if (!selectedService) errors.service = t.book.serviceRequired;
+    if (form.preferredDate) {
+      if (isPastDate(form.preferredDate)) errors.preferredDate = t.book.pastDate;
+      else if (!isClinicOpenOn(form.preferredDate)) errors.preferredDate = t.book.closedDay;
+    }
+    if (!form.consent) errors.consent = t.book.consentRequired;
+    return errors;
+  }
 
   async function submit(e: React.FormEvent) {
     e.preventDefault();
-    if (!form.fullName || !form.phone || !form.service) {
-      setErr(t.book.required);
+    if (state === "sending") return;
+    const errors = validate();
+    setFieldErrors(errors);
+    setFormError("");
+    const firstError = Object.keys(errors)[0];
+    if (firstError) {
+      focusField(firstError);
       return;
     }
-    if (dateClosed) {
-      setErr(t.book.closedDay);
-      return;
-    }
-    setErr("");
+    if (!selectedService) return;
+
+    if (startedAt.current === 0) startedAt.current = Date.now() - 10_000;
     setState("sending");
     try {
       const res = await fetch("/api/appointments", {
         method: "POST",
         headers: { "Content-Type": "application/json" },
-        body: JSON.stringify({ ...form, language: lang }),
+        body: JSON.stringify({
+          fullName: form.fullName,
+          phone: form.phone,
+          serviceKey: selectedService,
+          preferredDate: form.preferredDate,
+          preferredTime: form.preferredTime,
+          notes: form.notes,
+          consent: form.consent,
+          website: form.website,
+          startedAt: startedAt.current,
+          language: lang,
+        }),
       });
+      const data = (await res.json().catch(() => null)) as
+        | { ok?: boolean; reference?: string | null; error?: string; summary?: { phone?: string } }
+        | null;
+
       if (!res.ok) {
-        const data = (await res.json().catch(() => null)) as { error?: string } | null;
         if (data?.error === "closed_day") {
-          setErr(t.book.closedDay);
-          setState("idle");
-          return;
+          setFieldErrors({ preferredDate: t.book.closedDay });
+          focusField("preferredDate");
+        } else if (data?.error === "past_date" || data?.error === "invalid_date") {
+          setFieldErrors({ preferredDate: t.book.pastDate });
+          focusField("preferredDate");
+        } else if (data?.error === "invalid_phone") {
+          setFieldErrors({ phone: t.book.phoneInvalid });
+          focusField("phone");
+        } else if (data?.error === "consent_required") {
+          setFieldErrors({ consent: t.book.consentRequired });
+          focusField("consent");
+        } else if (data?.error === "rate_limited") {
+          setFormError(t.book.rateLimited);
+        } else {
+          setFormError(t.book.error);
         }
-        throw new Error();
+        setState("idle");
+        return;
       }
+
+      setConfirmation({
+        reference: data?.reference ?? null,
+        firstName: form.fullName.trim().split(/\s+/)[0] ?? "",
+        fullName: form.fullName.trim(),
+        phone: data?.summary?.phone ?? normalizePhone(form.phone) ?? form.phone,
+        serviceKey: selectedService,
+        preferredDate: form.preferredDate,
+        preferredTime: form.preferredTime,
+      });
       setState("done");
-      setForm({ fullName: "", phone: "", city: "", service: "", preferredDate: "", preferredTime: "", notes: "" });
+      setForm({ fullName: "", phone: "", preferredDate: "", preferredTime: ANY_TIME, notes: "", consent: false, website: "" });
+      onServiceChange("");
     } catch {
-      setState("error");
+      setFormError(t.book.error);
+      setState("idle");
     }
   }
 
-  return (
-    <div className="rounded-3xl border border-slate-200 bg-white p-7 shadow-sm sm:p-9">
-      <p className="text-sm font-semibold uppercase tracking-widest text-teal-700">{t.book.title}</p>
-      <h2 className="mt-2 text-2xl font-bold text-slate-900">{t.book.lead}</h2>
+  function resetForm() {
+    startedAt.current = Date.now();
+    setFormError("");
+    setFieldErrors({});
+    setState("idle");
+  }
 
-      {state === "done" ? (
-        <div className="mt-6 rounded-2xl bg-teal-50 p-6 text-teal-800">
-          <p className="font-medium">{t.book.success}</p>
-          <button onClick={() => setState("idle")} className="mt-4 text-sm font-semibold text-teal-700 underline">
-            {t.book.submit}
-          </button>
-        </div>
-      ) : (
-        <form onSubmit={submit} className="mt-6 grid gap-4 sm:grid-cols-2">
-          <input className={field(rtl)} placeholder={t.book.name} value={form.fullName} onChange={set("fullName")} />
-          <input className={field(rtl)} placeholder={t.book.phone} value={form.phone} onChange={set("phone")} dir="ltr" />
-          <input className={field(rtl)} placeholder={t.book.city} value={form.city} onChange={set("city")} />
-          <select className={field(rtl)} value={form.service} onChange={set("service")}>
-            <option value="">{t.book.service}</option>
-            {SERVICE_KEYS.map((k) => (
-              <option key={k} value={t.services.items[k].title}>
-                {t.services.items[k].title}
-              </option>
-            ))}
-          </select>
-          <input
-            type="date"
-            aria-label={t.book.date}
-            aria-invalid={dateClosed}
-            aria-describedby={dateClosed ? "booking-date-closed" : undefined}
-            className={field(rtl)}
-            value={form.preferredDate}
-            onChange={(e) => {
-              setForm({ ...form, preferredDate: e.target.value });
-              if (err === t.book.closedDay) setErr("");
-            }}
-          />
-          <select aria-label={t.book.time} className={field(rtl)} value={form.preferredTime} onChange={set("preferredTime")}>
-            <option value="">{t.book.time}</option>
-            {["16:00", "16:30", "17:00", "17:30", "18:00", "18:30", "19:00"].map((x) => (
-              <option key={x} value={x}>{x}</option>
-            ))}
-          </select>
-          {dateClosed && (
-            <p id="booking-date-closed" role="alert" className="sm:col-span-2 -mt-2 text-sm font-medium text-amber-700">
-              {t.book.closedDay}
+  const serviceLabel = confirmation
+    ? confirmation.serviceKey === UNSURE_KEY
+      ? t.book.unsureOption
+      : t.services.items[confirmation.serviceKey].title
+    : "";
+
+  return (
+    <div className="relative rounded-3xl border border-line bg-white p-6 shadow-sm sm:p-8">
+      <p className="eyebrow text-sm font-semibold uppercase tracking-widest text-pine-700">{t.book.title}</p>
+      <h2 className="mt-2 text-2xl font-bold leading-snug text-ink sm:text-3xl">{t.book.lead}</h2>
+
+      {state === "done" && confirmation ? (
+        <div className="mt-6 rounded-2xl border border-emerald-200 bg-emerald-50 p-6 text-emerald-950">
+          <h3 ref={successHeadingRef} tabIndex={-1} role="status" className="text-lg font-bold outline-none">
+            ✓ {t.book.successTitle.replace("{name}", confirmation.firstName ? ` ${confirmation.firstName}` : "")}
+          </h3>
+          {confirmation.reference && (
+            <p className="mt-2 text-sm font-semibold">
+              {t.book.successRef}: <bdi dir="ltr" className="ltr-isolate">{confirmation.reference}</bdi>
             </p>
           )}
-          <textarea rows={4} className={`sm:col-span-2 ${field(rtl)}`} placeholder={t.book.notes} value={form.notes} onChange={set("notes")} />
-          {err && <p className="sm:col-span-2 text-sm text-red-600">{err}</p>}
-          {state === "error" && <p className="sm:col-span-2 text-sm text-red-600">{t.book.error}</p>}
-          <div className="sm:col-span-2 flex flex-wrap items-center gap-4">
-            <button disabled={state === "sending"} className="rounded-xl bg-teal-700 px-7 py-3 font-semibold text-white hover:bg-teal-800 disabled:opacity-60">
-              {state === "sending" ? t.book.sending : t.book.submit}
+          <p className="mt-3 text-[15px] leading-relaxed">{t.book.success}</p>
+          <dl className="mt-4 space-y-1.5 border-t border-emerald-200 pt-4 text-sm">
+            <div className="flex flex-wrap gap-2">
+              <dt className="font-semibold">{t.book.service}:</dt>
+              <dd>{serviceLabel}</dd>
+            </div>
+            <div className="flex flex-wrap gap-2">
+              <dt className="font-semibold">{t.book.phone}:</dt>
+              <dd><bdi dir="ltr" className="ltr-isolate">{confirmation.phone}</bdi></dd>
+            </div>
+            {confirmation.preferredDate && (
+              <div className="flex flex-wrap gap-2">
+                <dt className="font-semibold">{t.book.date}:</dt>
+                <dd><bdi dir="ltr" className="ltr-isolate">{confirmation.preferredDate}</bdi></dd>
+              </div>
+            )}
+            <div className="flex flex-wrap gap-2">
+              <dt className="font-semibold">{t.book.time}:</dt>
+              <dd>
+                {confirmation.preferredTime === ANY_TIME ? (
+                  t.book.timeAny
+                ) : (
+                  <bdi dir="ltr" className="ltr-isolate">{confirmation.preferredTime}</bdi>
+                )}
+              </dd>
+            </div>
+          </dl>
+          <div className="mt-5 flex flex-col gap-3 sm:flex-row sm:flex-wrap">
+            <a
+              href={`tel:${clinic.phoneHref}`}
+              className="inline-flex min-h-12 items-center justify-center gap-2 rounded-xl bg-pine-800 px-5 py-2.5 text-sm font-semibold text-white hover:bg-pine-900"
+            >
+              <PhoneIcon />
+              <bdi dir="ltr" className="ltr-isolate">{clinic.phone}</bdi>
+            </a>
+            <a
+              href={whatsappUrl(
+                t.book.whatsappRefPrefill
+                  .replace("{ref}", confirmation.reference ?? "")
+                  .replace("{name}", confirmation.fullName),
+              )}
+              target="_blank"
+              rel="noreferrer"
+              className="inline-flex min-h-12 items-center justify-center gap-2 rounded-xl bg-emerald-700 px-5 py-2.5 text-sm font-semibold text-white hover:bg-emerald-800"
+            >
+              <WhatsAppIcon />
+              {t.book.whatsappRef}
+            </a>
+            <button
+              type="button"
+              onClick={resetForm}
+              className="inline-flex min-h-12 items-center justify-center rounded-xl border border-emerald-300 bg-white px-5 py-2.5 text-sm font-semibold text-emerald-900 hover:bg-emerald-100"
+            >
+              {t.book.successAnother}
             </button>
-            <span className="text-xs text-slate-500">{t.book.emergency}</span>
           </div>
+        </div>
+      ) : (
+        <form onSubmit={submit} noValidate aria-busy={state === "sending"} className="mt-6">
+          <Honeypot id="bk-website" value={form.website} onChange={(v) => update("website", v)} />
+
+          {formError && (
+            <p role="alert" className="mb-5 flex items-start gap-2 rounded-xl border border-red-200 bg-red-50 px-4 py-3 text-sm font-medium text-red-800">
+              <span aria-hidden="true">⚠</span>
+              <span>{formError}</span>
+            </p>
+          )}
+
+          <fieldset className="grid gap-4 sm:grid-cols-2">
+            <legend className="mb-4 text-base font-bold text-ink">{t.book.stepContact}</legend>
+            <div>
+              <Label htmlFor="bk-name" required requiredText={t.a11y.required}>{t.book.name}</Label>
+              <input
+                ref={nameRef}
+                id="bk-name"
+                name="fullName"
+                type="text"
+                autoComplete="name"
+                required
+                maxLength={160}
+                placeholder={t.book.namePh}
+                aria-invalid={Boolean(fieldErrors.fullName)}
+                aria-describedby={fieldErrors.fullName ? "err-bk-name" : undefined}
+                className={inputClass(Boolean(fieldErrors.fullName))}
+                value={form.fullName}
+                onChange={(e) => update("fullName", e.target.value)}
+              />
+              <FieldError id="err-bk-name" message={fieldErrors.fullName} />
+            </div>
+
+            <div>
+              <Label htmlFor="bk-phone" required requiredText={t.a11y.required}>{t.book.phone}</Label>
+              <input
+                ref={phoneRef}
+                id="bk-phone"
+                name="phone"
+                type="tel"
+                inputMode="tel"
+                autoComplete="tel"
+                dir="ltr"
+                required
+                maxLength={40}
+                placeholder={t.book.phonePh}
+                aria-invalid={Boolean(fieldErrors.phone)}
+                aria-describedby={`help-bk-phone${fieldErrors.phone ? " err-bk-phone" : ""}`}
+                className={inputClass(Boolean(fieldErrors.phone))}
+                value={form.phone}
+                onChange={(e) => update("phone", e.target.value)}
+              />
+              <p id="help-bk-phone" className="mt-1.5 text-sm text-ink-2">{t.book.phoneHelp}</p>
+              <FieldError id="err-bk-phone" message={fieldErrors.phone} />
+            </div>
+
+            <div className="sm:col-span-2">
+              <Label htmlFor="bk-service" required requiredText={t.a11y.required}>{t.book.service}</Label>
+              <select
+                ref={serviceRef}
+                id="bk-service"
+                name="serviceKey"
+                required
+                aria-invalid={Boolean(fieldErrors.service)}
+                aria-describedby={fieldErrors.service ? "err-bk-service" : undefined}
+                className={inputClass(Boolean(fieldErrors.service))}
+                value={selectedService}
+                onChange={(e) => {
+                  onServiceChange(e.target.value as BookingServiceKey | "");
+                  if (fieldErrors.service) {
+                    setFieldErrors((prev) => {
+                      const next = { ...prev };
+                      delete next.service;
+                      return next;
+                    });
+                  }
+                }}
+              >
+                <option value="">{t.book.service}</option>
+                {SERVICE_ORDER.map((k) => (
+                  <option key={k} value={k}>{t.services.items[k].title}</option>
+                ))}
+                <option value={UNSURE_KEY}>{t.book.unsureOption}</option>
+              </select>
+              <FieldError id="err-bk-service" message={fieldErrors.service} />
+            </div>
+          </fieldset>
+
+          <fieldset className="mt-7 grid gap-4 sm:grid-cols-2">
+            <legend className="mb-4 text-base font-bold text-ink">{t.book.stepVisit}</legend>
+            <div>
+              <Label htmlFor="bk-date">{t.book.date}</Label>
+              <input
+                ref={dateRef}
+                id="bk-date"
+                name="preferredDate"
+                type="date"
+                min={minDate}
+                dir="ltr"
+                aria-invalid={Boolean(fieldErrors.preferredDate)}
+                aria-describedby={fieldErrors.preferredDate ? "err-bk-date" : undefined}
+                className={inputClass(Boolean(fieldErrors.preferredDate))}
+                value={form.preferredDate}
+                onChange={(e) => update("preferredDate", e.target.value)}
+              />
+              <FieldError id="err-bk-date" message={fieldErrors.preferredDate} />
+            </div>
+
+            <div>
+              <Label htmlFor="bk-time">{t.book.time}</Label>
+              <select
+                id="bk-time"
+                name="preferredTime"
+                className={inputClass()}
+                value={form.preferredTime}
+                onChange={(e) => update("preferredTime", e.target.value)}
+              >
+                <option value={ANY_TIME}>{t.book.timeAny}</option>
+                {TIME_SLOTS.map((slot) => (
+                  <option key={slot} value={slot}>
+                    {slot}
+                  </option>
+                ))}
+              </select>
+            </div>
+
+            <div className="sm:col-span-2">
+              <Label htmlFor="bk-notes">{t.book.notes}</Label>
+              <textarea
+                id="bk-notes"
+                name="notes"
+                rows={3}
+                maxLength={1000}
+                className={`min-h-24 ${inputClass()}`}
+                value={form.notes}
+                onChange={(e) => update("notes", e.target.value)}
+              />
+            </div>
+          </fieldset>
+
+          <div className="mt-5">
+            <label htmlFor="bk-consent" className="flex min-h-11 cursor-pointer items-start gap-3 text-sm leading-relaxed text-ink-2">
+              <input
+                ref={consentRef}
+                id="bk-consent"
+                name="consent"
+                type="checkbox"
+                required
+                checked={form.consent}
+                aria-invalid={Boolean(fieldErrors.consent)}
+                aria-describedby={fieldErrors.consent ? "err-bk-consent" : undefined}
+                onChange={(e) => update("consent", e.target.checked)}
+                className="mt-1 h-5 w-5 shrink-0 accent-teal-800"
+              />
+              <span>{t.book.consent}</span>
+            </label>
+            <FieldError id="err-bk-consent" message={fieldErrors.consent} />
+          </div>
+
+          <button
+            type="submit"
+            disabled={state === "sending"}
+            className="mt-5 inline-flex min-h-[52px] w-full items-center justify-center gap-2 rounded-xl bg-pine-800 px-6 py-3 text-base font-semibold text-white shadow-sm transition-colors hover:bg-pine-900 disabled:opacity-70"
+          >
+            {state === "sending" && (
+              <span aria-hidden="true" className="h-5 w-5 animate-spin rounded-full border-2 border-white/40 border-t-white motion-reduce:animate-none" />
+            )}
+            {state === "sending" ? t.book.sending : t.book.submit}
+          </button>
+
+          <p className="mt-4 text-center text-sm text-ink-2">
+            {t.book.callInstead}{" "}
+            <a href={`tel:${clinic.phoneHref}`} className="inline-flex min-h-11 items-center font-semibold text-pine-800 underline underline-offset-4">
+              <bdi dir="ltr" className="ltr-isolate">{clinic.phone}</bdi>
+            </a>
+          </p>
         </form>
       )}
+
+      <div className="mt-7 border-t border-slate-100 pt-6">
+        <h3 className="text-sm font-bold text-ink">{t.book.whatNextTitle}</h3>
+        <ol className="mt-3 space-y-2.5">
+          {[t.book.whatNext1, t.book.whatNext2, t.book.whatNext3].map((step, i) => (
+            <li key={step} className="flex items-start gap-3 text-sm leading-relaxed text-ink-2">
+              <span aria-hidden="true" className="grid h-6 w-6 shrink-0 place-items-center rounded-full bg-pine-50 font-mono text-xs font-bold text-pine-800">
+                {i + 1}
+              </span>
+              <span>{step}</span>
+            </li>
+          ))}
+        </ol>
+        <p className="mt-5 flex items-start gap-2 rounded-xl bg-amber-50 px-4 py-3 text-sm leading-relaxed text-amber-950 ring-1 ring-amber-200">
+          <span aria-hidden="true" className="font-bold">⚠</span>
+          <span>{t.book.emergency}</span>
+        </p>
+      </div>
     </div>
   );
 }
 
 function ContactForm({ lang }: { lang: Lang }) {
   const t = dict[lang];
-  const rtl = isRtl(lang);
-  const [sent, setSent] = useState(false);
-  const [form, setForm] = useState({ name: "", contact: "", body: "" });
+  const [state, setState] = useState<"idle" | "sending" | "sent">("idle");
+  const [error, setError] = useState("");
+  const [form, setForm] = useState({ name: "", contact: "", body: "", website: "" });
+  const startedAt = useRef<number>(0);
+
+  useEffect(() => {
+    startedAt.current = Date.now();
+  }, []);
 
   async function submit(e: React.FormEvent) {
     e.preventDefault();
-    if (!form.name || !form.contact || !form.body) return;
-    await fetch("/api/messages", {
-      method: "POST",
-      headers: { "Content-Type": "application/json" },
-      body: JSON.stringify(form),
-    });
-    setSent(true);
-    setForm({ name: "", contact: "", body: "" });
+    if (state === "sending") return;
+    if (startedAt.current === 0) startedAt.current = Date.now() - 10_000;
+    if (form.name.trim().length < 2 || !form.contact.trim() || form.body.trim().length < 2) {
+      setError(t.contact.required);
+      return;
+    }
+    setError("");
+    setState("sending");
+    try {
+      const res = await fetch("/api/messages", {
+        method: "POST",
+        headers: { "Content-Type": "application/json" },
+        body: JSON.stringify({ ...form, startedAt: startedAt.current }),
+      });
+      const data = (await res.json().catch(() => null)) as { error?: string } | null;
+      if (!res.ok) {
+        setError(data?.error === "rate_limited" ? t.book.rateLimited : t.contact.error);
+        setState("idle");
+        return;
+      }
+      setState("sent");
+      setForm({ name: "", contact: "", body: "", website: "" });
+    } catch {
+      setError(t.contact.error);
+      setState("idle");
+    }
   }
 
   return (
-    <div className="h-full rounded-3xl bg-slate-900 p-7 text-slate-200 sm:p-9">
-      <p className="text-sm font-semibold uppercase tracking-widest text-teal-400">{t.contact.title}</p>
-      <h2 className="mt-2 text-2xl font-bold text-white">{t.contact.lead}</h2>
-      {sent ? (
-        <p className="mt-6 rounded-2xl bg-teal-500/15 p-5 text-teal-200">{t.contact.sent}</p>
+    <div className="on-dark relative rounded-3xl bg-pine-950 p-6 text-on-dark sm:p-8">
+      <p className="eyebrow text-sm font-semibold uppercase tracking-widest text-pine-100">{t.contact.title}</p>
+      <h2 className="mt-2 text-2xl font-bold leading-snug text-on-dark">{t.contact.lead}</h2>
+
+      <div className="mt-5 rounded-2xl border border-white/15 bg-white/5 p-4">
+        <p className="text-sm font-semibold text-pine-100">{t.contact.directTitle}</p>
+        <a
+          href={`tel:${clinic.phoneHref}`}
+          className="mt-2 flex min-h-11 items-center gap-2.5 text-lg font-bold text-on-dark hover:text-pine-100"
+        >
+          <PhoneIcon />
+          <bdi dir="ltr" className="ltr-isolate">{clinic.phone}</bdi>
+        </a>
+        <a
+          href={whatsappUrl(t.contact.whatsappPrefill)}
+          target="_blank"
+          rel="noreferrer"
+          className="mt-2 inline-flex min-h-11 w-fit items-center gap-2 rounded-xl bg-emerald-700 px-4 py-2 text-sm font-semibold text-white transition-colors hover:bg-emerald-800"
+        >
+          <WhatsAppIcon />
+          <span>{t.contact.whatsapp}</span>
+          <bdi dir="ltr" className="ltr-isolate">{clinic.phone}</bdi>
+        </a>
+        <p className="mt-3 text-sm leading-relaxed text-on-dark-2">{t.hours.locationShort}</p>
+        <div className="mt-3 flex flex-wrap gap-x-4 gap-y-1 text-sm">
+          <a href={clinic.mapsUrl} target="_blank" rel="noreferrer" className="inline-flex min-h-11 items-center gap-1 font-medium text-pine-100 underline underline-offset-4">
+            {t.hours.directions} ↗
+          </a>
+          <a href={clinic.instagramUrl} target="_blank" rel="noreferrer" className="inline-flex min-h-11 items-center font-medium text-pine-100 underline underline-offset-4">
+            <bdi dir="ltr" className="ltr-isolate">@{clinic.instagram}</bdi> ↗
+          </a>
+        </div>
+      </div>
+
+      {state === "sent" ? (
+        <div className="mt-6 rounded-2xl bg-emerald-500/15 p-5 text-emerald-100" role="status">
+          <p className="font-semibold">✓ {t.contact.sent}</p>
+          <button
+            type="button"
+            onClick={() => {
+              startedAt.current = Date.now();
+              setState("idle");
+            }}
+            className="mt-3 inline-flex min-h-11 items-center text-sm font-semibold text-on-dark underline underline-offset-4"
+          >
+            {t.contact.sendAnother}
+          </button>
+        </div>
       ) : (
-        <form onSubmit={submit} className="mt-6 space-y-4">
-          <input
-            className={`w-full rounded-xl border border-white/15 bg-white/5 px-4 py-3 text-sm text-white placeholder:text-slate-400 outline-none focus:border-teal-400 ${rtl ? "text-right" : ""}`}
-            placeholder={t.contact.name}
-            value={form.name}
-            onChange={(e) => setForm({ ...form, name: e.target.value })}
-          />
-          <input
-            className={`w-full rounded-xl border border-white/15 bg-white/5 px-4 py-3 text-sm text-white placeholder:text-slate-400 outline-none focus:border-teal-400 ${rtl ? "text-right" : ""}`}
-            placeholder={t.contact.contact}
-            value={form.contact}
-            onChange={(e) => setForm({ ...form, contact: e.target.value })}
-          />
-          <textarea
-            rows={5}
-            className={`w-full rounded-xl border border-white/15 bg-white/5 px-4 py-3 text-sm text-white placeholder:text-slate-400 outline-none focus:border-teal-400 ${rtl ? "text-right" : ""}`}
-            placeholder={t.contact.message}
-            value={form.body}
-            onChange={(e) => setForm({ ...form, body: e.target.value })}
-          />
-          <button className="w-full rounded-xl bg-teal-500 px-6 py-3 font-semibold text-slate-950 hover:bg-teal-400">{t.contact.send}</button>
+        <form onSubmit={submit} noValidate aria-busy={state === "sending"} className="mt-6 space-y-4">
+          <Honeypot id="ct-website" value={form.website} onChange={(v) => setForm({ ...form, website: v })} />
+          {error && (
+            <p role="alert" className="flex items-start gap-2 rounded-xl border border-red-300/40 bg-red-950/60 px-4 py-3 text-sm font-medium text-red-100">
+              <span aria-hidden="true">⚠</span>
+              <span>{error}</span>
+            </p>
+          )}
+          <div>
+            <label htmlFor="ct-name" className="mb-1.5 block text-sm font-semibold text-on-dark">{t.contact.name}</label>
+            <input
+              id="ct-name"
+              name="name"
+              type="text"
+              autoComplete="name"
+              maxLength={160}
+              value={form.name}
+              onChange={(e) => {
+                setForm({ ...form, name: e.target.value });
+                if (error) setError("");
+              }}
+              className="min-h-[52px] w-full rounded-xl border border-white/30 bg-white/10 px-4 py-3 text-base text-on-dark outline-none focus:border-pine-100"
+            />
+          </div>
+          <div>
+            <label htmlFor="ct-contact" className="mb-1.5 block text-sm font-semibold text-on-dark">{t.contact.contact}</label>
+            <input
+              id="ct-contact"
+              name="contact"
+              type="text"
+              autoComplete="tel"
+              maxLength={160}
+              value={form.contact}
+              onChange={(e) => {
+                setForm({ ...form, contact: e.target.value });
+                if (error) setError("");
+              }}
+              className="min-h-[52px] w-full rounded-xl border border-white/30 bg-white/10 px-4 py-3 text-base text-on-dark outline-none focus:border-pine-100"
+            />
+          </div>
+          <div>
+            <label htmlFor="ct-body" className="mb-1.5 block text-sm font-semibold text-on-dark">{t.contact.message}</label>
+            <textarea
+              id="ct-body"
+              name="body"
+              rows={4}
+              maxLength={4000}
+              value={form.body}
+              onChange={(e) => {
+                setForm({ ...form, body: e.target.value });
+                if (error) setError("");
+              }}
+              className="min-h-28 w-full rounded-xl border border-white/30 bg-white/10 px-4 py-3 text-base text-on-dark outline-none focus:border-pine-100"
+            />
+          </div>
+          <button
+            type="submit"
+            disabled={state === "sending"}
+            className="min-h-[52px] w-full rounded-xl bg-white px-6 py-3 text-base font-semibold text-pine-950 transition-colors hover:bg-pine-50 disabled:opacity-70"
+          >
+            {state === "sending" ? t.contact.sending : t.contact.send}
+          </button>
         </form>
       )}
-      <div className="mt-8 space-y-2 border-t border-white/10 pt-6 text-sm">
-        <a href={`tel:${clinic.phoneHref}`} className="block hover:text-teal-300">📞 {clinic.phone}</a>
-        <a href={clinic.instagramUrl} target="_blank" rel="noreferrer" className="block hover:text-teal-300">📷 @{clinic.instagram}</a>
-        <a href={clinic.mapsUrl} target="_blank" rel="noreferrer" className="block hover:text-teal-300">📍 Inside CMC Private Hospital, Erbil</a>
+    </div>
+  );
+}
+
+function StickyMobileCta({
+  lang,
+  bookingRef,
+}: {
+  lang: Lang;
+  bookingRef: React.RefObject<HTMLDivElement | null>;
+}) {
+  const t = dict[lang];
+  const [visible, setVisible] = useState(false);
+
+  useEffect(() => {
+    let scrolled = false;
+    let bookingVisible = false;
+    let fieldFocused = false;
+
+    const sync = () => setVisible(scrolled && !bookingVisible && !fieldFocused);
+    const onScroll = () => {
+      scrolled = window.scrollY > 120;
+      sync();
+    };
+    const onFocusIn = (e: FocusEvent) => {
+      if (e.target instanceof HTMLElement && e.target.matches("input:not([type='checkbox']), select, textarea")) {
+        fieldFocused = true;
+        sync();
+      }
+    };
+    const onFocusOut = () => {
+      window.setTimeout(() => {
+        fieldFocused = false;
+        sync();
+      }, 120);
+    };
+
+    onScroll();
+    window.addEventListener("scroll", onScroll, { passive: true });
+    document.addEventListener("focusin", onFocusIn);
+    document.addEventListener("focusout", onFocusOut);
+
+    const node = bookingRef.current;
+    const observer =
+      node && "IntersectionObserver" in window
+        ? new IntersectionObserver(
+            ([entry]) => {
+              bookingVisible = entry.intersectionRatio > 0.35;
+              sync();
+            },
+            { threshold: [0, 0.35, 0.75] },
+          )
+        : null;
+    if (node && observer) observer.observe(node);
+
+    return () => {
+      window.removeEventListener("scroll", onScroll);
+      document.removeEventListener("focusin", onFocusIn);
+      document.removeEventListener("focusout", onFocusOut);
+      observer?.disconnect();
+    };
+  }, [bookingRef]);
+
+  if (!visible) return null;
+
+  return (
+    <div
+      className="on-dark fixed inset-x-0 bottom-0 z-40 border-t border-line bg-white/98 px-3 pt-2 shadow-[0_-4px_20px_rgba(14,42,40,0.12)] backdrop-blur lg:hidden"
+      style={{ paddingBottom: "calc(0.5rem + env(safe-area-inset-bottom))" }}
+    >
+      <div className="mx-auto grid max-w-lg grid-cols-3 gap-2">
+        <a
+          href={`tel:${clinic.phoneHref}`}
+          className="inline-flex min-h-[52px] items-center justify-center gap-1.5 rounded-xl border-2 border-pine-800 bg-white px-2 text-sm font-semibold text-pine-800"
+        >
+          <PhoneIcon className="h-4 w-4" />
+          <span className="truncate">{t.nav.callShort}</span>
+        </a>
+        <a
+          href={whatsappUrl(t.contact.whatsappPrefill)}
+          target="_blank"
+          rel="noreferrer"
+          className="inline-flex min-h-[52px] items-center justify-center gap-1.5 rounded-xl border-2 border-emerald-700 bg-white px-2 text-sm font-semibold text-emerald-800"
+        >
+          <WhatsAppIcon className="h-4 w-4" />
+          <span className="truncate">{t.contact.whatsapp}</span>
+        </a>
+        <a
+          href="#book"
+          className="inline-flex min-h-[52px] items-center justify-center gap-1.5 rounded-xl bg-pine-800 px-2 text-sm font-semibold text-white"
+        >
+          <span className="truncate">{t.nav.book}</span>
+          <Arrow />
+        </a>
       </div>
     </div>
   );

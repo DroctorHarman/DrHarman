@@ -6,6 +6,9 @@ export const clinic = {
   },
   phone: "+964 750 357 7951",
   phoneHref: "+9647503577951",
+  whatsappNumber: "9647503577951",
+  hospitalWebsite: "https://www.cmcph.net",
+  portrait: "/images/dr-harman-portrait.jpg",
   instagram: "doctorharman",
   instagramUrl: "https://instagram.com/doctorharman",
   facebookUrl: "https://www.facebook.com/DrHarmanClinic/",
@@ -35,6 +38,12 @@ const WEEKDAY_BY_INDEX = [
 ] as const;
 
 export type ClinicDay = (typeof clinic.hours)[number]["day"];
+
+/** WhatsApp deep link to the clinic number, with optional localized prefilled message. */
+export function whatsappUrl(message?: string): string {
+  const base = `https://wa.me/${clinic.whatsappNumber}`;
+  return message ? `${base}?text=${encodeURIComponent(message)}` : base;
+}
 
 /** Returns the weekday for a YYYY-MM-DD string, or null if the date is invalid. */
 export function getClinicDayForDate(dateStr: string): ClinicDay | null {

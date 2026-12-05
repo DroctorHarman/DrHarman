@@ -1,1 +1,106 @@
 @import "tailwindcss";
+
+@theme {
+  /* CMC Calm Authority — quick-win tokens (docs/ux-redesign/design-tokens.json) */
+  --color-canvas: #f8f7f4;
+  --color-subtle: #eff3f1;
+  --color-pine-950: #0e2a28;
+  --color-pine-900: #0b3b38;
+  --color-pine-800: #0f4c48;
+  --color-pine-700: #175c55;
+  --color-pine-500: #22736b;
+  --color-pine-100: #d7eae5;
+  --color-pine-50: #eff6f4;
+  --color-ink: #14201f;
+  --color-ink-2: #445250;
+  --color-ink-3: #5b6866;
+  --color-on-dark: #f5f8f7;
+  --color-on-dark-2: #bccdc9;
+  --color-seal: #8a5a16;
+  --color-seal-bg: #fbf5e9;
+  --color-line: #d8e0dd;
+  --color-line-input: #8a9995;
+}
+
+@layer base {
+  html {
+    background-color: var(--color-canvas);
+    color: var(--color-ink);
+    -webkit-text-size-adjust: 100%;
+  }
+  body {
+    background-color: var(--color-canvas);
+  }
+  [dir="rtl"] {
+    line-height: 1.8;
+    letter-spacing: 0;
+  }
+  [dir="rtl"] :is(h1, h2, h3, h4, p, li, label, button, input, select, textarea) {
+    letter-spacing: 0;
+  }
+  [dir="rtl"] .eyebrow {
+    text-transform: none;
+    letter-spacing: 0;
+    line-height: 1.7;
+  }
+  section[id] {
+    scroll-margin-top: 88px;
+  }
+  :focus-visible {
+    outline: 2px solid var(--color-pine-500);
+    outline-offset: 2px;
+  }
+  .on-dark :focus-visible {
+    outline-color: #7fd4c7;
+  }
+  input:not([type="checkbox"]):not([type="radio"]),
+  select {
+    font-size: 1rem;
+    min-height: 52px;
+  }
+  textarea {
+    font-size: 1rem;
+  }
+
+  @media (prefers-reduced-motion: no-preference) {
+    html {
+      scroll-behavior: smooth;
+    }
+  }
+  @media (prefers-reduced-motion: reduce) {
+    *,
+    *::before,
+    *::after {
+      animation-duration: 0.01ms !important;
+      animation-iteration-count: 1 !important;
+      transition-duration: 0.01ms !important;
+      scroll-behavior: auto !important;
+    }
+  }
+}
+
+@layer utilities {
+  .ltr-isolate {
+    direction: ltr;
+    unicode-bidi: isolate;
+    font-variant-numeric: tabular-nums;
+  }
+  .flip-rtl {
+    transition: transform 150ms cubic-bezier(0.2, 0, 0, 1);
+  }
+  [dir="rtl"] .flip-rtl {
+    transform: scaleX(-1);
+  }
+  .tap-target {
+    min-inline-size: 44px;
+    min-block-size: 44px;
+  }
+  .pb-safe-sticky {
+    padding-block-end: calc(84px + env(safe-area-inset-bottom));
+  }
+  @media (min-width: 1024px) {
+    .pb-safe-sticky {
+      padding-block-end: 0;
+    }
+  }
+}

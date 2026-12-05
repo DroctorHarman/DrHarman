@@ -140,7 +140,7 @@ export const FELLOWSHIPS: CredentialItem[] = [
     end: "2021",
     note: {
       en: "Fellow member since November 2020; FICS distinction awarded November 2021",
-      ku: "ئەندامی هاوەڵ لە تشرینی دووەمی ٢٠٢٠ەوە؛ نازناوی FICS لە تشرینی دووەمی ٢٠٢١",
+      ku: "ئەندامی هاوەڵ لە تشرینی دووەمی 2020ەوە؛ نازناوی FICS لە تشرینی دووەمی 2021",
       ar: "عضو زميل منذ تشرين الثاني 2020؛ مُنح لقب FICS في تشرين الثاني 2021",
     },
   },
