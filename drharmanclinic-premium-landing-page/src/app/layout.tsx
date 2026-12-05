@@ -1,21 +1,26 @@
 import type { Metadata } from "next";
 import type { ReactNode } from "react";
+import { Analytics } from "@vercel/analytics/next";
 import { isRtl } from "@/lib/i18n";
+import { SEO_META, SITE_URL } from "@/lib/seo";
 import { getRequestLang } from "@/lib/server-lang";
 import "./globals.css";
 
-const siteUrl = process.env.NEXT_PUBLIC_SITE_URL ?? "https://dr-harman.vercel.app";
-
 export const metadata: Metadata = {
-  metadataBase: new URL(siteUrl),
-  title: "Dr. Harman Saber Nanekeli's Clinic | General & Laparoscopic Surgeon, Erbil",
-  description:
-    "Board-certified Senior Specialist in General & Laparoscopic Surgery in Erbil (MBChB, FICMS-GS, FICS, FMAS, DMAS, FGIE, FLBS). Gallbladder, hernia, thyroid, breast, colorectal laser and bariatric surgery at CMC Private Hospital.",
-  openGraph: {
-    type: "website",
-    title: "Dr. Harman Saber Nanekeli — General & Laparoscopic Surgeon, Erbil",
-    description:
-      "Iraqi Board-certified (FICMS-GS) · FICS · CMC Private Hospital, Koya Street, Erbil. Clinic Sat–Wed 16:00–19:30. Call +964 750 357 7951.",
+  metadataBase: new URL(SITE_URL),
+  title: {
+    default: SEO_META.en.title,
+    template: "%s",
+  },
+  description: SEO_META.en.description,
+  applicationName: "Dr. Harman Saber Nanekeli's Clinic",
+  authors: [{ name: "Dr. Harman Saber Nanekeli", url: "https://orcid.org/0009-0005-2460-2297" }],
+  creator: "Dr. Harman Saber Nanekeli",
+  publisher: "Dr. Harman Saber Nanekeli's Clinic — CMC Private Hospital",
+  formatDetection: {
+    telephone: true,
+    address: false,
+    email: false,
   },
 };
 
@@ -23,7 +28,10 @@ export default async function RootLayout({ children }: { children: ReactNode }) 
   const lang = await getRequestLang();
   return (
     <html lang={lang} dir={isRtl(lang) ? "rtl" : "ltr"} suppressHydrationWarning>
-      <body className="bg-canvas text-ink antialiased">{children}</body>
+      <body className="bg-canvas text-ink antialiased">
+        {children}
+        <Analytics />
+      </body>
     </html>
   );
 }

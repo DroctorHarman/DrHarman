@@ -1,0 +1,263 @@
+import { clinic } from "./clinic";
+import { dict, LANGS, type Lang } from "./i18n";
+import { APPOINTMENTS, DEGREES, FELLOWSHIPS, MEMBERSHIPS, POST_NOMINALS, PUBLICATION } from "./qualifications";
+import { SERVICE_ORDER, canonicalServiceLabel } from "./validation";
+
+export const SITE_URL = (process.env.NEXT_PUBLIC_SITE_URL ?? "https://dr-harman.vercel.app").replace(/\/+$/, "");
+
+export const LANG_HEADER = "x-dh-lang";
+
+export function localeUrl(lang: Lang): string {
+  return `${SITE_URL}/${lang}`;
+}
+
+/** Google hreflang map. `x-default` points to `/`, which redirects by cookie / Accept-Language. */
+export function hreflangLanguages(): Record<string, string> {
+  return {
+    en: localeUrl("en"),
+    ku: localeUrl("ku"),
+    ar: localeUrl("ar"),
+    "x-default": `${SITE_URL}/`,
+  };
+}
+
+export const SEO_META: Record<
+  Lang,
+  { title: string; description: string; keywords: string[]; ogLocale: string; jobTitle: string }
+> = {
+  en: {
+    title: "Dr. Harman Saber Nanekeli | General & Laparoscopic Surgeon in Erbil",
+    description:
+      "Iraqi Board-certified (FICMS-GS, FICS) general & keyhole surgeon at CMC Private Hospital, Koya St, Erbil. Gallbladder, hernia, thyroid, breast, laser piles & weight-loss surgery. Sat–Wed 16:00–19:30. Call or WhatsApp +964 750 357 7951.",
+    keywords: [
+      "general surgeon Erbil",
+      "laparoscopic surgeon Erbil",
+      "Dr Harman Saber Nanekeli",
+      "gallbladder surgery Erbil",
+      "hernia repair Erbil",
+      "laser piles treatment Erbil",
+      "thyroid surgery Erbil",
+      "sleeve gastrectomy Erbil",
+      "CMC Private Hospital surgeon",
+    ],
+    ogLocale: "en_US",
+    jobTitle: "Senior Specialist in General & Laparoscopic Surgery",
+  },
+  ku: {
+    title: "د. هەرمان صابر نانەکەلی | پسپۆڕی نەشتەرگەری گشتی و لاپاراسکۆپی لە هەولێر",
+    description:
+      "پسپۆڕی باڵای نەشتەرگەری گشتی و نازووری (FICMS-GS، FICS) لە نەخۆشخانەی تایبەتی CMC، شەقامی کۆیە، هەولێر. بەردی زەرداو، فتق، دەرەقی، مەمک، بەواسیر بە لەیزەر و بچووککردنەوەی گەدە. شەممە–چوارشەممە 16:00–19:30. تەلەفۆن و واتسئاپ +964 750 357 7951.",
+    keywords: [
+      "نەشتەرگەری گشتی هەولێر",
+      "نەشتەرگەری بە نازوور هەولێر",
+      "دکتۆر هەرمان صابر نانەکەلی",
+      "بەردی زەرداو لە هەولێر",
+      "چارەسەری فتق هەولێر",
+      "بەواسیر بە لەیزەر",
+      "نەشتەرگەری دەرەقی",
+      "بچووککردنەوەی گەدە هەولێر",
+      "نەخۆشخانەی CMC هەولێر",
+    ],
+    ogLocale: "ku_IQ",
+    jobTitle: "پسپۆڕی باڵا لە نەشتەرگەری گشتی و نازووری",
+  },
+  ar: {
+    title: "د. هەرمان صابر نانەکەلی | أخصائي الجراحة العامة والمنظار في أربيل",
+    description:
+      "أخصائي أقدم في الجراحة العامة والتنظيرية (البورد العراقي FICMS-GS، FICS) في مستشفى CMC الأهلي، شارع كويه، أربيل. المرارة، الفتوق، الغدة الدرقية، الثدي، البواسير بالليزر وتصغير المعدة. السبت–الأربعاء 16:00–19:30. هاتف وواتساب +964 750 357 7951.",
+    keywords: [
+      "جراح عام في أربيل",
+      "جراحة المنظار أربيل",
+      "دكتور هەرمان صابر نانەکەلی",
+      "جراحة المرارة أربيل",
+      "عملية الفتق أربيل",
+      "علاج البواسير بالليزر أربيل",
+      "جراحة الغدة الدرقية أربيل",
+      "تصغير المعدة أربيل",
+      "مستشفى CMC أربيل",
+    ],
+    ogLocale: "ar_IQ",
+    jobTitle: "أخصائي أقدم في الجراحة العامة والتنظيرية",
+  },
+};
+
+const POSTAL_ADDRESS = {
+  "@type": "PostalAddress",
+  streetAddress: "Koya Street, inside CMC Private Hospital",
+  addressLocality: "Erbil",
+  addressRegion: "Kurdistan Region",
+  addressCountry: "IQ",
+} as const;
+
+const OPENING_HOURS = [
+  {
+    "@type": "OpeningHoursSpecification",
+    dayOfWeek: [
+      "https://schema.org/Saturday",
+      "https://schema.org/Sunday",
+      "https://schema.org/Monday",
+      "https://schema.org/Tuesday",
+      "https://schema.org/Wednesday",
+    ],
+    opens: "16:00",
+    closes: "19:30",
+  },
+] as const;
+
+const SAME_AS = [
+  clinic.orcidUrl,
+  clinic.googleBusinessUrl,
+  clinic.instagramUrl,
+  clinic.facebookUrl,
+  clinic.hospitalWebsite,
+];
+
+/**
+ * Schema.org graph built strictly from verified clinic + public ORCID data.
+ * Canonical entity names/IDs stay stable across locales; page/job titles localize.
+ */
+export function buildJsonLd(lang: Lang) {
+  const pageUrl = localeUrl(lang);
+  const clinicId = `${SITE_URL}/#clinic`;
+  const physicianId = `${SITE_URL}/#physician`;
+  const hospitalId = `${SITE_URL}/#hospital`;
+  const websiteId = `${SITE_URL}/#website`;
+  const t = dict[lang];
+
+  const credentials = [...DEGREES, ...FELLOWSHIPS.filter((f) => !f.inProgress)].map((c) => ({
+    "@type": "EducationalOccupationalCredential",
+    name: `${c.title.en} (${c.abbr})`,
+    credentialCategory: c.abbr === "MBChB" ? "degree" : "certification",
+    dateCreated: c.end !== "present" ? c.end : undefined,
+    recognizedBy: {
+      "@type": "Organization",
+      name: c.org.en,
+    },
+  }));
+
+  return {
+    "@context": "https://schema.org",
+    "@graph": [
+      {
+        "@type": "Hospital",
+        "@id": hospitalId,
+        name: "CMC Private Hospital",
+        alternateName: ["نەخۆشخانەی تایبەتی CMC", "مستشفى CMC الأهلي"],
+        url: clinic.hospitalWebsite,
+        address: POSTAL_ADDRESS,
+      },
+      {
+        "@type": "MedicalClinic",
+        "@id": clinicId,
+        name: "Dr. Harman Saber Nanekeli's Clinic — CMC Private Hospital",
+        alternateName: [
+          "نۆرینگەی د. هەرمان صابر نانەکەلی",
+          "عيادة د. هەرمان صابر نانەکەلی",
+        ],
+        url: pageUrl,
+        image: [`${SITE_URL}/opengraph-image`, `${SITE_URL}${clinic.portrait}`],
+        telephone: clinic.phoneHref,
+        address: POSTAL_ADDRESS,
+        location: { "@id": hospitalId },
+        openingHoursSpecification: OPENING_HOURS,
+        medicalSpecialty: "https://schema.org/Surgical",
+        hasMap: clinic.googleBusinessUrl,
+        sameAs: SAME_AS,
+        contactPoint: [
+          {
+            "@type": "ContactPoint",
+            telephone: clinic.phoneHref,
+            contactType: "appointments",
+            availableLanguage: ["en", "ku", "ar"],
+          },
+        ],
+        availableService: SERVICE_ORDER.map((key) => ({
+          "@type": "MedicalProcedure",
+          name: canonicalServiceLabel(key),
+        })),
+      },
+      {
+        "@type": ["Physician", "Person"],
+        "@id": physicianId,
+        name: clinic.doctor.en,
+        alternateName: [
+          clinic.doctor.ku,
+          "Harman Saber Maaroof",
+          `${clinic.doctor.en}, ${POST_NOMINALS.join(", ")}`,
+        ],
+        givenName: "Harman",
+        familyName: "Saber Nanekeli",
+        honorificPrefix: "Dr.",
+        description: t.about.body,
+        jobTitle: SEO_META[lang].jobTitle,
+        image: `${SITE_URL}${clinic.portrait}`,
+        url: pageUrl,
+        telephone: clinic.phoneHref,
+        address: POSTAL_ADDRESS,
+        medicalSpecialty: "https://schema.org/Surgical",
+        identifier: {
+          "@type": "PropertyValue",
+          propertyID: "ORCID",
+          value: clinic.orcid,
+          url: clinic.orcidUrl,
+        },
+        worksFor: { "@id": clinicId },
+        workLocation: { "@id": hospitalId },
+        availableService: { "@id": clinicId },
+        openingHoursSpecification: OPENING_HOURS,
+        hasCredential: credentials,
+        alumniOf: DEGREES.map((d) => ({
+          "@type": "EducationalOrganization",
+          name: d.org.en,
+        })),
+        memberOf: MEMBERSHIPS.map((m) => ({
+          "@type": "Organization",
+          name: m.org.en,
+        })),
+        hasOccupation: APPOINTMENTS.filter((a) => a.end === "present").map((a) => ({
+          "@type": "Occupation",
+          name: a.role.en,
+          occupationLocation: { "@type": "City", name: "Erbil" },
+        })),
+        sameAs: SAME_AS,
+      },
+      {
+        "@type": "ScholarlyArticle",
+        "@id": `${SITE_URL}/#publication`,
+        headline: PUBLICATION.title,
+        datePublished: PUBLICATION.year,
+        isPartOf: { "@type": "Periodical", name: PUBLICATION.journal },
+        author: [{ "@id": physicianId }],
+        sameAs: PUBLICATION.url,
+      },
+      {
+        "@type": "WebSite",
+        "@id": websiteId,
+        url: `${SITE_URL}/`,
+        name: "Dr. Harman Saber Nanekeli's Clinic",
+        inLanguage: LANGS.map((l) => l.code),
+        about: { "@id": physicianId },
+      },
+      {
+        "@type": "WebPage",
+        "@id": `${pageUrl}#webpage`,
+        url: pageUrl,
+        name: SEO_META[lang].title,
+        description: SEO_META[lang].description,
+        inLanguage: lang,
+        isPartOf: { "@id": websiteId },
+        about: { "@id": physicianId },
+        primaryImageOfPage: {
+          "@type": "ImageObject",
+          contentUrl: `${SITE_URL}/opengraph-image`,
+          width: 1200,
+          height: 630,
+        },
+      },
+    ],
+  };
+}
+
+export function safeJsonLd(data: unknown): string {
+  return JSON.stringify(data).replace(/</g, "\\u003c");
+}
