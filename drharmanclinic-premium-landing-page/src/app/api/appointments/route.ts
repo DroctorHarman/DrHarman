@@ -1,17 +1,37 @@
 import { NextResponse } from "next/server";
-import { desc } from "drizzle-orm";
+import { and, desc, eq, gte, or } from "drizzle-orm";
 import { db } from "@/db";
 import { appointments } from "@/db/schema";
 import { getClinicDayForDate, isClinicOpenOn } from "@/lib/clinic";
+import { isAdminAuthenticated } from "@/lib/admin-auth";
+import {
+  ANY_TIME,
+  canonicalServiceLabel,
+  isBookingServiceKey,
+  isPastDate,
+  looksLikeBot,
+  normalizePhone,
+  TIME_SLOTS,
+} from "@/lib/validation";
 
 export const dynamic = "force-dynamic";
 
+const NO_STORE = { "Cache-Control": "private, no-store" };
+const MAX_PER_PHONE_24H = 3;
+
+function json(data: unknown, status = 200) {
+  return NextResponse.json(data, { status, headers: NO_STORE });
+}
+
 export async function GET() {
+  if (!(await isAdminAuthenticated())) {
+    return json({ error: "unauthorized" }, 401);
+  }
   try {
     const rows = await db.select().from(appointments).orderBy(desc(appointments.createdAt)).limit(200);
-    return NextResponse.json({ appointments: rows });
+    return json({ appointments: rows });
   } catch {
-    return NextResponse.json({ appointments: [] });
+    return json({ error: "server_error" }, 500);
   }
 }
 
@@ -20,40 +40,98 @@ export async function POST(request: Request) {
     const body = (await request.json()) as Record<string, unknown>;
     const str = (v: unknown) => (typeof v === "string" ? v.trim() : "");
 
-    const fullName = str(body.fullName);
-    const phone = str(body.phone);
-    const service = str(body.service);
+    // Honeypot / sub-2.5s bot submissions: acknowledge without persisting anything.
+    if (looksLikeBot(body)) {
+      return json({ ok: true, reference: null }, 201);
+    }
 
-    if (!fullName || !phone || !service) {
-      return NextResponse.json({ error: "missing_fields" }, { status: 400 });
+    const fullName = str(body.fullName);
+    const rawPhone = str(body.phone);
+    const phone = normalizePhone(rawPhone);
+    const serviceKey = str(body.serviceKey);
+
+    if (fullName.length < 2 || !rawPhone || !serviceKey) {
+      return json({ error: "missing_fields" }, 400);
+    }
+    if (!phone) {
+      return json({ error: "invalid_phone" }, 400);
+    }
+    if (!isBookingServiceKey(serviceKey)) {
+      return json({ error: "invalid_service" }, 400);
+    }
+    if (body.consent !== true) {
+      return json({ error: "consent_required" }, 400);
     }
 
     const preferredDate = str(body.preferredDate);
     if (preferredDate) {
       if (!getClinicDayForDate(preferredDate)) {
-        return NextResponse.json({ error: "invalid_date" }, { status: 400 });
+        return json({ error: "invalid_date" }, 400);
+      }
+      if (isPastDate(preferredDate)) {
+        return json({ error: "past_date" }, 400);
       }
       if (!isClinicOpenOn(preferredDate)) {
-        return NextResponse.json({ error: "closed_day" }, { status: 400 });
+        return json({ error: "closed_day" }, 400);
       }
     }
 
+    const rawTime = str(body.preferredTime);
+    const preferredTime =
+      !rawTime || rawTime === ANY_TIME
+        ? ANY_TIME
+        : (TIME_SLOTS as readonly string[]).includes(rawTime)
+          ? rawTime
+          : null;
+    if (preferredTime === null) {
+      return json({ error: "invalid_time" }, 400);
+    }
+
+    // Lightweight DB-backed abuse guard (max 3 requests per phone in 24h).
+    const since = new Date(Date.now() - 24 * 60 * 60 * 1000);
+    const recent = await db
+      .select({ id: appointments.id })
+      .from(appointments)
+      .where(
+        and(
+          or(eq(appointments.phone, phone), eq(appointments.phone, rawPhone.slice(0, 40))),
+          gte(appointments.createdAt, since),
+        ),
+      )
+      .limit(MAX_PER_PHONE_24H);
+    if (recent.length >= MAX_PER_PHONE_24H) {
+      return json({ error: "rate_limited" }, 429);
+    }
+
+    const language = ["en", "ar", "ku"].includes(str(body.language)) ? str(body.language) : "en";
     const [row] = await db
       .insert(appointments)
       .values({
         fullName: fullName.slice(0, 160),
         phone: phone.slice(0, 40),
-        city: str(body.city).slice(0, 80) || null,
-        service: service.slice(0, 120),
+        city: null,
+        service: canonicalServiceLabel(serviceKey).slice(0, 120),
         preferredDate: preferredDate || null,
-        preferredTime: str(body.preferredTime) || null,
-        notes: str(body.notes) || null,
-        language: str(body.language) || "en",
+        preferredTime: preferredTime === ANY_TIME ? null : preferredTime,
+        notes: str(body.notes).slice(0, 1000) || null,
+        language,
       })
-      .returning();
+      .returning({ id: appointments.id });
 
-    return NextResponse.json({ appointment: row }, { status: 201 });
+    return json(
+      {
+        ok: true,
+        reference: `APT-${1000 + row.id}`,
+        summary: {
+          serviceKey,
+          phone,
+          preferredDate: preferredDate || null,
+          preferredTime,
+        },
+      },
+      201,
+    );
   } catch {
-    return NextResponse.json({ error: "server_error" }, { status: 500 });
+    return json({ error: "server_error" }, 500);
   }
 }
