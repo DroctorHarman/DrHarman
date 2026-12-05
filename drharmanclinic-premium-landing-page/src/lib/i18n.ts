@@ -141,6 +141,7 @@ type Dict = {
     directTitle: string;
     whatsapp: string;
     whatsappPrefill: string;
+    google: string;
     name: string;
     contact: string;
     message: string;
@@ -323,6 +324,7 @@ export const dict: Record<Lang, Dict> = {
       directTitle: "Speak with the clinic",
       whatsapp: "WhatsApp",
       whatsappPrefill: "Hello Dr. Harman's clinic, I would like to ask about an appointment.",
+      google: "Google Reviews",
       name: "Your name",
       contact: "Phone or email",
       message: "Message",
@@ -464,6 +466,7 @@ export const dict: Record<Lang, Dict> = {
       directTitle: "قسە لەگەڵ نۆرینگە بکە",
       whatsapp: "واتسئاپ",
       whatsappPrefill: "سڵاو نۆرینگەی د. هەرمان، دەمەوێت پرسیار دەربارەی نۆرە بکەم.",
+      google: "هەڵسەنگاندن لە گووگڵ",
       name: "ناو",
       contact: "ژمارە یان ئیمەیل",
       message: "نامە",
@@ -605,6 +608,7 @@ export const dict: Record<Lang, Dict> = {
       directTitle: "تحدث مع العيادة",
       whatsapp: "واتساب",
       whatsappPrefill: "مرحباً عيادة د. هەرمان، أود الاستفسار عن حجز موعد.",
+      google: "تقييمات Google",
       name: "الاسم",
       contact: "هاتف أو بريد",
       message: "الرسالة",

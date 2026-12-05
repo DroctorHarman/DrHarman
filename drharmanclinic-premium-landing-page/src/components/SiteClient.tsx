@@ -1,7 +1,9 @@
 "use client";
 
 import Image from "next/image";
+import Link from "next/link";
 import { useEffect, useMemo, useRef, useState } from "react";
+import { trackEvent } from "@/lib/analytics";
 import { clinic, isClinicOpenOn, whatsappUrl } from "@/lib/clinic";
 import {
   dayNames,
@@ -49,8 +51,12 @@ function Arrow({ className = "" }: { className?: string }) {
   );
 }
 
-export default function SiteClient({ initialLang = "en" }: { initialLang?: Lang }) {
-  const [lang, setLangState] = useState<Lang>(initialLang);
+function persistLangCookie(code: Lang) {
+  const secure = window.location.protocol === "https:" ? "; secure" : "";
+  document.cookie = `${LANG_COOKIE}=${encodeURIComponent(code)}; path=/; max-age=31536000; samesite=lax${secure}`;
+}
+
+export default function SiteClient({ lang }: { lang: Lang }) {
   const [menuOpen, setMenuOpen] = useState(false);
   const [selectedService, setSelectedService] = useState<BookingServiceKey | "">("");
   const bookingRef = useRef<HTMLDivElement>(null);
@@ -58,6 +64,13 @@ export default function SiteClient({ initialLang = "en" }: { initialLang?: Lang 
 
   const t = dict[lang];
   const rtl = isRtl(lang);
+
+  // Keep <html lang/dir> synced on client-side <Link> navigation between /en, /ku and /ar
+  // (root layout does not remount during App Router param transitions).
+  useEffect(() => {
+    document.documentElement.lang = lang;
+    document.documentElement.dir = isRtl(lang) ? "rtl" : "ltr";
+  }, [lang]);
 
   useEffect(() => {
     if (!menuOpen) return;
@@ -71,18 +84,10 @@ export default function SiteClient({ initialLang = "en" }: { initialLang?: Lang 
     return () => document.removeEventListener("keydown", onKeyDown);
   }, [menuOpen]);
 
-  function setLang(code: Lang) {
-    setLangState(code);
-    // Keep <html lang> and <html dir> accurate immediately for screen readers and bidi layout.
-    document.documentElement.lang = code;
-    document.documentElement.dir = isRtl(code) ? "rtl" : "ltr";
-    const secure = window.location.protocol === "https:" ? "; secure" : "";
-    document.cookie = `${LANG_COOKIE}=${encodeURIComponent(code)}; path=/; max-age=31536000; samesite=lax${secure}`;
-  }
-
   function chooseService(key: BookingServiceKey) {
     setSelectedService(key);
     setMenuOpen(false);
+    trackEvent("condition_select", { locale: lang });
   }
 
   const navLinks = [
@@ -131,7 +136,7 @@ export default function SiteClient({ initialLang = "en" }: { initialLang?: Lang 
           </nav>
 
           <div className="ms-auto flex shrink-0 items-center gap-2 lg:ms-0">
-            <LanguageSwitcher lang={lang} onChange={setLang} label={t.a11y.language} className="hidden xl:flex" />
+            <LanguageSwitcher lang={lang} location="header" label={t.a11y.language} className="hidden xl:flex" />
             <a
               href="#book"
               className="hidden min-h-11 items-center rounded-xl bg-pine-800 px-4 py-2 text-sm font-semibold text-white shadow-sm transition-colors hover:bg-pine-900 sm:inline-flex"
@@ -172,10 +177,11 @@ export default function SiteClient({ initialLang = "en" }: { initialLang?: Lang 
                 ))}
               </ul>
               <div className="mt-4 flex flex-col gap-3">
-                <LanguageSwitcher lang={lang} onChange={setLang} label={t.a11y.language} fullWidth />
+                <LanguageSwitcher lang={lang} location="mobile_menu" label={t.a11y.language} fullWidth />
                 <div className="grid grid-cols-3 gap-2.5 sm:hidden">
                   <a
                     href={`tel:${clinic.phoneHref}`}
+                    onClick={() => trackEvent("call_tap", { locale: lang, location: "mobile_menu" })}
                     className="inline-flex min-h-12 items-center justify-center gap-1.5 rounded-xl border-2 border-pine-800 px-2 text-sm font-semibold text-pine-800"
                   >
                     <PhoneIcon className="h-4 w-4" />
@@ -185,6 +191,7 @@ export default function SiteClient({ initialLang = "en" }: { initialLang?: Lang 
                     href={whatsappUrl(t.contact.whatsappPrefill)}
                     target="_blank"
                     rel="noreferrer"
+                    onClick={() => trackEvent("whatsapp_tap", { locale: lang, location: "mobile_menu" })}
                     className="inline-flex min-h-12 items-center justify-center gap-1.5 rounded-xl border-2 border-emerald-700 px-2 text-sm font-semibold text-emerald-800"
                   >
                     <WhatsAppIcon className="h-4 w-4" />
@@ -228,6 +235,7 @@ export default function SiteClient({ initialLang = "en" }: { initialLang?: Lang 
                 </a>
                 <a
                   href={`tel:${clinic.phoneHref}`}
+                  onClick={() => trackEvent("call_tap", { locale: lang, location: "hero" })}
                   className="inline-flex min-h-[52px] items-center justify-center gap-2 rounded-xl border-2 border-white/35 px-4 py-3 text-base font-semibold text-on-dark transition-colors hover:bg-white/10 sm:px-5"
                 >
                   <PhoneIcon />
@@ -237,6 +245,7 @@ export default function SiteClient({ initialLang = "en" }: { initialLang?: Lang 
                   href={whatsappUrl(t.contact.whatsappPrefill)}
                   target="_blank"
                   rel="noreferrer"
+                  onClick={() => trackEvent("whatsapp_tap", { locale: lang, location: "hero" })}
                   className="inline-flex min-h-[52px] items-center justify-center gap-2 rounded-xl border-2 border-emerald-300/50 bg-emerald-500/15 px-4 py-3 text-base font-semibold text-on-dark transition-colors hover:bg-emerald-500/25 sm:px-5"
                 >
                   <WhatsAppIcon />
@@ -245,7 +254,7 @@ export default function SiteClient({ initialLang = "en" }: { initialLang?: Lang 
               </div>
               <div className="mt-4 space-y-1.5 text-sm text-on-dark-2">
                 <p>{t.hero.hoursLine}</p>
-                <a href={`tel:${clinic.phoneHref}`} className="inline-flex min-h-11 items-center font-semibold text-pine-100 underline-offset-4 hover:underline">
+                <a href={`tel:${clinic.phoneHref}`} onClick={() => trackEvent("call_tap", { locale: lang, location: "hero" })} className="inline-flex min-h-11 items-center font-semibold text-pine-100 underline-offset-4 hover:underline">
                   <bdi dir="ltr" className="ltr-isolate">{clinic.phone}</bdi>
                 </a>
               </div>
@@ -400,6 +409,7 @@ export default function SiteClient({ initialLang = "en" }: { initialLang?: Lang 
               <p className="mt-3 text-sm">{t.hours.daysSummary}</p>
               <a
                 href={`tel:${clinic.phoneHref}`}
+                onClick={() => trackEvent("call_tap", { locale: lang, location: "footer" })}
                 className="mt-3 inline-flex min-h-11 items-center gap-2 font-semibold text-on-dark hover:text-pine-100"
               >
                 <PhoneIcon />
@@ -416,9 +426,10 @@ export default function SiteClient({ initialLang = "en" }: { initialLang?: Lang 
               </ul>
             </div>
             <div>
-              <LanguageSwitcher lang={lang} onChange={setLang} label={t.a11y.language} dark />
+              <LanguageSwitcher lang={lang} location="footer" label={t.a11y.language} dark />
               <div className="mt-4 flex flex-wrap gap-2 text-sm">
-                <ExternalPill href={whatsappUrl(t.contact.whatsappPrefill)} label={t.contact.whatsapp} dark />
+                <ExternalPill href={whatsappUrl(t.contact.whatsappPrefill)} label={t.contact.whatsapp} dark onClick={() => trackEvent("whatsapp_tap", { locale: lang, location: "footer" })} />
+                <ExternalPill href={clinic.googleBusinessUrl} label={t.contact.google} dark onClick={() => trackEvent("google_profile_tap", { locale: lang, location: "footer" })} />
                 <ExternalPill href={clinic.orcidUrl} label={`ORCID ${clinic.orcid}`} dark ltr />
                 <ExternalPill href={clinic.instagramUrl} label={`@${clinic.instagram}`} dark ltr />
                 <ExternalPill href={clinic.facebookUrl} label="Facebook" dark />
@@ -455,25 +466,23 @@ function WhatsAppIcon({ className = "h-5 w-5" }: { className?: string }) {
 
 function LanguageSwitcher({
   lang,
-  onChange,
   label,
+  location,
   className = "",
   fullWidth = false,
   dark = false,
 }: {
   lang: Lang;
-  onChange: (code: Lang) => void;
   label: string;
+  location: "header" | "mobile_menu" | "footer";
   className?: string;
   fullWidth?: boolean;
   dark?: boolean;
 }) {
   return (
-    <div>
+    <nav aria-label={label}>
       <p className={`mb-1.5 text-xs font-semibold ${dark ? "text-on-dark-2" : "sr-only"}`}>{label}</p>
       <div
-        role="group"
-        aria-label={label}
         className={`${fullWidth ? "grid grid-cols-3" : "inline-flex"} overflow-hidden rounded-xl border ${
           dark ? "border-white/20" : "border-line bg-white"
         } text-xs font-semibold ${className}`}
@@ -481,11 +490,17 @@ function LanguageSwitcher({
         {LANGS.map((l) => {
           const active = lang === l.code;
           return (
-            <button
+            <Link
               key={l.code}
-              type="button"
-              aria-pressed={active}
-              onClick={() => onChange(l.code)}
+              href={`/${l.code}`}
+              hrefLang={l.code}
+              lang={l.code}
+              dir={isRtl(l.code) ? "rtl" : "ltr"}
+              aria-current={active ? "page" : undefined}
+              onClick={() => {
+                persistLangCookie(l.code);
+                if (!active) trackEvent("language_switch", { from: lang, to: l.code, location });
+              }}
               className={`tap-target inline-flex items-center justify-center px-3 transition-colors ${
                 active
                   ? dark
@@ -497,20 +512,33 @@ function LanguageSwitcher({
               }`}
             >
               {l.label}
-            </button>
+            </Link>
           );
         })}
       </div>
-    </div>
+    </nav>
   );
 }
 
-function ExternalPill({ href, label, dark = false, ltr = false }: { href: string; label: string; dark?: boolean; ltr?: boolean }) {
+function ExternalPill({
+  href,
+  label,
+  dark = false,
+  ltr = false,
+  onClick,
+}: {
+  href: string;
+  label: string;
+  dark?: boolean;
+  ltr?: boolean;
+  onClick?: () => void;
+}) {
   return (
     <a
       href={href}
       target="_blank"
       rel="noreferrer"
+      onClick={onClick}
       className={`inline-flex min-h-11 items-center gap-1.5 rounded-xl border px-4 py-2 font-medium transition-colors ${
         dark
           ? "border-white/20 text-on-dark hover:border-pine-100 hover:bg-white/5"
@@ -577,7 +605,12 @@ function ServicesSection({
         <div className="mt-4 sm:hidden">
           <button
             type="button"
-            onClick={() => setShowAll((v) => !v)}
+            onClick={() =>
+              setShowAll((v) => {
+                trackEvent("services_expand", { locale: lang, expanded: !v });
+                return !v;
+              })
+            }
             aria-expanded={showAll}
             className="min-h-12 w-full rounded-xl border border-line bg-white px-4 py-3 text-sm font-semibold text-pine-800"
           >
@@ -679,6 +712,7 @@ function HoursSection({ lang }: { lang: Lang }) {
             </a>
             <a
               href={`tel:${clinic.phoneHref}`}
+              onClick={() => trackEvent("call_tap", { locale: lang, location: "hours" })}
               className="mt-6 inline-flex min-h-11 items-center gap-3 text-2xl font-bold tracking-wide text-on-dark hover:text-pine-100"
             >
               <PhoneIcon />
@@ -689,6 +723,7 @@ function HoursSection({ lang }: { lang: Lang }) {
             href={clinic.mapsUrl}
             target="_blank"
             rel="noreferrer"
+            onClick={() => trackEvent("directions_tap", { locale: lang, location: "hours" })}
             className="mt-8 inline-flex min-h-[52px] w-fit items-center justify-center gap-2 rounded-xl bg-white px-6 py-3 text-base font-semibold text-pine-950 transition-colors hover:bg-pine-50"
           >
             {t.hours.directions}
@@ -925,6 +960,13 @@ function BookingForm({
   const serviceRef = useRef<HTMLSelectElement>(null);
   const dateRef = useRef<HTMLInputElement>(null);
   const consentRef = useRef<HTMLInputElement>(null);
+  const formStarted = useRef(false);
+
+  function onFormFocus() {
+    if (formStarted.current) return;
+    formStarted.current = true;
+    trackEvent("form_start", { form: "booking", locale: lang });
+  }
 
   useEffect(() => {
     startedAt.current = Date.now();
@@ -976,6 +1018,7 @@ function BookingForm({
     setFormError("");
     const firstError = Object.keys(errors)[0];
     if (firstError) {
+      trackEvent("booking_error", { locale: lang, code: `validation_${firstError}` });
       focusField(firstError);
       return;
     }
@@ -983,6 +1026,7 @@ function BookingForm({
 
     if (startedAt.current === 0) startedAt.current = Date.now() - 10_000;
     setState("sending");
+    trackEvent("booking_submit", { locale: lang });
     try {
       const res = await fetch("/api/appointments", {
         method: "POST",
@@ -1005,6 +1049,7 @@ function BookingForm({
         | null;
 
       if (!res.ok) {
+        trackEvent("booking_error", { locale: lang, code: data?.error ?? `http_${res.status}` });
         if (data?.error === "closed_day") {
           setFieldErrors({ preferredDate: t.book.closedDay });
           focusField("preferredDate");
@@ -1036,9 +1081,11 @@ function BookingForm({
         preferredTime: form.preferredTime,
       });
       setState("done");
+      trackEvent("booking_success", { locale: lang, has_reference: Boolean(data?.reference) });
       setForm({ fullName: "", phone: "", preferredDate: "", preferredTime: ANY_TIME, notes: "", consent: false, website: "" });
       onServiceChange("");
     } catch {
+      trackEvent("booking_error", { locale: lang, code: "network_error" });
       setFormError(t.book.error);
       setState("idle");
     }
@@ -1046,6 +1093,7 @@ function BookingForm({
 
   function resetForm() {
     startedAt.current = Date.now();
+    formStarted.current = false;
     setFormError("");
     setFieldErrors({});
     setState("idle");
@@ -1102,6 +1150,7 @@ function BookingForm({
           <div className="mt-5 flex flex-col gap-3 sm:flex-row sm:flex-wrap">
             <a
               href={`tel:${clinic.phoneHref}`}
+              onClick={() => trackEvent("call_tap", { locale: lang, location: "booking_success" })}
               className="inline-flex min-h-12 items-center justify-center gap-2 rounded-xl bg-pine-800 px-5 py-2.5 text-sm font-semibold text-white hover:bg-pine-900"
             >
               <PhoneIcon />
@@ -1115,6 +1164,7 @@ function BookingForm({
               )}
               target="_blank"
               rel="noreferrer"
+              onClick={() => trackEvent("whatsapp_tap", { locale: lang, location: "booking_success" })}
               className="inline-flex min-h-12 items-center justify-center gap-2 rounded-xl bg-emerald-700 px-5 py-2.5 text-sm font-semibold text-white hover:bg-emerald-800"
             >
               <WhatsAppIcon />
@@ -1130,7 +1180,7 @@ function BookingForm({
           </div>
         </div>
       ) : (
-        <form onSubmit={submit} noValidate aria-busy={state === "sending"} className="mt-6">
+        <form onSubmit={submit} onFocusCapture={onFormFocus} noValidate aria-busy={state === "sending"} className="mt-6">
           <Honeypot id="bk-website" value={form.website} onChange={(v) => update("website", v)} />
 
           {formError && (
@@ -1301,7 +1351,7 @@ function BookingForm({
 
           <p className="mt-4 text-center text-sm text-ink-2">
             {t.book.callInstead}{" "}
-            <a href={`tel:${clinic.phoneHref}`} className="inline-flex min-h-11 items-center font-semibold text-pine-800 underline underline-offset-4">
+            <a href={`tel:${clinic.phoneHref}`} onClick={() => trackEvent("call_tap", { locale: lang, location: "booking_card" })} className="inline-flex min-h-11 items-center font-semibold text-pine-800 underline underline-offset-4">
               <bdi dir="ltr" className="ltr-isolate">{clinic.phone}</bdi>
             </a>
           </p>
@@ -1335,21 +1385,30 @@ function ContactForm({ lang }: { lang: Lang }) {
   const [error, setError] = useState("");
   const [form, setForm] = useState({ name: "", contact: "", body: "", website: "" });
   const startedAt = useRef<number>(0);
+  const formStarted = useRef(false);
 
   useEffect(() => {
     startedAt.current = Date.now();
   }, []);
+
+  function onFormFocus() {
+    if (formStarted.current) return;
+    formStarted.current = true;
+    trackEvent("form_start", { form: "message", locale: lang });
+  }
 
   async function submit(e: React.FormEvent) {
     e.preventDefault();
     if (state === "sending") return;
     if (startedAt.current === 0) startedAt.current = Date.now() - 10_000;
     if (form.name.trim().length < 2 || !form.contact.trim() || form.body.trim().length < 2) {
+      trackEvent("message_error", { locale: lang, code: "missing_fields" });
       setError(t.contact.required);
       return;
     }
     setError("");
     setState("sending");
+    trackEvent("message_submit", { locale: lang });
     try {
       const res = await fetch("/api/messages", {
         method: "POST",
@@ -1358,13 +1417,16 @@ function ContactForm({ lang }: { lang: Lang }) {
       });
       const data = (await res.json().catch(() => null)) as { error?: string } | null;
       if (!res.ok) {
+        trackEvent("message_error", { locale: lang, code: data?.error ?? `http_${res.status}` });
         setError(data?.error === "rate_limited" ? t.book.rateLimited : t.contact.error);
         setState("idle");
         return;
       }
       setState("sent");
+      trackEvent("message_success", { locale: lang });
       setForm({ name: "", contact: "", body: "", website: "" });
     } catch {
+      trackEvent("message_error", { locale: lang, code: "network_error" });
       setError(t.contact.error);
       setState("idle");
     }
@@ -1379,6 +1441,7 @@ function ContactForm({ lang }: { lang: Lang }) {
         <p className="text-sm font-semibold text-pine-100">{t.contact.directTitle}</p>
         <a
           href={`tel:${clinic.phoneHref}`}
+          onClick={() => trackEvent("call_tap", { locale: lang, location: "contact_card" })}
           className="mt-2 flex min-h-11 items-center gap-2.5 text-lg font-bold text-on-dark hover:text-pine-100"
         >
           <PhoneIcon />
@@ -1388,6 +1451,7 @@ function ContactForm({ lang }: { lang: Lang }) {
           href={whatsappUrl(t.contact.whatsappPrefill)}
           target="_blank"
           rel="noreferrer"
+          onClick={() => trackEvent("whatsapp_tap", { locale: lang, location: "contact_card" })}
           className="mt-2 inline-flex min-h-11 w-fit items-center gap-2 rounded-xl bg-emerald-700 px-4 py-2 text-sm font-semibold text-white transition-colors hover:bg-emerald-800"
         >
           <WhatsAppIcon />
@@ -1396,8 +1460,11 @@ function ContactForm({ lang }: { lang: Lang }) {
         </a>
         <p className="mt-3 text-sm leading-relaxed text-on-dark-2">{t.hours.locationShort}</p>
         <div className="mt-3 flex flex-wrap gap-x-4 gap-y-1 text-sm">
-          <a href={clinic.mapsUrl} target="_blank" rel="noreferrer" className="inline-flex min-h-11 items-center gap-1 font-medium text-pine-100 underline underline-offset-4">
+          <a href={clinic.mapsUrl} target="_blank" rel="noreferrer" onClick={() => trackEvent("directions_tap", { locale: lang, location: "contact_card" })} className="inline-flex min-h-11 items-center gap-1 font-medium text-pine-100 underline underline-offset-4">
             {t.hours.directions} ↗
+          </a>
+          <a href={clinic.googleBusinessUrl} target="_blank" rel="noreferrer" onClick={() => trackEvent("google_profile_tap", { locale: lang, location: "contact_card" })} className="inline-flex min-h-11 items-center font-medium text-pine-100 underline underline-offset-4">
+            {t.contact.google} ↗
           </a>
           <a href={clinic.instagramUrl} target="_blank" rel="noreferrer" className="inline-flex min-h-11 items-center font-medium text-pine-100 underline underline-offset-4">
             <bdi dir="ltr" className="ltr-isolate">@{clinic.instagram}</bdi> ↗
@@ -1412,6 +1479,7 @@ function ContactForm({ lang }: { lang: Lang }) {
             type="button"
             onClick={() => {
               startedAt.current = Date.now();
+              formStarted.current = false;
               setState("idle");
             }}
             className="mt-3 inline-flex min-h-11 items-center text-sm font-semibold text-on-dark underline underline-offset-4"
@@ -1420,7 +1488,7 @@ function ContactForm({ lang }: { lang: Lang }) {
           </button>
         </div>
       ) : (
-        <form onSubmit={submit} noValidate aria-busy={state === "sending"} className="mt-6 space-y-4">
+        <form onSubmit={submit} onFocusCapture={onFormFocus} noValidate aria-busy={state === "sending"} className="mt-6 space-y-4">
           <Honeypot id="ct-website" value={form.website} onChange={(v) => setForm({ ...form, website: v })} />
           {error && (
             <p role="alert" className="flex items-start gap-2 rounded-xl border border-red-300/40 bg-red-950/60 px-4 py-3 text-sm font-medium text-red-100">
@@ -1557,6 +1625,7 @@ function StickyMobileCta({
       <div className="mx-auto grid max-w-lg grid-cols-3 gap-2">
         <a
           href={`tel:${clinic.phoneHref}`}
+          onClick={() => trackEvent("call_tap", { locale: lang, location: "sticky_bar" })}
           className="inline-flex min-h-[52px] items-center justify-center gap-1.5 rounded-xl border-2 border-pine-800 bg-white px-2 text-sm font-semibold text-pine-800"
         >
           <PhoneIcon className="h-4 w-4" />
@@ -1566,6 +1635,7 @@ function StickyMobileCta({
           href={whatsappUrl(t.contact.whatsappPrefill)}
           target="_blank"
           rel="noreferrer"
+          onClick={() => trackEvent("whatsapp_tap", { locale: lang, location: "sticky_bar" })}
           className="inline-flex min-h-[52px] items-center justify-center gap-1.5 rounded-xl border-2 border-emerald-700 bg-white px-2 text-sm font-semibold text-emerald-800"
         >
           <WhatsAppIcon className="h-4 w-4" />

@@ -8,6 +8,7 @@ export const clinic = {
   phoneHref: "+9647503577951",
   whatsappNumber: "9647503577951",
   hospitalWebsite: "https://www.cmcph.net",
+  googleBusinessUrl: "https://share.google/Z4LCv21y8dwWzAICk",
   portrait: "/images/dr-harman-portrait.jpg",
   instagram: "doctorharman",
   instagramUrl: "https://instagram.com/doctorharman",
