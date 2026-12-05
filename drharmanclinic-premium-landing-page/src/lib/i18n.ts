@@ -38,13 +38,14 @@ export function detectBrowserLang(acceptLanguage: string | null | undefined): La
 type Dict = {
   brand: { tagline: string; sealTitle: string; sealSub: string };
   a11y: { skip: string; language: string; openMenu: string; closeMenu: string; required: string; optional: string };
-  nav: { about: string; qualifications: string; services: string; hours: string; book: string; bookLong: string; contact: string };
+  nav: { about: string; qualifications: string; services: string; hours: string; book: string; bookLong: string; contact: string; callShort: string };
   hero: {
     badge: string;
     title: string;
     subtitle: string;
     cta: string;
     call: string;
+    portraitAlt: string;
     hoursLine: string;
     stat1: string;
     stat1label: string;
@@ -116,6 +117,8 @@ type Dict = {
     successRef: string;
     successAnother: string;
     consentRequired: string;
+    whatsappRef: string;
+    whatsappRefPrefill: string;
     callInstead: string;
     whatNextTitle: string;
     whatNext1: string;
@@ -136,6 +139,8 @@ type Dict = {
     title: string;
     lead: string;
     directTitle: string;
+    whatsapp: string;
+    whatsappPrefill: string;
     name: string;
     contact: string;
     message: string;
@@ -203,7 +208,7 @@ export const dict: Record<Lang, Dict> = {
       required: "required",
       optional: "optional",
     },
-    nav: { about: "About", qualifications: "Qualifications", services: "Conditions & Surgery", hours: "Hours & Location", book: "Book", bookLong: "Request an Appointment", contact: "Contact" },
+    nav: { about: "About", qualifications: "Qualifications", services: "Conditions & Surgery", hours: "Hours & Location", book: "Book", bookLong: "Request an Appointment", contact: "Contact", callShort: "Call" },
     hero: {
       badge: "CMC Private Hospital · Koya Street, Erbil",
       title: "Dr. Harman Saber Nanekeli — General & Keyhole Surgery in Erbil",
@@ -211,6 +216,7 @@ export const dict: Record<Lang, Dict> = {
         "Iraqi Board-certified surgeon (FICMS-GS) and Fellow of the International College of Surgeons (FICS) with 15+ years of surgical experience. Clear diagnosis, honest advice on whether you need surgery, and minimally invasive care when you do.",
       cta: "Request an Appointment",
       call: "Call the clinic",
+      portraitAlt: "Dr. Harman Saber Nanekeli, Senior Specialist in General & Laparoscopic Surgery at CMC Private Hospital, Erbil",
       hoursLine: "Clinic: Sat–Wed 16:00–19:30 (Iraq time, GMT+3) · Closed Thu & Fri",
       stat1: "15+",
       stat1label: "Years of surgical practice",
@@ -293,6 +299,8 @@ export const dict: Record<Lang, Dict> = {
       successRef: "Reference",
       successAnother: "Submit another request",
       consentRequired: "Please agree to be contacted by phone so we can confirm your appointment.",
+      whatsappRef: "Send reference on WhatsApp",
+      whatsappRefPrefill: "Hello Dr. Harman's clinic, I submitted an appointment request ({ref}) on the website. My name is {name}.",
       callInstead: "Prefer to talk now? Call",
       whatNextTitle: "What happens next",
       whatNext1: "The clinic team reviews your request and symptoms note.",
@@ -313,6 +321,8 @@ export const dict: Record<Lang, Dict> = {
       title: "Questions before you book?",
       lead: "Ask about a procedure, report or follow-up — or call the clinic directly.",
       directTitle: "Speak with the clinic",
+      whatsapp: "WhatsApp",
+      whatsappPrefill: "Hello Dr. Harman's clinic, I would like to ask about an appointment.",
       name: "Your name",
       contact: "Phone or email",
       message: "Message",
@@ -339,7 +349,7 @@ export const dict: Record<Lang, Dict> = {
       required: "پێویستە",
       optional: "ئارەزوومەندانە",
     },
-    nav: { about: "دەربارە", qualifications: "بڕوانامەکان", services: "نەخۆشییەکان و نەشتەرگەری", hours: "کاتژمێر و ناونیشان", book: "نۆرە", bookLong: "داواکردنی نۆرە", contact: "پەیوەندی" },
+    nav: { about: "دەربارە", qualifications: "بڕوانامەکان", services: "نەخۆشییەکان و نەشتەرگەری", hours: "کاتژمێر و ناونیشان", book: "نۆرە", bookLong: "داواکردنی نۆرە", contact: "پەیوەندی", callShort: "تەلەفۆن" },
     hero: {
       badge: "نەخۆشخانەی تایبەتی CMC · شەقامی کۆیە، هەولێر",
       title: "د. هەرمان صابر نانەکەلی — نەشتەرگەری گشتی و لاپاراسکۆپی لە هەولێر",
@@ -347,6 +357,7 @@ export const dict: Record<Lang, Dict> = {
         "نەشتەرگەری خاوەنی بۆردی عێراقی (FICMS-GS) و هاوەڵی کۆلێژی نێودەوڵەتی نەشتەرگەران (FICS) بە زیاتر لە 15 ساڵ ئەزموون. دیاریکردنی هۆکارەکە بە ڕوونی، ڕاوێژی ڕاستگۆیانە دەربارەی پێویستیت بە نەشتەرگەری، و چارەسەری کەم ئازار بە نازوور کاتێک پێویست بوو.",
       cta: "داواکردنی نۆرە",
       call: "پەیوەندی بە نۆرینگە",
+      portraitAlt: "وێنەی د. هەرمان صابر نانەکەلی، پسپۆڕی باڵای نەشتەرگەری گشتی و لاپاراسکۆپی لە نەخۆشخانەی تایبەتی CMC، هەولێر",
       hoursLine: "نۆرینگە: شەممە–چوارشەممە 16:00–19:30 (بە کاتی عێراق) · پێنجشەممە و هەینی داخراوە",
       stat1: "+15",
       stat1label: "ساڵ ئەزموونی نەشتەرگەری",
@@ -429,6 +440,8 @@ export const dict: Record<Lang, Dict> = {
       successRef: "ژمارەی داواکاری",
       successAnother: "ناردنی داواکارییەکی تر",
       consentRequired: "تکایە ڕازیبە لەسەر پەیوەندیکردن بە تەلەفۆن بۆ ئەوەی بتوانین نۆرەکەت دڵنیا بکەینەوە.",
+      whatsappRef: "ناردنی ژمارەی داواکاری بە واتسئاپ",
+      whatsappRefPrefill: "سڵاو نۆرینگەی د. هەرمان، من لە ماڵپەڕەوە داواکاری نۆرم ناردووە ({ref}). ناوم {name}.",
       callInstead: "حەز دەکەیت ئێستا قسە بکەیت؟ پەیوەندی بکە بە",
       whatNextTitle: "دوای ناردن چی ڕوودەدات",
       whatNext1: "تیمی نۆرینگە داواکاری و تێبینی نیشانەکانت دەخوێنێتەوە.",
@@ -449,6 +462,8 @@ export const dict: Record<Lang, Dict> = {
       title: "پێش گرتنی نۆرە پرسیارت هەیە؟",
       lead: "پرسیار بکە دەربارەی نەشتەرگەری، ئەنجامی تاقیگە یان سەردانی دووبارە — یان ڕاستەوخۆ پەیوەندی بکە.",
       directTitle: "قسە لەگەڵ نۆرینگە بکە",
+      whatsapp: "واتسئاپ",
+      whatsappPrefill: "سڵاو نۆرینگەی د. هەرمان، دەمەوێت پرسیار دەربارەی نۆرە بکەم.",
       name: "ناو",
       contact: "ژمارە یان ئیمەیل",
       message: "نامە",
@@ -475,7 +490,7 @@ export const dict: Record<Lang, Dict> = {
       required: "مطلوب",
       optional: "اختياري",
     },
-    nav: { about: "عن الطبيب", qualifications: "المؤهلات", services: "الحالات والعمليات", hours: "أوقات الدوام والموقع", book: "حجز", bookLong: "اطلب موعداً", contact: "اتصل" },
+    nav: { about: "عن الطبيب", qualifications: "المؤهلات", services: "الحالات والعمليات", hours: "أوقات الدوام والموقع", book: "حجز", bookLong: "اطلب موعداً", contact: "اتصل", callShort: "اتصال" },
     hero: {
       badge: "مستشفى CMC الأهلي · شارع كويه، أربيل",
       title: "د. هەرمان صابر نانەکەلی — الجراحة العامة وجراحة المنظار في أربيل",
@@ -483,6 +498,7 @@ export const dict: Record<Lang, Dict> = {
         "جراح حاصل على البورد العراقي (FICMS-GS) وزميل الكلية الدولية للجراحين (FICS) بخبرة تتجاوز 15 عاماً. تشخيص واضح، ومشورة صادقة بشأن حاجتك للعملية، وعلاج بالمنظار قليل التدخل عند الحاجة.",
       cta: "اطلب موعداً",
       call: "اتصل بالعيادة",
+      portraitAlt: "صورة د. هەرمان صابر نانەکەلی، أخصائي أقدم في الجراحة العامة والتنظيرية في مستشفى CMC الأهلي، أربيل",
       hoursLine: "العيادة: السبت–الأربعاء 16:00–19:30 (بتوقيت العراق) · مغلق الخميس والجمعة",
       stat1: "+15",
       stat1label: "عاماً من الممارسة الجراحية",
@@ -565,6 +581,8 @@ export const dict: Record<Lang, Dict> = {
       successRef: "رقم المرجع",
       successAnother: "إرسال طلب آخر",
       consentRequired: "يرجى الموافقة على التواصل هاتفياً حتى نتمكن من تأكيد موعدك.",
+      whatsappRef: "إرسال الرقم المرجعي عبر واتساب",
+      whatsappRefPrefill: "مرحباً عيادة د. هەرمان، لقد أرسلت طلب موعد عبر الموقع ({ref}). اسمي {name}.",
       callInstead: "تفضل التحدث الآن؟ اتصل على",
       whatNextTitle: "ماذا يحدث بعد الإرسال",
       whatNext1: "يراجع فريق العيادة طلبك وملاحظة الأعراض.",
@@ -585,6 +603,8 @@ export const dict: Record<Lang, Dict> = {
       title: "أسئلة قبل الحجز؟",
       lead: "اسأل عن عملية أو تقرير أو متابعة — أو اتصل بالعيادة مباشرة.",
       directTitle: "تحدث مع العيادة",
+      whatsapp: "واتساب",
+      whatsappPrefill: "مرحباً عيادة د. هەرمان، أود الاستفسار عن حجز موعد.",
       name: "الاسم",
       contact: "هاتف أو بريد",
       message: "الرسالة",

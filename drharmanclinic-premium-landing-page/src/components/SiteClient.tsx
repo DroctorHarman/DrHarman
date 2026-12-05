@@ -1,7 +1,8 @@
 "use client";
 
+import Image from "next/image";
 import { useEffect, useMemo, useRef, useState } from "react";
-import { clinic, isClinicOpenOn } from "@/lib/clinic";
+import { clinic, isClinicOpenOn, whatsappUrl } from "@/lib/clinic";
 import {
   dayNames,
   dict,
@@ -172,17 +173,27 @@ export default function SiteClient({ initialLang = "en" }: { initialLang?: Lang 
               </ul>
               <div className="mt-4 flex flex-col gap-3">
                 <LanguageSwitcher lang={lang} onChange={setLang} label={t.a11y.language} fullWidth />
-                <div className="grid grid-cols-2 gap-3 sm:hidden">
+                <div className="grid grid-cols-3 gap-2.5 sm:hidden">
                   <a
                     href={`tel:${clinic.phoneHref}`}
-                    className="inline-flex min-h-12 items-center justify-center rounded-xl border-2 border-pine-800 px-3 text-sm font-semibold text-pine-800"
+                    className="inline-flex min-h-12 items-center justify-center gap-1.5 rounded-xl border-2 border-pine-800 px-2 text-sm font-semibold text-pine-800"
                   >
-                    {t.hero.call}
+                    <PhoneIcon className="h-4 w-4" />
+                    {t.nav.callShort}
+                  </a>
+                  <a
+                    href={whatsappUrl(t.contact.whatsappPrefill)}
+                    target="_blank"
+                    rel="noreferrer"
+                    className="inline-flex min-h-12 items-center justify-center gap-1.5 rounded-xl border-2 border-emerald-700 px-2 text-sm font-semibold text-emerald-800"
+                  >
+                    <WhatsAppIcon className="h-4 w-4" />
+                    {t.contact.whatsapp}
                   </a>
                   <a
                     href="#book"
                     onClick={() => setMenuOpen(false)}
-                    className="inline-flex min-h-12 items-center justify-center rounded-xl bg-pine-800 px-3 text-sm font-semibold text-white"
+                    className="inline-flex min-h-12 items-center justify-center rounded-xl bg-pine-800 px-2 text-sm font-semibold text-white"
                   >
                     {t.nav.book}
                   </a>
@@ -194,10 +205,10 @@ export default function SiteClient({ initialLang = "en" }: { initialLang?: Lang 
       </header>
 
       <main id="main">
-        {/* Hero — no missing background image; deep-pine panel + verified credential card */}
+        {/* Hero — deep-pine panel + real verified portrait & credential seal */}
         <div id="top" className="on-dark relative overflow-hidden bg-gradient-to-br from-pine-950 via-pine-900 to-pine-800">
           <div aria-hidden="true" className="pointer-events-none absolute -end-24 -top-24 h-80 w-80 rounded-full bg-pine-500/20 blur-3xl" />
-          <div className="relative mx-auto grid max-w-6xl gap-12 px-5 py-16 sm:px-8 sm:py-20 lg:grid-cols-12 lg:items-center lg:py-24">
+          <div className="relative mx-auto grid max-w-6xl gap-12 px-5 py-14 sm:px-8 sm:py-18 lg:grid-cols-12 lg:items-center lg:py-20">
             <div className="lg:col-span-7">
               <p className="inline-flex items-center rounded-full border border-pine-100/30 bg-white/5 px-4 py-2 text-sm font-medium text-pine-100">
                 {t.hero.badge}
@@ -207,70 +218,81 @@ export default function SiteClient({ initialLang = "en" }: { initialLang?: Lang 
               </h1>
               <p className="mt-6 max-w-2xl text-base leading-relaxed text-on-dark-2 sm:text-lg">{t.hero.subtitle}</p>
 
-              <div className="mt-8 flex flex-col gap-3 sm:flex-row sm:flex-wrap">
+              <div className="mt-8 grid grid-cols-2 gap-3 sm:flex sm:flex-wrap">
                 <a
                   href="#book"
-                  className="inline-flex min-h-[52px] items-center justify-center gap-2 rounded-xl bg-white px-6 py-3 text-base font-semibold text-pine-950 shadow-lg shadow-black/10 transition-colors hover:bg-pine-50"
+                  className="col-span-2 inline-flex min-h-[52px] items-center justify-center gap-2 rounded-xl bg-white px-6 py-3 text-base font-semibold text-pine-950 shadow-lg shadow-black/10 transition-colors hover:bg-pine-50 sm:col-span-1"
                 >
                   {t.hero.cta}
                   <Arrow />
                 </a>
                 <a
                   href={`tel:${clinic.phoneHref}`}
-                  className="inline-flex min-h-[52px] items-center justify-center gap-2.5 rounded-xl border-2 border-white/35 px-6 py-3 text-base font-semibold text-on-dark transition-colors hover:bg-white/10"
+                  className="inline-flex min-h-[52px] items-center justify-center gap-2 rounded-xl border-2 border-white/35 px-4 py-3 text-base font-semibold text-on-dark transition-colors hover:bg-white/10 sm:px-5"
                 >
                   <PhoneIcon />
                   <span>{t.hero.call}</span>
+                </a>
+                <a
+                  href={whatsappUrl(t.contact.whatsappPrefill)}
+                  target="_blank"
+                  rel="noreferrer"
+                  className="inline-flex min-h-[52px] items-center justify-center gap-2 rounded-xl border-2 border-emerald-300/50 bg-emerald-500/15 px-4 py-3 text-base font-semibold text-on-dark transition-colors hover:bg-emerald-500/25 sm:px-5"
+                >
+                  <WhatsAppIcon />
+                  <span>{t.contact.whatsapp}</span>
+                </a>
+              </div>
+              <div className="mt-4 space-y-1.5 text-sm text-on-dark-2">
+                <p>{t.hero.hoursLine}</p>
+                <a href={`tel:${clinic.phoneHref}`} className="inline-flex min-h-11 items-center font-semibold text-pine-100 underline-offset-4 hover:underline">
                   <bdi dir="ltr" className="ltr-isolate">{clinic.phone}</bdi>
                 </a>
               </div>
-              <p className="mt-4 text-sm text-on-dark-2">{t.hero.hoursLine}</p>
 
-              <dl className="mt-10 grid gap-3 sm:grid-cols-3">
+              <dl className="mt-8 grid grid-cols-3 gap-2.5 sm:gap-3">
                 {[
                   [t.hero.stat1, t.hero.stat1label],
                   [t.hero.stat2, t.hero.stat2label],
                   [t.hero.stat3, t.hero.stat3label],
                 ].map(([value, label]) => (
-                  <div key={label} className="rounded-2xl border border-white/15 bg-white/5 p-4">
-                    <dt dir="ltr" className="ltr-isolate text-2xl font-bold text-pine-100">
+                  <div key={label} className="rounded-2xl border border-white/15 bg-white/5 p-3.5 sm:p-4">
+                    <dt dir="ltr" className="ltr-isolate text-xl font-bold text-pine-100 sm:text-2xl">
                       {value}
                     </dt>
-                    <dd className="mt-1 text-sm leading-snug text-on-dark-2">{label}</dd>
+                    <dd className="mt-1 text-xs leading-snug text-on-dark-2 sm:text-sm">{label}</dd>
                   </div>
                 ))}
               </dl>
             </div>
 
             <div className="lg:col-span-5">
-              <div className="rounded-3xl border border-white/15 bg-white/[0.06] p-6 sm:p-8">
-                <div className="flex items-center gap-4">
-                  <span className="grid h-14 w-14 shrink-0 place-items-center rounded-2xl bg-seal-bg font-mono text-sm font-bold text-seal">
-                    HSN
-                  </span>
-                  <div>
-                    <p className="font-semibold text-on-dark">{t.brand.sealTitle}</p>
-                    <p className="mt-0.5 text-sm text-on-dark-2">{t.brand.sealSub}</p>
-                  </div>
+              <figure className="mx-auto w-full max-w-[340px] sm:max-w-[360px]">
+                <div className="relative rounded-t-[10.5rem] rounded-b-3xl border border-white/25 bg-white/10 p-2 shadow-2xl shadow-black/25">
+                  <Image
+                    src={clinic.portrait}
+                    alt={t.hero.portraitAlt}
+                    width={592}
+                    height={980}
+                    priority
+                    sizes="(max-width: 640px) 340px, 360px"
+                    className="h-auto w-full rounded-t-[9.75rem] rounded-b-2xl object-cover"
+                  />
                 </div>
-                <ul className="mt-6 space-y-3">
-                  {t.about.creds.map((cred) => (
-                    <li key={cred} className="flex items-start gap-3 text-sm leading-relaxed text-on-dark">
-                      <span aria-hidden="true" className="mt-0.5 grid h-5 w-5 shrink-0 place-items-center rounded-full bg-pine-100/20 text-xs text-pine-100">
-                        ✓
-                      </span>
-                      <span>{cred}</span>
-                    </li>
-                  ))}
-                </ul>
-                <a
-                  href="#qualifications"
-                  className="mt-6 inline-flex min-h-11 items-center gap-2 text-sm font-semibold text-pine-100 underline decoration-pine-100/50 underline-offset-4 hover:text-white"
-                >
-                  {t.qual.viewAll}
-                  <Arrow />
-                </a>
-              </div>
+                <figcaption className="mt-4 rounded-2xl border border-white/15 bg-white/[0.06] px-5 py-4 text-center">
+                  <p dir="ltr" className="ltr-isolate block text-sm font-bold text-seal-bg">
+                    {t.brand.sealTitle}
+                  </p>
+                  <p className="mt-1 text-sm text-on-dark-2">{t.brand.sealSub}</p>
+                  <a
+                    href="#qualifications"
+                    className="mt-1.5 inline-flex min-h-11 items-center justify-center gap-2 text-sm font-semibold text-pine-100 underline decoration-pine-100/50 underline-offset-4 hover:text-white"
+                  >
+                    {t.qual.viewAll}
+                    <Arrow />
+                  </a>
+                </figcaption>
+              </figure>
             </div>
           </div>
         </div>
@@ -396,6 +418,7 @@ export default function SiteClient({ initialLang = "en" }: { initialLang?: Lang 
             <div>
               <LanguageSwitcher lang={lang} onChange={setLang} label={t.a11y.language} dark />
               <div className="mt-4 flex flex-wrap gap-2 text-sm">
+                <ExternalPill href={whatsappUrl(t.contact.whatsappPrefill)} label={t.contact.whatsapp} dark />
                 <ExternalPill href={clinic.orcidUrl} label={`ORCID ${clinic.orcid}`} dark ltr />
                 <ExternalPill href={clinic.instagramUrl} label={`@${clinic.instagram}`} dark ltr />
                 <ExternalPill href={clinic.facebookUrl} label="Facebook" dark />
@@ -414,10 +437,18 @@ export default function SiteClient({ initialLang = "en" }: { initialLang?: Lang 
   );
 }
 
-function PhoneIcon() {
+function PhoneIcon({ className = "h-5 w-5" }: { className?: string }) {
   return (
-    <svg aria-hidden="true" viewBox="0 0 24 24" className="h-5 w-5 shrink-0" fill="none" stroke="currentColor" strokeWidth="1.8" strokeLinecap="round" strokeLinejoin="round">
+    <svg aria-hidden="true" viewBox="0 0 24 24" className={`${className} shrink-0`} fill="none" stroke="currentColor" strokeWidth="1.8" strokeLinecap="round" strokeLinejoin="round">
       <path d="M22 16.92v3a2 2 0 0 1-2.18 2 19.79 19.79 0 0 1-8.63-3.07 19.5 19.5 0 0 1-6-6 19.79 19.79 0 0 1-3.07-8.67A2 2 0 0 1 4.11 2h3a2 2 0 0 1 2 1.72c.12.9.34 1.78.65 2.63a2 2 0 0 1-.45 2.11L8.04 9.73a16 16 0 0 0 6.23 6.23l1.27-1.27a2 2 0 0 1 2.11-.45c.85.31 1.73.53 2.63.65A2 2 0 0 1 22 16.92z" />
+    </svg>
+  );
+}
+
+function WhatsAppIcon({ className = "h-5 w-5" }: { className?: string }) {
+  return (
+    <svg aria-hidden="true" viewBox="0 0 24 24" className={`${className} shrink-0`} fill="currentColor">
+      <path d="M12.04 2c-5.46 0-9.91 4.45-9.91 9.91 0 1.75.46 3.45 1.32 4.95L2.05 22l5.25-1.38a9.87 9.87 0 0 0 4.74 1.21c5.46 0 9.91-4.45 9.91-9.91 0-2.65-1.03-5.14-2.9-7.01A9.82 9.82 0 0 0 12.04 2zm0 18.15a8.2 8.2 0 0 1-4.19-1.15l-.3-.18-3.12.82.83-3.04-.2-.31a8.26 8.26 0 0 1-1.26-4.38c0-4.54 3.7-8.24 8.24-8.24 2.2 0 4.27.86 5.82 2.42a8.18 8.18 0 0 1 2.41 5.83c0 4.54-3.69 8.23-8.23 8.23zm4.52-6.16c-.25-.12-1.47-.72-1.69-.81-.23-.08-.39-.12-.56.13-.16.24-.64.8-.78.97-.14.16-.29.18-.54.06-.25-.12-1.05-.39-1.99-1.23-.74-.66-1.23-1.47-1.38-1.72-.14-.25-.02-.38.11-.51.11-.11.25-.29.37-.43.12-.14.16-.25.25-.41.08-.17.04-.31-.02-.43-.06-.12-.56-1.34-.76-1.84-.2-.48-.41-.42-.56-.43h-.48c-.17 0-.43.06-.66.31-.23.25-.86.85-.86 2.07 0 1.22.89 2.4 1.01 2.56.12.17 1.75 2.67 4.23 3.74.59.26 1.05.41 1.41.52.59.19 1.13.16 1.56.1.48-.07 1.47-.6 1.67-1.18.21-.58.21-1.07.15-1.18-.06-.11-.22-.17-.47-.29z" />
     </svg>
   );
 }
@@ -638,6 +669,15 @@ function HoursSection({ lang }: { lang: Lang }) {
             <h3 className="text-xl font-semibold">{t.hours.address}</h3>
             <p className="mt-3 leading-relaxed text-on-dark-2">{t.hours.addressValue}</p>
             <a
+              href={clinic.hospitalWebsite}
+              target="_blank"
+              rel="noreferrer"
+              className="mt-2 inline-flex min-h-11 items-center gap-1.5 text-sm font-medium text-pine-100 underline underline-offset-4 hover:text-white"
+            >
+              <bdi dir="ltr" className="ltr-isolate">www.cmcph.net</bdi>
+              <span aria-hidden="true">↗</span>
+            </a>
+            <a
               href={`tel:${clinic.phoneHref}`}
               className="mt-6 inline-flex min-h-11 items-center gap-3 text-2xl font-bold tracking-wide text-on-dark hover:text-pine-100"
             >
@@ -848,6 +888,7 @@ type BookingFields = {
 type Confirmation = {
   reference: string | null;
   firstName: string;
+  fullName: string;
   phone: string;
   serviceKey: BookingServiceKey;
   preferredDate: string;
@@ -988,6 +1029,7 @@ function BookingForm({
       setConfirmation({
         reference: data?.reference ?? null,
         firstName: form.fullName.trim().split(/\s+/)[0] ?? "",
+        fullName: form.fullName.trim(),
         phone: data?.summary?.phone ?? normalizePhone(form.phone) ?? form.phone,
         serviceKey: selectedService,
         preferredDate: form.preferredDate,
@@ -1064,6 +1106,19 @@ function BookingForm({
             >
               <PhoneIcon />
               <bdi dir="ltr" className="ltr-isolate">{clinic.phone}</bdi>
+            </a>
+            <a
+              href={whatsappUrl(
+                t.book.whatsappRefPrefill
+                  .replace("{ref}", confirmation.reference ?? "")
+                  .replace("{name}", confirmation.fullName),
+              )}
+              target="_blank"
+              rel="noreferrer"
+              className="inline-flex min-h-12 items-center justify-center gap-2 rounded-xl bg-emerald-700 px-5 py-2.5 text-sm font-semibold text-white hover:bg-emerald-800"
+            >
+              <WhatsAppIcon />
+              {t.book.whatsappRef}
             </a>
             <button
               type="button"
@@ -1329,7 +1384,17 @@ function ContactForm({ lang }: { lang: Lang }) {
           <PhoneIcon />
           <bdi dir="ltr" className="ltr-isolate">{clinic.phone}</bdi>
         </a>
-        <p className="mt-2 text-sm leading-relaxed text-on-dark-2">{t.hours.locationShort}</p>
+        <a
+          href={whatsappUrl(t.contact.whatsappPrefill)}
+          target="_blank"
+          rel="noreferrer"
+          className="mt-2 inline-flex min-h-11 w-fit items-center gap-2 rounded-xl bg-emerald-700 px-4 py-2 text-sm font-semibold text-white transition-colors hover:bg-emerald-800"
+        >
+          <WhatsAppIcon />
+          <span>{t.contact.whatsapp}</span>
+          <bdi dir="ltr" className="ltr-isolate">{clinic.phone}</bdi>
+        </a>
+        <p className="mt-3 text-sm leading-relaxed text-on-dark-2">{t.hours.locationShort}</p>
         <div className="mt-3 flex flex-wrap gap-x-4 gap-y-1 text-sm">
           <a href={clinic.mapsUrl} target="_blank" rel="noreferrer" className="inline-flex min-h-11 items-center gap-1 font-medium text-pine-100 underline underline-offset-4">
             {t.hours.directions} ↗
@@ -1489,19 +1554,28 @@ function StickyMobileCta({
       className="on-dark fixed inset-x-0 bottom-0 z-40 border-t border-line bg-white/98 px-3 pt-2 shadow-[0_-4px_20px_rgba(14,42,40,0.12)] backdrop-blur lg:hidden"
       style={{ paddingBottom: "calc(0.5rem + env(safe-area-inset-bottom))" }}
     >
-      <div className="mx-auto grid max-w-lg grid-cols-2 gap-2.5">
+      <div className="mx-auto grid max-w-lg grid-cols-3 gap-2">
         <a
           href={`tel:${clinic.phoneHref}`}
-          className="inline-flex min-h-[52px] items-center justify-center gap-2 rounded-xl border-2 border-pine-800 bg-white px-3 text-sm font-semibold text-pine-800"
+          className="inline-flex min-h-[52px] items-center justify-center gap-1.5 rounded-xl border-2 border-pine-800 bg-white px-2 text-sm font-semibold text-pine-800"
         >
-          <PhoneIcon />
-          <span className="truncate">{t.hero.call}</span>
+          <PhoneIcon className="h-4 w-4" />
+          <span className="truncate">{t.nav.callShort}</span>
+        </a>
+        <a
+          href={whatsappUrl(t.contact.whatsappPrefill)}
+          target="_blank"
+          rel="noreferrer"
+          className="inline-flex min-h-[52px] items-center justify-center gap-1.5 rounded-xl border-2 border-emerald-700 bg-white px-2 text-sm font-semibold text-emerald-800"
+        >
+          <WhatsAppIcon className="h-4 w-4" />
+          <span className="truncate">{t.contact.whatsapp}</span>
         </a>
         <a
           href="#book"
-          className="inline-flex min-h-[52px] items-center justify-center gap-2 rounded-xl bg-pine-800 px-3 text-sm font-semibold text-white"
+          className="inline-flex min-h-[52px] items-center justify-center gap-1.5 rounded-xl bg-pine-800 px-2 text-sm font-semibold text-white"
         >
-          <span className="truncate">{t.nav.bookLong}</span>
+          <span className="truncate">{t.nav.book}</span>
           <Arrow />
         </a>
       </div>
