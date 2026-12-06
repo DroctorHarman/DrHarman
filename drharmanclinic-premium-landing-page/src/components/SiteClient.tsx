@@ -3,7 +3,7 @@
 import Image from "next/image";
 import Link from "next/link";
 import { useEffect, useMemo, useRef, useState } from "react";
-import { trackEvent } from "@/lib/analytics";
+import { initAttribution, trackEvent } from "@/lib/analytics";
 import { clinic, isClinicOpenOn, whatsappUrl } from "@/lib/clinic";
 import {
   dayNames,
@@ -70,6 +70,7 @@ export default function SiteClient({ lang }: { lang: Lang }) {
   useEffect(() => {
     document.documentElement.lang = lang;
     document.documentElement.dir = isRtl(lang) ? "rtl" : "ltr";
+    initAttribution(lang);
   }, [lang]);
 
   useEffect(() => {
