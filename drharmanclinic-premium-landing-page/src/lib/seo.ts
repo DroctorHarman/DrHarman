@@ -1,4 +1,6 @@
+import type { Metadata } from "next";
 import { clinic } from "./clinic";
+import { CONDITION_UI, CONDITIONS, OTHER_CONDITION, type ConditionSlug } from "./conditions";
 import { dict, LANGS, type Lang } from "./i18n";
 import { APPOINTMENTS, DEGREES, FELLOWSHIPS, MEMBERSHIPS, POST_NOMINALS, PUBLICATION } from "./qualifications";
 import { SERVICE_ORDER, canonicalServiceLabel } from "./validation";
@@ -11,8 +13,25 @@ export function localeUrl(lang: Lang): string {
   return `${SITE_URL}/${lang}`;
 }
 
-/** Google hreflang map. `x-default` points to `/`, which redirects by cookie / Accept-Language. */
-export function hreflangLanguages(): Record<string, string> {
+export function conditionUrl(lang: Lang, slug: ConditionSlug): string {
+  return `${localeUrl(lang)}/${slug}`;
+}
+
+/**
+ * Google hreflang map.
+ * - Home: `x-default` points to `/` (language redirect).
+ * - Condition subpages: `x-default` points directly to the canonical English subpage,
+ *   because `/` only redirects to a locale home, never to a condition subpage.
+ */
+export function hreflangLanguages(slug?: ConditionSlug): Record<string, string> {
+  if (slug) {
+    return {
+      en: conditionUrl("en", slug),
+      ku: conditionUrl("ku", slug),
+      ar: conditionUrl("ar", slug),
+      "x-default": conditionUrl("en", slug),
+    };
+  }
   return {
     en: localeUrl("en"),
     ku: localeUrl("ku"),
@@ -253,6 +272,156 @@ export function buildJsonLd(lang: Lang) {
           width: 1200,
           height: 630,
         },
+      },
+    ],
+  };
+}
+
+export function conditionMetadata(lang: Lang, slug: ConditionSlug): Metadata {
+  const c = CONDITIONS[slug][lang];
+  const url = conditionUrl(lang, slug);
+  return {
+    title: c.metaTitle,
+    description: c.metaDescription,
+    keywords: c.keywords,
+    alternates: {
+      canonical: url,
+      languages: hreflangLanguages(slug),
+    },
+    openGraph: {
+      type: "article",
+      url,
+      siteName: "Dr. Harman Saber Nanekeli — CMC Private Hospital, Erbil",
+      title: c.metaTitle,
+      description: c.metaDescription,
+      locale: SEO_META[lang].ogLocale,
+      alternateLocale: LANGS.filter((l) => l.code !== lang).map((l) => SEO_META[l.code].ogLocale),
+      images: [{ url: `${SITE_URL}/opengraph-image`, width: 1200, height: 630, alt: clinic.doctor[lang] }],
+    },
+    twitter: {
+      card: "summary_large_image",
+      title: c.metaTitle,
+      description: c.metaDescription,
+    },
+  };
+}
+
+/**
+ * Condition-guide structured data. Entity @ids match the home graph so search engines
+ * merge Physician / MedicalClinic / Hospital knowledge rather than creating duplicates.
+ */
+export function buildConditionJsonLd(lang: Lang, slug: ConditionSlug) {
+  const c = CONDITIONS[slug][lang];
+  const ui = CONDITION_UI[lang];
+  const pageUrl = conditionUrl(lang, slug);
+  const homeUrl = localeUrl(lang);
+  const clinicId = `${SITE_URL}/#clinic`;
+  const physicianId = `${SITE_URL}/#physician`;
+  const hospitalId = `${SITE_URL}/#hospital`;
+  const conditionId = `${pageUrl}#condition`;
+  const procedureId = `${pageUrl}#procedure`;
+  const faqId = `${pageUrl}#faq`;
+  const otherSlug = OTHER_CONDITION[slug];
+
+  return {
+    "@context": "https://schema.org",
+    "@graph": [
+      {
+        "@type": "Hospital",
+        "@id": hospitalId,
+        name: "CMC Private Hospital",
+        url: clinic.hospitalWebsite,
+        address: POSTAL_ADDRESS,
+      },
+      {
+        "@type": "MedicalClinic",
+        "@id": clinicId,
+        name: "Dr. Harman Saber Nanekeli's Clinic — CMC Private Hospital",
+        url: homeUrl,
+        telephone: clinic.phoneHref,
+        address: POSTAL_ADDRESS,
+        location: { "@id": hospitalId },
+        openingHoursSpecification: OPENING_HOURS,
+        medicalSpecialty: "https://schema.org/Surgical",
+      },
+      {
+        "@type": ["Physician", "Person"],
+        "@id": physicianId,
+        name: clinic.doctor.en,
+        alternateName: [clinic.doctor.ku, "Harman Saber Maaroof", `${clinic.doctor.en}, ${POST_NOMINALS.join(", ")}`],
+        jobTitle: SEO_META[lang].jobTitle,
+        image: `${SITE_URL}${clinic.portrait}`,
+        url: homeUrl,
+        telephone: clinic.phoneHref,
+        medicalSpecialty: "https://schema.org/Surgical",
+        worksFor: { "@id": clinicId },
+        workLocation: { "@id": hospitalId },
+        identifier: {
+          "@type": "PropertyValue",
+          propertyID: "ORCID",
+          value: clinic.orcid,
+          url: clinic.orcidUrl,
+        },
+        sameAs: SAME_AS,
+      },
+      {
+        "@type": "MedicalCondition",
+        "@id": conditionId,
+        name: c.schemaConditionName,
+        alternateName: c.schemaConditionAlt,
+        signOrSymptom: c.symptoms.map((s) => ({ "@type": "MedicalSignOrSymptom", name: s })),
+        possibleTreatment: [{ "@id": procedureId }],
+      },
+      {
+        "@type": "MedicalProcedure",
+        "@id": procedureId,
+        name: c.schemaProcedureName,
+        alternateName: c.h1,
+        procedureType: "https://schema.org/Surgical",
+        bodyLocation: c.schemaBodyLocation,
+        description: c.schemaProcedureDescription,
+        howPerformed: c.options.map((o) => `${o.title}: ${o.body}`).join(" "),
+        preparation: c.prepare,
+        provider: { "@id": clinicId },
+      },
+      {
+        "@type": "FAQPage",
+        "@id": faqId,
+        inLanguage: lang,
+        isPartOf: { "@id": `${pageUrl}#webpage` },
+        mainEntity: c.faqs.map((f) => ({
+          "@type": "Question",
+          name: f.q,
+          acceptedAnswer: { "@type": "Answer", text: f.a },
+        })),
+      },
+      {
+        "@type": "BreadcrumbList",
+        "@id": `${pageUrl}#breadcrumb`,
+        itemListElement: [
+          { "@type": "ListItem", position: 1, name: ui.backHome, item: homeUrl },
+          { "@type": "ListItem", position: 2, name: ui.guides, item: `${homeUrl}#services` },
+          { "@type": "ListItem", position: 3, name: c.h1, item: pageUrl },
+        ],
+      },
+      {
+        "@type": "MedicalWebPage",
+        "@id": `${pageUrl}#webpage`,
+        url: pageUrl,
+        name: c.metaTitle,
+        description: c.metaDescription,
+        inLanguage: lang,
+        isPartOf: { "@id": `${SITE_URL}/#website` },
+        about: [{ "@id": conditionId }, { "@id": procedureId }],
+        reviewedBy: { "@id": physicianId },
+        significantLink: [conditionUrl(lang, otherSlug), `${homeUrl}?service=${slug}#book`],
+        primaryImageOfPage: {
+          "@type": "ImageObject",
+          contentUrl: `${SITE_URL}/opengraph-image`,
+          width: 1200,
+          height: 630,
+        },
+        breadcrumb: { "@id": `${pageUrl}#breadcrumb` },
       },
     ],
   };
