@@ -1,0 +1,1202 @@
+{
+  "checks": [
+    {
+      "context": "carousel-1-slide-01: HSN",
+      "fg": "#F5F8F7",
+      "bg": "#0E2A28",
+      "ratio": 14.24,
+      "min": 4.5
+    },
+    {
+      "context": "carousel-1-slide-01: زانیاری نەشتەرگەری",
+      "fg": "#D7EAE5",
+      "bg": "#0F4C48",
+      "ratio": 7.82,
+      "min": 4.5
+    },
+    {
+      "context": "carousel-1-slide-01: بەردی زەرداو",
+      "fg": "#F5F8F7",
+      "bg": "#0F4C48",
+      "ratio": 9.15,
+      "min": 4.5
+    },
+    {
+      "context": "carousel-1-slide-01: + ئەم ٤ نیشانەیە",
+      "fg": "#F3E6C8",
+      "bg": "#0E2A28",
+      "ratio": 12.29,
+      "min": 4.5
+    },
+    {
+      "context": "carousel-1-slide-01: پێویستی بە پشکنینی خێرا هەیە",
+      "fg": "#F5F8F7",
+      "bg": "#0E2A28",
+      "ratio": 14.24,
+      "min": 4.5
+    },
+    {
+      "context": "carousel-1-slide-01: ئەگەر یەکێک لەم نیشانانەت هە",
+      "fg": "#D7EAE5",
+      "bg": "#0B3B38",
+      "ratio": 9.89,
+      "min": 4.5
+    },
+    {
+      "context": "carousel-1-slide-01: جار نیشانەی گیران یان گۆڕانە",
+      "fg": "#D7EAE5",
+      "bg": "#0B3B38",
+      "ratio": 9.89,
+      "min": 4.5
+    },
+    {
+      "context": "carousel-1-slide-01: بەرەو لای چەپ",
+      "fg": "#D7EAE5",
+      "bg": "#0E2A28",
+      "ratio": 12.16,
+      "min": 4.5
+    },
+    {
+      "context": "carousel-1-slide-01: 1 / 5",
+      "fg": "#D7EAE5",
+      "bg": "#0E2A28",
+      "ratio": 12.16,
+      "min": 4.5
+    },
+    {
+      "context": "carousel-1-slide-01: د. هەرمان صابر نانەکەلی · CM",
+      "fg": "#F5F8F7",
+      "bg": "#0E2A28",
+      "ratio": 14.24,
+      "min": 4.5
+    },
+    {
+      "context": "carousel-1-slide-02: HSN",
+      "fg": "#F5F8F7",
+      "bg": "#0F4C48",
+      "ratio": 9.15,
+      "min": 4.5
+    },
+    {
+      "context": "carousel-1-slide-02: بەردی زەرداو · نیشانە ناڕەحە",
+      "fg": "#175C55",
+      "bg": "#F8F7F4",
+      "ratio": 7.26,
+      "min": 4.5
+    },
+    {
+      "context": "carousel-1-slide-02: ١",
+      "fg": "#B42318",
+      "bg": "#FEF3F2",
+      "ratio": 6.05,
+      "min": 4.5
+    },
+    {
+      "context": "carousel-1-slide-02: نیشانە",
+      "fg": "#445250",
+      "bg": "#F8F7F4",
+      "ratio": 7.63,
+      "min": 4.5
+    },
+    {
+      "context": "carousel-1-slide-02: ژانی بەردەوامی سەرەوەی سک",
+      "fg": "#14201F",
+      "bg": "#F8F7F4",
+      "ratio": 15.6,
+      "min": 4.5
+    },
+    {
+      "context": "carousel-1-slide-02: بەتایبەت لای ڕاست یان ناوەڕا",
+      "fg": "#445250",
+      "bg": "#F8F7F4",
+      "ratio": 7.63,
+      "min": 4.5
+    },
+    {
+      "context": "carousel-1-slide-02: چەند کاتژمێرێک ئارام نەبێتەو",
+      "fg": "#445250",
+      "bg": "#F8F7F4",
+      "ratio": 7.63,
+      "min": 4.5
+    },
+    {
+      "context": "carousel-1-slide-02: لە کاتی تا یان ژانی تونددا س",
+      "fg": "#B42318",
+      "bg": "#FEF3F2",
+      "ratio": 6.05,
+      "min": 4.5
+    },
+    {
+      "context": "carousel-1-slide-02: 2 / 5",
+      "fg": "#445250",
+      "bg": "#F8F7F4",
+      "ratio": 7.63,
+      "min": 4.5
+    },
+    {
+      "context": "carousel-1-slide-02: د. هەرمان صابر نانەکەلی · CM",
+      "fg": "#0F4C48",
+      "bg": "#F8F7F4",
+      "ratio": 9.13,
+      "min": 4.5
+    },
+    {
+      "context": "carousel-1-slide-03: HSN",
+      "fg": "#F5F8F7",
+      "bg": "#0F4C48",
+      "ratio": 9.15,
+      "min": 4.5
+    },
+    {
+      "context": "carousel-1-slide-03: بەردی زەرداو · نیشانە ناڕەحە",
+      "fg": "#175C55",
+      "bg": "#F8F7F4",
+      "ratio": 7.26,
+      "min": 4.5
+    },
+    {
+      "context": "carousel-1-slide-03: ٢",
+      "fg": "#B42318",
+      "bg": "#FEF3F2",
+      "ratio": 6.05,
+      "min": 4.5
+    },
+    {
+      "context": "carousel-1-slide-03: نیشانە",
+      "fg": "#445250",
+      "bg": "#F8F7F4",
+      "ratio": 7.63,
+      "min": 4.5
+    },
+    {
+      "context": "carousel-1-slide-03: تا و بەزەیان لەگەڵ ژان",
+      "fg": "#14201F",
+      "bg": "#F8F7F4",
+      "ratio": 15.6,
+      "min": 4.5
+    },
+    {
+      "context": "carousel-1-slide-03: تا یان بۆڕینەوە لەگەڵ ژانی س",
+      "fg": "#445250",
+      "bg": "#F8F7F4",
+      "ratio": 7.63,
+      "min": 4.5
+    },
+    {
+      "context": "carousel-1-slide-03: تورەکەی زەرداو بێت و پێویستی",
+      "fg": "#445250",
+      "bg": "#F8F7F4",
+      "ratio": 7.63,
+      "min": 4.5
+    },
+    {
+      "context": "carousel-1-slide-03: هەیە.",
+      "fg": "#445250",
+      "bg": "#F8F7F4",
+      "ratio": 7.63,
+      "min": 4.5
+    },
+    {
+      "context": "carousel-1-slide-03: لە کاتی تا یان ژانی تونددا س",
+      "fg": "#B42318",
+      "bg": "#FEF3F2",
+      "ratio": 6.05,
+      "min": 4.5
+    },
+    {
+      "context": "carousel-1-slide-03: 3 / 5",
+      "fg": "#445250",
+      "bg": "#F8F7F4",
+      "ratio": 7.63,
+      "min": 4.5
+    },
+    {
+      "context": "carousel-1-slide-03: د. هەرمان صابر نانەکەلی · CM",
+      "fg": "#0F4C48",
+      "bg": "#F8F7F4",
+      "ratio": 9.13,
+      "min": 4.5
+    },
+    {
+      "context": "carousel-1-slide-04: HSN",
+      "fg": "#F5F8F7",
+      "bg": "#0F4C48",
+      "ratio": 9.15,
+      "min": 4.5
+    },
+    {
+      "context": "carousel-1-slide-04: بەردی زەرداو · نیشانە ناڕەحە",
+      "fg": "#175C55",
+      "bg": "#F8F7F4",
+      "ratio": 7.26,
+      "min": 4.5
+    },
+    {
+      "context": "carousel-1-slide-04: ٣",
+      "fg": "#B42318",
+      "bg": "#FEF3F2",
+      "ratio": 6.05,
+      "min": 4.5
+    },
+    {
+      "context": "carousel-1-slide-04: نیشانە",
+      "fg": "#445250",
+      "bg": "#F8F7F4",
+      "ratio": 7.63,
+      "min": 4.5
+    },
+    {
+      "context": "carousel-1-slide-04: زەردبوونی چاو یان پێست",
+      "fg": "#14201F",
+      "bg": "#F8F7F4",
+      "ratio": 15.6,
+      "min": 4.5
+    },
+    {
+      "context": "carousel-1-slide-04: هەناسەڕەشک، میزی ڕەنگتۆخ یان",
+      "fg": "#445250",
+      "bg": "#F8F7F4",
+      "ratio": 7.63,
+      "min": 4.5
+    },
+    {
+      "context": "carousel-1-slide-04: نیشانەی گۆڕانەی بەرد بۆ ناو ",
+      "fg": "#445250",
+      "bg": "#F8F7F4",
+      "ratio": 7.63,
+      "min": 4.5
+    },
+    {
+      "context": "carousel-1-slide-04: لە کاتی تا یان ژانی تونددا س",
+      "fg": "#B42318",
+      "bg": "#FEF3F2",
+      "ratio": 6.05,
+      "min": 4.5
+    },
+    {
+      "context": "carousel-1-slide-04: 4 / 5",
+      "fg": "#445250",
+      "bg": "#F8F7F4",
+      "ratio": 7.63,
+      "min": 4.5
+    },
+    {
+      "context": "carousel-1-slide-04: د. هەرمان صابر نانەکەلی · CM",
+      "fg": "#0F4C48",
+      "bg": "#F8F7F4",
+      "ratio": 9.13,
+      "min": 4.5
+    },
+    {
+      "context": "carousel-1-slide-05: HSN",
+      "fg": "#F5F8F7",
+      "bg": "#0F4C48",
+      "ratio": 9.15,
+      "min": 4.5
+    },
+    {
+      "context": "carousel-1-slide-05: بەردی زەرداو · نیشانە ناڕەحە",
+      "fg": "#175C55",
+      "bg": "#F8F7F4",
+      "ratio": 7.26,
+      "min": 4.5
+    },
+    {
+      "context": "carousel-1-slide-05: ٤",
+      "fg": "#B42318",
+      "bg": "#FEF3F2",
+      "ratio": 6.05,
+      "min": 4.5
+    },
+    {
+      "context": "carousel-1-slide-05: نیشانە",
+      "fg": "#445250",
+      "bg": "#F8F7F4",
+      "ratio": 7.63,
+      "min": 4.5
+    },
+    {
+      "context": "carousel-1-slide-05: بەهۆڕینەوەی دووبارەبوونەوە",
+      "fg": "#14201F",
+      "bg": "#F8F7F4",
+      "ratio": 15.6,
+      "min": 4.5
+    },
+    {
+      "context": "carousel-1-slide-05: ئەگەر بەهۆڕینەوە ڕێگەت نەدات",
+      "fg": "#445250",
+      "bg": "#F8F7F4",
+      "ratio": 7.63,
+      "min": 4.5
+    },
+    {
+      "context": "carousel-1-slide-05: بخۆیتەوە، یان لەگەڵ ژان و تا",
+      "fg": "#445250",
+      "bg": "#F8F7F4",
+      "ratio": 7.63,
+      "min": 4.5
+    },
+    {
+      "context": "carousel-1-slide-05: لە کاتی تا یان ژانی تونددا س",
+      "fg": "#B42318",
+      "bg": "#FEF3F2",
+      "ratio": 6.05,
+      "min": 4.5
+    },
+    {
+      "context": "carousel-1-slide-05: 5 / 5",
+      "fg": "#445250",
+      "bg": "#F8F7F4",
+      "ratio": 7.63,
+      "min": 4.5
+    },
+    {
+      "context": "carousel-1-slide-05: د. هەرمان صابر نانەکەلی · CM",
+      "fg": "#0F4C48",
+      "bg": "#F8F7F4",
+      "ratio": 9.13,
+      "min": 4.5
+    },
+    {
+      "context": "carousel-1-slide-05: هەنگاوی داهاتوو",
+      "fg": "#D7EAE5",
+      "bg": "#0F4C48",
+      "ratio": 7.82,
+      "min": 4.5
+    },
+    {
+      "context": "carousel-1-slide-05: ئەڵتڕاساوندەکەت ئامادە بێت",
+      "fg": "#F5F8F7",
+      "bg": "#0F4C48",
+      "ratio": 9.15,
+      "min": 4.5
+    },
+    {
+      "context": "carousel-1-slide-05: بڕیاری چاودێری یان نەشتەرگەر",
+      "fg": "#D7EAE5",
+      "bg": "#0F4C48",
+      "ratio": 7.82,
+      "min": 4.5
+    },
+    {
+      "context": "carousel-1-slide-05: ئەڵتڕاساوند دادەنرێت.",
+      "fg": "#D7EAE5",
+      "bg": "#0F4C48",
+      "ratio": 7.82,
+      "min": 4.5
+    },
+    {
+      "context": "carousel-1-slide-05: ١. ئەم پۆستە پاشەکەوت بکە یا",
+      "fg": "#14201F",
+      "bg": "#FFFFFF",
+      "ratio": 16.72,
+      "min": 4.5
+    },
+    {
+      "context": "carousel-1-slide-05: ٢. ئەڵتڕاساوند و پشکنینی خوێ",
+      "fg": "#14201F",
+      "bg": "#FFFFFF",
+      "ratio": 16.72,
+      "min": 4.5
+    },
+    {
+      "context": "carousel-1-slide-05: ٣. نۆرە لە لینکی بایۆ وەربگر",
+      "fg": "#14201F",
+      "bg": "#FFFFFF",
+      "ratio": 16.72,
+      "min": 4.5
+    },
+    {
+      "context": "carousel-1-slide-05: کاتەکانی نۆرینگە · CMC ڕێگای",
+      "fg": "#F5F8F7",
+      "bg": "#0E2A28",
+      "ratio": 14.24,
+      "min": 4.5
+    },
+    {
+      "context": "carousel-1-slide-05: شەممە–چوارشەممە (پێنجشەممە و",
+      "fg": "#D7EAE5",
+      "bg": "#0E2A28",
+      "ratio": 12.16,
+      "min": 4.5
+    },
+    {
+      "context": "carousel-1-slide-05: 16:00–19:30",
+      "fg": "#F3E6C8",
+      "bg": "#0E2A28",
+      "ratio": 12.29,
+      "min": 4.5
+    },
+    {
+      "context": "carousel-1-slide-05: +964 750 357 7951",
+      "fg": "#F5F8F7",
+      "bg": "#0E2A28",
+      "ratio": 14.24,
+      "min": 4.5
+    },
+    {
+      "context": "carousel-1-slide-05: ئەم ناودێرە بۆ زانیاری گشتیی",
+      "fg": "#445250",
+      "bg": "#F8F7F4",
+      "ratio": 7.63,
+      "min": 4.5
+    },
+    {
+      "context": "carousel-1-slide-05: 5 / 5",
+      "fg": "#445250",
+      "bg": "#F8F7F4",
+      "ratio": 7.63,
+      "min": 4.5
+    },
+    {
+      "context": "carousel-1-slide-05: د. هەرمان صابر نانەکەلی · CM",
+      "fg": "#0F4C48",
+      "bg": "#F8F7F4",
+      "ratio": 9.13,
+      "min": 4.5
+    },
+    {
+      "context": "carousel-2-slide-01: HSN",
+      "fg": "#F5F8F7",
+      "bg": "#0E2A28",
+      "ratio": 14.24,
+      "min": 4.5
+    },
+    {
+      "context": "carousel-2-slide-01: ئامادەکاری سەردان",
+      "fg": "#D7EAE5",
+      "bg": "#0F4C48",
+      "ratio": 7.82,
+      "min": 4.5
+    },
+    {
+      "context": "carousel-2-slide-01: پێش سەردانی نۆرینگە",
+      "fg": "#F5F8F7",
+      "bg": "#0F4C48",
+      "ratio": 9.15,
+      "min": 4.5
+    },
+    {
+      "context": "carousel-2-slide-01: ئەم ٤ شتە لەگەڵ خۆت بهێنە",
+      "fg": "#0E2A28",
+      "bg": "#F8F7F4",
+      "ratio": 14.2,
+      "min": 4.5
+    },
+    {
+      "context": "carousel-2-slide-01: کاتی سەردانەکەت کاراتر دەبێت",
+      "fg": "#445250",
+      "bg": "#F8F7F4",
+      "ratio": 7.63,
+      "min": 4.5
+    },
+    {
+      "context": "carousel-2-slide-01: وەڵامی پرسیارەکانت وردتر بدا",
+      "fg": "#445250",
+      "bg": "#F8F7F4",
+      "ratio": 7.63,
+      "min": 4.5
+    },
+    {
+      "context": "carousel-2-slide-01: CMC · شەقامی کۆیە · هەولێر",
+      "fg": "#0F4C48",
+      "bg": "#EFF6F4",
+      "ratio": 8.92,
+      "min": 4.5
+    },
+    {
+      "context": "carousel-2-slide-01: شەممە–چوارشەممە · پێنجشەممە ",
+      "fg": "#445250",
+      "bg": "#EFF6F4",
+      "ratio": 7.46,
+      "min": 4.5
+    },
+    {
+      "context": "carousel-2-slide-01: بەرەو لای چەپ",
+      "fg": "#175C55",
+      "bg": "#F8F7F4",
+      "ratio": 7.26,
+      "min": 4.5
+    },
+    {
+      "context": "carousel-2-slide-01: 1 / 5",
+      "fg": "#445250",
+      "bg": "#F8F7F4",
+      "ratio": 7.63,
+      "min": 4.5
+    },
+    {
+      "context": "carousel-2-slide-01: د. هەرمان صابر نانەکەلی · CM",
+      "fg": "#0F4C48",
+      "bg": "#F8F7F4",
+      "ratio": 9.13,
+      "min": 4.5
+    },
+    {
+      "context": "carousel-2-slide-02: HSN",
+      "fg": "#F5F8F7",
+      "bg": "#0F4C48",
+      "ratio": 9.15,
+      "min": 4.5
+    },
+    {
+      "context": "carousel-2-slide-02: ئامادەکاری سەردان · CMC",
+      "fg": "#175C55",
+      "bg": "#F8F7F4",
+      "ratio": 7.26,
+      "min": 4.5
+    },
+    {
+      "context": "carousel-2-slide-02: ١",
+      "fg": "#0F4C48",
+      "bg": "#EFF6F4",
+      "ratio": 8.92,
+      "min": 4.5
+    },
+    {
+      "context": "carousel-2-slide-02: بهێنە",
+      "fg": "#445250",
+      "bg": "#F8F7F4",
+      "ratio": 7.63,
+      "min": 4.5
+    },
+    {
+      "context": "carousel-2-slide-02: ئەڵتڕاساوند و خوێن",
+      "fg": "#14201F",
+      "bg": "#F8F7F4",
+      "ratio": 15.6,
+      "min": 4.5
+    },
+    {
+      "context": "carousel-2-slide-02: نوێترین ڕاپۆرتی ئەڵتڕاساوند،",
+      "fg": "#445250",
+      "bg": "#F8F7F4",
+      "ratio": 7.63,
+      "min": 4.5
+    },
+    {
+      "context": "carousel-2-slide-02: خوێنەکانت بهێنە — تەنانەت ئە",
+      "fg": "#445250",
+      "bg": "#F8F7F4",
+      "ratio": 7.63,
+      "min": 4.5
+    },
+    {
+      "context": "carousel-2-slide-02: ئەنجام درابن.",
+      "fg": "#445250",
+      "bg": "#F8F7F4",
+      "ratio": 7.63,
+      "min": 4.5
+    },
+    {
+      "context": "carousel-2-slide-02: دەتوانیت پێش سەردان وێنەی ڕا",
+      "fg": "#0F4C48",
+      "bg": "#EFF3F1",
+      "ratio": 8.74,
+      "min": 4.5
+    },
+    {
+      "context": "carousel-2-slide-02: بنێریت.",
+      "fg": "#0F4C48",
+      "bg": "#EFF3F1",
+      "ratio": 8.74,
+      "min": 4.5
+    },
+    {
+      "context": "carousel-2-slide-02: 2 / 5",
+      "fg": "#445250",
+      "bg": "#F8F7F4",
+      "ratio": 7.63,
+      "min": 4.5
+    },
+    {
+      "context": "carousel-2-slide-02: د. هەرمان صابر نانەکەلی · CM",
+      "fg": "#0F4C48",
+      "bg": "#F8F7F4",
+      "ratio": 9.13,
+      "min": 4.5
+    },
+    {
+      "context": "carousel-2-slide-03: HSN",
+      "fg": "#F5F8F7",
+      "bg": "#0F4C48",
+      "ratio": 9.15,
+      "min": 4.5
+    },
+    {
+      "context": "carousel-2-slide-03: ئامادەکاری سەردان · CMC",
+      "fg": "#175C55",
+      "bg": "#F8F7F4",
+      "ratio": 7.26,
+      "min": 4.5
+    },
+    {
+      "context": "carousel-2-slide-03: ٢",
+      "fg": "#0F4C48",
+      "bg": "#EFF6F4",
+      "ratio": 8.92,
+      "min": 4.5
+    },
+    {
+      "context": "carousel-2-slide-03: بهێنە",
+      "fg": "#445250",
+      "bg": "#F8F7F4",
+      "ratio": 7.63,
+      "min": 4.5
+    },
+    {
+      "context": "carousel-2-slide-03: لیستی دەرمانەکان",
+      "fg": "#14201F",
+      "bg": "#F8F7F4",
+      "ratio": 15.6,
+      "min": 4.5
+    },
+    {
+      "context": "carousel-2-slide-03: ناوی هەموو دەرمان و ڤیتامینێ",
+      "fg": "#445250",
+      "bg": "#F8F7F4",
+      "ratio": 7.63,
+      "min": 4.5
+    },
+    {
+      "context": "carousel-2-slide-03: تەنککەرەوەکانی خوێن و دەرمان",
+      "fg": "#445250",
+      "bg": "#F8F7F4",
+      "ratio": 7.63,
+      "min": 4.5
+    },
+    {
+      "context": "carousel-2-slide-03: دەتوانیت پێش سەردان وێنەی ڕا",
+      "fg": "#0F4C48",
+      "bg": "#EFF3F1",
+      "ratio": 8.74,
+      "min": 4.5
+    },
+    {
+      "context": "carousel-2-slide-03: بنێریت.",
+      "fg": "#0F4C48",
+      "bg": "#EFF3F1",
+      "ratio": 8.74,
+      "min": 4.5
+    },
+    {
+      "context": "carousel-2-slide-03: 3 / 5",
+      "fg": "#445250",
+      "bg": "#F8F7F4",
+      "ratio": 7.63,
+      "min": 4.5
+    },
+    {
+      "context": "carousel-2-slide-03: د. هەرمان صابر نانەکەلی · CM",
+      "fg": "#0F4C48",
+      "bg": "#F8F7F4",
+      "ratio": 9.13,
+      "min": 4.5
+    },
+    {
+      "context": "carousel-2-slide-04: HSN",
+      "fg": "#F5F8F7",
+      "bg": "#0F4C48",
+      "ratio": 9.15,
+      "min": 4.5
+    },
+    {
+      "context": "carousel-2-slide-04: ئامادەکاری سەردان · CMC",
+      "fg": "#175C55",
+      "bg": "#F8F7F4",
+      "ratio": 7.26,
+      "min": 4.5
+    },
+    {
+      "context": "carousel-2-slide-04: ٣",
+      "fg": "#0F4C48",
+      "bg": "#EFF6F4",
+      "ratio": 8.92,
+      "min": 4.5
+    },
+    {
+      "context": "carousel-2-slide-04: بهێنە",
+      "fg": "#445250",
+      "bg": "#F8F7F4",
+      "ratio": 7.63,
+      "min": 4.5
+    },
+    {
+      "context": "carousel-2-slide-04: مێژووی نەشتەرگەری",
+      "fg": "#14201F",
+      "bg": "#F8F7F4",
+      "ratio": 15.6,
+      "min": 4.5
+    },
+    {
+      "context": "carousel-2-slide-04: ڕاپۆرتی هەر نەشتەرگەرییەکی پ",
+      "fg": "#445250",
+      "bg": "#F8F7F4",
+      "ratio": 7.63,
+      "min": 4.5
+    },
+    {
+      "context": "carousel-2-slide-04: دەرمان و سرکاری، ئەگەر هەبێت",
+      "fg": "#445250",
+      "bg": "#F8F7F4",
+      "ratio": 7.63,
+      "min": 4.5
+    },
+    {
+      "context": "carousel-2-slide-04: دەتوانیت پێش سەردان وێنەی ڕا",
+      "fg": "#0F4C48",
+      "bg": "#EFF3F1",
+      "ratio": 8.74,
+      "min": 4.5
+    },
+    {
+      "context": "carousel-2-slide-04: بنێریت.",
+      "fg": "#0F4C48",
+      "bg": "#EFF3F1",
+      "ratio": 8.74,
+      "min": 4.5
+    },
+    {
+      "context": "carousel-2-slide-04: 4 / 5",
+      "fg": "#445250",
+      "bg": "#F8F7F4",
+      "ratio": 7.63,
+      "min": 4.5
+    },
+    {
+      "context": "carousel-2-slide-04: د. هەرمان صابر نانەکەلی · CM",
+      "fg": "#0F4C48",
+      "bg": "#F8F7F4",
+      "ratio": 9.13,
+      "min": 4.5
+    },
+    {
+      "context": "carousel-2-slide-05: HSN",
+      "fg": "#F5F8F7",
+      "bg": "#0F4C48",
+      "ratio": 9.15,
+      "min": 4.5
+    },
+    {
+      "context": "carousel-2-slide-05: ئامادەکاری سەردان · CMC",
+      "fg": "#175C55",
+      "bg": "#F8F7F4",
+      "ratio": 7.26,
+      "min": 4.5
+    },
+    {
+      "context": "carousel-2-slide-05: ٤",
+      "fg": "#0F4C48",
+      "bg": "#EFF6F4",
+      "ratio": 8.92,
+      "min": 4.5
+    },
+    {
+      "context": "carousel-2-slide-05: بهێنە",
+      "fg": "#445250",
+      "bg": "#F8F7F4",
+      "ratio": 7.63,
+      "min": 4.5
+    },
+    {
+      "context": "carousel-2-slide-05: پرسیارەکانت",
+      "fg": "#14201F",
+      "bg": "#F8F7F4",
+      "ratio": 15.6,
+      "min": 4.5
+    },
+    {
+      "context": "carousel-2-slide-05: گرنگترین ٢–٣ پرسیارەکەت لە م",
+      "fg": "#445250",
+      "bg": "#F8F7F4",
+      "ratio": 7.63,
+      "min": 4.5
+    },
+    {
+      "context": "carousel-2-slide-05: کاتی سەردان لەبیرت نەچن.",
+      "fg": "#445250",
+      "bg": "#F8F7F4",
+      "ratio": 7.63,
+      "min": 4.5
+    },
+    {
+      "context": "carousel-2-slide-05: دەتوانیت پێش سەردان وێنەی ڕا",
+      "fg": "#0F4C48",
+      "bg": "#EFF3F1",
+      "ratio": 8.74,
+      "min": 4.5
+    },
+    {
+      "context": "carousel-2-slide-05: بنێریت.",
+      "fg": "#0F4C48",
+      "bg": "#EFF3F1",
+      "ratio": 8.74,
+      "min": 4.5
+    },
+    {
+      "context": "carousel-2-slide-05: 5 / 5",
+      "fg": "#445250",
+      "bg": "#F8F7F4",
+      "ratio": 7.63,
+      "min": 4.5
+    },
+    {
+      "context": "carousel-2-slide-05: د. هەرمان صابر نانەکەلی · CM",
+      "fg": "#0F4C48",
+      "bg": "#F8F7F4",
+      "ratio": 9.13,
+      "min": 4.5
+    },
+    {
+      "context": "carousel-2-slide-05: ئامادەیی بۆ سەردان؟",
+      "fg": "#D7EAE5",
+      "bg": "#0E2A28",
+      "ratio": 12.16,
+      "min": 4.5
+    },
+    {
+      "context": "carousel-2-slide-05: نۆرە وەربگرە یان واتساپ بنێر",
+      "fg": "#F5F8F7",
+      "bg": "#0E2A28",
+      "ratio": 14.24,
+      "min": 4.5
+    },
+    {
+      "context": "carousel-2-slide-05: ناونیشان",
+      "fg": "#D7EAE5",
+      "bg": "#0B3B38",
+      "ratio": 9.89,
+      "min": 4.5
+    },
+    {
+      "context": "carousel-2-slide-05: نەخۆشخانەی CMC · شەقامی کۆیە",
+      "fg": "#F5F8F7",
+      "bg": "#0B3B38",
+      "ratio": 11.58,
+      "min": 4.5
+    },
+    {
+      "context": "carousel-2-slide-05: ڕۆژەکان",
+      "fg": "#D7EAE5",
+      "bg": "#0B3B38",
+      "ratio": 9.89,
+      "min": 4.5
+    },
+    {
+      "context": "carousel-2-slide-05: شەممە–چوارشەممە",
+      "fg": "#F5F8F7",
+      "bg": "#0B3B38",
+      "ratio": 11.58,
+      "min": 4.5
+    },
+    {
+      "context": "carousel-2-slide-05: داخراوە",
+      "fg": "#D7EAE5",
+      "bg": "#0B3B38",
+      "ratio": 9.89,
+      "min": 4.5
+    },
+    {
+      "context": "carousel-2-slide-05: پێنجشەممە و هەینی",
+      "fg": "#F5F8F7",
+      "bg": "#0B3B38",
+      "ratio": 11.58,
+      "min": 4.5
+    },
+    {
+      "context": "carousel-2-slide-05: 16:00–19:30",
+      "fg": "#F3E6C8",
+      "bg": "#0B3B38",
+      "ratio": 10.0,
+      "min": 4.5
+    },
+    {
+      "context": "carousel-2-slide-05: کرتە لە لینکی بایۆ بکە · ⁦@d",
+      "fg": "#0F4C48",
+      "bg": "#FFFFFF",
+      "ratio": 9.78,
+      "min": 4.5
+    },
+    {
+      "context": "carousel-2-slide-05: +964 750 357 7951",
+      "fg": "#0E2A28",
+      "bg": "#FFFFFF",
+      "ratio": 15.21,
+      "min": 4.5
+    },
+    {
+      "context": "carousel-2-slide-05: پاشەکەوتکردنی ئەم پۆستە یارم",
+      "fg": "#D7EAE5",
+      "bg": "#0E2A28",
+      "ratio": 12.16,
+      "min": 4.5
+    },
+    {
+      "context": "carousel-2-slide-05: نەچێت.",
+      "fg": "#D7EAE5",
+      "bg": "#0E2A28",
+      "ratio": 12.16,
+      "min": 4.5
+    },
+    {
+      "context": "carousel-2-slide-05: 5 / 5",
+      "fg": "#D7EAE5",
+      "bg": "#0E2A28",
+      "ratio": 12.16,
+      "min": 4.5
+    },
+    {
+      "context": "carousel-2-slide-05: د. هەرمان صابر نانەکەلی · CM",
+      "fg": "#F5F8F7",
+      "bg": "#0E2A28",
+      "ratio": 14.24,
+      "min": 4.5
+    },
+    {
+      "context": "reel-cover-gallbladder: ٣٠ چرکە · زانیاری نەشتەرگەری",
+      "fg": "#F5F8F7",
+      "bg": "#0E2A28",
+      "ratio": 14.24,
+      "min": 4.5
+    },
+    {
+      "context": "reel-cover-gallbladder: بەردی زەرداو",
+      "fg": "#F3E6C8",
+      "bg": "#0E2A28",
+      "ratio": 12.29,
+      "min": 4.5
+    },
+    {
+      "context": "reel-cover-gallbladder: بەبێ ژان — نەشتەرگەری دەویت؟",
+      "fg": "#F5F8F7",
+      "bg": "#0E2A28",
+      "ratio": 14.24,
+      "min": 4.5
+    },
+    {
+      "context": "reel-cover-gallbladder: د. هەرمان صابر نانەکەلی",
+      "fg": "#F5F8F7",
+      "bg": "#0E2A28",
+      "ratio": 14.24,
+      "min": 4.5
+    },
+    {
+      "context": "reel-cover-gallbladder: پسپۆڕی باڵای نەشتەرگەری گشتی",
+      "fg": "#D7EAE5",
+      "bg": "#0E2A28",
+      "ratio": 12.16,
+      "min": 4.5
+    },
+    {
+      "context": "reel-cover-gallbladder: MBChB · FICMS-GS · FICS · FL",
+      "fg": "#D7EAE5",
+      "bg": "#0E2A28",
+      "ratio": 12.16,
+      "min": 4.5
+    },
+    {
+      "context": "reel-cover-gallbladder: CMC Private Hospital · Erbil",
+      "fg": "#D7EAE5",
+      "bg": "#0E2A28",
+      "ratio": 12.16,
+      "min": 4.5
+    },
+    {
+      "context": "reel-end-card-cta: د. هەرمان صابر نانەکەلی",
+      "fg": "#F5F8F7",
+      "bg": "#0F4C48",
+      "ratio": 9.15,
+      "min": 4.5
+    },
+    {
+      "context": "reel-end-card-cta: CMC · ڕێگای کۆیە · هەولێر",
+      "fg": "#D7EAE5",
+      "bg": "#0F4C48",
+      "ratio": 7.82,
+      "min": 4.5
+    },
+    {
+      "context": "reel-end-card-cta: بۆ نۆرە یان ناردنی ڕاپۆرت لە",
+      "fg": "#F5F8F7",
+      "bg": "#0F4C48",
+      "ratio": 9.15,
+      "min": 4.5
+    },
+    {
+      "context": "reel-end-card-cta: کرتە لە لینکی بایۆ بکە",
+      "fg": "#0F4C48",
+      "bg": "#FFFFFF",
+      "ratio": 9.78,
+      "min": 4.5
+    },
+    {
+      "context": "reel-end-card-cta: شەممە–چوارشەممە | پێنجشەممە ",
+      "fg": "#D7EAE5",
+      "bg": "#0E2A28",
+      "ratio": 12.16,
+      "min": 4.5
+    },
+    {
+      "context": "reel-end-card-cta: 16:00–19:30  ·  +964 750 357",
+      "fg": "#F3E6C8",
+      "bg": "#0E2A28",
+      "ratio": 12.29,
+      "min": 4.5
+    },
+    {
+      "context": "reel-end-card-cta: @doctorharman",
+      "fg": "#D7EAE5",
+      "bg": "#0F4C48",
+      "ratio": 7.82,
+      "min": 4.5
+    },
+    {
+      "context": "highlight-1-booking: نۆرە | حجز",
+      "fg": "#F5F8F7",
+      "bg": "#0E2A28",
+      "ratio": 14.24,
+      "min": 4.5
+    },
+    {
+      "context": "highlight-1-booking: DR. HARMAN · CMC",
+      "fg": "#D7EAE5",
+      "bg": "#0E2A28",
+      "ratio": 12.16,
+      "min": 4.5
+    },
+    {
+      "context": "highlight-2-gallbladder-hernia: زەرداو و فتق",
+      "fg": "#F5F8F7",
+      "bg": "#0E2A28",
+      "ratio": 14.24,
+      "min": 4.5
+    },
+    {
+      "context": "highlight-2-gallbladder-hernia: DR. HARMAN · CMC",
+      "fg": "#D7EAE5",
+      "bg": "#0E2A28",
+      "ratio": 12.16,
+      "min": 4.5
+    },
+    {
+      "context": "highlight-3-bariatric: قەڵەوی | السمنة",
+      "fg": "#F5F8F7",
+      "bg": "#0E2A28",
+      "ratio": 14.24,
+      "min": 4.5
+    },
+    {
+      "context": "highlight-3-bariatric: DR. HARMAN · CMC",
+      "fg": "#D7EAE5",
+      "bg": "#0E2A28",
+      "ratio": 12.16,
+      "min": 4.5
+    },
+    {
+      "context": "highlight-4-credentials: بروانامەکان",
+      "fg": "#F5F8F7",
+      "bg": "#0E2A28",
+      "ratio": 14.24,
+      "min": 4.5
+    },
+    {
+      "context": "highlight-4-credentials: DR. HARMAN · CMC",
+      "fg": "#D7EAE5",
+      "bg": "#0E2A28",
+      "ratio": 12.16,
+      "min": 4.5
+    },
+    {
+      "context": "cmc-reception-qr-a6: د. هەرمان صابر نانەکەلی",
+      "fg": "#F5F8F7",
+      "bg": "#0E2A28",
+      "ratio": 14.24,
+      "min": 4.5
+    },
+    {
+      "context": "cmc-reception-qr-a6: پسپۆڕی باڵای نەشتەرگەری گشتی",
+      "fg": "#D7EAE5",
+      "bg": "#0E2A28",
+      "ratio": 12.16,
+      "min": 4.5
+    },
+    {
+      "context": "cmc-reception-qr-a6: قەڵەوی",
+      "fg": "#D7EAE5",
+      "bg": "#0E2A28",
+      "ratio": 12.16,
+      "min": 4.5
+    },
+    {
+      "context": "cmc-reception-qr-a6: MBChB · FICMS-GS · FICS · FL",
+      "fg": "#F3E6C8",
+      "bg": "#0E2A28",
+      "ratio": 12.29,
+      "min": 4.5
+    },
+    {
+      "context": "cmc-reception-qr-a6: Senior Specialist · General,",
+      "fg": "#D7EAE5",
+      "bg": "#0E2A28",
+      "ratio": 12.16,
+      "min": 4.5
+    },
+    {
+      "context": "cmc-reception-qr-a6: أخصائي أقدم في الجراحة العام",
+      "fg": "#F5F8F7",
+      "bg": "#0E2A28",
+      "ratio": 14.24,
+      "min": 4.5
+    },
+    {
+      "context": "cmc-reception-qr-a6: بۆ نۆرە یان واتساپ سکان بکە",
+      "fg": "#0E2A28",
+      "bg": "#F8F7F4",
+      "ratio": 14.2,
+      "min": 4.5
+    },
+    {
+      "context": "cmc-reception-qr-a6: امسح للحجز أو واتساب  ·  Sca",
+      "fg": "#445250",
+      "bg": "#F8F7F4",
+      "ratio": 7.63,
+      "min": 4.5
+    },
+    {
+      "context": "cmc-reception-qr-a6: dr-harman.vercel.app/ku",
+      "fg": "#0F4C48",
+      "bg": "#F8F7F4",
+      "ratio": 9.13,
+      "min": 4.5
+    },
+    {
+      "context": "cmc-reception-qr-a6: CMC Private Hospital · Koya ",
+      "fg": "#F5F8F7",
+      "bg": "#0F4C48",
+      "ratio": 9.15,
+      "min": 4.5
+    },
+    {
+      "context": "cmc-reception-qr-a6: شەممە–چوارشەممە | السبت–الأر",
+      "fg": "#D7EAE5",
+      "bg": "#0F4C48",
+      "ratio": 7.82,
+      "min": 4.5
+    },
+    {
+      "context": "cmc-reception-qr-a6: پێنجشەممە و هەینی داخراوە · ",
+      "fg": "#D7EAE5",
+      "bg": "#0F4C48",
+      "ratio": 7.82,
+      "min": 4.5
+    },
+    {
+      "context": "cmc-reception-qr-a6: 16:00–19:30  ·  +964 750 357",
+      "fg": "#F3E6C8",
+      "bg": "#0F4C48",
+      "ratio": 7.9,
+      "min": 4.5
+    }
+  ],
+  "min_observed": 6.05
+}

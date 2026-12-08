@@ -33,7 +33,7 @@
 
 **Follow-up card / button in same DM:**
 - Button text: `📲 نۆرە و واتساپ`
-- URL: `https://dr-harman.vercel.app/ku?utm_source=instagram&utm_medium=dm&utm_campaign=gallbladder`
+- URL (condition guide, live when the Phase-2 PR merges): `https://dr-harman.vercel.app/ku/gallbladder?utm_source=instagram&utm_medium=dm&utm_campaign=gallbladder` *(before merge, use `https://dr-harman.vercel.app/ku?utm_source=instagram&utm_medium=dm&utm_campaign=gallbladder`)*
 - Secondary text under button: `یان ڕاستەوخۆ واتساپ: https://wa.me/9647503577951?text=%D8%B3%DA%B5%D8%A7%D9%88%20%D8%AF.%20%D9%87%DB%95%D8%B1%D9%85%D8%A7%D9%86%D8%8C%20%D9%84%DB%95%20%D8%A6%DB%8C%D9%86%D8%B3%D8%AA%D8%A7%DA%AF%D8%B1%D8%A7%D9%85%DB%95%D9%88%DB%95%20%D8%AF%DB%95%D9%85%DB%95%D9%88%DB%8E%D8%AA%20%D8%AF%DB%95%D8%B1%D8%A8%D8%A7%D8%B1%DB%95%DB%8C%20%D8%A8%DB%95%D8%B1%D8%AF%DB%8C%20%D8%B2%DB%95%D8%B1%D8%AF%D8%A7%D9%88%20%D9%BE%D8%B1%D8%B3%DB%8C%D8%A7%D8%B1%20%D8%A8%DA%A9%DB%95%D9%85.`
 
 ### Flow 2 — Keyword: `قەڵەوی` (Bariatric — attach to Reels 4 & 9)
@@ -46,7 +46,7 @@
 > *(بڕیاری گونجاوی نەشتەرگەری تەنها دوای پشکنین و پشکنینی پزیشکی دەدرێت.)*
 
 **Button:** `📲 دیاریکردنی سەردان / واتساپ`
-- URL: `https://dr-harman.vercel.app/ku?utm_source=instagram&utm_medium=dm&utm_campaign=bariatric`
+- URL (condition guide, live when the Phase-2 PR merges): `https://dr-harman.vercel.app/ku/bariatric?utm_source=instagram&utm_medium=dm&utm_campaign=bariatric` *(before merge, use `https://dr-harman.vercel.app/ku?utm_source=instagram&utm_medium=dm&utm_campaign=bariatric`)*
 - Direct WhatsApp: `https://wa.me/9647503577951?text=%D8%B3%DA%B5%D8%A7%D9%88%20%D8%AF.%20%D9%87%DB%95%D8%B1%D9%85%D8%A7%D9%86%D8%8C%20%D9%84%DB%95%20%D8%A6%DB%8C%D9%86%D8%B3%D8%AA%D8%A7%DA%AF%D8%B1%D8%A7%D9%85%DB%95%D9%88%DB%95%20%D8%AF%DB%95%D8%B1%D8%A8%D8%A7%D8%B1%DB%95%DB%8C%20%D9%86%DB%95%D8%B4%D8%AA%DB%95%D8%B1%DA%AF%DB%95%D8%B1%DB%8C%20%D9%82%DB%95%DA%B5%DB%95%D9%88%DB%8C%20%D9%BE%D8%B1%D8%B3%DB%8C%D8%A7%D8%B1%D9%85%20%D9%87%DB%95%DB%8C%DB%95.`
 
 ### Flow 3 — Keyword: `نۆرە` / `حجز` (General booking — attach to Reels 1, 3, 6, 10, 12)

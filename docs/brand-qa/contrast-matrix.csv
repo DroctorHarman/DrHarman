@@ -1,0 +1,96 @@
+fg_token,fg_hex,bg_token,bg_hex,ratio,aa_normal_4_5,aa_large_3_0,usage
+on-dark,#F5F8F7,pine-950,#0E2A28,14.24,PASS,PASS,used on dark surfaces
+on-dark-2,#BCCDC9,pine-950,#0E2A28,9.21,PASS,PASS,used on dark surfaces
+pine-100,#D7EAE5,pine-950,#0E2A28,12.16,PASS,PASS,used on dark surfaces
+gold-light,#F3E6C8,pine-950,#0E2A28,12.29,PASS,PASS,used on dark surfaces
+white,#FFFFFF,pine-950,#0E2A28,15.21,PASS,PASS,used on dark surfaces
+on-dark,#F5F8F7,pine-900,#0B3B38,11.58,PASS,PASS,used on dark surfaces
+on-dark-2,#BCCDC9,pine-900,#0B3B38,7.49,PASS,PASS,used on dark surfaces
+pine-100,#D7EAE5,pine-900,#0B3B38,9.89,PASS,PASS,used on dark surfaces
+gold-light,#F3E6C8,pine-900,#0B3B38,10.0,PASS,PASS,used on dark surfaces
+white,#FFFFFF,pine-900,#0B3B38,12.38,PASS,PASS,used on dark surfaces
+on-dark,#F5F8F7,pine-800,#0F4C48,9.15,PASS,PASS,used on dark surfaces
+on-dark-2,#BCCDC9,pine-800,#0F4C48,5.92,PASS,PASS,used on dark surfaces
+pine-100,#D7EAE5,pine-800,#0F4C48,7.82,PASS,PASS,used on dark surfaces
+gold-light,#F3E6C8,pine-800,#0F4C48,7.9,PASS,PASS,used on dark surfaces
+white,#FFFFFF,pine-800,#0F4C48,9.78,PASS,PASS,used on dark surfaces
+on-dark,#F5F8F7,alert-deep,#7A271A,9.22,PASS,PASS,used on dark surfaces
+on-dark-2,#BCCDC9,alert-deep,#7A271A,5.96,PASS,PASS,used on dark surfaces
+pine-100,#D7EAE5,alert-deep,#7A271A,7.87,PASS,PASS,used on dark surfaces
+gold-light,#F3E6C8,alert-deep,#7A271A,7.95,PASS,PASS,used on dark surfaces
+white,#FFFFFF,alert-deep,#7A271A,9.85,PASS,PASS,used on dark surfaces
+ink,#14201F,canvas,#F8F7F4,15.6,PASS,PASS,candidate light-surface text
+ink-2,#445250,canvas,#F8F7F4,7.63,PASS,PASS,candidate light-surface text
+ink-3,#5B6866,canvas,#F8F7F4,5.42,PASS,PASS,candidate light-surface text
+pine-800,#0F4C48,canvas,#F8F7F4,9.13,PASS,PASS,candidate light-surface text
+pine-700,#175C55,canvas,#F8F7F4,7.26,PASS,PASS,candidate light-surface text
+pine-500,#22736B,canvas,#F8F7F4,5.25,PASS,PASS,candidate light-surface text
+seal,#8A5A16,canvas,#F8F7F4,5.51,PASS,PASS,candidate light-surface text
+alert-text,#B42318,canvas,#F8F7F4,6.14,PASS,PASS,candidate light-surface text
+alert-deep,#7A271A,canvas,#F8F7F4,9.19,PASS,PASS,candidate light-surface text
+emerald-800,#065F46,canvas,#F8F7F4,7.17,PASS,PASS,candidate light-surface text
+ink,#14201F,white,#FFFFFF,16.72,PASS,PASS,candidate light-surface text
+ink-2,#445250,white,#FFFFFF,8.18,PASS,PASS,candidate light-surface text
+ink-3,#5B6866,white,#FFFFFF,5.81,PASS,PASS,candidate light-surface text
+pine-800,#0F4C48,white,#FFFFFF,9.78,PASS,PASS,candidate light-surface text
+pine-700,#175C55,white,#FFFFFF,7.78,PASS,PASS,candidate light-surface text
+pine-500,#22736B,white,#FFFFFF,5.63,PASS,PASS,candidate light-surface text
+seal,#8A5A16,white,#FFFFFF,5.91,PASS,PASS,candidate light-surface text
+alert-text,#B42318,white,#FFFFFF,6.57,PASS,PASS,candidate light-surface text
+alert-deep,#7A271A,white,#FFFFFF,9.85,PASS,PASS,candidate light-surface text
+emerald-800,#065F46,white,#FFFFFF,7.68,PASS,PASS,candidate light-surface text
+ink,#14201F,subtle,#EFF3F1,14.94,PASS,PASS,candidate light-surface text
+ink-2,#445250,subtle,#EFF3F1,7.3,PASS,PASS,candidate light-surface text
+ink-3,#5B6866,subtle,#EFF3F1,5.19,PASS,PASS,candidate light-surface text
+pine-800,#0F4C48,subtle,#EFF3F1,8.74,PASS,PASS,candidate light-surface text
+pine-700,#175C55,subtle,#EFF3F1,6.95,PASS,PASS,candidate light-surface text
+pine-500,#22736B,subtle,#EFF3F1,5.03,PASS,PASS,candidate light-surface text
+seal,#8A5A16,subtle,#EFF3F1,5.28,PASS,PASS,candidate light-surface text
+alert-text,#B42318,subtle,#EFF3F1,5.87,PASS,PASS,candidate light-surface text
+alert-deep,#7A271A,subtle,#EFF3F1,8.8,PASS,PASS,candidate light-surface text
+emerald-800,#065F46,subtle,#EFF3F1,6.86,PASS,PASS,candidate light-surface text
+ink,#14201F,pine-50,#EFF6F4,15.25,PASS,PASS,candidate light-surface text
+ink-2,#445250,pine-50,#EFF6F4,7.46,PASS,PASS,candidate light-surface text
+ink-3,#5B6866,pine-50,#EFF6F4,5.3,PASS,PASS,candidate light-surface text
+pine-800,#0F4C48,pine-50,#EFF6F4,8.92,PASS,PASS,candidate light-surface text
+pine-700,#175C55,pine-50,#EFF6F4,7.1,PASS,PASS,candidate light-surface text
+pine-500,#22736B,pine-50,#EFF6F4,5.13,PASS,PASS,candidate light-surface text
+seal,#8A5A16,pine-50,#EFF6F4,5.39,PASS,PASS,candidate light-surface text
+alert-text,#B42318,pine-50,#EFF6F4,6.0,PASS,PASS,candidate light-surface text
+alert-deep,#7A271A,pine-50,#EFF6F4,8.98,PASS,PASS,candidate light-surface text
+emerald-800,#065F46,pine-50,#EFF6F4,7.01,PASS,PASS,candidate light-surface text
+ink,#14201F,seal-bg,#FBF5E9,15.4,PASS,PASS,candidate light-surface text
+ink-2,#445250,seal-bg,#FBF5E9,7.53,PASS,PASS,candidate light-surface text
+ink-3,#5B6866,seal-bg,#FBF5E9,5.35,PASS,PASS,candidate light-surface text
+pine-800,#0F4C48,seal-bg,#FBF5E9,9.0,PASS,PASS,candidate light-surface text
+pine-700,#175C55,seal-bg,#FBF5E9,7.17,PASS,PASS,candidate light-surface text
+pine-500,#22736B,seal-bg,#FBF5E9,5.18,PASS,PASS,candidate light-surface text
+seal,#8A5A16,seal-bg,#FBF5E9,5.44,PASS,PASS,candidate light-surface text
+alert-text,#B42318,seal-bg,#FBF5E9,6.05,PASS,PASS,candidate light-surface text
+alert-deep,#7A271A,seal-bg,#FBF5E9,9.07,PASS,PASS,candidate light-surface text
+emerald-800,#065F46,seal-bg,#FBF5E9,7.08,PASS,PASS,candidate light-surface text
+ink,#14201F,alert-bg,#FEF3F2,15.38,PASS,PASS,candidate light-surface text
+ink-2,#445250,alert-bg,#FEF3F2,7.52,PASS,PASS,candidate light-surface text
+ink-3,#5B6866,alert-bg,#FEF3F2,5.34,PASS,PASS,candidate light-surface text
+pine-800,#0F4C48,alert-bg,#FEF3F2,8.99,PASS,PASS,candidate light-surface text
+pine-700,#175C55,alert-bg,#FEF3F2,7.16,PASS,PASS,candidate light-surface text
+pine-500,#22736B,alert-bg,#FEF3F2,5.18,PASS,PASS,candidate light-surface text
+seal,#8A5A16,alert-bg,#FEF3F2,5.43,PASS,PASS,candidate light-surface text
+alert-text,#B42318,alert-bg,#FEF3F2,6.05,PASS,PASS,candidate light-surface text
+alert-deep,#7A271A,alert-bg,#FEF3F2,9.06,PASS,PASS,candidate light-surface text
+emerald-800,#065F46,alert-bg,#FEF3F2,7.07,PASS,PASS,candidate light-surface text
+ink,#14201F,emerald-50,#ECFDF5,15.87,PASS,PASS,candidate light-surface text
+ink-2,#445250,emerald-50,#ECFDF5,7.76,PASS,PASS,candidate light-surface text
+ink-3,#5B6866,emerald-50,#ECFDF5,5.51,PASS,PASS,candidate light-surface text
+pine-800,#0F4C48,emerald-50,#ECFDF5,9.28,PASS,PASS,candidate light-surface text
+pine-700,#175C55,emerald-50,#ECFDF5,7.39,PASS,PASS,candidate light-surface text
+pine-500,#22736B,emerald-50,#ECFDF5,5.34,PASS,PASS,candidate light-surface text
+seal,#8A5A16,emerald-50,#ECFDF5,5.61,PASS,PASS,candidate light-surface text
+alert-text,#B42318,emerald-50,#ECFDF5,6.24,PASS,PASS,candidate light-surface text
+alert-deep,#7A271A,emerald-50,#ECFDF5,9.35,PASS,PASS,candidate light-surface text
+emerald-800,#065F46,emerald-50,#ECFDF5,7.29,PASS,PASS,candidate light-surface text
+white,#FFFFFF,pine-700,#175C55,7.78,PASS,PASS,button / CTA token
+white,#FFFFFF,pine-500,#22736B,5.63,PASS,PASS,button / CTA token
+white,#FFFFFF,emerald-700,#047857,5.48,PASS,PASS,button / CTA token
+white,#FFFFFF,emerald-600,#059669,3.77,FAIL,PASS,button / CTA token
+emerald-700,#047857,white,#FFFFFF,5.48,PASS,PASS,button / CTA token
