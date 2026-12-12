@@ -33,5 +33,7 @@ export default function proxy(request: NextRequest) {
 }
 
 export const config = {
-  matcher: ["/", "/en", "/ku", "/ar"],
+  // Cover locale sub-pages too (e.g. /en/gallbladder) so x-dh-lang is set
+  // for every /{lang}/… route, not just the locale home pages.
+  matcher: ["/", "/en/:path*", "/ku/:path*", "/ar/:path*"],
 };

@@ -12,7 +12,15 @@ export const ADMIN_COOKIE = "dh_admin_session";
 const TTL_SECONDS = 60 * 60 * 8; // 8 hours
 
 function signingKey(): string | null {
-  return process.env.ADMIN_SESSION_SECRET || process.env.ADMIN_PASSWORD || null;
+  const secret = process.env.ADMIN_SESSION_SECRET;
+  if (secret) return secret;
+  // Fallback kept for backward compatibility, but it means the password
+  // itself signs cookies and sessions cannot be revoked independently.
+  // Set ADMIN_SESSION_SECRET (see .env.example) in production.
+  if (process.env.NODE_ENV === "production" && process.env.ADMIN_PASSWORD) {
+    console.warn("ADMIN_SESSION_SECRET is not set — admin cookies are signed with ADMIN_PASSWORD. Set a separate secret.");
+  }
+  return process.env.ADMIN_PASSWORD || null;
 }
 
 export function isAdminConfigured(): boolean {

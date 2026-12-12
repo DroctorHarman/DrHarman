@@ -178,6 +178,8 @@ export function trackEvent<K extends keyof EventMap>(name: K, props: EventMap[K]
     // Also expose to dataLayer so GA4 / Google Tag Manager / Meta CAPI can subscribe later.
     window.dataLayer = window.dataLayer ?? [];
     window.dataLayer.push({ event: name, ...payload });
+    // Cap growth when no tag manager is installed to consume events.
+    if (window.dataLayer.length > 100) window.dataLayer.splice(0, window.dataLayer.length - 100);
   } catch {
     // ignore
   }

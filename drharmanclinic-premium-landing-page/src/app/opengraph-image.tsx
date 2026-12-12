@@ -7,8 +7,14 @@ export const size = { width: 1200, height: 630 };
 export const contentType = "image/png";
 
 // Read at build/prerender time so the static OG card embeds the real clinic portrait.
-const portraitData = readFileSync(join(process.cwd(), "public/images/dr-harman-portrait.jpg"));
-const portraitSrc = `data:image/jpeg;base64,${portraitData.toString("base64")}`;
+// Fail soft: a missing portrait must not crash OG generation for all locales.
+let portraitSrc: string | null = null;
+try {
+  const portraitData = readFileSync(join(process.cwd(), "public/images/dr-harman-portrait.jpg"));
+  portraitSrc = `data:image/jpeg;base64,${portraitData.toString("base64")}`;
+} catch {
+  portraitSrc = null;
+}
 
 export default function OpenGraphImage() {
   return new ImageResponse(
@@ -76,20 +82,22 @@ export default function OpenGraphImage() {
           </div>
         </div>
 
-        <img
-          src={portraitSrc}
-          width={312}
-          height={516}
-          alt=""
-          style={{
-            width: 312,
-            height: 516,
-            objectFit: "cover",
-            borderRadius: "156px 156px 24px 24px",
-            border: "3px solid rgba(215, 234, 229, 0.45)",
-            flexShrink: 0,
-          }}
-        />
+        {portraitSrc ? (
+          <img
+            src={portraitSrc}
+            width={312}
+            height={516}
+            alt=""
+            style={{
+              width: 312,
+              height: 516,
+              objectFit: "cover",
+              borderRadius: "156px 156px 24px 24px",
+              border: "3px solid rgba(215, 234, 229, 0.45)",
+              flexShrink: 0,
+            }}
+          />
+        ) : null}
       </div>
     ),
     size,

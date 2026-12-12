@@ -1,14 +1,16 @@
 import { NextResponse } from "next/server";
 import { and, desc, eq, gte } from "drizzle-orm";
-import { db } from "@/db";
+import { getDb } from "@/db";
 import { messages } from "@/db/schema";
 import { isAdminAuthenticated } from "@/lib/admin-auth";
 import { looksLikeBot } from "@/lib/validation";
+import { checkBodySize, getClientIp, isIpRateLimited } from "@/lib/request-guard";
 
 export const dynamic = "force-dynamic";
 
 const NO_STORE = { "Cache-Control": "private, no-store" };
 const MAX_PER_CONTACT_24H = 5;
+const MAX_PER_IP_HOUR = 20;
 
 function json(data: unknown, status = 200) {
   return NextResponse.json(data, { status, headers: NO_STORE });
@@ -19,7 +21,7 @@ export async function GET() {
     return json({ error: "unauthorized" }, 401);
   }
   try {
-    const rows = await db.select().from(messages).orderBy(desc(messages.createdAt)).limit(200);
+    const rows = await getDb().select().from(messages).orderBy(desc(messages.createdAt)).limit(200);
     return json({ messages: rows });
   } catch {
     return json({ error: "server_error" }, 500);
@@ -28,6 +30,11 @@ export async function GET() {
 
 export async function POST(request: Request) {
   try {
+    const bodyError = checkBodySize(request);
+    if (bodyError) return json({ error: bodyError }, 413);
+    if (isIpRateLimited(getClientIp(request.headers), MAX_PER_IP_HOUR, 60 * 60 * 1000)) {
+      return json({ error: "rate_limited" }, 429);
+    }
     const body = (await request.json()) as Record<string, unknown>;
     const str = (v: unknown) => (typeof v === "string" ? v.trim() : "");
 
@@ -43,7 +50,7 @@ export async function POST(request: Request) {
     }
 
     const since = new Date(Date.now() - 24 * 60 * 60 * 1000);
-    const recent = await db
+    const recent = await getDb()
       .select({ id: messages.id })
       .from(messages)
       .where(and(eq(messages.contact, contact.slice(0, 160)), gte(messages.createdAt, since)))
@@ -52,7 +59,7 @@ export async function POST(request: Request) {
       return json({ error: "rate_limited" }, 429);
     }
 
-    await db
+    await getDb()
       .insert(messages)
       .values({ name: name.slice(0, 160), contact: contact.slice(0, 160), body: text.slice(0, 4000) });
     return json({ ok: true }, 201);

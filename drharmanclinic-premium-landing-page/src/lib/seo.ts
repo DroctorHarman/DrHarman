@@ -5,6 +5,12 @@ import { SERVICE_ORDER, canonicalServiceLabel } from "./validation";
 
 export const SITE_URL = (process.env.NEXT_PUBLIC_SITE_URL ?? "https://dr-harman.vercel.app").replace(/\/+$/, "");
 
+if (process.env.NODE_ENV === "production" && !process.env.NEXT_PUBLIC_SITE_URL) {
+  console.warn(
+    "NEXT_PUBLIC_SITE_URL is not set — canonicals, sitemap and JSON-LD will point at dr-harman.vercel.app. Set it to the production domain.",
+  );
+}
+
 export const LANG_HEADER = "x-dh-lang";
 
 export function localeUrl(lang: Lang): string {
