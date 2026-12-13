@@ -28,17 +28,23 @@ export async function GET(req: NextRequest) {
   const base = `https://api.telegram.org/bot${token}`;
 
   const test = req.nextUrl.searchParams.get("test");
-  const chatId = req.nextUrl.searchParams.get("chat_id");
-  if (test === "1" && chatId) {
-    const text =
-      "New appointment request — dr-harman.vercel.app\nRef: APT-TEST-1\nName: Setup test\nPhone: —\nService: Telegram setup check\nPreferred: —\nLanguage: en\nOpen /admin to manage.";
-    const r = await fetch(`${base}/sendMessage`, {
-      method: "POST",
-      headers: { "content-type": "application/json" },
-      body: JSON.stringify({ chat_id: chatId, text }),
+  if (test === "1") {
+    // Exercise the REAL production alert path (notifyNewAppointment) with a dummy
+    // payload — no patient data. Fans out to every TELEGRAM_CHAT_ID in env.
+    const { notifyNewAppointment } = await import("../../../lib/lead-alert");
+    await notifyNewAppointment({
+      type: "appointment",
+      reference: "APT-TEST-1",
+      fullName: "Setup test",
+      phone: "—",
+      service: "Telegram setup check",
+      preferredDate: null,
+      preferredTime: null,
+      language: "en",
+      createdAt: new Date().toISOString(),
+      source: "telegram-setup",
     });
-    const j = (await r.json().catch(() => ({}))) as { ok?: boolean; result?: unknown; description?: string };
-    return html(j.ok ? `sendMessage OK: ${JSON.stringify(j.result ?? null)}` : `sendMessage FAILED: ${JSON.stringify(j)}`);
+    return html(`test alert dispatched via notifyNewAppointment → TELEGRAM_CHAT_ID=${process.env.TELEGRAM_CHAT_ID ?? "(unset)"}`);
   }
 
   const r = await fetch(`${base}/getUpdates`);
