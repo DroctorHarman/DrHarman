@@ -35,7 +35,7 @@ agent-produced, human-reviewable, and version-controlled.
 | 60-minute Phase-1 growth sprint | ✅ PART 1 SHIPPED | `phase-1/WHAT-CHANGED.md` (lead alerts, emergency banner, IndexNow, homepage FAQ+FAQPage) |
 | **Guides #5–7: HPB · Hiatal Hernia (فتقی گەدە) · GIT cancers (شێرپەنجە)** | ✅ SHIPPED | `/hpb` `/hiatal-hernia` `/gi`; new hpb service card; glossary table |
 | **Guides #8–9: Thyroid (ڕژێنی دەرەقی) · Breast (مەمک)** | ✅ SHIPPED | `/thyroid` `/breast`; card auto-wire; glossary table |
-| **Guides #10–12: Laparoscopy · Wounds · Skin+Nails (ناوک)** | ✅ SHIPPED | `/laparoscopy` `/wounds` `/skin`; nails merged into skin per Dr. Harman; series COMPLETE (12) |
+| **Guides #10–12: Laparoscopy · Wounds · Skin+Nails (نینۆک)** | ✅ SHIPPED | `/laparoscopy` `/wounds` `/skin`; nails merged into skin per Dr. Harman; series COMPLETE (12) |
 | **Info pages: Publications · Privacy · Consent** | ✅ SHIPPED | ORCID + paper (DOI 10.67440/ahj.vi.2664) |
 | Journey / publications / privacy pages + opt-in strip | ⏳ QUEUED | next window |
 | Consent-gated analytics (GA4 + Meta Pixel) | ⏳ QUEUED | required before ads |

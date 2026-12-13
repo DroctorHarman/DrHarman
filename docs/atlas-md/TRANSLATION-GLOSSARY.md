@@ -89,7 +89,7 @@ below and the review process.
 ## Guides #10–12 terms — Laparoscopy · Wounds · Skin & Nails (2026-12-13)
 
 **Decision (his delegation): nails merged into the skin & soft-tissue section** —
-title now «پێست، شانەی نەرم و ناوک» / "Skin, Soft Tissue & Nail Surgery" (card copy
+title now «پێست، شانەی نەرم و نینۆک» / "Skin, Soft Tissue & Nail Surgery" (card copy
 expanded ×3 — 🟡 one-tap to approve the renamed card).
 
 | Concept | KU (usage) | AR (MT + review pending) | Status |
@@ -102,14 +102,23 @@ expanded ×3 — 🟡 one-tap to approve the renamed card).
 | Abscess / infection | **خوێنلێکراو** · هاودراوی | دمل · عدوى | 🟡 هاودراوی proposed |
 | Debridement | لابردنی بافتی مردوو (descriptive) | الجراحة الصغيرة/التنظيف | 🟡 proposed |
 | Skin / soft tissue | **پێست** · **شانەی نەرم** (his card) | الجلد · الأنسجة الرخوة | ✅ card-established |
-| Nail / toenail | **ناوک** · **ناوکی پێ** | الظفر · ظفر القدم | 🟡 PROPOSED (verify) |
-| Ingrown toenail | **ناوکی گیراو** + Latin pair (ingrown toenail) | الظفر النامي | 🟡 PROPOSED (verify) |
-| Nail removal / avulsion | **لابردنی ناوک** + (partial nail avulsion) | إزالة الظفر | 🟡 proposed |
-| Nail root / matricectomy | **بەری ناوک** + (matricectomy) | جذور الظفر/استئصال المصفاة | 🟡 proposed |
+| Nail / toenail | **نینۆک** | الظفر · ظفر القدم | ✅ **HIS TERM (2026-12-13)** — «ناوک» superseded |
+| Ingrown toenail | **نینۆک-چەقیوی ناو گۆشت** (+ Latin pair) | الظفر النامي | ✅ **HIS TERM (2026-12-13)** verbatim |
+| Nail removal / avulsion | **لابردنی نینۆک** + (partial nail avulsion) | إزالة الظفر | 🟡 proposed (نینۆک confirmed) |
+| Nail root / matricectomy | **رەگی نینۆک** + (matricectomy) | جذور الظفر/استئصال المصفاة | ✅ **HIS TERM (2026-12-13)** verbatim |
 | Pus / discharge | پوس (pus) pair | الصديد | 🟡 loanword |
 | Local anaesthetic | **بێهێستانی ناوەڕاست** (breast guide) | تخدير موضعي | ✅ established |
 | Lipoma / histopathology | لیپۆما (loan) · تاقیکردنەوەی تێکۆشانە (pair histopathology) | الدهون · فحص الأنسجة | 🟡 proposed |
 | Conversion to open | گۆڕین بۆ نەشتەرگەری ئاسایی | التحويل إلى المفتوح | 🟡 proposed |
+
+## ✅ Rulings 2026-12-13 (nails + ORCID) — authoritative
+
+| # | Ruling | Applied |
+|---|---|---|
+| 1 | **Nail = «نینۆک»** (never «ناوک») | replaced site-wide (KU skin guide + card + docs) |
+| 2 | **Ingrown toenail = «نینۆک-چەقیوی ناو گۆشت»** | verbatim in all KU surfaces (Latin pair kept) |
+| 3 | **Nail root = «رەگی نینۆک»** | verbatim (matricectomy pairing kept) |
+| 4 | **ORCID name: keep BOTH "Maaroof and Nanekeli"** | publications page shows both name forms ×3 locales |
 
 ## ✅ ROUND 7 resolutions (2026-12-13, Dr. Harman verbatim — authoritative)
 

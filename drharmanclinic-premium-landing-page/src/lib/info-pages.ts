@@ -50,7 +50,7 @@ export const INFO_PAGES: Record<InfoPageKey, Record<Lang, InfoPage>> = {
           body: [
             PAPER.title,
             `${PAPER.journal} · Journal article · 4 October 2026`,
-            `Authors: ${PAPER.authors.join("; ")}`,
+            `Authors: ${PAPER.authors[0]} (Dr. Harman Saber Nanekeli); ${PAPER.authors.slice(1).join("; ")}`,
             `DOI: ${PAPER.doi} (ISSN ${PAPER.issn.join(" / ")})`,
             "A multi-center study of donor anatomical variations and how they affect surgical complexity in living-donor kidney transplantation across the Iraqi Kurdistan Region.",
           ],
@@ -61,6 +61,7 @@ export const INFO_PAGES: Record<InfoPageKey, Record<Lang, InfoPage>> = {
             `ORCID iD: ${ORCID_ID}`,
             "ORCID is the authoritative record of Dr. Harman's education, qualifications, employment and research — kept current and open for verification.",
             "Degrees verified there: MBChB · FICMS-GS · FICS · FMAS · DMAS · FGIE · FLBS — the complete list, with nothing added or inflated.",
+            "Name forms: Dr. Harman Saber Nanekeli and Harman Saber Maaroof (the ORCID record name) — both refer to the same surgeon.",
           ],
         },
         {
@@ -102,7 +103,7 @@ export const INFO_PAGES: Record<InfoPageKey, Record<Lang, InfoPage>> = {
           body: [
             PAPER.title,
             `${PAPER.journal} · بڵاوکردنەوەی گۆڤار · ٤ی تشرینی دووەمی ٢٠٢٦`,
-            `نووسەران: ${PAPER.authors.join("؛ ")}`,
+            `نووسەران: ${PAPER.authors[0]} (د. هەرمان صابر نانەکەلی)؛ ${PAPER.authors.slice(1).join("؛ ")}`,
             `DOI: ${PAPER.doi} (ISSN ${PAPER.issn.join(" / ")})`,
             "توێژینەوەیەکی فراوانی ناوەندەکان دەربارەی جۆرە جیاوازەکانی ئەندامی داهێنەر و چۆن کاریگەریان لەسەر ئاڵۆزی نەشتەرگەری دەکەن لە چاندنی گردووی پێ لە هەرێمی کوردستان.",
           ],
@@ -113,6 +114,7 @@ export const INFO_PAGES: Record<InfoPageKey, Record<Lang, InfoPage>> = {
             `ناسنامەی ORCID: ${ORCID_ID}`,
             "ORCID ئەو تۆمارە ڕاستەقینەیەی خوێندن، بڕوانامە، کار و توێژینەوەکانی د. هەرمان — بەردەوام نوێ دەکرێتەوە و کراوەیە بۆ پشتڕاستکردنەوە.",
             "بڕوانامەی پشتڕاستکراو لەوێ: MBChB · FICMS-GS · FICS · FMAS · DMAS · FGIE · FLBS — لیستی تەواو، بەبێ هیچ زیادکراوێک یان گەورەکراوێک.",
+            "ناوەکان: د. هەرمان صابر نانەکەلی و Harman Saber Maaroof (ناوی تۆماری ORCID) — هەردوو ناوەکە بۆ یەک نەشتەرگەری یەکسانن.",
           ],
         },
         {
@@ -154,7 +156,7 @@ export const INFO_PAGES: Record<InfoPageKey, Record<Lang, InfoPage>> = {
           body: [
             PAPER.title,
             `${PAPER.journal} · مقالة مجلة · 4 أكتوبر 2026`,
-            `المؤلفون: ${PAPER.authors.join("؛ ")}`,
+            `المؤلفون: ${PAPER.authors[0]} (د. هرمان صابر نانەکەلی)؛ ${PAPER.authors.slice(1).join("؛ ")}`,
             `DOI: ${PAPER.doi} (ISSN ${PAPER.issn.join(" / ")})`,
             "دراسة متعددة المراكز عن التغيرات التشريحية للمتبرع وكيف تؤثر في التعقيد الجراحي في زراعة الكلية من المتبرع الحي في إقليم كوردستان العراق.",
           ],
@@ -165,6 +167,7 @@ export const INFO_PAGES: Record<InfoPageKey, Record<Lang, InfoPage>> = {
             `معرّف ORCID: ${ORCID_ID}`,
             "ORCID هو السجل الموثق لتعليم الدكتور هرمان ومؤهلاته وتوظيفه وأبحاثه — يُحدَّث باستمرار ومفتوح للتحقق.",
             "الدرجات الموثقة هناك: MBChB · FICMS-GS · FICS · FMAS · DMAS · FGIE · FLBS — القائمة الكاملة، دون إضافة أو مبالغة.",
+            "الأسماء: د. هرمان صابر نانەکەلی و Harman Saber Maaroof (اسم سجل ORCID) — الاسمان يشيران إلى الجرّاح نفسه.",
           ],
         },
         {
