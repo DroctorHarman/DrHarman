@@ -62,7 +62,7 @@ Time required: **~17 minutes total**. Everything below is copy-paste.
    - **Slot 3:** `CbIvT8quCqd` (thyroid + neck dissection Reel — 18,963 plays, your all-time best proof).
 3. **Add & pin this comment** on BOTH `CbIvT8quCqd` and `C90b3I7MrUq` (post it from `@doctorharman`, tap your comment → **Pin comment**):
    ```
-   📲 بۆ نۆرە یان ناردنی ڕاپۆرت و ئەڵتڕاساوند لە واتساپ، کرتە لە لینکی بایۆ بکە.
+   📲 بۆ نۆرە یان ناردنی ڕاپۆرت و سۆنار لە واتساپ، کرتە لە لینکی بایۆ بکە.
    للحجز أو إرسال التقارير عبر واتساب، اضغط على الرابط في البايو.
    🕓 شەممە–چوارشەممە ٤:٠٠–٧:٣٠ ئێوارە | CMC ڕێگای کۆیە
    ```
