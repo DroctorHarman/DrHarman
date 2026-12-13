@@ -590,6 +590,155 @@ def build_carousel_2() -> list[tuple[str, Canvas]]:
     return slides
 
 
+def build_carousel_3() -> list[tuple[str, Canvas]]:
+    """Month-2 carousel: 6 urgent signs → ER now (emergency-routing only)."""
+    slides: list[tuple[str, Canvas]] = []
+    W, H, M = 1080, 1350, 88
+
+    c = Canvas(W, H, C["pine950"], "carousel-3-slide-01")
+    c.rect(0, 0, W, 560, C["pine800"])
+    badge_hsn(c, M, 72, dark=True)
+    c.text("زانیاری نەشتەرگەری", x_right_or_left=W - M, baseline=116, size=28, font="ar_med", fill=C["onDark2"], bg=C["pine800"])
+    c.add(icon_warn(W - M - 44, 300, 46, C["alert"], C["alertBg"]))
+    c.wrap_rtl("ئەم ٦ نیشانە", right=W - M, top_baseline=415, max_w=W - 2 * M - 110, size=82, line_height=102, font="ar_bold", fill=C["onDark"], bg=C["pine800"], max_lines=1)
+    c.wrap_rtl("یەکسەر بۆ نەخۆشخانە", right=W - M, top_baseline=645, max_w=W - 2 * M, size=62, line_height=84, font="ar_bold", fill=C["goldLight"], bg=C["pine950"], max_lines=1)
+    c.wrap_rtl("چاوەڕوانی نۆرینگە ناکەن", right=W - M, top_baseline=755, max_w=W - 2 * M, size=50, line_height=70, font="ar_bold", fill=C["onDark"], bg=C["pine950"], max_lines=1)
+    c.rect(M, 860, W - 2 * M, 250, C["pine900"], rx=28, stroke=C["pine700"], sw=2)
+    c.wrap_rtl(
+        "ئەگەر یەکێک لەم نیشانانەت هەبوو، بڕۆ بەشی فریاکەوتنی نەخۆشخانە — نەک چاوەڕوانی کاتی نۆرینگە.",
+        right=W - M - 36, top_baseline=945, max_w=W - 2 * M - 72, size=36, line_height=58, font="ar_med", fill=C["onDark2"], bg=C["pine900"], max_lines=3,
+    )
+    draw_swipe_hint(c, W - M, 1200, C["pine100"], C["pine950"])
+    footer_carousel(c, 1, 7, dark=True)
+    slides.append(("slide-01-cover", c))
+
+    items = [
+        ("١", "گرێیەکی توند و ئازاردار", "کە ناتوانرێت بخرێتەوە — دەتوانێت نیشانەی گیرانی ئەستەر بێت. یەکسەر بۆ فریاکەوتن."),
+        ("٢", "زەردبوونی چاو یان پێست", "لەگەڵ ئەشکە یان تووشبوون — پێویستی بە هەڵسەنگاندنی خێرای جگەر و تورەکەی زەرداوە."),
+        ("٣", "برینی پێ لە نەخۆشی شەکرەدا", "وەرمکردن، ئاگر یان بۆن — هەفتەکەی ئێستا باشترە لە هەفتەی داهاتوو."),
+        ("٤", "خوێن لە دەمدا یان لە ژێرەوە", "بە ئازار، سەرگیزان یان لاوازی — یەکسەر بۆ نەخۆشخانە."),
+        ("٥", "گرێی مەمکی ڕەق یان گۆڕانی پێست", "سنووری مەمک یان خوێن لە سنوور — دوا مەخە بۆ هەڵسەنگاندن."),
+        ("٦", "گرێی مل کە فشار دەخاتە سەر هەناسە", "قورسی دەستکردن یان قووتدان لەگەڵگرێی مل — هەڵسەنگاندنی خێرا."),
+    ]
+    for idx, (num, title, body) in enumerate(items, start=2):
+        c = Canvas(W, H, C["canvas"], f"carousel-3-slide-0{idx}")
+        c.rect(0, 0, W, 22, C["pine800"])
+        badge_hsn(c, M, 74, dark=False)
+        c.text("نیشانە ناڕەحەتکەرەکان", x_right_or_left=W - M, baseline=118, size=28, font="ar_med", fill=C["pine700"], bg=C["canvas"])
+        c.circle(W - M - 62, 310, 62, fill=C["alertBg"], stroke=C["alert"], sw=3)
+        c.text(num, x_right_or_left=W - M - 62, baseline=338, size=56, font="ar_bold", fill=C["alert"], bg=C["alertBg"], align="center")
+        c.text("نیشانە", x_right_or_left=W - M - 150, baseline=325, size=34, font="ar_med", fill=C["ink2"], bg=C["canvas"])
+        y_end = c.wrap_rtl(title, right=W - M, top_baseline=485, max_w=W - 2 * M, size=58, line_height=80, font="ar_bold", fill=C["ink"], bg=C["canvas"], max_lines=2)
+        c.rect(W - M - 120, y_end + 48, 120, 8, C["alert"], rx=4)
+        c.wrap_rtl(body, right=W - M, top_baseline=y_end + 145, max_w=W - 2 * M, size=42, line_height=70, font="naskh", fill=C["ink2"], bg=C["canvas"], max_lines=5)
+        c.rect(M, 1040, W - 2 * M, 150, C["alertBg"], rx=24)
+        c.add(icon_warn(W - M - 52, 1115, 28, C["alert"], C["alertBg"]))
+        c.wrap_rtl(
+            "ئەمانە چاوەڕوانی نۆرینگە ناکەن — بڕۆ بەشی فریاکەوتنی نەخۆشخانە.",
+            right=W - M - 100, top_baseline=1105, max_w=W - 2 * M - 140, size=33, line_height=52, font="ar_med", fill=C["alert"], bg=C["alertBg"], max_lines=2,
+        )
+        footer_carousel(c, idx, 7)
+        slides.append((f"slide-0{idx}-flag-{idx - 1}", c))
+
+    c = Canvas(W, H, C["canvas"], "carousel-3-slide-08")
+    c.rect(0, 0, W, 430, C["pine800"])
+    c.text("بیرۆکەی کۆتایی", x_right_or_left=W - M, baseline=120, size=30, font="ar_med", fill=C["onDark2"], bg=C["pine800"])
+    c.wrap_rtl("هەلیگرە لای خۆت", right=W - M, top_baseline=235, max_w=W - 2 * M, size=62, line_height=84, font="ar_bold", fill=C["onDark"], bg=C["pine800"], max_lines=1)
+    c.wrap_rtl(
+        "ئەم کارتە یارمەتیت دەدات لە کاتی پێویستیدا خێرتر بڕۆیتە نەخۆشخانە.",
+        right=W - M, top_baseline=330, max_w=W - 2 * M, size=34, line_height=54, font="ar_med", fill=C["onDark2"], bg=C["pine800"], max_lines=2,
+    )
+    for i, line in enumerate([
+        "١. هەلیگرە لای خۆت یان بنێرە بۆ کەسێکی خێزانەکەت",
+        "٢. ئەگەر ئێستات یەکێک لەم نیشانانەت هەیە — بڕۆ نەخۆشخانە",
+        "٣. بۆ نۆرەی پلانی نەشتەرگەری: لینکی بایۆ یان واتساپ",
+    ]):
+        yy = 515 + i * 118
+        c.rect(M, yy - 44, W - 2 * M, 96, C["white"], rx=22, stroke=C["line"])
+        c.add(icon_check(W - M - 46, yy + 4, 22, C["pine800"], C["pine700"]))
+        c.wrap_rtl(line, right=W - M - 86, top_baseline=yy + 14, max_w=W - 2 * M - 120, size=31, line_height=46, font="ar_med", fill=C["ink"], bg=C["white"], max_lines=2)
+    c.rect(M, 905, W - 2 * M, 290, C["pine950"], rx=28)
+    c.text("کاتەکانی نۆرینگە · CMC ڕێگای کۆیە", x_right_or_left=W - M - 36, baseline=975, size=32, font="ar_bold", fill=C["onDark"], bg=C["pine950"])
+    c.text("شەممە–چوارشەممە (پێنجشەممە و هەینی داخراوە)", x_right_or_left=W - M - 36, baseline=1035, size=29, font="ar_med", fill=C["onDark2"], bg=C["pine950"])
+    c.text("16:00–19:30", x_right_or_left=W - M - 36, baseline=1105, size=40, font="lat_bold", fill=C["goldLight"], bg=C["pine950"], rtl=False)
+    c.text("+964 750 357 7951", x_right_or_left=M + 36, baseline=1105, size=32, font="lat_bold", fill=C["onDark"], bg=C["pine950"], align="left", rtl=False)
+    c.text("ئەم ناودێرە بۆ زانیاری گشتییە و جێگای پشکنینی پزیشکی ناگرێتەوە.", x_right_or_left=W - M, baseline=1242, size=24, font="ar_med", fill=C["ink2"], bg=C["canvas"])
+    footer_carousel(c, 7, 7)
+    slides.append(("slide-08-cta-save", c))
+    return slides
+
+
+def build_carousel_4() -> list[tuple[str, Canvas]]:
+    """Month-2 carousel: post-surgery care checklist."""
+    W, H, M = 1080, 1350, 88
+    slides: list[tuple[str, Canvas]] = []
+
+    c = Canvas(W, H, C["canvas"], "carousel-4-slide-01")
+    c.rect(0, 0, W, 540, C["pine800"])
+    badge_hsn(c, M, 72, dark=True)
+    c.text("چاودێری پاش نەشتەرگەری", x_right_or_left=W - M, baseline=116, size=28, font="ar_med", fill=C["onDark2"], bg=C["pine800"])
+    c.add(icon_check(W - M - 50, 260, 42, C["pine950"], C["pine100"]))
+    c.wrap_rtl("دوای نەشتەرگەری", right=W - M, top_baseline=410, max_w=W - 2 * M - 120, size=64, line_height=86, font="ar_bold", fill=C["onDark"], bg=C["pine800"], max_lines=1)
+    c.wrap_rtl("ئەم ٤ خاڵە بیر بکەرەوە", right=W - M, top_baseline=650, max_w=W - 2 * M, size=58, line_height=80, font="ar_bold", fill=C["pine950"], bg=C["canvas"], max_lines=1)
+    c.wrap_rtl(
+        "چاودێری سادە و ڕاست چەکنێکی باش و چاکبوونەوەییەکی ئارام دەداتەوە — هەلیگرە لای خۆت.",
+        right=W - M, top_baseline=755, max_w=W - 2 * M, size=40, line_height=66, font="naskh", fill=C["ink2"], bg=C["canvas"], max_lines=3,
+    )
+    c.rect(M, 960, W - 2 * M, 180, C["pine50"], rx=26, stroke=C["pine100"])
+    c.text("CMC · شەقامی کۆیە · هەولێر", x_right_or_left=W - M - 32, baseline=1035, size=34, font="ar_bold", fill=C["pine800"], bg=C["pine50"])
+    c.text("شەممە–چوارشەممە · پێنجشەممە و هەینی داخراوە", x_right_or_left=W - M - 32, baseline=1095, size=29, font="ar_med", fill=C["ink2"], bg=C["pine50"])
+    draw_swipe_hint(c, W - M, 1225, C["pine700"], C["canvas"])
+    footer_carousel(c, 1, 5)
+    slides.append(("slide-01-cover", c))
+
+    items = [
+        ("١", "ئازار و دەرمانەکان", "بەپێی ئەوەی نووسراوە بەکاربهێنە. دەرمانی تەنککەرەوەی خوێن تەنها لەگەڵ ڕێنمایی نەشتەرگەرەکەت."),
+        ("٢", "چاودێری برین و چەکن", "شوێنەکە پاک و وشک بھێڵەوە و چاودێری نووسراوەکە بکە — چۆنیەتی چەکن بەپێی شوێن دەگۆڕێت."),
+        ("٣", "ڕۆیشتن، کار و وەرزش", "کاری مەکتەبی زۆرجار لە چەند ڕۆژێکدا؛ باری قورس و وەرزشی توند چەند هەفتەیەک دوا — بەپێی ڕێنمایی."),
+        ("٤", "کەی پێویستە بپرسیت؟", "ئەشکە، وەرمکردنی زیادە، خوێن یان ئازاری زیادە — سەردان بکە. سووزان، تا یان خوێنی توند — بڕۆ فریاکەوتن."),
+    ]
+    for idx, (num, title, body) in enumerate(items, start=2):
+        c = Canvas(W, H, C["canvas"], f"carousel-4-slide-0{idx}")
+        c.rect(0, 0, W, 22, C["pine800"])
+        badge_hsn(c, M, 74, dark=False)
+        c.text("چاودێری پاش نەشتەرگەری · CMC", x_right_or_left=W - M, baseline=118, size=28, font="ar_med", fill=C["pine700"], bg=C["canvas"])
+        c.circle(W - M - 62, 310, 62, fill=C["pine50"], stroke=C["pine700"], sw=3)
+        c.text(num, x_right_or_left=W - M - 62, baseline=338, size=56, font="ar_bold", fill=C["pine800"], bg=C["pine50"], align="center")
+        c.text("گرنگە", x_right_or_left=W - M - 155, baseline=325, size=34, font="ar_med", fill=C["ink2"], bg=C["canvas"])
+        y_end = c.wrap_rtl(title, right=W - M, top_baseline=485, max_w=W - 2 * M, size=64, line_height=86, font="ar_bold", fill=C["ink"], bg=C["canvas"], max_lines=2)
+        c.rect(W - M - 120, y_end + 48, 120, 8, C["pine700"], rx=4)
+        c.wrap_rtl(body, right=W - M, top_baseline=y_end + 145, max_w=W - 2 * M, size=43, line_height=72, font="naskh", fill=C["ink2"], bg=C["canvas"], max_lines=5)
+        c.rect(M, 1040, W - 2 * M, 150, C["subtle"], rx=24)
+        c.add(icon_check(W - M - 50, 1115, 26, C["pine800"], C["pine700"]))
+        c.wrap_rtl(
+            "چاودێری نووسراوەکەت لە کاتی دەرچوون پێت دەدرێت — پارێزراوی بکە.",
+            right=W - M - 96, top_baseline=1105, max_w=W - 2 * M - 136, size=32, line_height=52, font="ar_med", fill=C["pine800"], bg=C["subtle"], max_lines=2,
+        )
+        footer_carousel(c, idx, 5)
+        slides.append((f"slide-0{idx}-item-{idx - 1}", c))
+
+    c = Canvas(W, H, C["pine950"], "carousel-4-slide-05")
+    c.text("پرسیارت هەیە؟", x_right_or_left=W - M, baseline=135, size=32, font="ar_med", fill=C["onDark2"], bg=C["pine950"])
+    c.wrap_rtl("نۆرە وەربگرە یان واتساپ بنێرە", right=W - M, top_baseline=265, max_w=W - 2 * M, size=62, line_height=86, font="ar_bold", fill=C["onDark"], bg=C["pine950"], max_lines=2)
+    c.rect(M, 400, W - 2 * M, 430, C["pine900"], rx=30, stroke=C["pine700"])
+    for i, (k, v) in enumerate([
+        ("ناونیشان", "نەخۆشخانەی CMC · شەقامی کۆیە"),
+        ("ڕۆژەکان", "شەممە–چوارشەممە"),
+        ("داخراوە", "پێنجشەممە و هەینی"),
+    ]):
+        yy = 485 + i * 112
+        c.text(k, x_right_or_left=M + 36, baseline=yy, size=28, font="ar_med", fill=C["onDark2"], bg=C["pine900"], align="left")
+        c.text(v, x_right_or_left=W - M - 36, baseline=yy, size=32, font="ar_bold", fill=C["onDark"], bg=C["pine900"])
+    c.text("16:00–19:30", x_right_or_left=W / 2, baseline=795, size=44, font="lat_bold", fill=C["goldLight"], bg=C["pine900"], align="center", rtl=False)
+    c.rect(M, 880, W - 2 * M, 120, C["white"], rx=24)
+    c.text("کرتە لە لینکی بایۆ بکە · \u2066@doctorharman\u2069", x_right_or_left=W - M - 32, baseline=935, size=30, font="ar_bold", fill=C["pine800"], bg=C["white"])
+    c.text("+964 750 357 7951", x_right_or_left=W / 2, baseline=982, size=30, font="lat_bold", fill=C["pine950"], bg=C["white"], align="center", rtl=False)
+    c.wrap_rtl("ئەم پۆستە هەلیگرە لای خۆت — یارمەتیت دەدات پاش نەشتەرگەری هیچت لەبیر نەچێت.", right=W - M, top_baseline=1105, max_w=W - 2 * M, size=34, line_height=56, font="naskh", fill=C["onDark2"], bg=C["pine950"], max_lines=2)
+    footer_carousel(c, 5, 5, dark=True)
+    slides.append(("slide-05-cta-save", c))
+    return slides
+
+
 def build_reel_kit(portrait: str) -> list[tuple[str, Canvas]]:
     W, H = 1080, 1920
     out: list[tuple[str, Canvas]] = []
@@ -625,23 +774,40 @@ def build_reel_kit(portrait: str) -> list[tuple[str, Canvas]]:
     return out
 
 
-def build_reel_covers_batch2(portrait: str) -> list[tuple[str, Canvas]]:
-    """Batch-2 reel covers (weeks 3–4): one 9:16 cover per calendar Reel 7–12.
-    Hooks copied verbatim from docs/instagram-growth/02-30-day-content-calendar-scripts.md."""
+REEL_COVERS_BATCH2: list[tuple[str, str, str, str | None]] = [
+    ("reel-07-cover-recovery", "دوای لابردنی زەرداو", "کەی دەگەڕێیتەوە سەر کار؟", None),
+    ("reel-08-cover-thyroid", "گرێی ڕژێنی دەرەقی", "هەمووی شێرپەنجە نییە", None),
+    ("reel-09-cover-sleeve", "٤ هەفتەی یەکەم", "دوای بچووککردنەوەی گەدە", None),
+    ("reel-10-cover-breast", "گرێی مەمک", "کەی پێویستە پشکنین بکرێت؟", None),
+    (
+        "reel-11-cover-ercp",
+        "بەردی زەرداو",
+        "نازوور یان ئەندۆسکۆپ (\u2066ERCP\u2069)؟",
+        "هاوکاری لەگەڵ \u2066@cmch.private.hospital\u2069",
+    ),
+    ("reel-12-cover-qa", "وەڵامی پرسیارەکان", "زۆرترین پرسیاری ئەم مانگە", None),
+]
+
+REEL_COVERS_MONTH2: list[tuple[str, str, str, str | None]] = [
+    ("reel-13-cover-mesh", "مێش (شەبەکە)", "ئایا ئاساییە؟", None),
+    ("reel-14-cover-diabetic-foot", "برینی پێ لە شەکرەدا", "کەی دوا مەخەیت؟", None),
+    ("reel-15-cover-first-visit", "یەکەم سەردان", "چۆن دەپێوێت؟", None),
+    ("reel-16-cover-reflux", "ترشێتی لە دەمدا", "سووزانی سینگ — چی دەکرێت؟", None),
+    ("reel-17-cover-ingrown-nail", "نینۆک-چەقیوی ناو گۆشت", "چارەسەری ڕاستەقینە چییە؟", None),
+    ("reel-18-cover-endoscopy", "قاڵب و ئەندۆسکۆپ", "کەی پشکنین پێویستە؟", None),
+    ("reel-19-cover-bariatric", "قەڵەوی — کام چارەسەر؟", "بەپێی تەندروستیت دادەنرێت", None),
+    ("reel-20-cover-laparoscopy", "نازوور بە کونی بچووک", "چۆن کار دەکات؟", None),
+    ("reel-21-cover-fna", "نموونەی سرنج", "پێش بڕیار — چی دەبێت؟", None),
+    ("reel-22-cover-laser", "مایەسیری و ناسور", "چارەسەری لەیزەر و سادە", None),
+    ("reel-23-cover-scars", "چەکن و چاودێری برین", "ڕێنمایی پاش نەشتەرگەری", None),
+    ("reel-24-cover-qa2", "پرسیارەکانی ئەم مانگە", "وەڵامی ڕاستەوخۆ", None),
+]
+
+
+def build_reel_covers(portrait: str, items: list[tuple[str, str, str, str | None]]) -> list[tuple[str, Canvas]]:
+    """9:16 hook covers (1080×1920), one per calendar Reel. Hooks copied verbatim from
+    docs/instagram-growth/02 (batch 2) and 06 (month 2) calendars."""
     W, H = 1080, 1920
-    items = [
-        ("reel-07-cover-recovery", "دوای لابردنی زەرداو", "کەی دەگەڕێیتەوە سەر کار؟", None),
-        ("reel-08-cover-thyroid", "گرێی ڕژێنی دەرەقی", "هەمووی شێرپەنجە نییە", None),
-        ("reel-09-cover-sleeve", "٤ هەفتەی یەکەم", "دوای بچووککردنەوەی گەدە", None),
-        ("reel-10-cover-breast", "گرێی مەمک", "کەی پێویستە پشکنین بکرێت؟", None),
-        (
-            "reel-11-cover-ercp",
-            "بەردی زەرداو",
-            "نازوور یان ئەندۆسکۆپ (\u2066ERCP\u2069)؟",
-            "هاوکاری لەگەڵ \u2066@cmch.private.hospital\u2069",
-        ),
-        ("reel-12-cover-qa", "وەڵامی پرسیارەکان", "زۆرترین پرسیاری ئەم مانگە", None),
-    ]
     out: list[tuple[str, Canvas]] = []
     for slug, title, subtitle, collab in items:
         c = Canvas(W, H, C["pine950"], slug)
@@ -658,7 +824,8 @@ def build_reel_covers_batch2(portrait: str) -> list[tuple[str, Canvas]]:
             bg=C["pine950"],
             align="center",
         )
-        c.wrap_rtl(title, right=W - 80, top_baseline=1075, max_w=W - 160, size=76, line_height=96, font="ar_bold", fill=C["goldLight"], bg=C["pine950"], max_lines=1)
+        t_size = 76 if len(title) <= 18 else 62
+        c.wrap_rtl(title, right=W - 80, top_baseline=1075, max_w=W - 160, size=t_size, line_height=96, font="ar_bold", fill=C["goldLight"], bg=C["pine950"], max_lines=1)
         c.wrap_rtl(subtitle, right=W - 80, top_baseline=1205, max_w=W - 160, size=56, line_height=80, font="ar_bold", fill=C["onDark"], bg=C["pine950"], max_lines=2)
         if collab:
             c.text(collab, x_right_or_left=W - 80, baseline=1355, size=28, font="ar_med", fill=C["onDark2"], bg=C["pine950"])
@@ -780,8 +947,11 @@ def main() -> None:
     groups = [
         ("instagram/carousel-1-gallbladder-red-flags", build_carousel_1(portrait_uri)),
         ("instagram/carousel-2-appointment-checklist", build_carousel_2()),
+        ("instagram/carousel-3-urgent-signs", build_carousel_3()),
+        ("instagram/carousel-4-post-op-care", build_carousel_4()),
         ("instagram/reel-kit", build_reel_kit(portrait_uri)),
-        ("instagram/reel-covers-batch-2", build_reel_covers_batch2(portrait_uri)),
+        ("instagram/reel-covers-batch-2", build_reel_covers(portrait_uri, REEL_COVERS_BATCH2)),
+        ("instagram/reel-covers-month-2", build_reel_covers(portrait_uri, REEL_COVERS_MONTH2)),
         ("instagram/highlights", build_highlights()),
     ]
     for folder, canvases in groups:

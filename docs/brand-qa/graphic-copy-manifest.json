@@ -1361,6 +1361,1616 @@
       "bg": "#0E2A28"
     },
     {
+      "asset": "carousel-3-slide-01",
+      "text": "HSN",
+      "size_px": 19,
+      "font": "lat_bold",
+      "align": "center",
+      "rtl": false,
+      "fill": "#F5F8F7",
+      "bg": "#0E2A28"
+    },
+    {
+      "asset": "carousel-3-slide-01",
+      "text": "زانیاری نەشتەرگەری",
+      "size_px": 28,
+      "font": "ar_med",
+      "align": "right",
+      "rtl": true,
+      "fill": "#D7EAE5",
+      "bg": "#0F4C48"
+    },
+    {
+      "asset": "carousel-3-slide-01",
+      "text": "ئەم ٦ نیشانە",
+      "size_px": 82,
+      "font": "ar_bold",
+      "align": "right",
+      "rtl": true,
+      "fill": "#F5F8F7",
+      "bg": "#0F4C48"
+    },
+    {
+      "asset": "carousel-3-slide-01",
+      "text": "یەکسەر بۆ نەخۆشخانە",
+      "size_px": 62,
+      "font": "ar_bold",
+      "align": "right",
+      "rtl": true,
+      "fill": "#F3E6C8",
+      "bg": "#0E2A28"
+    },
+    {
+      "asset": "carousel-3-slide-01",
+      "text": "چاوەڕوانی نۆرینگە ناکەن",
+      "size_px": 50,
+      "font": "ar_bold",
+      "align": "right",
+      "rtl": true,
+      "fill": "#F5F8F7",
+      "bg": "#0E2A28"
+    },
+    {
+      "asset": "carousel-3-slide-01",
+      "text": "ئەگەر یەکێک لەم نیشانانەت هەبوو، بڕۆ بەشی فریاکەوتنی",
+      "size_px": 36,
+      "font": "ar_med",
+      "align": "right",
+      "rtl": true,
+      "fill": "#D7EAE5",
+      "bg": "#0B3B38"
+    },
+    {
+      "asset": "carousel-3-slide-01",
+      "text": "نەخۆشخانە — نەک چاوەڕوانی کاتی نۆرینگە.",
+      "size_px": 36,
+      "font": "ar_med",
+      "align": "right",
+      "rtl": true,
+      "fill": "#D7EAE5",
+      "bg": "#0B3B38"
+    },
+    {
+      "asset": "carousel-3-slide-01",
+      "text": "بەرەو لای چەپ",
+      "size_px": 30,
+      "font": "ar_med",
+      "align": "right",
+      "rtl": true,
+      "fill": "#D7EAE5",
+      "bg": "#0E2A28"
+    },
+    {
+      "asset": "carousel-3-slide-01",
+      "text": "1 / 7",
+      "size_px": 18,
+      "font": "lat_med",
+      "align": "left",
+      "rtl": false,
+      "fill": "#D7EAE5",
+      "bg": "#0E2A28"
+    },
+    {
+      "asset": "carousel-3-slide-01",
+      "text": "د. هەرمان صابر نانەکەلی · CMC هەولێر",
+      "size_px": 25,
+      "font": "ar_med",
+      "align": "right",
+      "rtl": true,
+      "fill": "#F5F8F7",
+      "bg": "#0E2A28"
+    },
+    {
+      "asset": "carousel-3-slide-02",
+      "text": "HSN",
+      "size_px": 19,
+      "font": "lat_bold",
+      "align": "center",
+      "rtl": false,
+      "fill": "#F5F8F7",
+      "bg": "#0F4C48"
+    },
+    {
+      "asset": "carousel-3-slide-02",
+      "text": "نیشانە ناڕەحەتکەرەکان",
+      "size_px": 28,
+      "font": "ar_med",
+      "align": "right",
+      "rtl": true,
+      "fill": "#175C55",
+      "bg": "#F8F7F4"
+    },
+    {
+      "asset": "carousel-3-slide-02",
+      "text": "١",
+      "size_px": 56,
+      "font": "ar_bold",
+      "align": "center",
+      "rtl": true,
+      "fill": "#B42318",
+      "bg": "#FEF3F2"
+    },
+    {
+      "asset": "carousel-3-slide-02",
+      "text": "نیشانە",
+      "size_px": 34,
+      "font": "ar_med",
+      "align": "right",
+      "rtl": true,
+      "fill": "#445250",
+      "bg": "#F8F7F4"
+    },
+    {
+      "asset": "carousel-3-slide-02",
+      "text": "گرێیەکی توند و ئازاردار",
+      "size_px": 58,
+      "font": "ar_bold",
+      "align": "right",
+      "rtl": true,
+      "fill": "#14201F",
+      "bg": "#F8F7F4"
+    },
+    {
+      "asset": "carousel-3-slide-02",
+      "text": "کە ناتوانرێت بخرێتەوە — دەتوانێت نیشانەی گیرانی",
+      "size_px": 42,
+      "font": "naskh",
+      "align": "right",
+      "rtl": true,
+      "fill": "#445250",
+      "bg": "#F8F7F4"
+    },
+    {
+      "asset": "carousel-3-slide-02",
+      "text": "ئەستەر بێت. یەکسەر بۆ فریاکەوتن.",
+      "size_px": 42,
+      "font": "naskh",
+      "align": "right",
+      "rtl": true,
+      "fill": "#445250",
+      "bg": "#F8F7F4"
+    },
+    {
+      "asset": "carousel-3-slide-02",
+      "text": "ئەمانە چاوەڕوانی نۆرینگە ناکەن — بڕۆ بەشی فریاکەوتنی",
+      "size_px": 33,
+      "font": "ar_med",
+      "align": "right",
+      "rtl": true,
+      "fill": "#B42318",
+      "bg": "#FEF3F2"
+    },
+    {
+      "asset": "carousel-3-slide-02",
+      "text": "نەخۆشخانە.",
+      "size_px": 33,
+      "font": "ar_med",
+      "align": "right",
+      "rtl": true,
+      "fill": "#B42318",
+      "bg": "#FEF3F2"
+    },
+    {
+      "asset": "carousel-3-slide-02",
+      "text": "2 / 7",
+      "size_px": 18,
+      "font": "lat_med",
+      "align": "left",
+      "rtl": false,
+      "fill": "#445250",
+      "bg": "#F8F7F4"
+    },
+    {
+      "asset": "carousel-3-slide-02",
+      "text": "د. هەرمان صابر نانەکەلی · CMC هەولێر",
+      "size_px": 25,
+      "font": "ar_med",
+      "align": "right",
+      "rtl": true,
+      "fill": "#0F4C48",
+      "bg": "#F8F7F4"
+    },
+    {
+      "asset": "carousel-3-slide-03",
+      "text": "HSN",
+      "size_px": 19,
+      "font": "lat_bold",
+      "align": "center",
+      "rtl": false,
+      "fill": "#F5F8F7",
+      "bg": "#0F4C48"
+    },
+    {
+      "asset": "carousel-3-slide-03",
+      "text": "نیشانە ناڕەحەتکەرەکان",
+      "size_px": 28,
+      "font": "ar_med",
+      "align": "right",
+      "rtl": true,
+      "fill": "#175C55",
+      "bg": "#F8F7F4"
+    },
+    {
+      "asset": "carousel-3-slide-03",
+      "text": "٢",
+      "size_px": 56,
+      "font": "ar_bold",
+      "align": "center",
+      "rtl": true,
+      "fill": "#B42318",
+      "bg": "#FEF3F2"
+    },
+    {
+      "asset": "carousel-3-slide-03",
+      "text": "نیشانە",
+      "size_px": 34,
+      "font": "ar_med",
+      "align": "right",
+      "rtl": true,
+      "fill": "#445250",
+      "bg": "#F8F7F4"
+    },
+    {
+      "asset": "carousel-3-slide-03",
+      "text": "زەردبوونی چاو یان پێست",
+      "size_px": 58,
+      "font": "ar_bold",
+      "align": "right",
+      "rtl": true,
+      "fill": "#14201F",
+      "bg": "#F8F7F4"
+    },
+    {
+      "asset": "carousel-3-slide-03",
+      "text": "لەگەڵ ئەشکە یان تووشبوون — پێویستی بە هەڵسەنگاندنی",
+      "size_px": 42,
+      "font": "naskh",
+      "align": "right",
+      "rtl": true,
+      "fill": "#445250",
+      "bg": "#F8F7F4"
+    },
+    {
+      "asset": "carousel-3-slide-03",
+      "text": "خێرای جگەر و تورەکەی زەرداوە.",
+      "size_px": 42,
+      "font": "naskh",
+      "align": "right",
+      "rtl": true,
+      "fill": "#445250",
+      "bg": "#F8F7F4"
+    },
+    {
+      "asset": "carousel-3-slide-03",
+      "text": "ئەمانە چاوەڕوانی نۆرینگە ناکەن — بڕۆ بەشی فریاکەوتنی",
+      "size_px": 33,
+      "font": "ar_med",
+      "align": "right",
+      "rtl": true,
+      "fill": "#B42318",
+      "bg": "#FEF3F2"
+    },
+    {
+      "asset": "carousel-3-slide-03",
+      "text": "نەخۆشخانە.",
+      "size_px": 33,
+      "font": "ar_med",
+      "align": "right",
+      "rtl": true,
+      "fill": "#B42318",
+      "bg": "#FEF3F2"
+    },
+    {
+      "asset": "carousel-3-slide-03",
+      "text": "3 / 7",
+      "size_px": 18,
+      "font": "lat_med",
+      "align": "left",
+      "rtl": false,
+      "fill": "#445250",
+      "bg": "#F8F7F4"
+    },
+    {
+      "asset": "carousel-3-slide-03",
+      "text": "د. هەرمان صابر نانەکەلی · CMC هەولێر",
+      "size_px": 25,
+      "font": "ar_med",
+      "align": "right",
+      "rtl": true,
+      "fill": "#0F4C48",
+      "bg": "#F8F7F4"
+    },
+    {
+      "asset": "carousel-3-slide-04",
+      "text": "HSN",
+      "size_px": 19,
+      "font": "lat_bold",
+      "align": "center",
+      "rtl": false,
+      "fill": "#F5F8F7",
+      "bg": "#0F4C48"
+    },
+    {
+      "asset": "carousel-3-slide-04",
+      "text": "نیشانە ناڕەحەتکەرەکان",
+      "size_px": 28,
+      "font": "ar_med",
+      "align": "right",
+      "rtl": true,
+      "fill": "#175C55",
+      "bg": "#F8F7F4"
+    },
+    {
+      "asset": "carousel-3-slide-04",
+      "text": "٣",
+      "size_px": 56,
+      "font": "ar_bold",
+      "align": "center",
+      "rtl": true,
+      "fill": "#B42318",
+      "bg": "#FEF3F2"
+    },
+    {
+      "asset": "carousel-3-slide-04",
+      "text": "نیشانە",
+      "size_px": 34,
+      "font": "ar_med",
+      "align": "right",
+      "rtl": true,
+      "fill": "#445250",
+      "bg": "#F8F7F4"
+    },
+    {
+      "asset": "carousel-3-slide-04",
+      "text": "برینی پێ لە نەخۆشی شەکرەدا",
+      "size_px": 58,
+      "font": "ar_bold",
+      "align": "right",
+      "rtl": true,
+      "fill": "#14201F",
+      "bg": "#F8F7F4"
+    },
+    {
+      "asset": "carousel-3-slide-04",
+      "text": "وەرمکردن، ئاگر یان بۆن — هەفتەکەی ئێستا باشترە لە",
+      "size_px": 42,
+      "font": "naskh",
+      "align": "right",
+      "rtl": true,
+      "fill": "#445250",
+      "bg": "#F8F7F4"
+    },
+    {
+      "asset": "carousel-3-slide-04",
+      "text": "هەفتەی داهاتوو.",
+      "size_px": 42,
+      "font": "naskh",
+      "align": "right",
+      "rtl": true,
+      "fill": "#445250",
+      "bg": "#F8F7F4"
+    },
+    {
+      "asset": "carousel-3-slide-04",
+      "text": "ئەمانە چاوەڕوانی نۆرینگە ناکەن — بڕۆ بەشی فریاکەوتنی",
+      "size_px": 33,
+      "font": "ar_med",
+      "align": "right",
+      "rtl": true,
+      "fill": "#B42318",
+      "bg": "#FEF3F2"
+    },
+    {
+      "asset": "carousel-3-slide-04",
+      "text": "نەخۆشخانە.",
+      "size_px": 33,
+      "font": "ar_med",
+      "align": "right",
+      "rtl": true,
+      "fill": "#B42318",
+      "bg": "#FEF3F2"
+    },
+    {
+      "asset": "carousel-3-slide-04",
+      "text": "4 / 7",
+      "size_px": 18,
+      "font": "lat_med",
+      "align": "left",
+      "rtl": false,
+      "fill": "#445250",
+      "bg": "#F8F7F4"
+    },
+    {
+      "asset": "carousel-3-slide-04",
+      "text": "د. هەرمان صابر نانەکەلی · CMC هەولێر",
+      "size_px": 25,
+      "font": "ar_med",
+      "align": "right",
+      "rtl": true,
+      "fill": "#0F4C48",
+      "bg": "#F8F7F4"
+    },
+    {
+      "asset": "carousel-3-slide-05",
+      "text": "HSN",
+      "size_px": 19,
+      "font": "lat_bold",
+      "align": "center",
+      "rtl": false,
+      "fill": "#F5F8F7",
+      "bg": "#0F4C48"
+    },
+    {
+      "asset": "carousel-3-slide-05",
+      "text": "نیشانە ناڕەحەتکەرەکان",
+      "size_px": 28,
+      "font": "ar_med",
+      "align": "right",
+      "rtl": true,
+      "fill": "#175C55",
+      "bg": "#F8F7F4"
+    },
+    {
+      "asset": "carousel-3-slide-05",
+      "text": "٤",
+      "size_px": 56,
+      "font": "ar_bold",
+      "align": "center",
+      "rtl": true,
+      "fill": "#B42318",
+      "bg": "#FEF3F2"
+    },
+    {
+      "asset": "carousel-3-slide-05",
+      "text": "نیشانە",
+      "size_px": 34,
+      "font": "ar_med",
+      "align": "right",
+      "rtl": true,
+      "fill": "#445250",
+      "bg": "#F8F7F4"
+    },
+    {
+      "asset": "carousel-3-slide-05",
+      "text": "خوێن لە دەمدا یان لە ژێرەوە",
+      "size_px": 58,
+      "font": "ar_bold",
+      "align": "right",
+      "rtl": true,
+      "fill": "#14201F",
+      "bg": "#F8F7F4"
+    },
+    {
+      "asset": "carousel-3-slide-05",
+      "text": "بە ئازار، سەرگیزان یان لاوازی — یەکسەر بۆ نەخۆشخانە.",
+      "size_px": 42,
+      "font": "naskh",
+      "align": "right",
+      "rtl": true,
+      "fill": "#445250",
+      "bg": "#F8F7F4"
+    },
+    {
+      "asset": "carousel-3-slide-05",
+      "text": "ئەمانە چاوەڕوانی نۆرینگە ناکەن — بڕۆ بەشی فریاکەوتنی",
+      "size_px": 33,
+      "font": "ar_med",
+      "align": "right",
+      "rtl": true,
+      "fill": "#B42318",
+      "bg": "#FEF3F2"
+    },
+    {
+      "asset": "carousel-3-slide-05",
+      "text": "نەخۆشخانە.",
+      "size_px": 33,
+      "font": "ar_med",
+      "align": "right",
+      "rtl": true,
+      "fill": "#B42318",
+      "bg": "#FEF3F2"
+    },
+    {
+      "asset": "carousel-3-slide-05",
+      "text": "5 / 7",
+      "size_px": 18,
+      "font": "lat_med",
+      "align": "left",
+      "rtl": false,
+      "fill": "#445250",
+      "bg": "#F8F7F4"
+    },
+    {
+      "asset": "carousel-3-slide-05",
+      "text": "د. هەرمان صابر نانەکەلی · CMC هەولێر",
+      "size_px": 25,
+      "font": "ar_med",
+      "align": "right",
+      "rtl": true,
+      "fill": "#0F4C48",
+      "bg": "#F8F7F4"
+    },
+    {
+      "asset": "carousel-3-slide-06",
+      "text": "HSN",
+      "size_px": 19,
+      "font": "lat_bold",
+      "align": "center",
+      "rtl": false,
+      "fill": "#F5F8F7",
+      "bg": "#0F4C48"
+    },
+    {
+      "asset": "carousel-3-slide-06",
+      "text": "نیشانە ناڕەحەتکەرەکان",
+      "size_px": 28,
+      "font": "ar_med",
+      "align": "right",
+      "rtl": true,
+      "fill": "#175C55",
+      "bg": "#F8F7F4"
+    },
+    {
+      "asset": "carousel-3-slide-06",
+      "text": "٥",
+      "size_px": 56,
+      "font": "ar_bold",
+      "align": "center",
+      "rtl": true,
+      "fill": "#B42318",
+      "bg": "#FEF3F2"
+    },
+    {
+      "asset": "carousel-3-slide-06",
+      "text": "نیشانە",
+      "size_px": 34,
+      "font": "ar_med",
+      "align": "right",
+      "rtl": true,
+      "fill": "#445250",
+      "bg": "#F8F7F4"
+    },
+    {
+      "asset": "carousel-3-slide-06",
+      "text": "گرێی مەمکی ڕەق یان گۆڕانی پێست",
+      "size_px": 58,
+      "font": "ar_bold",
+      "align": "right",
+      "rtl": true,
+      "fill": "#14201F",
+      "bg": "#F8F7F4"
+    },
+    {
+      "asset": "carousel-3-slide-06",
+      "text": "سنووری مەمک یان خوێن لە سنوور — دوا مەخە بۆ",
+      "size_px": 42,
+      "font": "naskh",
+      "align": "right",
+      "rtl": true,
+      "fill": "#445250",
+      "bg": "#F8F7F4"
+    },
+    {
+      "asset": "carousel-3-slide-06",
+      "text": "هەڵسەنگاندن.",
+      "size_px": 42,
+      "font": "naskh",
+      "align": "right",
+      "rtl": true,
+      "fill": "#445250",
+      "bg": "#F8F7F4"
+    },
+    {
+      "asset": "carousel-3-slide-06",
+      "text": "ئەمانە چاوەڕوانی نۆرینگە ناکەن — بڕۆ بەشی فریاکەوتنی",
+      "size_px": 33,
+      "font": "ar_med",
+      "align": "right",
+      "rtl": true,
+      "fill": "#B42318",
+      "bg": "#FEF3F2"
+    },
+    {
+      "asset": "carousel-3-slide-06",
+      "text": "نەخۆشخانە.",
+      "size_px": 33,
+      "font": "ar_med",
+      "align": "right",
+      "rtl": true,
+      "fill": "#B42318",
+      "bg": "#FEF3F2"
+    },
+    {
+      "asset": "carousel-3-slide-06",
+      "text": "6 / 7",
+      "size_px": 18,
+      "font": "lat_med",
+      "align": "left",
+      "rtl": false,
+      "fill": "#445250",
+      "bg": "#F8F7F4"
+    },
+    {
+      "asset": "carousel-3-slide-06",
+      "text": "د. هەرمان صابر نانەکەلی · CMC هەولێر",
+      "size_px": 25,
+      "font": "ar_med",
+      "align": "right",
+      "rtl": true,
+      "fill": "#0F4C48",
+      "bg": "#F8F7F4"
+    },
+    {
+      "asset": "carousel-3-slide-07",
+      "text": "HSN",
+      "size_px": 19,
+      "font": "lat_bold",
+      "align": "center",
+      "rtl": false,
+      "fill": "#F5F8F7",
+      "bg": "#0F4C48"
+    },
+    {
+      "asset": "carousel-3-slide-07",
+      "text": "نیشانە ناڕەحەتکەرەکان",
+      "size_px": 28,
+      "font": "ar_med",
+      "align": "right",
+      "rtl": true,
+      "fill": "#175C55",
+      "bg": "#F8F7F4"
+    },
+    {
+      "asset": "carousel-3-slide-07",
+      "text": "٦",
+      "size_px": 56,
+      "font": "ar_bold",
+      "align": "center",
+      "rtl": true,
+      "fill": "#B42318",
+      "bg": "#FEF3F2"
+    },
+    {
+      "asset": "carousel-3-slide-07",
+      "text": "نیشانە",
+      "size_px": 34,
+      "font": "ar_med",
+      "align": "right",
+      "rtl": true,
+      "fill": "#445250",
+      "bg": "#F8F7F4"
+    },
+    {
+      "asset": "carousel-3-slide-07",
+      "text": "گرێی مل کە فشار دەخاتە سەر",
+      "size_px": 58,
+      "font": "ar_bold",
+      "align": "right",
+      "rtl": true,
+      "fill": "#14201F",
+      "bg": "#F8F7F4"
+    },
+    {
+      "asset": "carousel-3-slide-07",
+      "text": "هەناسە",
+      "size_px": 58,
+      "font": "ar_bold",
+      "align": "right",
+      "rtl": true,
+      "fill": "#14201F",
+      "bg": "#F8F7F4"
+    },
+    {
+      "asset": "carousel-3-slide-07",
+      "text": "قورسی دەستکردن یان قووتدان لەگەڵگرێی مل —",
+      "size_px": 42,
+      "font": "naskh",
+      "align": "right",
+      "rtl": true,
+      "fill": "#445250",
+      "bg": "#F8F7F4"
+    },
+    {
+      "asset": "carousel-3-slide-07",
+      "text": "هەڵسەنگاندنی خێرا.",
+      "size_px": 42,
+      "font": "naskh",
+      "align": "right",
+      "rtl": true,
+      "fill": "#445250",
+      "bg": "#F8F7F4"
+    },
+    {
+      "asset": "carousel-3-slide-07",
+      "text": "ئەمانە چاوەڕوانی نۆرینگە ناکەن — بڕۆ بەشی فریاکەوتنی",
+      "size_px": 33,
+      "font": "ar_med",
+      "align": "right",
+      "rtl": true,
+      "fill": "#B42318",
+      "bg": "#FEF3F2"
+    },
+    {
+      "asset": "carousel-3-slide-07",
+      "text": "نەخۆشخانە.",
+      "size_px": 33,
+      "font": "ar_med",
+      "align": "right",
+      "rtl": true,
+      "fill": "#B42318",
+      "bg": "#FEF3F2"
+    },
+    {
+      "asset": "carousel-3-slide-07",
+      "text": "7 / 7",
+      "size_px": 18,
+      "font": "lat_med",
+      "align": "left",
+      "rtl": false,
+      "fill": "#445250",
+      "bg": "#F8F7F4"
+    },
+    {
+      "asset": "carousel-3-slide-07",
+      "text": "د. هەرمان صابر نانەکەلی · CMC هەولێر",
+      "size_px": 25,
+      "font": "ar_med",
+      "align": "right",
+      "rtl": true,
+      "fill": "#0F4C48",
+      "bg": "#F8F7F4"
+    },
+    {
+      "asset": "carousel-3-slide-08",
+      "text": "بیرۆکەی کۆتایی",
+      "size_px": 30,
+      "font": "ar_med",
+      "align": "right",
+      "rtl": true,
+      "fill": "#D7EAE5",
+      "bg": "#0F4C48"
+    },
+    {
+      "asset": "carousel-3-slide-08",
+      "text": "هەلیگرە لای خۆت",
+      "size_px": 62,
+      "font": "ar_bold",
+      "align": "right",
+      "rtl": true,
+      "fill": "#F5F8F7",
+      "bg": "#0F4C48"
+    },
+    {
+      "asset": "carousel-3-slide-08",
+      "text": "ئەم کارتە یارمەتیت دەدات لە کاتی پێویستیدا خێرتر بڕۆیتە",
+      "size_px": 34,
+      "font": "ar_med",
+      "align": "right",
+      "rtl": true,
+      "fill": "#D7EAE5",
+      "bg": "#0F4C48"
+    },
+    {
+      "asset": "carousel-3-slide-08",
+      "text": "نەخۆشخانە.",
+      "size_px": 34,
+      "font": "ar_med",
+      "align": "right",
+      "rtl": true,
+      "fill": "#D7EAE5",
+      "bg": "#0F4C48"
+    },
+    {
+      "asset": "carousel-3-slide-08",
+      "text": "١. هەلیگرە لای خۆت یان بنێرە بۆ کەسێکی خێزانەکەت",
+      "size_px": 31,
+      "font": "ar_med",
+      "align": "right",
+      "rtl": true,
+      "fill": "#14201F",
+      "bg": "#FFFFFF"
+    },
+    {
+      "asset": "carousel-3-slide-08",
+      "text": "٢. ئەگەر ئێستات یەکێک لەم نیشانانەت هەیە — بڕۆ نەخۆشخانە",
+      "size_px": 31,
+      "font": "ar_med",
+      "align": "right",
+      "rtl": true,
+      "fill": "#14201F",
+      "bg": "#FFFFFF"
+    },
+    {
+      "asset": "carousel-3-slide-08",
+      "text": "٣. بۆ نۆرەی پلانی نەشتەرگەری: لینکی بایۆ یان واتساپ",
+      "size_px": 31,
+      "font": "ar_med",
+      "align": "right",
+      "rtl": true,
+      "fill": "#14201F",
+      "bg": "#FFFFFF"
+    },
+    {
+      "asset": "carousel-3-slide-08",
+      "text": "کاتەکانی نۆرینگە · CMC ڕێگای کۆیە",
+      "size_px": 32,
+      "font": "ar_bold",
+      "align": "right",
+      "rtl": true,
+      "fill": "#F5F8F7",
+      "bg": "#0E2A28"
+    },
+    {
+      "asset": "carousel-3-slide-08",
+      "text": "شەممە–چوارشەممە (پێنجشەممە و هەینی داخراوە)",
+      "size_px": 29,
+      "font": "ar_med",
+      "align": "right",
+      "rtl": true,
+      "fill": "#D7EAE5",
+      "bg": "#0E2A28"
+    },
+    {
+      "asset": "carousel-3-slide-08",
+      "text": "16:00–19:30",
+      "size_px": 40,
+      "font": "lat_bold",
+      "align": "right",
+      "rtl": false,
+      "fill": "#F3E6C8",
+      "bg": "#0E2A28"
+    },
+    {
+      "asset": "carousel-3-slide-08",
+      "text": "+964 750 357 7951",
+      "size_px": 32,
+      "font": "lat_bold",
+      "align": "left",
+      "rtl": false,
+      "fill": "#F5F8F7",
+      "bg": "#0E2A28"
+    },
+    {
+      "asset": "carousel-3-slide-08",
+      "text": "ئەم ناودێرە بۆ زانیاری گشتییە و جێگای پشکنینی پزیشکی ناگرێتەوە.",
+      "size_px": 24,
+      "font": "ar_med",
+      "align": "right",
+      "rtl": true,
+      "fill": "#445250",
+      "bg": "#F8F7F4"
+    },
+    {
+      "asset": "carousel-3-slide-08",
+      "text": "7 / 7",
+      "size_px": 18,
+      "font": "lat_med",
+      "align": "left",
+      "rtl": false,
+      "fill": "#445250",
+      "bg": "#F8F7F4"
+    },
+    {
+      "asset": "carousel-3-slide-08",
+      "text": "د. هەرمان صابر نانەکەلی · CMC هەولێر",
+      "size_px": 25,
+      "font": "ar_med",
+      "align": "right",
+      "rtl": true,
+      "fill": "#0F4C48",
+      "bg": "#F8F7F4"
+    },
+    {
+      "asset": "carousel-4-slide-01",
+      "text": "HSN",
+      "size_px": 19,
+      "font": "lat_bold",
+      "align": "center",
+      "rtl": false,
+      "fill": "#F5F8F7",
+      "bg": "#0E2A28"
+    },
+    {
+      "asset": "carousel-4-slide-01",
+      "text": "چاودێری پاش نەشتەرگەری",
+      "size_px": 28,
+      "font": "ar_med",
+      "align": "right",
+      "rtl": true,
+      "fill": "#D7EAE5",
+      "bg": "#0F4C48"
+    },
+    {
+      "asset": "carousel-4-slide-01",
+      "text": "دوای نەشتەرگەری",
+      "size_px": 64,
+      "font": "ar_bold",
+      "align": "right",
+      "rtl": true,
+      "fill": "#F5F8F7",
+      "bg": "#0F4C48"
+    },
+    {
+      "asset": "carousel-4-slide-01",
+      "text": "ئەم ٤ خاڵە بیر بکەرەوە",
+      "size_px": 58,
+      "font": "ar_bold",
+      "align": "right",
+      "rtl": true,
+      "fill": "#0E2A28",
+      "bg": "#F8F7F4"
+    },
+    {
+      "asset": "carousel-4-slide-01",
+      "text": "چاودێری سادە و ڕاست چەکنێکی باش و چاکبوونەوەییەکی",
+      "size_px": 40,
+      "font": "naskh",
+      "align": "right",
+      "rtl": true,
+      "fill": "#445250",
+      "bg": "#F8F7F4"
+    },
+    {
+      "asset": "carousel-4-slide-01",
+      "text": "ئارام دەداتەوە — هەلیگرە لای خۆت.",
+      "size_px": 40,
+      "font": "naskh",
+      "align": "right",
+      "rtl": true,
+      "fill": "#445250",
+      "bg": "#F8F7F4"
+    },
+    {
+      "asset": "carousel-4-slide-01",
+      "text": "CMC · شەقامی کۆیە · هەولێر",
+      "size_px": 34,
+      "font": "ar_bold",
+      "align": "right",
+      "rtl": true,
+      "fill": "#0F4C48",
+      "bg": "#EFF6F4"
+    },
+    {
+      "asset": "carousel-4-slide-01",
+      "text": "شەممە–چوارشەممە · پێنجشەممە و هەینی داخراوە",
+      "size_px": 29,
+      "font": "ar_med",
+      "align": "right",
+      "rtl": true,
+      "fill": "#445250",
+      "bg": "#EFF6F4"
+    },
+    {
+      "asset": "carousel-4-slide-01",
+      "text": "بەرەو لای چەپ",
+      "size_px": 30,
+      "font": "ar_med",
+      "align": "right",
+      "rtl": true,
+      "fill": "#175C55",
+      "bg": "#F8F7F4"
+    },
+    {
+      "asset": "carousel-4-slide-01",
+      "text": "1 / 5",
+      "size_px": 18,
+      "font": "lat_med",
+      "align": "left",
+      "rtl": false,
+      "fill": "#445250",
+      "bg": "#F8F7F4"
+    },
+    {
+      "asset": "carousel-4-slide-01",
+      "text": "د. هەرمان صابر نانەکەلی · CMC هەولێر",
+      "size_px": 25,
+      "font": "ar_med",
+      "align": "right",
+      "rtl": true,
+      "fill": "#0F4C48",
+      "bg": "#F8F7F4"
+    },
+    {
+      "asset": "carousel-4-slide-02",
+      "text": "HSN",
+      "size_px": 19,
+      "font": "lat_bold",
+      "align": "center",
+      "rtl": false,
+      "fill": "#F5F8F7",
+      "bg": "#0F4C48"
+    },
+    {
+      "asset": "carousel-4-slide-02",
+      "text": "چاودێری پاش نەشتەرگەری · CMC",
+      "size_px": 28,
+      "font": "ar_med",
+      "align": "right",
+      "rtl": true,
+      "fill": "#175C55",
+      "bg": "#F8F7F4"
+    },
+    {
+      "asset": "carousel-4-slide-02",
+      "text": "١",
+      "size_px": 56,
+      "font": "ar_bold",
+      "align": "center",
+      "rtl": true,
+      "fill": "#0F4C48",
+      "bg": "#EFF6F4"
+    },
+    {
+      "asset": "carousel-4-slide-02",
+      "text": "گرنگە",
+      "size_px": 34,
+      "font": "ar_med",
+      "align": "right",
+      "rtl": true,
+      "fill": "#445250",
+      "bg": "#F8F7F4"
+    },
+    {
+      "asset": "carousel-4-slide-02",
+      "text": "ئازار و دەرمانەکان",
+      "size_px": 64,
+      "font": "ar_bold",
+      "align": "right",
+      "rtl": true,
+      "fill": "#14201F",
+      "bg": "#F8F7F4"
+    },
+    {
+      "asset": "carousel-4-slide-02",
+      "text": "بەپێی ئەوەی نووسراوە بەکاربهێنە. دەرمانی تەنککەرەوەی",
+      "size_px": 43,
+      "font": "naskh",
+      "align": "right",
+      "rtl": true,
+      "fill": "#445250",
+      "bg": "#F8F7F4"
+    },
+    {
+      "asset": "carousel-4-slide-02",
+      "text": "خوێن تەنها لەگەڵ ڕێنمایی نەشتەرگەرەکەت.",
+      "size_px": 43,
+      "font": "naskh",
+      "align": "right",
+      "rtl": true,
+      "fill": "#445250",
+      "bg": "#F8F7F4"
+    },
+    {
+      "asset": "carousel-4-slide-02",
+      "text": "چاودێری نووسراوەکەت لە کاتی دەرچوون پێت دەدرێت —",
+      "size_px": 32,
+      "font": "ar_med",
+      "align": "right",
+      "rtl": true,
+      "fill": "#0F4C48",
+      "bg": "#EFF3F1"
+    },
+    {
+      "asset": "carousel-4-slide-02",
+      "text": "پارێزراوی بکە.",
+      "size_px": 32,
+      "font": "ar_med",
+      "align": "right",
+      "rtl": true,
+      "fill": "#0F4C48",
+      "bg": "#EFF3F1"
+    },
+    {
+      "asset": "carousel-4-slide-02",
+      "text": "2 / 5",
+      "size_px": 18,
+      "font": "lat_med",
+      "align": "left",
+      "rtl": false,
+      "fill": "#445250",
+      "bg": "#F8F7F4"
+    },
+    {
+      "asset": "carousel-4-slide-02",
+      "text": "د. هەرمان صابر نانەکەلی · CMC هەولێر",
+      "size_px": 25,
+      "font": "ar_med",
+      "align": "right",
+      "rtl": true,
+      "fill": "#0F4C48",
+      "bg": "#F8F7F4"
+    },
+    {
+      "asset": "carousel-4-slide-03",
+      "text": "HSN",
+      "size_px": 19,
+      "font": "lat_bold",
+      "align": "center",
+      "rtl": false,
+      "fill": "#F5F8F7",
+      "bg": "#0F4C48"
+    },
+    {
+      "asset": "carousel-4-slide-03",
+      "text": "چاودێری پاش نەشتەرگەری · CMC",
+      "size_px": 28,
+      "font": "ar_med",
+      "align": "right",
+      "rtl": true,
+      "fill": "#175C55",
+      "bg": "#F8F7F4"
+    },
+    {
+      "asset": "carousel-4-slide-03",
+      "text": "٢",
+      "size_px": 56,
+      "font": "ar_bold",
+      "align": "center",
+      "rtl": true,
+      "fill": "#0F4C48",
+      "bg": "#EFF6F4"
+    },
+    {
+      "asset": "carousel-4-slide-03",
+      "text": "گرنگە",
+      "size_px": 34,
+      "font": "ar_med",
+      "align": "right",
+      "rtl": true,
+      "fill": "#445250",
+      "bg": "#F8F7F4"
+    },
+    {
+      "asset": "carousel-4-slide-03",
+      "text": "چاودێری برین و چەکن",
+      "size_px": 64,
+      "font": "ar_bold",
+      "align": "right",
+      "rtl": true,
+      "fill": "#14201F",
+      "bg": "#F8F7F4"
+    },
+    {
+      "asset": "carousel-4-slide-03",
+      "text": "شوێنەکە پاک و وشک بھێڵەوە و چاودێری نووسراوەکە بکە",
+      "size_px": 43,
+      "font": "naskh",
+      "align": "right",
+      "rtl": true,
+      "fill": "#445250",
+      "bg": "#F8F7F4"
+    },
+    {
+      "asset": "carousel-4-slide-03",
+      "text": "— چۆنیەتی چەکن بەپێی شوێن دەگۆڕێت.",
+      "size_px": 43,
+      "font": "naskh",
+      "align": "right",
+      "rtl": true,
+      "fill": "#445250",
+      "bg": "#F8F7F4"
+    },
+    {
+      "asset": "carousel-4-slide-03",
+      "text": "چاودێری نووسراوەکەت لە کاتی دەرچوون پێت دەدرێت —",
+      "size_px": 32,
+      "font": "ar_med",
+      "align": "right",
+      "rtl": true,
+      "fill": "#0F4C48",
+      "bg": "#EFF3F1"
+    },
+    {
+      "asset": "carousel-4-slide-03",
+      "text": "پارێزراوی بکە.",
+      "size_px": 32,
+      "font": "ar_med",
+      "align": "right",
+      "rtl": true,
+      "fill": "#0F4C48",
+      "bg": "#EFF3F1"
+    },
+    {
+      "asset": "carousel-4-slide-03",
+      "text": "3 / 5",
+      "size_px": 18,
+      "font": "lat_med",
+      "align": "left",
+      "rtl": false,
+      "fill": "#445250",
+      "bg": "#F8F7F4"
+    },
+    {
+      "asset": "carousel-4-slide-03",
+      "text": "د. هەرمان صابر نانەکەلی · CMC هەولێر",
+      "size_px": 25,
+      "font": "ar_med",
+      "align": "right",
+      "rtl": true,
+      "fill": "#0F4C48",
+      "bg": "#F8F7F4"
+    },
+    {
+      "asset": "carousel-4-slide-04",
+      "text": "HSN",
+      "size_px": 19,
+      "font": "lat_bold",
+      "align": "center",
+      "rtl": false,
+      "fill": "#F5F8F7",
+      "bg": "#0F4C48"
+    },
+    {
+      "asset": "carousel-4-slide-04",
+      "text": "چاودێری پاش نەشتەرگەری · CMC",
+      "size_px": 28,
+      "font": "ar_med",
+      "align": "right",
+      "rtl": true,
+      "fill": "#175C55",
+      "bg": "#F8F7F4"
+    },
+    {
+      "asset": "carousel-4-slide-04",
+      "text": "٣",
+      "size_px": 56,
+      "font": "ar_bold",
+      "align": "center",
+      "rtl": true,
+      "fill": "#0F4C48",
+      "bg": "#EFF6F4"
+    },
+    {
+      "asset": "carousel-4-slide-04",
+      "text": "گرنگە",
+      "size_px": 34,
+      "font": "ar_med",
+      "align": "right",
+      "rtl": true,
+      "fill": "#445250",
+      "bg": "#F8F7F4"
+    },
+    {
+      "asset": "carousel-4-slide-04",
+      "text": "ڕۆیشتن، کار و وەرزش",
+      "size_px": 64,
+      "font": "ar_bold",
+      "align": "right",
+      "rtl": true,
+      "fill": "#14201F",
+      "bg": "#F8F7F4"
+    },
+    {
+      "asset": "carousel-4-slide-04",
+      "text": "کاری مەکتەبی زۆرجار لە چەند ڕۆژێکدا؛ باری قورس و",
+      "size_px": 43,
+      "font": "naskh",
+      "align": "right",
+      "rtl": true,
+      "fill": "#445250",
+      "bg": "#F8F7F4"
+    },
+    {
+      "asset": "carousel-4-slide-04",
+      "text": "وەرزشی توند چەند هەفتەیەک دوا — بەپێی ڕێنمایی.",
+      "size_px": 43,
+      "font": "naskh",
+      "align": "right",
+      "rtl": true,
+      "fill": "#445250",
+      "bg": "#F8F7F4"
+    },
+    {
+      "asset": "carousel-4-slide-04",
+      "text": "چاودێری نووسراوەکەت لە کاتی دەرچوون پێت دەدرێت —",
+      "size_px": 32,
+      "font": "ar_med",
+      "align": "right",
+      "rtl": true,
+      "fill": "#0F4C48",
+      "bg": "#EFF3F1"
+    },
+    {
+      "asset": "carousel-4-slide-04",
+      "text": "پارێزراوی بکە.",
+      "size_px": 32,
+      "font": "ar_med",
+      "align": "right",
+      "rtl": true,
+      "fill": "#0F4C48",
+      "bg": "#EFF3F1"
+    },
+    {
+      "asset": "carousel-4-slide-04",
+      "text": "4 / 5",
+      "size_px": 18,
+      "font": "lat_med",
+      "align": "left",
+      "rtl": false,
+      "fill": "#445250",
+      "bg": "#F8F7F4"
+    },
+    {
+      "asset": "carousel-4-slide-04",
+      "text": "د. هەرمان صابر نانەکەلی · CMC هەولێر",
+      "size_px": 25,
+      "font": "ar_med",
+      "align": "right",
+      "rtl": true,
+      "fill": "#0F4C48",
+      "bg": "#F8F7F4"
+    },
+    {
+      "asset": "carousel-4-slide-05",
+      "text": "HSN",
+      "size_px": 19,
+      "font": "lat_bold",
+      "align": "center",
+      "rtl": false,
+      "fill": "#F5F8F7",
+      "bg": "#0F4C48"
+    },
+    {
+      "asset": "carousel-4-slide-05",
+      "text": "چاودێری پاش نەشتەرگەری · CMC",
+      "size_px": 28,
+      "font": "ar_med",
+      "align": "right",
+      "rtl": true,
+      "fill": "#175C55",
+      "bg": "#F8F7F4"
+    },
+    {
+      "asset": "carousel-4-slide-05",
+      "text": "٤",
+      "size_px": 56,
+      "font": "ar_bold",
+      "align": "center",
+      "rtl": true,
+      "fill": "#0F4C48",
+      "bg": "#EFF6F4"
+    },
+    {
+      "asset": "carousel-4-slide-05",
+      "text": "گرنگە",
+      "size_px": 34,
+      "font": "ar_med",
+      "align": "right",
+      "rtl": true,
+      "fill": "#445250",
+      "bg": "#F8F7F4"
+    },
+    {
+      "asset": "carousel-4-slide-05",
+      "text": "کەی پێویستە بپرسیت؟",
+      "size_px": 64,
+      "font": "ar_bold",
+      "align": "right",
+      "rtl": true,
+      "fill": "#14201F",
+      "bg": "#F8F7F4"
+    },
+    {
+      "asset": "carousel-4-slide-05",
+      "text": "ئەشکە، وەرمکردنی زیادە، خوێن یان ئازاری زیادە —",
+      "size_px": 43,
+      "font": "naskh",
+      "align": "right",
+      "rtl": true,
+      "fill": "#445250",
+      "bg": "#F8F7F4"
+    },
+    {
+      "asset": "carousel-4-slide-05",
+      "text": "سەردان بکە. سووزان، تا یان خوێنی توند — بڕۆ",
+      "size_px": 43,
+      "font": "naskh",
+      "align": "right",
+      "rtl": true,
+      "fill": "#445250",
+      "bg": "#F8F7F4"
+    },
+    {
+      "asset": "carousel-4-slide-05",
+      "text": "فریاکەوتن.",
+      "size_px": 43,
+      "font": "naskh",
+      "align": "right",
+      "rtl": true,
+      "fill": "#445250",
+      "bg": "#F8F7F4"
+    },
+    {
+      "asset": "carousel-4-slide-05",
+      "text": "چاودێری نووسراوەکەت لە کاتی دەرچوون پێت دەدرێت —",
+      "size_px": 32,
+      "font": "ar_med",
+      "align": "right",
+      "rtl": true,
+      "fill": "#0F4C48",
+      "bg": "#EFF3F1"
+    },
+    {
+      "asset": "carousel-4-slide-05",
+      "text": "پارێزراوی بکە.",
+      "size_px": 32,
+      "font": "ar_med",
+      "align": "right",
+      "rtl": true,
+      "fill": "#0F4C48",
+      "bg": "#EFF3F1"
+    },
+    {
+      "asset": "carousel-4-slide-05",
+      "text": "5 / 5",
+      "size_px": 18,
+      "font": "lat_med",
+      "align": "left",
+      "rtl": false,
+      "fill": "#445250",
+      "bg": "#F8F7F4"
+    },
+    {
+      "asset": "carousel-4-slide-05",
+      "text": "د. هەرمان صابر نانەکەلی · CMC هەولێر",
+      "size_px": 25,
+      "font": "ar_med",
+      "align": "right",
+      "rtl": true,
+      "fill": "#0F4C48",
+      "bg": "#F8F7F4"
+    },
+    {
+      "asset": "carousel-4-slide-05",
+      "text": "پرسیارت هەیە؟",
+      "size_px": 32,
+      "font": "ar_med",
+      "align": "right",
+      "rtl": true,
+      "fill": "#D7EAE5",
+      "bg": "#0E2A28"
+    },
+    {
+      "asset": "carousel-4-slide-05",
+      "text": "نۆرە وەربگرە یان واتساپ بنێرە",
+      "size_px": 62,
+      "font": "ar_bold",
+      "align": "right",
+      "rtl": true,
+      "fill": "#F5F8F7",
+      "bg": "#0E2A28"
+    },
+    {
+      "asset": "carousel-4-slide-05",
+      "text": "ناونیشان",
+      "size_px": 28,
+      "font": "ar_med",
+      "align": "left",
+      "rtl": true,
+      "fill": "#D7EAE5",
+      "bg": "#0B3B38"
+    },
+    {
+      "asset": "carousel-4-slide-05",
+      "text": "نەخۆشخانەی CMC · شەقامی کۆیە",
+      "size_px": 32,
+      "font": "ar_bold",
+      "align": "right",
+      "rtl": true,
+      "fill": "#F5F8F7",
+      "bg": "#0B3B38"
+    },
+    {
+      "asset": "carousel-4-slide-05",
+      "text": "ڕۆژەکان",
+      "size_px": 28,
+      "font": "ar_med",
+      "align": "left",
+      "rtl": true,
+      "fill": "#D7EAE5",
+      "bg": "#0B3B38"
+    },
+    {
+      "asset": "carousel-4-slide-05",
+      "text": "شەممە–چوارشەممە",
+      "size_px": 32,
+      "font": "ar_bold",
+      "align": "right",
+      "rtl": true,
+      "fill": "#F5F8F7",
+      "bg": "#0B3B38"
+    },
+    {
+      "asset": "carousel-4-slide-05",
+      "text": "داخراوە",
+      "size_px": 28,
+      "font": "ar_med",
+      "align": "left",
+      "rtl": true,
+      "fill": "#D7EAE5",
+      "bg": "#0B3B38"
+    },
+    {
+      "asset": "carousel-4-slide-05",
+      "text": "پێنجشەممە و هەینی",
+      "size_px": 32,
+      "font": "ar_bold",
+      "align": "right",
+      "rtl": true,
+      "fill": "#F5F8F7",
+      "bg": "#0B3B38"
+    },
+    {
+      "asset": "carousel-4-slide-05",
+      "text": "16:00–19:30",
+      "size_px": 44,
+      "font": "lat_bold",
+      "align": "center",
+      "rtl": false,
+      "fill": "#F3E6C8",
+      "bg": "#0B3B38"
+    },
+    {
+      "asset": "carousel-4-slide-05",
+      "text": "کرتە لە لینکی بایۆ بکە · ⁦@doctorharman⁩",
+      "size_px": 30,
+      "font": "ar_bold",
+      "align": "right",
+      "rtl": true,
+      "fill": "#0F4C48",
+      "bg": "#FFFFFF"
+    },
+    {
+      "asset": "carousel-4-slide-05",
+      "text": "+964 750 357 7951",
+      "size_px": 30,
+      "font": "lat_bold",
+      "align": "center",
+      "rtl": false,
+      "fill": "#0E2A28",
+      "bg": "#FFFFFF"
+    },
+    {
+      "asset": "carousel-4-slide-05",
+      "text": "ئەم پۆستە هەلیگرە لای خۆت — یارمەتیت دەدات پاش نەشتەرگەری",
+      "size_px": 34,
+      "font": "naskh",
+      "align": "right",
+      "rtl": true,
+      "fill": "#D7EAE5",
+      "bg": "#0E2A28"
+    },
+    {
+      "asset": "carousel-4-slide-05",
+      "text": "هیچت لەبیر نەچێت.",
+      "size_px": 34,
+      "font": "naskh",
+      "align": "right",
+      "rtl": true,
+      "fill": "#D7EAE5",
+      "bg": "#0E2A28"
+    },
+    {
+      "asset": "carousel-4-slide-05",
+      "text": "5 / 5",
+      "size_px": 18,
+      "font": "lat_med",
+      "align": "left",
+      "rtl": false,
+      "fill": "#D7EAE5",
+      "bg": "#0E2A28"
+    },
+    {
+      "asset": "carousel-4-slide-05",
+      "text": "د. هەرمان صابر نانەکەلی · CMC هەولێر",
+      "size_px": 25,
+      "font": "ar_med",
+      "align": "right",
+      "rtl": true,
+      "fill": "#F5F8F7",
+      "bg": "#0E2A28"
+    },
+    {
       "asset": "reel-cover-gallbladder",
       "text": "٣٠ چرکە · زانیاری نەشتەرگەری",
       "size_px": 26,
@@ -1513,7 +3123,7 @@
     {
       "asset": "reel-07-cover-recovery",
       "text": "دوای لابردنی زەرداو",
-      "size_px": 76,
+      "size_px": 62,
       "font": "ar_bold",
       "align": "right",
       "rtl": true,
@@ -1931,6 +3541,846 @@
       "bg": "#0E2A28"
     },
     {
+      "asset": "reel-13-cover-mesh",
+      "text": "٣٠ چرکە · زانیاری نەشتەرگەری",
+      "size_px": 26,
+      "font": "ar_med",
+      "align": "center",
+      "rtl": true,
+      "fill": "#F5F8F7",
+      "bg": "#0E2A28"
+    },
+    {
+      "asset": "reel-13-cover-mesh",
+      "text": "مێش (شەبەکە)",
+      "size_px": 76,
+      "font": "ar_bold",
+      "align": "right",
+      "rtl": true,
+      "fill": "#F3E6C8",
+      "bg": "#0E2A28"
+    },
+    {
+      "asset": "reel-13-cover-mesh",
+      "text": "ئایا ئاساییە؟",
+      "size_px": 56,
+      "font": "ar_bold",
+      "align": "right",
+      "rtl": true,
+      "fill": "#F5F8F7",
+      "bg": "#0E2A28"
+    },
+    {
+      "asset": "reel-13-cover-mesh",
+      "text": "د. هەرمان صابر نانەکەلی",
+      "size_px": 40,
+      "font": "ar_bold",
+      "align": "right",
+      "rtl": true,
+      "fill": "#F5F8F7",
+      "bg": "#0E2A28"
+    },
+    {
+      "asset": "reel-13-cover-mesh",
+      "text": "پسپۆڕی باڵای نەشتەرگەری گشتی، نازوور و قەڵەوی",
+      "size_px": 30,
+      "font": "ar_med",
+      "align": "right",
+      "rtl": true,
+      "fill": "#D7EAE5",
+      "bg": "#0E2A28"
+    },
+    {
+      "asset": "reel-13-cover-mesh",
+      "text": "MBChB · FICMS-GS · FICS · FLBS",
+      "size_px": 26,
+      "font": "lat_med",
+      "align": "right",
+      "rtl": false,
+      "fill": "#D7EAE5",
+      "bg": "#0E2A28"
+    },
+    {
+      "asset": "reel-13-cover-mesh",
+      "text": "CMC Private Hospital · Erbil",
+      "size_px": 24,
+      "font": "lat_med",
+      "align": "left",
+      "rtl": false,
+      "fill": "#D7EAE5",
+      "bg": "#0E2A28"
+    },
+    {
+      "asset": "reel-14-cover-diabetic-foot",
+      "text": "٣٠ چرکە · زانیاری نەشتەرگەری",
+      "size_px": 26,
+      "font": "ar_med",
+      "align": "center",
+      "rtl": true,
+      "fill": "#F5F8F7",
+      "bg": "#0E2A28"
+    },
+    {
+      "asset": "reel-14-cover-diabetic-foot",
+      "text": "برینی پێ لە شەکرەدا",
+      "size_px": 62,
+      "font": "ar_bold",
+      "align": "right",
+      "rtl": true,
+      "fill": "#F3E6C8",
+      "bg": "#0E2A28"
+    },
+    {
+      "asset": "reel-14-cover-diabetic-foot",
+      "text": "کەی دوا مەخەیت؟",
+      "size_px": 56,
+      "font": "ar_bold",
+      "align": "right",
+      "rtl": true,
+      "fill": "#F5F8F7",
+      "bg": "#0E2A28"
+    },
+    {
+      "asset": "reel-14-cover-diabetic-foot",
+      "text": "د. هەرمان صابر نانەکەلی",
+      "size_px": 40,
+      "font": "ar_bold",
+      "align": "right",
+      "rtl": true,
+      "fill": "#F5F8F7",
+      "bg": "#0E2A28"
+    },
+    {
+      "asset": "reel-14-cover-diabetic-foot",
+      "text": "پسپۆڕی باڵای نەشتەرگەری گشتی، نازوور و قەڵەوی",
+      "size_px": 30,
+      "font": "ar_med",
+      "align": "right",
+      "rtl": true,
+      "fill": "#D7EAE5",
+      "bg": "#0E2A28"
+    },
+    {
+      "asset": "reel-14-cover-diabetic-foot",
+      "text": "MBChB · FICMS-GS · FICS · FLBS",
+      "size_px": 26,
+      "font": "lat_med",
+      "align": "right",
+      "rtl": false,
+      "fill": "#D7EAE5",
+      "bg": "#0E2A28"
+    },
+    {
+      "asset": "reel-14-cover-diabetic-foot",
+      "text": "CMC Private Hospital · Erbil",
+      "size_px": 24,
+      "font": "lat_med",
+      "align": "left",
+      "rtl": false,
+      "fill": "#D7EAE5",
+      "bg": "#0E2A28"
+    },
+    {
+      "asset": "reel-15-cover-first-visit",
+      "text": "٣٠ چرکە · زانیاری نەشتەرگەری",
+      "size_px": 26,
+      "font": "ar_med",
+      "align": "center",
+      "rtl": true,
+      "fill": "#F5F8F7",
+      "bg": "#0E2A28"
+    },
+    {
+      "asset": "reel-15-cover-first-visit",
+      "text": "یەکەم سەردان",
+      "size_px": 76,
+      "font": "ar_bold",
+      "align": "right",
+      "rtl": true,
+      "fill": "#F3E6C8",
+      "bg": "#0E2A28"
+    },
+    {
+      "asset": "reel-15-cover-first-visit",
+      "text": "چۆن دەپێوێت؟",
+      "size_px": 56,
+      "font": "ar_bold",
+      "align": "right",
+      "rtl": true,
+      "fill": "#F5F8F7",
+      "bg": "#0E2A28"
+    },
+    {
+      "asset": "reel-15-cover-first-visit",
+      "text": "د. هەرمان صابر نانەکەلی",
+      "size_px": 40,
+      "font": "ar_bold",
+      "align": "right",
+      "rtl": true,
+      "fill": "#F5F8F7",
+      "bg": "#0E2A28"
+    },
+    {
+      "asset": "reel-15-cover-first-visit",
+      "text": "پسپۆڕی باڵای نەشتەرگەری گشتی، نازوور و قەڵەوی",
+      "size_px": 30,
+      "font": "ar_med",
+      "align": "right",
+      "rtl": true,
+      "fill": "#D7EAE5",
+      "bg": "#0E2A28"
+    },
+    {
+      "asset": "reel-15-cover-first-visit",
+      "text": "MBChB · FICMS-GS · FICS · FLBS",
+      "size_px": 26,
+      "font": "lat_med",
+      "align": "right",
+      "rtl": false,
+      "fill": "#D7EAE5",
+      "bg": "#0E2A28"
+    },
+    {
+      "asset": "reel-15-cover-first-visit",
+      "text": "CMC Private Hospital · Erbil",
+      "size_px": 24,
+      "font": "lat_med",
+      "align": "left",
+      "rtl": false,
+      "fill": "#D7EAE5",
+      "bg": "#0E2A28"
+    },
+    {
+      "asset": "reel-16-cover-reflux",
+      "text": "٣٠ چرکە · زانیاری نەشتەرگەری",
+      "size_px": 26,
+      "font": "ar_med",
+      "align": "center",
+      "rtl": true,
+      "fill": "#F5F8F7",
+      "bg": "#0E2A28"
+    },
+    {
+      "asset": "reel-16-cover-reflux",
+      "text": "ترشێتی لە دەمدا",
+      "size_px": 76,
+      "font": "ar_bold",
+      "align": "right",
+      "rtl": true,
+      "fill": "#F3E6C8",
+      "bg": "#0E2A28"
+    },
+    {
+      "asset": "reel-16-cover-reflux",
+      "text": "سووزانی سینگ — چی دەکرێت؟",
+      "size_px": 56,
+      "font": "ar_bold",
+      "align": "right",
+      "rtl": true,
+      "fill": "#F5F8F7",
+      "bg": "#0E2A28"
+    },
+    {
+      "asset": "reel-16-cover-reflux",
+      "text": "د. هەرمان صابر نانەکەلی",
+      "size_px": 40,
+      "font": "ar_bold",
+      "align": "right",
+      "rtl": true,
+      "fill": "#F5F8F7",
+      "bg": "#0E2A28"
+    },
+    {
+      "asset": "reel-16-cover-reflux",
+      "text": "پسپۆڕی باڵای نەشتەرگەری گشتی، نازوور و قەڵەوی",
+      "size_px": 30,
+      "font": "ar_med",
+      "align": "right",
+      "rtl": true,
+      "fill": "#D7EAE5",
+      "bg": "#0E2A28"
+    },
+    {
+      "asset": "reel-16-cover-reflux",
+      "text": "MBChB · FICMS-GS · FICS · FLBS",
+      "size_px": 26,
+      "font": "lat_med",
+      "align": "right",
+      "rtl": false,
+      "fill": "#D7EAE5",
+      "bg": "#0E2A28"
+    },
+    {
+      "asset": "reel-16-cover-reflux",
+      "text": "CMC Private Hospital · Erbil",
+      "size_px": 24,
+      "font": "lat_med",
+      "align": "left",
+      "rtl": false,
+      "fill": "#D7EAE5",
+      "bg": "#0E2A28"
+    },
+    {
+      "asset": "reel-17-cover-ingrown-nail",
+      "text": "٣٠ چرکە · زانیاری نەشتەرگەری",
+      "size_px": 26,
+      "font": "ar_med",
+      "align": "center",
+      "rtl": true,
+      "fill": "#F5F8F7",
+      "bg": "#0E2A28"
+    },
+    {
+      "asset": "reel-17-cover-ingrown-nail",
+      "text": "نینۆک-چەقیوی ناو گۆشت",
+      "size_px": 62,
+      "font": "ar_bold",
+      "align": "right",
+      "rtl": true,
+      "fill": "#F3E6C8",
+      "bg": "#0E2A28"
+    },
+    {
+      "asset": "reel-17-cover-ingrown-nail",
+      "text": "چارەسەری ڕاستەقینە چییە؟",
+      "size_px": 56,
+      "font": "ar_bold",
+      "align": "right",
+      "rtl": true,
+      "fill": "#F5F8F7",
+      "bg": "#0E2A28"
+    },
+    {
+      "asset": "reel-17-cover-ingrown-nail",
+      "text": "د. هەرمان صابر نانەکەلی",
+      "size_px": 40,
+      "font": "ar_bold",
+      "align": "right",
+      "rtl": true,
+      "fill": "#F5F8F7",
+      "bg": "#0E2A28"
+    },
+    {
+      "asset": "reel-17-cover-ingrown-nail",
+      "text": "پسپۆڕی باڵای نەشتەرگەری گشتی، نازوور و قەڵەوی",
+      "size_px": 30,
+      "font": "ar_med",
+      "align": "right",
+      "rtl": true,
+      "fill": "#D7EAE5",
+      "bg": "#0E2A28"
+    },
+    {
+      "asset": "reel-17-cover-ingrown-nail",
+      "text": "MBChB · FICMS-GS · FICS · FLBS",
+      "size_px": 26,
+      "font": "lat_med",
+      "align": "right",
+      "rtl": false,
+      "fill": "#D7EAE5",
+      "bg": "#0E2A28"
+    },
+    {
+      "asset": "reel-17-cover-ingrown-nail",
+      "text": "CMC Private Hospital · Erbil",
+      "size_px": 24,
+      "font": "lat_med",
+      "align": "left",
+      "rtl": false,
+      "fill": "#D7EAE5",
+      "bg": "#0E2A28"
+    },
+    {
+      "asset": "reel-18-cover-endoscopy",
+      "text": "٣٠ چرکە · زانیاری نەشتەرگەری",
+      "size_px": 26,
+      "font": "ar_med",
+      "align": "center",
+      "rtl": true,
+      "fill": "#F5F8F7",
+      "bg": "#0E2A28"
+    },
+    {
+      "asset": "reel-18-cover-endoscopy",
+      "text": "قاڵب و ئەندۆسکۆپ",
+      "size_px": 76,
+      "font": "ar_bold",
+      "align": "right",
+      "rtl": true,
+      "fill": "#F3E6C8",
+      "bg": "#0E2A28"
+    },
+    {
+      "asset": "reel-18-cover-endoscopy",
+      "text": "کەی پشکنین پێویستە؟",
+      "size_px": 56,
+      "font": "ar_bold",
+      "align": "right",
+      "rtl": true,
+      "fill": "#F5F8F7",
+      "bg": "#0E2A28"
+    },
+    {
+      "asset": "reel-18-cover-endoscopy",
+      "text": "د. هەرمان صابر نانەکەلی",
+      "size_px": 40,
+      "font": "ar_bold",
+      "align": "right",
+      "rtl": true,
+      "fill": "#F5F8F7",
+      "bg": "#0E2A28"
+    },
+    {
+      "asset": "reel-18-cover-endoscopy",
+      "text": "پسپۆڕی باڵای نەشتەرگەری گشتی، نازوور و قەڵەوی",
+      "size_px": 30,
+      "font": "ar_med",
+      "align": "right",
+      "rtl": true,
+      "fill": "#D7EAE5",
+      "bg": "#0E2A28"
+    },
+    {
+      "asset": "reel-18-cover-endoscopy",
+      "text": "MBChB · FICMS-GS · FICS · FLBS",
+      "size_px": 26,
+      "font": "lat_med",
+      "align": "right",
+      "rtl": false,
+      "fill": "#D7EAE5",
+      "bg": "#0E2A28"
+    },
+    {
+      "asset": "reel-18-cover-endoscopy",
+      "text": "CMC Private Hospital · Erbil",
+      "size_px": 24,
+      "font": "lat_med",
+      "align": "left",
+      "rtl": false,
+      "fill": "#D7EAE5",
+      "bg": "#0E2A28"
+    },
+    {
+      "asset": "reel-19-cover-bariatric",
+      "text": "٣٠ چرکە · زانیاری نەشتەرگەری",
+      "size_px": 26,
+      "font": "ar_med",
+      "align": "center",
+      "rtl": true,
+      "fill": "#F5F8F7",
+      "bg": "#0E2A28"
+    },
+    {
+      "asset": "reel-19-cover-bariatric",
+      "text": "قەڵەوی — کام چارەسەر؟",
+      "size_px": 62,
+      "font": "ar_bold",
+      "align": "right",
+      "rtl": true,
+      "fill": "#F3E6C8",
+      "bg": "#0E2A28"
+    },
+    {
+      "asset": "reel-19-cover-bariatric",
+      "text": "بەپێی تەندروستیت دادەنرێت",
+      "size_px": 56,
+      "font": "ar_bold",
+      "align": "right",
+      "rtl": true,
+      "fill": "#F5F8F7",
+      "bg": "#0E2A28"
+    },
+    {
+      "asset": "reel-19-cover-bariatric",
+      "text": "د. هەرمان صابر نانەکەلی",
+      "size_px": 40,
+      "font": "ar_bold",
+      "align": "right",
+      "rtl": true,
+      "fill": "#F5F8F7",
+      "bg": "#0E2A28"
+    },
+    {
+      "asset": "reel-19-cover-bariatric",
+      "text": "پسپۆڕی باڵای نەشتەرگەری گشتی، نازوور و قەڵەوی",
+      "size_px": 30,
+      "font": "ar_med",
+      "align": "right",
+      "rtl": true,
+      "fill": "#D7EAE5",
+      "bg": "#0E2A28"
+    },
+    {
+      "asset": "reel-19-cover-bariatric",
+      "text": "MBChB · FICMS-GS · FICS · FLBS",
+      "size_px": 26,
+      "font": "lat_med",
+      "align": "right",
+      "rtl": false,
+      "fill": "#D7EAE5",
+      "bg": "#0E2A28"
+    },
+    {
+      "asset": "reel-19-cover-bariatric",
+      "text": "CMC Private Hospital · Erbil",
+      "size_px": 24,
+      "font": "lat_med",
+      "align": "left",
+      "rtl": false,
+      "fill": "#D7EAE5",
+      "bg": "#0E2A28"
+    },
+    {
+      "asset": "reel-20-cover-laparoscopy",
+      "text": "٣٠ چرکە · زانیاری نەشتەرگەری",
+      "size_px": 26,
+      "font": "ar_med",
+      "align": "center",
+      "rtl": true,
+      "fill": "#F5F8F7",
+      "bg": "#0E2A28"
+    },
+    {
+      "asset": "reel-20-cover-laparoscopy",
+      "text": "نازوور بە کونی بچووک",
+      "size_px": 62,
+      "font": "ar_bold",
+      "align": "right",
+      "rtl": true,
+      "fill": "#F3E6C8",
+      "bg": "#0E2A28"
+    },
+    {
+      "asset": "reel-20-cover-laparoscopy",
+      "text": "چۆن کار دەکات؟",
+      "size_px": 56,
+      "font": "ar_bold",
+      "align": "right",
+      "rtl": true,
+      "fill": "#F5F8F7",
+      "bg": "#0E2A28"
+    },
+    {
+      "asset": "reel-20-cover-laparoscopy",
+      "text": "د. هەرمان صابر نانەکەلی",
+      "size_px": 40,
+      "font": "ar_bold",
+      "align": "right",
+      "rtl": true,
+      "fill": "#F5F8F7",
+      "bg": "#0E2A28"
+    },
+    {
+      "asset": "reel-20-cover-laparoscopy",
+      "text": "پسپۆڕی باڵای نەشتەرگەری گشتی، نازوور و قەڵەوی",
+      "size_px": 30,
+      "font": "ar_med",
+      "align": "right",
+      "rtl": true,
+      "fill": "#D7EAE5",
+      "bg": "#0E2A28"
+    },
+    {
+      "asset": "reel-20-cover-laparoscopy",
+      "text": "MBChB · FICMS-GS · FICS · FLBS",
+      "size_px": 26,
+      "font": "lat_med",
+      "align": "right",
+      "rtl": false,
+      "fill": "#D7EAE5",
+      "bg": "#0E2A28"
+    },
+    {
+      "asset": "reel-20-cover-laparoscopy",
+      "text": "CMC Private Hospital · Erbil",
+      "size_px": 24,
+      "font": "lat_med",
+      "align": "left",
+      "rtl": false,
+      "fill": "#D7EAE5",
+      "bg": "#0E2A28"
+    },
+    {
+      "asset": "reel-21-cover-fna",
+      "text": "٣٠ چرکە · زانیاری نەشتەرگەری",
+      "size_px": 26,
+      "font": "ar_med",
+      "align": "center",
+      "rtl": true,
+      "fill": "#F5F8F7",
+      "bg": "#0E2A28"
+    },
+    {
+      "asset": "reel-21-cover-fna",
+      "text": "نموونەی سرنج",
+      "size_px": 76,
+      "font": "ar_bold",
+      "align": "right",
+      "rtl": true,
+      "fill": "#F3E6C8",
+      "bg": "#0E2A28"
+    },
+    {
+      "asset": "reel-21-cover-fna",
+      "text": "پێش بڕیار — چی دەبێت؟",
+      "size_px": 56,
+      "font": "ar_bold",
+      "align": "right",
+      "rtl": true,
+      "fill": "#F5F8F7",
+      "bg": "#0E2A28"
+    },
+    {
+      "asset": "reel-21-cover-fna",
+      "text": "د. هەرمان صابر نانەکەلی",
+      "size_px": 40,
+      "font": "ar_bold",
+      "align": "right",
+      "rtl": true,
+      "fill": "#F5F8F7",
+      "bg": "#0E2A28"
+    },
+    {
+      "asset": "reel-21-cover-fna",
+      "text": "پسپۆڕی باڵای نەشتەرگەری گشتی، نازوور و قەڵەوی",
+      "size_px": 30,
+      "font": "ar_med",
+      "align": "right",
+      "rtl": true,
+      "fill": "#D7EAE5",
+      "bg": "#0E2A28"
+    },
+    {
+      "asset": "reel-21-cover-fna",
+      "text": "MBChB · FICMS-GS · FICS · FLBS",
+      "size_px": 26,
+      "font": "lat_med",
+      "align": "right",
+      "rtl": false,
+      "fill": "#D7EAE5",
+      "bg": "#0E2A28"
+    },
+    {
+      "asset": "reel-21-cover-fna",
+      "text": "CMC Private Hospital · Erbil",
+      "size_px": 24,
+      "font": "lat_med",
+      "align": "left",
+      "rtl": false,
+      "fill": "#D7EAE5",
+      "bg": "#0E2A28"
+    },
+    {
+      "asset": "reel-22-cover-laser",
+      "text": "٣٠ چرکە · زانیاری نەشتەرگەری",
+      "size_px": 26,
+      "font": "ar_med",
+      "align": "center",
+      "rtl": true,
+      "fill": "#F5F8F7",
+      "bg": "#0E2A28"
+    },
+    {
+      "asset": "reel-22-cover-laser",
+      "text": "مایەسیری و ناسور",
+      "size_px": 76,
+      "font": "ar_bold",
+      "align": "right",
+      "rtl": true,
+      "fill": "#F3E6C8",
+      "bg": "#0E2A28"
+    },
+    {
+      "asset": "reel-22-cover-laser",
+      "text": "چارەسەری لەیزەر و سادە",
+      "size_px": 56,
+      "font": "ar_bold",
+      "align": "right",
+      "rtl": true,
+      "fill": "#F5F8F7",
+      "bg": "#0E2A28"
+    },
+    {
+      "asset": "reel-22-cover-laser",
+      "text": "د. هەرمان صابر نانەکەلی",
+      "size_px": 40,
+      "font": "ar_bold",
+      "align": "right",
+      "rtl": true,
+      "fill": "#F5F8F7",
+      "bg": "#0E2A28"
+    },
+    {
+      "asset": "reel-22-cover-laser",
+      "text": "پسپۆڕی باڵای نەشتەرگەری گشتی، نازوور و قەڵەوی",
+      "size_px": 30,
+      "font": "ar_med",
+      "align": "right",
+      "rtl": true,
+      "fill": "#D7EAE5",
+      "bg": "#0E2A28"
+    },
+    {
+      "asset": "reel-22-cover-laser",
+      "text": "MBChB · FICMS-GS · FICS · FLBS",
+      "size_px": 26,
+      "font": "lat_med",
+      "align": "right",
+      "rtl": false,
+      "fill": "#D7EAE5",
+      "bg": "#0E2A28"
+    },
+    {
+      "asset": "reel-22-cover-laser",
+      "text": "CMC Private Hospital · Erbil",
+      "size_px": 24,
+      "font": "lat_med",
+      "align": "left",
+      "rtl": false,
+      "fill": "#D7EAE5",
+      "bg": "#0E2A28"
+    },
+    {
+      "asset": "reel-23-cover-scars",
+      "text": "٣٠ چرکە · زانیاری نەشتەرگەری",
+      "size_px": 26,
+      "font": "ar_med",
+      "align": "center",
+      "rtl": true,
+      "fill": "#F5F8F7",
+      "bg": "#0E2A28"
+    },
+    {
+      "asset": "reel-23-cover-scars",
+      "text": "چەکن و چاودێری برین",
+      "size_px": 62,
+      "font": "ar_bold",
+      "align": "right",
+      "rtl": true,
+      "fill": "#F3E6C8",
+      "bg": "#0E2A28"
+    },
+    {
+      "asset": "reel-23-cover-scars",
+      "text": "ڕێنمایی پاش نەشتەرگەری",
+      "size_px": 56,
+      "font": "ar_bold",
+      "align": "right",
+      "rtl": true,
+      "fill": "#F5F8F7",
+      "bg": "#0E2A28"
+    },
+    {
+      "asset": "reel-23-cover-scars",
+      "text": "د. هەرمان صابر نانەکەلی",
+      "size_px": 40,
+      "font": "ar_bold",
+      "align": "right",
+      "rtl": true,
+      "fill": "#F5F8F7",
+      "bg": "#0E2A28"
+    },
+    {
+      "asset": "reel-23-cover-scars",
+      "text": "پسپۆڕی باڵای نەشتەرگەری گشتی، نازوور و قەڵەوی",
+      "size_px": 30,
+      "font": "ar_med",
+      "align": "right",
+      "rtl": true,
+      "fill": "#D7EAE5",
+      "bg": "#0E2A28"
+    },
+    {
+      "asset": "reel-23-cover-scars",
+      "text": "MBChB · FICMS-GS · FICS · FLBS",
+      "size_px": 26,
+      "font": "lat_med",
+      "align": "right",
+      "rtl": false,
+      "fill": "#D7EAE5",
+      "bg": "#0E2A28"
+    },
+    {
+      "asset": "reel-23-cover-scars",
+      "text": "CMC Private Hospital · Erbil",
+      "size_px": 24,
+      "font": "lat_med",
+      "align": "left",
+      "rtl": false,
+      "fill": "#D7EAE5",
+      "bg": "#0E2A28"
+    },
+    {
+      "asset": "reel-24-cover-qa2",
+      "text": "٣٠ چرکە · زانیاری نەشتەرگەری",
+      "size_px": 26,
+      "font": "ar_med",
+      "align": "center",
+      "rtl": true,
+      "fill": "#F5F8F7",
+      "bg": "#0E2A28"
+    },
+    {
+      "asset": "reel-24-cover-qa2",
+      "text": "پرسیارەکانی ئەم مانگە",
+      "size_px": 62,
+      "font": "ar_bold",
+      "align": "right",
+      "rtl": true,
+      "fill": "#F3E6C8",
+      "bg": "#0E2A28"
+    },
+    {
+      "asset": "reel-24-cover-qa2",
+      "text": "وەڵامی ڕاستەوخۆ",
+      "size_px": 56,
+      "font": "ar_bold",
+      "align": "right",
+      "rtl": true,
+      "fill": "#F5F8F7",
+      "bg": "#0E2A28"
+    },
+    {
+      "asset": "reel-24-cover-qa2",
+      "text": "د. هەرمان صابر نانەکەلی",
+      "size_px": 40,
+      "font": "ar_bold",
+      "align": "right",
+      "rtl": true,
+      "fill": "#F5F8F7",
+      "bg": "#0E2A28"
+    },
+    {
+      "asset": "reel-24-cover-qa2",
+      "text": "پسپۆڕی باڵای نەشتەرگەری گشتی، نازوور و قەڵەوی",
+      "size_px": 30,
+      "font": "ar_med",
+      "align": "right",
+      "rtl": true,
+      "fill": "#D7EAE5",
+      "bg": "#0E2A28"
+    },
+    {
+      "asset": "reel-24-cover-qa2",
+      "text": "MBChB · FICMS-GS · FICS · FLBS",
+      "size_px": 26,
+      "font": "lat_med",
+      "align": "right",
+      "rtl": false,
+      "fill": "#D7EAE5",
+      "bg": "#0E2A28"
+    },
+    {
+      "asset": "reel-24-cover-qa2",
+      "text": "CMC Private Hospital · Erbil",
+      "size_px": 24,
+      "font": "lat_med",
+      "align": "left",
+      "rtl": false,
+      "fill": "#D7EAE5",
+      "bg": "#0E2A28"
+    },
+    {
       "asset": "highlight-1-booking",
       "text": "نۆرە | حجز",
       "size_px": 44,
@@ -2141,5 +4591,5 @@
       "bg": "#0F4C48"
     }
   ],
-  "total": 214
+  "total": 459
 }
