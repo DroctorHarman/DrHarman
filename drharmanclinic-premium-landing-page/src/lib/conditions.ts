@@ -13,11 +13,11 @@ import type { Lang } from "./i18n";
  * Titles and credentials use only ORCID-verified entries in lib/qualifications.ts.
  */
 
-export const CONDITION_SLUGS = ["gallbladder", "bariatric"] as const;
+export const CONDITION_SLUGS = ["gallbladder", "bariatric", "colorectal"] as const;
 export type ConditionSlug = (typeof CONDITION_SLUGS)[number];
 
 export function isConditionSlug(value: string | undefined | null): value is ConditionSlug {
-  return value === "gallbladder" || value === "bariatric";
+  return value === "gallbladder" || value === "bariatric" || value === "colorectal";
 }
 
 export type CareOption = { title: string; body: string };
@@ -779,12 +779,347 @@ const BARIATRIC: Record<Lang, ConditionCopy> = {
   },
 };
 
+const COLORECTAL: Record<Lang, ConditionCopy> = {
+  en: {
+    metaTitle: "Rectum & Anal Problems: Laser & Standard Surgery in Erbil | Dr. Harman",
+    metaDescription:
+      "Piles, fissure, fistula, anal stenosis & pilonidal disease — conventional surgery and laser at CMC Hospital, Koya St, Erbil with Dr. Harman Saber Nanekeli (FICMS-GS, FICS). Assessment first; treatment tailored to your condition.",
+    keywords: [
+      "piles laser Erbil",
+      "hemorrhoids surgery Erbil",
+      "anal fissure Erbil",
+      "anal fistula Erbil",
+      "pilonidal cyst Erbil",
+    ],
+    eyebrow: "Colorectal & Anal Surgery · Patient Guide",
+    h1: "Rectum & Anal Problems — Standard Surgery & Laser in Erbil",
+    lead:
+      "Piles (haemorrhoids), anal fissure, fistula, anal stenosis and pilonidal disease (sinus) are treated with conventional surgery or laser — the right choice depends on the exact condition, examination findings and how long the symptoms have been present. Many problems settle without an operation; assessment comes first.",
+    credentialNote: "Iraqi Board (FICMS-GS) · FICS · Senior Specialist in General & Laparoscopic Surgery",
+    overviewTitle: "What are rectum & anal problems?",
+    overview: [
+      "Rectum and anal problems are common and treatable: bleeding with stool, pain during or after opening the bowel, a lump, discharge or persistent wetness, or a painful swelling above the cleft are everyday reasons patients finally book a visit.",
+      "The same symptom can come from different conditions — bleeding is not automatically 'piles', and a small lump is not automatically harmless. An in-person examination (± proctoscopy) is what tells them apart; online chat cannot.",
+      "When bleeding persists or returns, or your bowel habit has changed, further tests such as colonoscopy may be recommended to check the rest of the bowel — this is decided in clinic, based on your age, history and findings.",
+    ],
+    symptomsTitle: "When a consultation is worth booking",
+    symptomsLead: "Consider an assessment if one or more of these apply:",
+    symptoms: [
+      "Bleeding with or after passing stool — on the paper, in the bowl or mixed with the stool.",
+      "Sharp pain during or after opening the bowel, or pain that lingers for hours afterwards.",
+      "A lump at the anus, discharge, persistent wetness or itching that keeps returning.",
+      "Repeated painful swelling near the anus (it may settle and flare again) or a dimple/swelling above the cleft with discharge.",
+      "Narrowing or difficulty passing stool, or uncertainty about any of the above.",
+    ],
+    redFlagsTitle: "Urgent symptoms — seek emergency care",
+    redFlagsLead:
+      "Rectum and anal problems are usually not emergencies — but treat these as potential emergencies such as severe bleeding or an abscess:",
+    redFlags: [
+      "Heavy or continuous rectal bleeding, or passing black tarry stools.",
+      "Dizziness, fainting, racing heartbeat or marked paleness alongside bleeding.",
+      "Severe anal or pelvic pain, especially with fever (38°C or above) or a tense, tender swelling.",
+      "Unable to pass urine, or spreading redness, swelling and pain around the anus with fever.",
+      "Vomiting with abdominal swelling and inability to pass stool or wind.",
+    ],
+    redFlagsAction:
+      "Go to the hospital emergency department immediately; do not wait for clinic hours or WhatsApp replies. Severe bleeding or an abscess needs same-day hospital care.",
+    optionsTitle: "Care pathway: assessment first, treatment second",
+    optionsLead: "Treatment is matched to the condition — laser is one tool, not the answer to everything:",
+    options: [
+      {
+        title: "1. History, examination & tests when needed",
+        body: "A careful history and gentle examination (± proctoscopy) identify the condition. Colonoscopy or other tests are arranged when indicated — for example persistent bleeding, a change in bowel habit, or age and family-history factors.",
+      },
+      {
+        title: "2. Conservative & medical care",
+        body: "Fibre, fluids, stool softeners, ointments, sitz baths and treating constipation settle many piles and fissures without surgery. This is often the first step — and sometimes the only step needed.",
+      },
+      {
+        title: "3. Laser & minimally invasive treatment",
+        body: "Laser treatment can suit selected piles, fistula and pilonidal cases when the anatomy allows: smaller wounds and less post-procedure pain for the right candidates. Selection happens after examination — laser is not automatically the better option.",
+      },
+      {
+        title: "4. Standard (open) surgery when needed",
+        body: "Haemorrhoidectomy, fissure surgery, fistula surgery or pilonidal excision remain the right choice for many patients. Benefits, wound care, recovery and recurrence risks are compared openly during consent.",
+      },
+    ],
+    prepareTitle: "What to bring & how to prepare",
+    prepareLead: "For your first CMC colorectal & anal visit:",
+    prepare: [
+      "A clear history of the symptom: when it started, how often, and what makes it better or worse.",
+      "Your medicines — especially blood-thinning medicines and iron — and anything you have already tried.",
+      "Previous colonoscopy/proctoscopy or anal surgery reports, if any.",
+      "Your top questions about pain, recovery time, recurrence and follow-up.",
+    ],
+    faqTitle: "Rectum & anal questions patients ask",
+    faqs: [
+      {
+        q: "Is every bleeding from the anus piles?",
+        a: "No. Bleeding commonly comes from piles or a fissure, but it can have other causes. It is only 'piles' once an examination says so — and if bleeding persists or returns, or your bowel habit has changed, further tests may be needed to check the rest of the bowel.",
+      },
+      {
+        q: "Is laser better than standard surgery?",
+        a: "Neither is better for everyone. Laser can mean smaller wounds and less pain for selected piles, fistula and pilonidal cases; standard surgery is more appropriate for others. The honest choice depends on examination findings — the right procedure for your condition beats the newest one.",
+      },
+      {
+        q: "Will the problem come back after treatment?",
+        a: "Recurrence is possible with any of these conditions. The risk depends on the condition, the technique, and on keeping the stool soft and the area clean afterwards. Expected recurrence and how to reduce it are discussed openly before any procedure.",
+      },
+      {
+        q: "How is recovery after these procedures?",
+        a: "Most patients go home the same day. Discomfort, sitz baths and stool softeners are part of the first days; healing takes weeks, and anal or pilonidal wounds can take longer than patients expect. Exact expectations depend on the procedure and are explained during consent.",
+      },
+      {
+        q: "Do I need a colonoscopy?",
+        a: "Not always. It is considered when bleeding persists or returns, with a change in bowel habit, or with age and family-history factors. The decision is made in clinic after examination — not automatically for every symptom.",
+      },
+      {
+        q: "What if it is an abscess?",
+        a: "A tense, tender swelling with fever needs same-day hospital assessment — abscesses are drained in hospital, not treated with ointments. Do not wait for clinic hours if this is happening now.",
+      },
+    ],
+    ctaTitle: "Book an honest assessment",
+    ctaBody:
+      "Request a colorectal & anal consultation at CMC Private Hospital, Koya Street, Erbil. The booking form opens with this service preselected.",
+    whatsappPrefill:
+      "Hello Dr. Harman's clinic, I would like to request a colorectal & anal consultation appointment (via the rectum/anal guide).",
+    schemaConditionName: "Hemorrhoids",
+    schemaConditionAlt: ["Anal fissure", "Anal fistula", "Anal stenosis", "Pilonidal disease", "مایەسیری", "ناسور"],
+    schemaProcedureName: "Hemorrhoid and anal surgery",
+    schemaProcedureDescription:
+      "Conventional and laser treatment of hemorrhoids, anal fissure, anal fistula, anal stenosis and pilonidal disease, selected individually after clinical examination, with wound-care and follow-up instructions.",
+    schemaBodyLocation: "Rectum and anus",
+  },
+  ku: {
+    metaTitle: "چارەسەری کێشەکانی کۆم و رێکە، بە شێوازی ئاسایی و بە لەیزەر | د. هەرمان صابر نانەکەلی",
+    metaDescription:
+      "مایەسیری، ناسور، درزی کۆم، شەقبووونی کۆم، کیسەی مووینە (ناسور) — بە شێوازی نەشتەرگەری ئاسایه و بە لەیزەر لە نەخۆشخانەی تایبەتی CMC، شەقامی کۆیە، هەولێر لەگەڵ د. هەرمان صابر نانەکەلی (FICMS-GS، FICS). سەرەتا هەڵسەنگاندن.",
+    keywords: [
+      "مایەسیری هەولێر",
+      "ناسور ڕێکە هەولێر",
+      "درزی کۆم هەولێر",
+      "کیسەی مووینە هەولێر",
+      "چارەسەری کۆم و رێکە هەولێر",
+    ],
+    eyebrow: "نەشتەرگەری کۆم و رێکە · ڕێنمایی نەخۆش",
+    h1: "چارەسەری کێشەکانی کۆم و رێکە، بە شێوازی ئاسایی و بە لەیزەر",
+    lead:
+      "مایەسیری، ناسور، درزی کۆم، شەقبووونی کۆم، کیسەی مووینە (ناسور) — بە شێوازی نەشتەرگەری ئاسایه و بە لەیزەر دەچارەسەردرێن؛ هەڵبژاردنی چارەسەری گونجاو بەپێی جۆری کێشەکە، ئەنجامی پیشانەکە و ماوەی نیشانەکان دیار دەکرێت. زۆر کێشە بەبێ نەشتەرگەری چاک دەبن — سەرەتا هەڵسەنگاندن.",
+    credentialNote: "بۆردی عێراقی (FICMS-GS) · FICS · پسپۆری نەشتەرگەری گشتی و نەشتەرگەری بە نازوور (لاپرۆسکۆپ)",
+    overviewTitle: "کێشەکانی کۆم و رێکە چین؟",
+    overview: [
+      "کێشەکانی کۆم و رێکە زۆر باوە و چارەسەریان هەیە: خوێن لەگەڵ جوڵە، ئازار لە کاتی جوڵەکردن یان دوای ئەوە، گرێ، خەڵە یان تەریی بەردەوام، یان وشکبوونەیەکی ئازاردار لە سەرووی شەقام — هەموویان هۆکاری سەردانی نۆرینگەن.",
+      "هەمان نیشانە دەتوانێت هۆکارەکانی جیاواز هەبێت — خوێنەکە بە خۆی «مایەسیری» نییە، و گرێیەکی بچووکیش بە خۆی زیانلێک نییە. تەنها پیشانەی ڕاستەوخۆ (± ئەندۆسکۆپی ڕێکە) جیاکردنەوە دەکات؛ لە چاتدا ناتوانرێت.",
+      "کاتێک خوێنەکە بەردەوام بێت یان بگەڕێتەوە، یان ڕێژەی جوڵەکردن گۆڕبێت، لەوانەیە پشکنینی زیاتر وەک کۆلۆنۆسکۆپی پێشنیار بکرێت بۆ پشکنینی ڕیخۆڵەیەکە — ئەمە لە نۆرینگەدا بەپێی تەمەن و مێژووت بڕیار دەکرێت.",
+    ],
+    symptomsTitle: "کەی سەردانی نۆرینگە بەسوودە؟",
+    symptomsLead: "ئەگەر یەکێک یان زیاتر لەم دۆخانەت هەیە، هەڵسەنگاندن بکە:",
+    symptoms: [
+      "خوێن لەگەڵ جوڵە یان دوای ئەوە — لەسەر کاغەز، لەناو قاپەکەدا یان تێکەڵی جوڵەکە.",
+      "ئازاری توند لە کاتی جوڵەکردن یان دوای ئەوە، یان ئازارێک کە چەند کاتژمێرێک دەمێنێتەوە.",
+      "گرێ لە ڕێکە، خەڵە، تەریی بەردەوام یان مژوژ کە بەردەوام دەگەڕێتەوە.",
+      "وشکبوونی ئازارداری دووبارە نزیک ڕێکە (لەوانەیە ئارام بێت و دووبارە بگیرێتەوە) یان کون/وشکبوونێک لە سەرووی شەقام لەگەڵ خەڵە.",
+      "تەسکبوون یان ئاستەنگی لە جوڵەکردن، یان دڵنیانەبوون لە هەر یەکێک لەوانە.",
+    ],
+    redFlagsTitle: "نیشانە فریاکەوتنییەکان — یەکسەر بڕۆ بۆ فریاکەوتنی",
+    redFlagsLead:
+      "کێشەکانی کۆم و رێکە بەزۆری فریاکەوتنی نین — بەڵام ئەمانە وەک مەترسی جدی وەربگریت (وەک خوێنبەربوونی توند یان وشکبوونی خوێنلێکراو):",
+    redFlags: [
+      "خوێنبەربوونی توند یان بەردەوامی ڕێکە، یان کاکڵی ڕەشی زەیتوونی.",
+      "سەرگێژی، بێهۆشبوون، خێرایی لێدانی دڵ یان سپیبوونی بەرچاو لەگەڵ خوێنبەربوون.",
+      "ئازاری توندی ڕێکە یان ناو داروو، بەتایبەت لەگەڵ تا (٣٨°C یان زیاتر) یان وشکبوونیەکی توند و ئازاردار.",
+      "نەتوانینی جوڵەکردن، یان بڵاوبوونەوەی سووری، وشکبوون و ئازاری دەوروبەری ڕێکە لەگەڵ تا.",
+      "بەهۆڕینەوە لەگەڵ وشکبوونی شیکم و نەتوانینی جوڵە یان باد.",
+    ],
+    redFlagsAction:
+      "یەکسەر بڕۆ بۆ بەشی فریاکەوتنی نەخۆشخانە؛ چاوەڕێی کاتی نۆرینگە یان وەڵامی واتساپ مەکە. خوێنبەربوونی توند یان وشکبوونی خوێنلێکراو پێویستی بە چارەسەری هەمان ڕۆژ هەیە.",
+    optionsTitle: "ڕێڕەوی چارەسەر: سەرەتا هەڵسەنگاندن، پاشان چارەسەر",
+    optionsLead: "چارەسەر بەپێی کێشەکە هەڵدەبژێردرێت — لەیزەر ئامێرێکیە، نەک وەڵامی هەموو شتێک:",
+    options: [
+      {
+        title: "١. مێژوو، پیشانە و پشکنین کاتێک پێویست بوو",
+        body: "مێژووی ورد و پیشانەی مەسکینانه (± ئەندۆسکۆپی ڕێکە) جۆری کێشەکە دیار دەکات. کۆلۆنۆسکۆپی یان پشکنینی تر کاتێک پێویست بوو ڕێک دەکرێن — وەک خوێنبەربوونی بەردەوام، گۆڕینی ڕێژەی جوڵەکردن، یان پێوەستی تەمەن و مێژووی خێزانەکەت.",
+      },
+      {
+        title: "٢. چارەسەری ڕێکخراوی نانەشتەرگەری و دەرمانی",
+        body: "خۆراکی ڕیشاوی، ئاو، نەرمکەرەوەی جوڵە، مەرھەم، دارۆکەی گەرم و چارەسەری قەبووکردن زۆر مایەسیری و درزی بەبێ نەشتەرگەری چاک دەکات. ئەمە زۆرجار یەکەم هەنگاوە — و هەندێک جار تەنها هەنگاو.",
+      },
+      {
+        title: "٣. چارەسەری لەیزەر و کەم ئازار",
+        body: "چارەسەری لەیزەر دەتوانێت بۆ هەندێک مایەسیری، ناسور و کیسەی مووینەی گونجاو بێت کاتێک کەلیپی لەش ڕێگە بدات: برینی بچووکتر و ئازاری کەمتر دوای چارەسەر بۆ ئەو کەسانەی گونجاون. هەڵبژاردن دوای پیشانە دەکرێت — لەیزەر بە خۆی هەڵبژاردەی باشتر نییە.",
+      },
+      {
+        title: "٤. نەشتەرگەری ئاسایی (کراوە) کاتێک پێویست بوو",
+        body: "لابردنی مایەسیری، نەشتەرگەری درزی، نەشتەرگەری ناسور یان لابردنی کیسەی مووینە هێشتا هەڵبژاردەی ڕاستن بۆ زۆر نەخۆش. سوود، چاودێری برین، چاکبوونەوە و مەترسی گەڕانەوە بە ڕوونی لە کاتی ڕازیمەندیدا دەخرێنە ڕوو.",
+      },
+    ],
+    prepareTitle: "چی بهێنیت و چۆن ئامادە بیت",
+    prepareLead: "بۆ سەردانی یەکەمی کۆم و رێکە لە CMC:",
+    prepare: [
+      "مێژووی ڕوونی نیشانەکە: کەی دەستی پێکرد، چەند جار، چی باشی دەکات یان خراپتری دەکات.",
+      "لیستی دەرمانەکانت — بەتایبەت تەنککەرەوەی خوێن و ئاسن — و هەر شتێکی تاقیت کردووەتەوە.",
+      "ڕاپۆرتی کۆلۆنۆسکۆپی/ئەندۆسکۆپی پێشوو یان نەشتەرگەری ڕێکە، ئەگەر هەبووە.",
+      "گرنگترین پرسیارەکانت دەربارەی ئازار، کاتی چاکبوونەوە، گەڕانەوە و چاودێری.",
+    ],
+    faqTitle: "پرسیارە باوەکان دەربارەی کۆم و رێکە",
+    faqs: [
+      {
+        q: "ئایا هەموو خوێنێکی ڕێکە مایەسیرییە؟",
+        a: "نەخێر. خوێن زۆرجار لە مایەسیری یان درزی دێت، بەڵام هۆکاری تری دەبێت. تەنها دوای ئەوەی پیشانە بڵێت «مایەسیرییە» — و ئەگەر خوێنەکە بەردەوام بوو یان گەڕایەوە، یان ڕێژەی جوڵەکردن گۆڕا، لەوانەیە پشکنینی زیاتر پێویست بێت.",
+      },
+      {
+        q: "ئایا لەیزەر باشترە یان نەشتەرگەری ئاسایی؟",
+        a: "هیچیان بۆ هەموو کەس باشتر نییە. لەیزەر دەتوانێت برینی بچووکتر و ئازاری کەمتر بێت بۆ هەندێک مایەسیری، ناسور و کیسەی مووینەی گونجاو؛ نەشتەرگەری ئاسایی بۆ ئەوانی تر گونجاوترە. هەڵبژاردنی ڕاست لەسەر ئەنجامی پیشانەکە دانراوە — نەشتەرگەرییەکی گونجاوی کێشەکەت باشترە لە نوێترینە.",
+      },
+      {
+        q: "ئایا کێشەکە دووبارە دەگەڕێتەوە دوای چارەسەر؟",
+        a: "گەڕانەوە لەسەر هەموو ئەم کێشانەیە گونجاوە. مەترسی بەپێی جۆری کێشە، شێوازی چارەسەر، و نەرم نگەداشتنی جوڵە و پاکیی شوێنەکە دەگۆڕێت. ڕێژەی چاوەڕوانکراوی گەڕانەوە و چۆنیەتی کەمکردنەوەی پێش هەر چارەسەرێک بە ڕوونی دەخرێتە ڕوو.",
+      },
+      {
+        q: "چاکبوونەوە دوای ئەم چارەسەرانە چۆنە؟",
+        a: "زۆربەی نەخۆشان هەمان ڕۆژ دەچنە ماڵەوە. ئازاری کەم، دارۆکەی گەرم و نەرمکەرەوەی جوڵە بەشێکی ڕۆژەکانی یەکەمن؛ شیاکردنەوە هەفتەکان دەخایەنێت، و برینی ڕێکە یان کیسەی مووینە لەوانەیە درێژتر خایەنێت لەوەی نەخۆش چاوەڕوانی دەکات.",
+      },
+      {
+        q: "ئایا پێویستم بە کۆلۆنۆسکۆپییە؟",
+        a: "هەمیشە نا. کاتێک خوێنەکە بەردەوام بێت یان بگەڕێتەوە، گۆڕینی ڕێژەی جوڵەکردن هەبێت، یان پێوەستی تەمەن و مێژووی خێزانەکەت هەبێت بیر دەکرێتەوە. بڕیار لە نۆرینگەدا دوای پیشانە دەکرێت — نەک بۆ هەموو نیشانەیەک.",
+      },
+      {
+        q: "ئەگەر خوێنلێکراو بوو چی؟",
+        a: "وشکبوونیەکی توند و ئازاردار لەگەڵ تا پێویستی بە هەڵسەنگاندنی هەمان ڕۆژ هەیە — خوێنلێکراو لە نەخۆشخانەدا دەکرێتەوە، نەک بە مەرھەم. ئەگەر ئێستا ڕوودەدات چاوەڕێی کاتی نۆرینگە مەکە.",
+      },
+    ],
+    ctaTitle: "هەڵسەنگاندنێکی ڕاستگۆ داوا بکە",
+    ctaBody:
+      "داواکاری نۆرەی کۆم و رێکە لە نەخۆشخانەی تایبەتی CMC، شەقامی کۆیە، هەولێر بکە. فۆڕمی نۆرە بە هەڵبژاردنی ئەم خزمەتگوزارییە دەکرێتەوە.",
+    whatsappPrefill:
+      "سڵاو نۆرینگەی د. هەرمان، دەمەوێت نۆرەی چارەسەری کۆم و رێکە بکەم (لە ڕێنمایی کۆم و رێکەوە).",
+    schemaConditionName: "Hemorrhoids",
+    schemaConditionAlt: ["Anal fissure", "Anal fistula", "Anal stenosis", "Pilonidal disease", "مایەسیری", "ناسور"],
+    schemaProcedureName: "Hemorrhoid and anal surgery",
+    schemaProcedureDescription:
+      "Conventional and laser treatment of hemorrhoids, anal fissure, anal fistula, anal stenosis and pilonidal disease, selected individually after clinical examination, with wound-care and follow-up instructions.",
+    schemaBodyLocation: "Rectum and anus",
+  },
+  ar: {
+    metaTitle: "علاج مشاكل المستقيم والشرج — بالجراحة التقليدية وبالليزر | د. هەرمان صابر",
+    metaDescription:
+      "البواسير، الشرخ، الناسور، تضيق الشرج والكيس الشعراني (الناسور) — بالجراحة التقليدية وبالليزر في مستشفى CMC شارع كويه، أربيل مع د. هەرمان صابر نانەکەلی (FICMS-GS، FICS). التقييم أولاً.",
+    keywords: [
+      "علاج البواسير بالليزر أربيل",
+      "جراحة البواسير أربيل",
+      "الشرخ الشرجي أربيل",
+      "الناسور الشرجي أربيل",
+      "الكيس الشعراني أربيل",
+    ],
+    eyebrow: "جراحة المستقيم والشرج · دليل المريض",
+    h1: "علاج مشاكل المستقيم والشرج — بالجراحة التقليدية وبالليزر في أربيل",
+    lead:
+      "البواسير، الشرخ، الناسور، تضيق الشرج والكيس الشعراني (الناسور) تُعالج بالجراحة التقليدية أو بالليزر — والخيار الصحيح يعتمد على الحالة الدقيقة ونتائج الفحص ومدة الأعراض. كثير من المشاكل تُحل بدون جراحة؛ التقييم أولاً.",
+    credentialNote: "البورد العراقي (FICMS-GS) · FICS · أخصائي الجراحة العامة والتنظيرية",
+    overviewTitle: "ما هي مشاكل المستقيم والشرج؟",
+    overview: [
+      "مشاكل المستقيم والشرج شائعة وقابلة للعلاج: نزيف مع البراز، ألم أثناء أو بعد التبرز، كتلة أو إفرازات أو رطوبة مستمرة، أو تورم مؤلم فوق الأخدود — كلها أسباب يومية يحجز المرضى بسببها موعداً.",
+      "نفس العرض قد ينتج عن حالات مختلفة — النزيف ليس «بواسير» تلقائياً، والكتلة الصغيرة ليست ضرورةً آمنة تلقائياً. الفحص المباشر (± تنظير الشرج) هو ما يميّز بينها؛ لا يمكن في المحادثة.",
+      "عند استمرار النزيف أو عودته، أو تغير طبيعة الإخراج، قد تُنصح بفحوصات إضافية كالتنظير القولوني لفحص بقية الأمعاء — يُقرر ذلك في العيادة حسب عمرك وتاريخك والنتائج.",
+    ],
+    symptomsTitle: "متى تستحق استشارة؟",
+    symptomsLead: "فكّر في التقييم إذا انطبق عليك واحد أو أكثر مما يلي:",
+    symptoms: [
+      "نزيف مع التبرز أو بعده — على الورق، في المرحاض أو مختلطاً بالبراز.",
+      "ألم حاد أثناء التبرز أو بعده، أو ألم يستمر ساعات بعده.",
+      "كتلة عند الشرج، إفرازات، رطوبة مستمرة أو حكة متكررة.",
+      "تورم مؤلم متكرر قرب الشرج (قد يهدأ ثم يعود) أو نقرة/تورم فوق الأخدود مع إفرازات.",
+      "تضيق أو صعوبة في التبرز، أو عدم يقين حول أي مما سبق.",
+    ],
+    redFlagsTitle: "أعراض طارئة — اطلب الرعاية الطارئة",
+    redFlagsLead:
+      "مشاكل المستقيم والشرج ليست طوارئ عادةً — لكن تعامل هذه على أنها طوارئ محتملة مثل النزيف الشديد أو الخراج:",
+    redFlags: [
+      "نزيف مستقيمي شديد أو مستمر، أو براز أسود قاريّي.",
+      "دوخة، إغماء، خفقان شديد أو شحوب واضح مع النزيف.",
+      "ألم شديد في الشرج أو الحوض، خاصة مع حمى (٣٨°م أو أكثر) أو تورم مشدود مؤلم.",
+      "عدم القدرة على التبول، أو احمرار وتورم وألم ممتد حول الشرج مع حمى.",
+      "قيء مع انتفاخ البعد وعدم القدرة على إخراج براز أو غازات.",
+    ],
+    redFlagsAction:
+      "اذهب إلى قسم الطوارئ في المستشفى فوراً؛ لا تنتظر ساعات العيادة أو ردود واتساب. النزيف الشديد أو الخراج يحتاج رعاية مستشفوية في اليوم نفسه.",
+    optionsTitle: "مسار الرعاية: التقييم أولاً، العلاج ثانياً",
+    optionsLead: "العلاج يُختار حسب الحالة — الليزر أداة واحدة، وليس الجواب على كل شيء:",
+    options: [
+      {
+        title: "1. التاريخ المرضي والفحوصات عند الحاجة",
+        body: "تاريخ دقيق وفحص لطيف (± تنظير الشرج) يحدد الحالة. يُرتّب التنظير القولوني أو فحوصات أخرى عند الحاجة — مثل نزيف مستمر، تغير في طبيعة الإخراج، أو عوامل العمر والتاريخ العائلي.",
+      },
+      {
+        title: "2. الرعاية المحافظة والدوائية",
+        body: "الألياف، السوائل، ملينات البراز، المرهمات، حمامات المقعد وعلاج الإمساك تحل كثيراً من البواسير والشقوق بدون جراحة. غالباً هذه هي الخطوة الأولى — وأحياناً الخطوة الوحيدة.",
+      },
+      {
+        title: "3. العلاج بالليزر والتدخلات القليلة التوغل",
+        body: "قد يناسب الليزر حالات مختارة من البواسير والناسور والكيس الشعراني عندما تسمح البنية التشريحية: جروح أصغر وألم أقل بعد الإجراء للمرشحين المناسبين. الاختيار يتم بعد الفحص — وليس الليزر خياراً أفضل تلقائياً.",
+      },
+      {
+        title: "4. الجراحة التقليدية (المفتوحة) عند الحاجة",
+        body: "استئصال البواسير، جراحة الشرخ، جراحة الناسور أو استئصال الكيس الشعراني تبقى الخيار الصحيح لكثير من المرضى. تُقارن الفوائد والعناية بالجروح والتعافي ومخاطر العودة بوضوح أثناء الموافقة.",
+      },
+    ],
+    prepareTitle: "ماذا تحضر وكيف تستعد؟",
+    prepareLead: "لزيارتك الأولى لعيادة المستقيم والشرج في CMC:",
+    prepare: [
+      "تاريخ واضح للعرض: متى بدأ، كم مرة، وما الذي يحسّنه أو يزيده.",
+      "أدويةك — خاصة مسيّلات الدم والحديد — وكل ما جربته سابقاً.",
+      "تقارير تنظير القولون/الشرج أو جراحة الشرج السابقة، إن وُجدت.",
+      "أهم أسئلتك عن الألم، وقت التعافي، احتمال العودة والمتابعة.",
+    ],
+    faqTitle: "أسئلة شائعة عن المستقيم والشرج",
+    faqs: [
+      {
+        q: "هل كل نزيف من الشرج بواسير؟",
+        a: "لا. النزيف غالباً من البواسير أو الشرخ، لكن قد يكون له أسباب أخرى. لا يصبح «بواسير» إلا بعد أن يقول الفحص ذلك — وإذا استمر النزيف أو عاد، أو تغيرت طبيعة الإخراج، قد تحتاج فحوصات إضافية لفحص بقية الأمعاء.",
+      },
+      {
+        q: "هل الليزر أفضل من الجراحة التقليدية؟",
+        a: "لا أحدهما أفضل للجميع. قد يعني الليزر جروحاً أصغر وألماً أقل في حالات مختارة من البواسير والناسور والكيس الشعراني؛ والجراحة التقليدية أنسب لغيرها. الاختيار الصادق يعتمد على نتائج الفحص — الإجراء الصحيح لحالتك أفضل من الأحدث.",
+      },
+      {
+        q: "هل تعود المشكلة بعد العلاج؟",
+        a: "العودة ممكنة في أي من هذه الحالات. تعتمد المخاطرة على الحالة والتقنية، وعلى إبقاء البراز ليّفاً والمنطقة نظيفة بعدها. تُناقش نسبة العودة المتوقعة وكيفية تقليلها بوضوح قبل أي إجراء.",
+      },
+      {
+        q: "كيف التعافي بعد هذه الإجراءات؟",
+        a: "معظم المرضى يذهبون إلى البيت في اليوم نفسه. عدم الراحة وحمامات المقعد وملينات البراز جزء من الأيام الأولى؛ الشيء يستغرق أسابيع، وجروح الشرج أو الكيس الشعراني قد تطول أكثر مما يتوقع المرضى.",
+      },
+      {
+        q: "هل أحتاج تنظير قولوني؟",
+        a: "ليس دائماً. يُفكّر فيه عند استمرار النزيف أو عودته، مع تغير في طبيعة الإخراج، أو مع عوامل العمر والتاريخ العائلي. القرار يُتخذ في العيادة بعد الفحص — وليس تلقائياً لكل عرض.",
+      },
+      {
+        q: "ماذا لو كان خراجاً؟",
+        a: "تورم مشدود مؤلم مع حمى يحتاج تقييماً في اليوم نفسه — الخراجات تُصرّف في المستشفى، لا تُعالج بالمرهمات. لا تنتظر ساعات العيادة إذا كان يحدث الآن.",
+      },
+    ],
+    ctaTitle: "احجز تقييماً صادقاً",
+    ctaBody:
+      "اطلب موعد استشارة المستقيم والشرج في مستشفى CMC الأهلي، شارع كويه، أربيل. يفتح نموذج الحجز مع تحديد هذه الخدمة مسبقاً.",
+    whatsappPrefill:
+      "مرحباً عيادة د. هەرمان، أود طلب موعد استشارة لمشاكل المستقيم والشرج (عبر الدليل).",
+    schemaConditionName: "Hemorrhoids",
+    schemaConditionAlt: ["Anal fissure", "Anal fistula", "Anal stenosis", "Pilonidal disease", "مایەسیری", "ناسور"],
+    schemaProcedureName: "Hemorrhoid and anal surgery",
+    schemaProcedureDescription:
+      "Conventional and laser treatment of hemorrhoids, anal fissure, anal fistula, anal stenosis and pilonidal disease, selected individually after clinical examination, with wound-care and follow-up instructions.",
+    schemaBodyLocation: "Rectum and anus",
+  },
+};
+
 export const CONDITIONS: Record<ConditionSlug, Record<Lang, ConditionCopy>> = {
   gallbladder: GALLBLADDER,
   bariatric: BARIATRIC,
+  colorectal: COLORECTAL,
 };
 
 export const OTHER_CONDITION: Record<ConditionSlug, ConditionSlug> = {
   gallbladder: "bariatric",
   bariatric: "gallbladder",
+  colorectal: "gallbladder",
 };

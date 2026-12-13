@@ -34,6 +34,13 @@
 > «چارەسەری کێشەکانی کۆم و رێکە، بە شێوازی ئاسایی و بە لەیزەر» / «مایەسیری، ناسور، درزی کۆم،
 > شەقبووونی کۆم، کیسەی مووینە (ناسور)، بە شێوازی نەشتەرگەری ئاسایه و بە لەیزەر» — applied to
 > the KU service card (all surfaces) + copy deck; new clinical terms locked in the glossary.
+>
+> **Round 5 (2026-12-13) — 🆕 patient guide #3 «کێشەکانی کۆم و رێکە» built (3 locales):**
+> Uses Dr. Harman's round-4 terms verbatim (مایەسیری · ناسور · درزی کۆم · شەقبووونی کۆم ·
+> کیسەی مووینە (ناسور)). 🟡 **NEEDS REVIEW:** full KU + AR guide strings (`conditions.ts`
+> COLORECTAL block). **One glossed term to confirm:** «شەقبووونی کۆم» is rendered in EN as
+> *"anal stenosis"* and AR as *"تضيق الشرج"* — one tap to correct if the intended meaning
+> differs (KU keeps his word verbatim, zero risk).
 
 Per repo policy and the ATLAS-MD compliance gates, these agent-drafted Arabic and Kurdish
 strings ship flagged **NEEDS DOCTOR/NATIVE REVIEW**. English sources are recombinations of
