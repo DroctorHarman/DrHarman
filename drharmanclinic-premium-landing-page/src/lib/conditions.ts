@@ -443,19 +443,22 @@ const BARIATRIC: Record<Lang, ConditionCopy> = {
   en: {
     metaTitle: "Weight-Loss & Sleeve Gastrectomy Surgery in Erbil | Dr. Harman",
     metaDescription:
-      "Bariatric assessment & laparoscopic sleeve gastrectomy at CMC Hospital, Koya St, Erbil — Dr. Harman Saber Nanekeli (FICMS-GS, FICS, FLBS). BMI guide & Sat–Wed visits.",
+      "Metabolic & bariatric surgery at CMC Hospital, Koya St, Erbil — Dr. Harman Saber Nanekeli (FICMS-GS, FICS, FLBS). Sleeve, Roux-en-Y & mini gastric bypass, BPD/DS, SASI — tailored to you.",
     keywords: [
       "weight loss surgery Erbil",
       "sleeve gastrectomy Erbil",
+      "gastric bypass Erbil",
+      "mini gastric bypass Iraq",
       "bariatric surgeon Erbil",
       "بچووککردنەوەی گەدە هەولێر",
       "تكميم المعدة أربيل",
+      "تحويل مسار المعدة أربيل",
       "FLBS bariatric fellowship",
     ],
     eyebrow: "Bariatric & Metabolic Surgery · Patient Guide",
-    h1: "Weight-Loss & Sleeve Gastrectomy Surgery in Erbil",
+    h1: "Metabolic & Weight-Loss Surgery in Erbil",
     lead:
-      "Bariatric surgery is a medical treatment combined with nutrition, movement and long-term follow-up — not a quick cosmetic fix. Your assessment starts with health risks, previous weight-loss efforts and realistic, individual goals.",
+      "Our bariatric program offers the full spectrum of metabolic and bariatric procedures — sleeve gastrectomy, Roux-en-Y gastric bypass, mini (one-anastomosis) gastric bypass, and biliopancreatic diversion with duodenal switch, including combined/variant approaches, plus less common procedures such as SASI (single-anastomosis sleeve ileal) bypass. Procedure selection is tailored to each patient's anatomy, comorbidities and goals. Bariatric surgery is a medical treatment combined with nutrition, movement and long-term follow-up — not a quick cosmetic fix.",
     credentialNote: "Iraqi Board (FICMS-GS) · FICS · FLBS Fellowship in Laparoscopic Bariatric Surgery",
     overviewTitle: "Who may be considered for bariatric or metabolic surgery?",
     overview: [
@@ -500,8 +503,8 @@ const BARIATRIC: Record<Lang, ConditionCopy> = {
         body: "Keyhole surgery that reduces stomach volume into a narrow tube and alters gut-hormone signals involved in hunger. It is not reversible and requires staged post-op textures, adequate protein and long-term vitamin/mineral supplementation and blood monitoring.",
       },
       {
-        title: "4. Comparing other options & individual risk",
-        body: "Other bariatric procedures (including banding or bypass/metabolic options where appropriate) differ in reflux risk, diabetes effect, vitamin needs and reversibility. Benefits, alternatives and complications are compared openly during consent.",
+        title: "4. Gastric bypass & metabolic procedures",
+        body: "The program covers the full metabolic and bariatric spectrum: Roux-en-Y gastric bypass, mini (one-anastomosis) gastric bypass, biliopancreatic diversion with duodenal switch including combined/variant approaches, and less common procedures such as SASI (single-anastomosis sleeve ileal) bypass. Procedure selection is tailored to your anatomy, comorbidities and goals; benefits, alternatives and complications are compared openly during consent.",
       },
     ],
     prepareTitle: "What to bring & how to prepare",
@@ -531,6 +534,10 @@ const BARIATRIC: Record<Lang, ConditionCopy> = {
         a: "Important risks discussed in consent include staple-line leak, bleeding, infection, venous blood clots, dehydration, reflux, stricture and vitamin/mineral or protein deficiency, as well as anaesthetic risks. Careful preparation, early mobilisation, hydration and scheduled follow-up help reduce and detect problems early.",
       },
       {
+        q: "Which weight-loss procedure is right for me?",
+        a: "There is no single best operation for everyone. Sleeve gastrectomy, Roux-en-Y or mini (one-anastomosis) gastric bypass, biliopancreatic diversion with duodenal switch (including combined/variant approaches) and less common procedures such as SASI differ in how they affect weight, diabetes, reflux, nutrition and follow-up needs. Selection is tailored to your anatomy, comorbidities and goals after full assessment — you compare the options with the surgeon before deciding.",
+      },
+      {
         q: "Will I need vitamins and follow-up long term?",
         a: "Yes. Bariatric surgery is the start of long-term care: staged diet progression, daily protein targets, prescribed multivitamin/mineral supplements and periodic blood tests to check iron, B12, folate, vitamin D and other nutrients.",
       },
@@ -542,26 +549,28 @@ const BARIATRIC: Record<Lang, ConditionCopy> = {
       "Hello Dr. Harman's clinic, I would like to request a bariatric consultation appointment (via the weight-loss guide).",
     schemaConditionName: "Obesity",
     schemaConditionAlt: ["Severe obesity", "Metabolic syndrome", "قەڵەوی", "السمنة"],
-    schemaProcedureName: "Laparoscopic sleeve gastrectomy",
+    schemaProcedureName: "Metabolic and bariatric surgery",
     schemaProcedureDescription:
-      "Minimally invasive bariatric procedure performed after individualized medical, nutritional and anaesthesia evaluation with long-term follow-up.",
+      "Full spectrum of minimally invasive metabolic and bariatric procedures — sleeve gastrectomy, Roux-en-Y and mini (one-anastomosis) gastric bypass, biliopancreatic diversion with duodenal switch (including combined/variant approaches), and SASI bypass — selected individually after medical, nutritional and anaesthesia evaluation, with long-term follow-up.",
     schemaBodyLocation: "Stomach",
   },
   ku: {
     metaTitle: "چارەسەری قەڵەوی و بچووککردنەوەی گەدە لە هەولێر | د. هەرمان صابر",
     metaDescription:
-      "چارەسەری قەڵەوی و بچووککردنەوەی گەدە بە نازوور لە CMC کۆیە، هەولێر لای د. هەرمان صابر نانەکەلی (FICMS-GS، FICS، FLBS). پلەی BMI، ئامادەکاری و نۆرەی شەممە–چوارشەممە.",
+      "نەشتەرگەری میتابۆلیزم و قەڵەوی لە CMC کۆیە، هەولێر لای د. هەرمان صابر نانەکەلی (FICMS-GS، FICS، FLBS). سلیڤ، گۆڕینی ڕێڕەوی گەدە (بای‌پاس) و BPD/DS — بەپێی دۆخی تۆ.",
     keywords: [
       "بچووککردنەوەی گەدە هەولێر",
       "نەشتەرگەری قەڵەوی هەولێر",
+      "بای پاسی گەدە هەولێر",
+      "گۆڕینی ڕێڕەوی گەدە هەولێر",
       "چارەسەری قەڵەوی CMC",
       "هاوبەشی نەشتەرگەری قەڵەوی FLBS",
       "دکتۆر هەرمان صابر قەڵەوی",
     ],
     eyebrow: "نەشتەرگەری قەڵەوی و میتابۆلیزم · ڕێنمایی نەخۆش",
-    h1: "چارەسەری قەڵەوی و بچووککردنەوەی گەدە لە هەولێر",
+    h1: "نەشتەرگەری میتابۆلیزم و قەڵەوی لە هەولێر",
     lead:
-      "نەشتەرگەری قەڵەوی چارەسەرێکی پزیشکییە لەگەڵ ڕێژیمی خۆراک، جوڵە و چاودێری درێژخایەن — نەک ڕێگەیەکی خێرای جوانکاری. سەرەتای هەڵسەنگاندن مەترسی تەندروستی، هەوڵە پێشووکانت و ئامانجی ڕاستەقینەی تایبەت بە تۆیە.",
+      "پرۆگرامی نەشتەرگەری قەڵەویمان تەواوی جۆرە نەشتەرگەرییەکانی میتابۆلیزم و قەڵەوی دەگرێتەوە — بچووککردنەوەی گەدە (سلیڤ)، گۆڕینی ڕێڕەوی گەدەی Roux-en-Y، بچووککردنەوەی گەدەی بچووک (one-anastomosis)، و biliopancreatic diversion لەگەڵ duodenal switch، لەوانەش شێوازە تێکەڵە/جۆراوەرەکان. نەشتەرگەرییەکی کەمتر باوەش وەک SASI (single-anastomosis sleeve ileal) زیادە کردین. هەڵبژاردنی نەشتەرگەری بەپێی کەلیپی لەش، نەخۆشییەکانی هاوشێوە و ئامانجەکانی هەر نەخۆشێک دیار دەکرێت. نەشتەرگەری قەڵەوی چارەسەرێکی پزیشکییە لەگەڵ ڕێژیمی خۆراک، جوڵە و چاودێری درێژخایەن — نەک ڕێگەیەکی خێرای جوانکاری.",
     credentialNote: "بۆردی عێراقی (FICMS-GS) · FICS · FLBS هاوبەشی نەشتەرگەری قەڵەوی بە نازوور",
     overviewTitle: "کێ دەتوانێت بۆ نەشتەرگەری قەڵەوی یان میتابۆلیزم هەڵبژێردرێت؟",
     overview: [
@@ -606,8 +615,8 @@ const BARIATRIC: Record<Lang, ConditionCopy> = {
         body: "بە کونی بچووک قەبارەی گەدە دەبێتە بۆرییەکی تەسک و هۆرمۆنەکانی برسێتی دەگۆڕێت. ناگەڕێتەوە سەر خۆی و پێویستی بە قۆناغی جۆری خواردن، پڕۆتینی بەس و ڤیتامین و کانزای ڕۆژانە و پشکنینی خوێنی درێژخایەن هەیە.",
       },
       {
-        title: "٤. بەراوردکردنی هەڵبژاردەکانی تر و مەترسی تایبەت",
-        body: "جۆرە نەشتەرگەرییەکانی تر (وەک بەستنی گەدە یان گۆڕینی ڕێڕەوی میتابۆلیکی کاتێک گونجاو بێت) لە مەترسی گەڕانەوەی ترشە، کاریگەری سەر شەکرە، پێویستی ڤیتامین و گەڕانەوە سەر خۆیدا جیاوازن. سوود، هەڵبژاردەکان و ئاڵۆزییەکان بە ڕوونی لە کاتی ڕازیمەندیدا گفتوگۆیان دەکرێت.",
+        title: "٤. گۆڕینی ڕێڕەوی گەدە (بای‌پاس) و نەشتەرگەری میتابۆلیکی",
+        body: "پرۆگرامەکە تەواوی مەیدانی میتابۆلیزم و قەڵەوی دەگرێتەوە: گۆڕینی ڕێڕەوی گەدەی Roux-en-Y، بچووککردنەوەی گەدەی بچووک (one-anastomosis)، biliopancreatic diversion لەگەڵ duodenal switch لەوانەش شێوازە تێکەڵە/جۆراوەرەکان، و نەشتەرگەرییەکی کەمتر باوەش وەک SASI (single-anastomosis sleeve ileal). هەڵبژاردنی نەشتەرگەری بەپێی کەلیپی لەشت، نەخۆشییەکانی هاوشێوە و ئامانجەکانت دیار دەکرێت؛ سوود، هەڵبژاردەکان و ئاڵۆزییەکان بە ڕوونی لە کاتی ڕازیمەندیدا گفتوگۆیان دەکرێت.",
       },
     ],
     prepareTitle: "چی بهێنیت و چۆن ئامادە بیت",
@@ -637,6 +646,10 @@ const BARIATRIC: Record<Lang, ConditionCopy> = {
         a: "لە کاتی ڕازیمەندیدا مەترسی لێکەوتنەوەی هێڵی تەلبەند، خوێنبەربوون، هەوکردن، پشتەوەی خوێن لە بۆنەڕەت، ووشکبوونەوە، گەڕانەوەی ترشە، تەسکبوونەوە و کەمی ڤیتامین و کانزا و پڕۆتین و مەترسی بێهۆشکەر دەخرێنە ڕوو. ئامادەکاری باش، زوو جوڵان، شلەخواردنەوە و چاودێری خێرا بۆ کەمکردنەوە و زوو دۆزینەوەی کێشە یارمەتی دەدەن.",
       },
       {
+        q: "کام نەشتەرگەری کێش بۆ من گونجاوە؟",
+        a: "هیچ نەشتەرگەرییەکی باشترین نییە بۆ هەموو کەس. بچووککردنەوەی گەدە (سلیڤ)، گۆڕینی ڕێڕەوی گەدەی Roux-en-Y یان بچووک (one-anastomosis)، biliopancreatic diversion لەگەڵ duodenal switch (لەوانەش شێوازە تێکەڵە/جۆراوەر) و نەشتەرگەرییەکی کەمتر باوەش وەک SASI لە کاریگەریان سەر کێش، شەکرە، ترشە، خۆراک و پێویستی چاودێریدا جیاوازن. هەڵبژاردن بەپێی کەلیپی لەشت، نەخۆشییەکانت و ئامانجەکانت دوای هەڵسەنگاندنی تەواو دیار دەکرێت — هەڵبژاردەکانت لەگەڵ نەشتەرگەر گفتوگۆ دەکەیت پێش بڕیار.",
+      },
+      {
         q: "بۆ درێژخایەن پێویستم بە ڤیتامین و چاودێری دەبێت؟",
         a: "بەڵێ. نەشتەرگەری سەرەتای چاودێری درێژخایەنە: قۆناغ بە قۆناغ گۆڕینی خواردن، بڕی پڕۆتینی ڕۆژانە، ڤیتامین و کانزای نووسراو و پشکنینی خوێنی خولی بۆ ئاسن، B12، فۆلەی کەسید، ڤیتامینی D و ماددە خۆراکییەکانی تر.",
       },
@@ -648,26 +661,27 @@ const BARIATRIC: Record<Lang, ConditionCopy> = {
       "سڵاو نۆرینگەی د. هەرمان، دەمەوێت نۆرەی ڕاوێژی قەڵەوی وەربگرەم (لە ڕێنمایی قەڵەوییەوە).",
     schemaConditionName: "Obesity",
     schemaConditionAlt: ["Severe obesity", "Metabolic syndrome", "قەڵەوی", "السمنة"],
-    schemaProcedureName: "Laparoscopic sleeve gastrectomy",
+    schemaProcedureName: "Metabolic and bariatric surgery",
     schemaProcedureDescription:
-      "Minimally invasive bariatric procedure performed after individualized medical, nutritional and anaesthesia evaluation with long-term follow-up.",
+      "Full spectrum of minimally invasive metabolic and bariatric procedures — sleeve gastrectomy, Roux-en-Y and mini (one-anastomosis) gastric bypass, biliopancreatic diversion with duodenal switch (including combined/variant approaches), and SASI bypass — selected individually after medical, nutritional and anaesthesia evaluation, with long-term follow-up.",
     schemaBodyLocation: "Stomach",
   },
   ar: {
     metaTitle: "جراحة السمنة وتكميم المعدة بالمنظار في أربيل | د. هەرمان صابر",
     metaDescription:
-      "تقييم السمنة وتكميم المعدة بالمنظار في مستشفى CMC شارع كويه، أربيل مع د. هەرمان صابر نانەکەلی (FICMS-GS، FICS، FLBS). معايير BMI والحجز السبت–الأربعاء 16:00–19:30.",
+      "جراحة الاستقلاب والسمنة في مستشفى CMC شارع كويه، أربيل مع د. هەرمان صابر نانەکەلی (FICMS-GS، FICS، FLBS). تكميم المعدة، تحويل مسار Roux-en-Y والمصغر، BPD/DS وSASI — مختارة لحالتك.",
     keywords: [
       "تكميم المعدة أربيل",
+      "تحويل مسار المعدة أربيل",
       "جراحة السمنة أربيل",
       "علاج السمنة CMC",
       "زمالة جراحة السمنة بالمنظار FLBS",
       "دكتور هەرمان صابر السمنة",
     ],
     eyebrow: "جراحة السمنة والاستقلاب · دليل المريض",
-    h1: "جراحة السمنة وتكميم المعدة بالمنظار في أربيل",
+    h1: "جراحة الاستقلاب والسمنة في أربيل",
     lead:
-      "جراحة السمنة علاج طبي يترافق مع التغذية والحركة والمتابعة طويلة الأمد — وليست حلاً تجميلياً سريعاً. يبدأ التقييم بمخاطر صحتك ومحاولاتك السابقة وأهداف واقعية خاصة بك.",
+      "برنامج جراحات السمنة والتمثيل الغذائي لدينا يقدم الطيف الكامل من العمليات — تكميم المعدة، تحويل مسار المعدة Roux-en-Y، التحويل المصغر (one-anastomosis)، وتحويل البنكرياس والصفراء مع التحويل الثنائي للعفج (duodenal switch) بما في ذلك الأساليب المدمجة/المتعددة، إضافة إلى عمليات أقل شيوعًا مثل تحويل SASI (single-anastomosis sleeve ileal). يتم اختيار العملية بعناية وفق تشريح المريض وأمراضه المصاحبة وأهدافه. جراحة السمنة علاج طبي يترافق مع التغذية والحركة والمتابعة طويلة الأمد — وليست حلاً تجميلياً سريعاً.",
     credentialNote: "البورد العراقي (FICMS-GS) · FICS · FLBS زمالة جراحة السمنة بالمنظار",
     overviewTitle: "من قد يُرشَّح لجراحة السمنة أو الاستقلاب؟",
     overview: [
@@ -712,8 +726,8 @@ const BARIATRIC: Record<Lang, ConditionCopy> = {
         body: "جراحة بجروح صغيرة تحوّل المعدة إلى أنبوب ضيق وتؤثر في إشارات هرمونات الجوع. لا يمكن عكسها، وتتطلب مراحل غذائية متدرجة وبروتيناً كافياً ومكملات فيتامينات ومعادن وتحاليل دورية طويلة الأمد.",
       },
       {
-        title: "4. مقارنة الخيارات الأخرى والمخاطر الفردية",
-        body: "تختلف الإجراءات الأخرى (بما فيها ربط المعدة أو خيارات المجازة/الاستقلاب عند الملاءمة) في خطر الارتجاع وتأثير السكري واحتياج الفيتامينات وقابلية العكس. تُشرح الفوائد والبدائل والمضاعفات بصراحة أثناء الموافقة المستنيرة.",
+        title: "4. تحويل مسار المعدة والعمليات الاستقلابية",
+        body: "يغطي البرنامج الطيف الكامل لجراحات الاستقلاب والسمنة: تحويل مسار المعدة Roux-en-Y، التحويل المصغر (one-anastomosis)، تحويل البنكرياس والصفراء مع التحويل الثنائي للعفج بما في ذلك الأساليب المدمجة/المتعددة، وعمليات أقل شيوعًا مثل تحويل SASI (single-anastomosis sleeve ileal). يتم اختيار العملية وفق تشريحك وأمراضك المصاحبة وأهدافك؛ وتُناقش الفوائد والبدائل والمضاعفات بصراحة أثناء الموافقة المستنيرة.",
       },
     ],
     prepareTitle: "ماذا تحضر وكيف تستعد؟",
@@ -743,6 +757,10 @@ const BARIATRIC: Record<Lang, ConditionCopy> = {
         a: "تشمل المخاطر المهمة التي تُناقش في الموافقة: تسريب خط التدبيس، النزف، الالتهاب، الجلطات الوريدية، الجفاف، الارتجاع، التضيق ونقص الفيتامينات والمعادن أو البروتين إضافة إلى مخاطر التخدير. يساعد التحضير الجيد والحركة المبكرة وشرب السوائل والمتابعة المنتظمة على تقليل المشاكل وكشفها مبكراً.",
       },
       {
+        q: "ما العملية المناسبة لإنقاص الوزن بالنسبة لي؟",
+        a: "لا توجد عملية واحدة مثالية للجميع. تكميم المعدة، تحويل مسار المعدة Roux-en-Y أو المصغر (one-anastomosis)، تحويل البنكرياس والصفراء مع التحويل الثنائي للعفج (بما في ذلك الأساليب المدمجة/المتعددة) وعمليات أقل شيوعًا مثل تحويل SASI تختلف في تأثيرها على الوزن والسكري والارتجاع والتغذية واحتياجات المتابعة. يُختار ما يناسبك وفق تشريحك وأمراضك المصاحبة وأهدافك بعد تقييم كامل — وتقارن الخيارات مع الجراح قبل اتخاذ القرار.",
+      },
+      {
         q: "هل سأحتاج إلى فيتامينات ومتابعة مدى الحياة؟",
         a: "نعم. الجراحة بداية رعاية طويلة الأمد تشمل تدرج القوام الغذائي، هدف البروتين اليومي، مكملات الفيتامينات والمعادن الموصوفة، وتحاليل دورية للحديد وB12 والفولات وفيتامين D وغيرها.",
       },
@@ -754,9 +772,9 @@ const BARIATRIC: Record<Lang, ConditionCopy> = {
       "مرحباً عيادة د. هەرمان، أود طلب موعد استشارة لجراحة السمنة (عبر دليل السمنة).",
     schemaConditionName: "Obesity",
     schemaConditionAlt: ["Severe obesity", "Metabolic syndrome", "قەڵەوی", "السمنة"],
-    schemaProcedureName: "Laparoscopic sleeve gastrectomy",
+    schemaProcedureName: "Metabolic and bariatric surgery",
     schemaProcedureDescription:
-      "Minimally invasive bariatric procedure performed after individualized medical, nutritional and anaesthesia evaluation with long-term follow-up.",
+      "Full spectrum of minimally invasive metabolic and bariatric procedures — sleeve gastrectomy, Roux-en-Y and mini (one-anastomosis) gastric bypass, biliopancreatic diversion with duodenal switch (including combined/variant approaches), and SASI bypass — selected individually after medical, nutritional and anaesthesia evaluation, with long-term follow-up.",
     schemaBodyLocation: "Stomach",
   },
 };

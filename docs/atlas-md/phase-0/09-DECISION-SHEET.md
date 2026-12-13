@@ -36,6 +36,7 @@ clinic's numbers, and the name of an AR/KU native clinical reviewer for translat
 | 4 | **Budget = $0 until chosen** — no ad spend, no paid tools are activated in the sprint | Ads/CRM start later | Decision C |
 | 5 | Booking notifications may go to a **webhook of Dr. Harman's choosing** (Telegram/Make/WhatsApp); symptom notes excluded | Alerts route elsewhere | Provide the webhook on GO |
 | 6 | Bariatric procedures published = those on the live site (**sleeve gastrectomy, gastric banding**); the mandate mentions "bypass" — **not published until Dr. Harman confirms** he performs it | Miss a procedure page or misrepresent scope | One word: "bypass yes/no" |
+   → ✅ **RESOLVED 2026-12-13:** full metabolic & bariatric spectrum confirmed (sleeve, RYGB, mini/OAGB, BPD/DS incl. variants, SASI) — published across the site. Gastric banding pending one-tap confirm (kept as "selected cases" meanwhile). |
 | 7 | All **Arabic + Kurdish** content ships tagged `NEEDS DOCTOR REVIEW` until a native clinical reviewer signs off (repo house rule) | Unreviewed translations stay unpublished | Name a reviewer |
 | 8 | Transplant content always frames Dr. Harman as **Fellow (2025–present, in training)** — never an independent transplant surgeon | — (non-negotiable compliance rule) | — |
 | 9 | Clinic slot logic: new consult 20 min, follow-up 10 min (sprint item for scheduler import) | Slot templates need edit | Reply with real durations |
