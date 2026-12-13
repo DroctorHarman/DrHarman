@@ -86,6 +86,31 @@ below and the review process.
 | Mammography / levothyroxine / FNA | مامۆگرافی · حەبی هۆرمۆن (levothyroxine) · بایۆپسی (FNA) | الماموغرافيا · Levothyroxine · الخزعة | 🟡 loanwords proposed |
 | Nipple (tip) | سەری مەمک (descriptive) | الحلمة | 🟡 proposed |
 
+## Guides #10–12 terms — Laparoscopy · Wounds · Skin & Nails (2026-12-13)
+
+**Decision (his delegation): nails merged into the skin & soft-tissue section** —
+title now «پێست، شانەی نەرم و ناوک» / "Skin, Soft Tissue & Nail Surgery" (card copy
+expanded ×3 — 🟡 one-tap to approve the renamed card).
+
+| Concept | KU (usage) | AR (MT + review pending) | Status |
+|---|---|---|---|
+| Laparoscopic surgery | **نەشتەرگەری بە نازوور** (his card + intro) · لاپرۆسکۆپ | الجراحة التنظيرية/بالمنظار | ✅ card-established |
+| Small openings | **کونی بچووک** (his card) | شقوق صغيرة | ✅ card-established |
+| Wound | **برین** (his card) | جرح | ✅ card-established |
+| Acute / chronic wounds | **برینی نوێ** · **درێژخایەن** (his card) | حادة · مزمنة | ✅ card-established |
+| Diabetic foot / pressure ulcer | **پێی شەکرە** · **برینی سەرجێ** (his card) | القدم السكري · قرحة الفراش | ✅ card-established |
+| Abscess / infection | **خوێنلێکراو** · هاودراوی | دمل · عدوى | 🟡 هاودراوی proposed |
+| Debridement | لابردنی بافتی مردوو (descriptive) | الجراحة الصغيرة/التنظيف | 🟡 proposed |
+| Skin / soft tissue | **پێست** · **شانەی نەرم** (his card) | الجلد · الأنسجة الرخوة | ✅ card-established |
+| Nail / toenail | **ناوک** · **ناوکی پێ** | الظفر · ظفر القدم | 🟡 PROPOSED (verify) |
+| Ingrown toenail | **ناوکی گیراو** + Latin pair (ingrown toenail) | الظفر النامي | 🟡 PROPOSED (verify) |
+| Nail removal / avulsion | **لابردنی ناوک** + (partial nail avulsion) | إزالة الظفر | 🟡 proposed |
+| Nail root / matricectomy | **بەری ناوک** + (matricectomy) | جذور الظفر/استئصال المصفاة | 🟡 proposed |
+| Pus / discharge | پوس (pus) pair | الصديد | 🟡 loanword |
+| Local anaesthetic | **بێهێستانی ناوەڕاست** (breast guide) | تخدير موضعي | ✅ established |
+| Lipoma / histopathology | لیپۆما (loan) · تاقیکردنەوەی تێکۆشانە (pair histopathology) | الدهون · فحص الأنسجة | 🟡 proposed |
+| Conversion to open | گۆڕین بۆ نەشتەرگەری ئاسایی | التحويل إلى المفتوح | 🟡 proposed |
+
 ## ✅ ROUND 7 resolutions (2026-12-13, Dr. Harman verbatim — authoritative)
 
 | Concept | Ruling | Applied |

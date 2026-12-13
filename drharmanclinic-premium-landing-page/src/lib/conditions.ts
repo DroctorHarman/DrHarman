@@ -13,7 +13,7 @@ import type { Lang } from "./i18n";
  * Titles and credentials use only ORCID-verified entries in lib/qualifications.ts.
  */
 
-export const CONDITION_SLUGS = ["gallbladder", "bariatric", "colorectal", "hernia", "hpb", "hiatal-hernia", "gi", "thyroid", "breast"] as const;
+export const CONDITION_SLUGS = ["gallbladder", "bariatric", "colorectal", "hernia", "hpb", "hiatal-hernia", "gi", "thyroid", "breast", "laparoscopy", "wounds", "skin"] as const;
 export type ConditionSlug = (typeof CONDITION_SLUGS)[number];
 
 export function isConditionSlug(value: string | undefined | null): value is ConditionSlug {
@@ -26,7 +26,10 @@ export function isConditionSlug(value: string | undefined | null): value is Cond
     value === "hiatal-hernia" ||
     value === "gi" ||
     value === "thyroid" ||
-    value === "breast"
+    value === "breast" ||
+    value === "laparoscopy" ||
+    value === "wounds" ||
+    value === "skin"
   );
 }
 
@@ -3161,6 +3164,1029 @@ const BREAST: Record<Lang, ConditionCopy> = {
   },
 };
 
+const LAPAROSCOPY: Record<Lang, ConditionCopy> = {
+  en: {
+    metaTitle: "Laparoscopic (Keyhole) Surgery in Erbil | Dr. Harman Saber Nanekeli",
+    metaDescription:
+      "Laparoscopic keyhole surgery in Erbil — gallbladder, hernia, appendix and abdominal operations through tiny incisions, with honest guidance on when open surgery is the better choice.",
+    keywords: [
+      "laparoscopic surgery Erbil",
+      "keyhole surgery Erbil",
+      "laparoscopy Erbil",
+      "minimally invasive surgery",
+      "laparoscopic cholecystectomy Erbil",
+    ],
+    eyebrow: "Laparoscopic Surgery · Patient Guide",
+    h1: "Laparoscopic (Keyhole) Surgery in Erbil",
+    lead:
+      "Laparoscopic surgery — keyhole surgery — works through a few tiny incisions with a camera instead of one large cut. For most abdominal operations it means less pain, smaller scars and a faster return to normal life. This guide explains how it works, what it is used for, and when an open operation is actually the safer, better choice.",
+    credentialNote: "Iraqi Board (FICMS-GS) · FICS · FMAS & DMAS in Minimal Access Surgery",
+    overviewTitle: "What is laparoscopic surgery?",
+    overview: [
+      "Instead of a long incision, the surgeon works through several small openings — a camera (laparoscope) sends a magnified image to a screen, and fine instruments do the work. The whole operation is real surgery, done with the same standards as open surgery — just through a different door.",
+      "It is used across the spectrum: gallbladder and bile-duct surgery, all types of hernia repair, appendix surgery, diagnostic laparoscopy, adhesions, stomach and bowel operations, bariatric surgery, and many emergency operations. The keyhole approach fits a great deal of general surgery.",
+      "An honest note: not every case is suited to keyhole surgery. Large tumours, severe inflammation, or many previous operations can make open surgery safer and better. If the operation is started laparoscopically and safety requires an open approach, we convert — that is a safety decision, not a failure. The plan is chosen for your case, not for the technique.",
+    ],
+    symptomsTitle: "When to book a laparoscopic surgery consultation",
+    symptomsLead: "Consider a consultation if one or more of these apply:",
+    symptoms: [
+      "You have been advised to have an abdominal operation (gallbladder, hernia, appendix, bowel) and want to understand the keyhole option.",
+      "You want a second opinion on open versus laparoscopic surgery for your case.",
+      "You have recurrent abdominal problems and a diagnostic laparoscopy has been suggested.",
+      "You are weighing recovery time and scarring alongside the medical reasons.",
+      "You have had previous abdominal surgery and want to discuss adhesions and the safest approach.",
+      "You need an honest answer about whether your case is suitable for keyhole surgery — including when it is not.",
+    ],
+    redFlagsTitle: "Urgent symptoms — seek emergency care",
+    redFlagsLead: "Most recoveries are smooth — but after any abdominal surgery, treat these as emergencies:",
+    redFlags: [
+      "Fever, worsening abdominal pain, or repeated vomiting after surgery.",
+      "Redness, swelling, or discharge from any wound.",
+      "Breathlessness, chest pain, or calf swelling (possible clot — emergency).",
+      "Abdominal pain with a rigid, tender abdomen, or inability to pass gas or stool.",
+      "Jaundice, black stools, or blood in vomit at any point.",
+    ],
+    redFlagsAction:
+      "These can be serious after any operation — open or laparoscopic. Go to the emergency department now; do not wait for clinic hours or WhatsApp replies.",
+    optionsTitle: "Care pathway: choose the right door, then operate",
+    optionsLead: "The approach follows the case — not the other way round:",
+    options: [
+      {
+        title: "Assessment & imaging",
+        body:
+          "A careful examination and your scans decide what is actually going on — and whether the keyhole route fits safely. You are told the reasoning: why laparoscopic, why open, or why either could be right in your case.",
+      },
+      {
+        title: "The laparoscopic operation",
+        body:
+          "Under general anaesthesia, a few small incisions are made, the abdomen is gently inflated for space, and the operation is performed with the camera guiding every step. Pain is usually less than open surgery and scars are small — though individual recovery varies. Conversion to open surgery, if safety requires it, is explained at consent before the day.",
+      },
+      {
+        title: "Open surgery — when it is the better choice",
+        body:
+          "Some cases are genuinely better open: very large or complex masses, severe inflammation, dense adhesions, or instability. Open surgery is not a step down — it is the right tool when it is the right tool. The oncological or safety standard never changes with the approach.",
+      },
+      {
+        title: "Recovery & follow-up",
+        body:
+          "Many keyhole operations involve a short stay or same-day discharge; larger ones need longer. You leave with written guidance on wounds, activity, pain relief and warning signs, and a follow-up appointment. Back-to-work timing is discussed honestly for your specific job and operation.",
+      },
+    ],
+    prepareTitle: "What to bring & how to prepare",
+    prepareLead: "For your first CMC laparoscopic surgery visit:",
+    prepare: [
+      "All reports and imaging discs (ultrasound, CT, X-ray) and previous operation records.",
+      "Your medicines — especially blood thinners, diabetes medicines and supplements.",
+      "A clear picture of your health: previous anaesthetics, allergies, chronic illnesses.",
+      "Your questions: why this approach for your case, the conversion plan, pain control, and realistic recovery for your work and life.",
+    ],
+    faqTitle: "Laparoscopic surgery questions patients ask",
+    faqs: [
+      {
+        q: "Is laparoscopic surgery always better than open?",
+        a: "No — it is often better, but not always. The right approach depends on the disease, the anatomy and your overall health. A surgeon who only offers one technique is answering with the technique, not with your case.",
+      },
+      {
+        q: "What happens if the operation has to be converted to open?",
+        a: "Conversion means switching to an open incision during the operation because safety requires it — for example unexpected inflammation or bleeding control. It is planned for at consent, done for your safety, and it does not mean something went wrong.",
+      },
+      {
+        q: "How painful is it, and how long is recovery?",
+        a: "Keyhole surgery usually means less post-operative pain and smaller wounds than open surgery — but every person and operation differs. Many patients are back to light activity within days to a couple of weeks; we give realistic numbers for your specific procedure at the consultation.",
+      },
+      {
+        q: "Will I have scars?",
+        a: "The incisions are small — usually a few millimetres to a centimetre — and heal well for most people, though scar healing is individual. An open operation, if needed, gives a single longer scar; placement is discussed with you.",
+      },
+      {
+        q: "Can every abdominal operation be done by keyhole?",
+        a: "No. Many can — but some operations are safer or more effective open. Knowing which is which is exactly what the assessment is for.",
+      },
+      {
+        q: "Is the surgery safe with previous operations?",
+        a: "Previous surgery can mean adhesions (scar tissue inside), which raises the difficulty of any approach. It is assessed honestly — sometimes it changes the plan to open, sometimes keyhole is still the best route with extra care.",
+      },
+    ],
+    ctaTitle: "Considering keyhole surgery — or told you need an operation?",
+    ctaBody:
+      "Bring your reports — we will look at your case honestly, explain which approach fits and why, and plan the operation around your safety: at CMC Private Hospital, Erbil.",
+    whatsappPrefill:
+      "Hello Dr. Harman's clinic, I would like to request a laparoscopic surgery consultation appointment (via the laparoscopy guide).",
+    schemaConditionName: "Abdominal surgical condition",
+    schemaConditionAlt: ["Gallstones", "Hernia", "Appendicitis"],
+    schemaProcedureName: "Laparoscopy",
+    schemaProcedureDescription: "Minimally invasive keyhole surgery of the abdomen using a camera and fine instruments.",
+    schemaBodyLocation: "Abdomen",
+  },
+  ku: {
+    metaTitle: "نەشتەرگەری بە نازوور (لاپرۆسکۆپ) لە هەولێر | د. هەرمان صابر نانەکەلی",
+    metaDescription:
+      "نەشتەرگەری بە نازوور (لاپرۆسۆکۆپ) لە هەولێر — تورەگە، فتق، ئەپەندیس و نەشتەرگەری سک بە چەند کونێکی بچووک، لەگەڵ ڕێنمایی ڕاستەقینە لەسەر ئەوەی کەی نەشتەرگەری ئاسایی هەڵبژاردنێکی باشترە.",
+    keywords: [
+      "نەشتەرگەری بە نازوور هەولێر",
+      "لاپرۆسکۆپ",
+      "نەشتەرگەری کەم ئازار",
+      "هەڵگرتنی تورەگە بە نازوور",
+    ],
+    eyebrow: "نەشتەرگەری بە نازوور · ڕێنمایی نەخۆش",
+    h1: "نەشتەرگەری بە نازوور (لاپرۆسکۆپ) لە هەولێر",
+    lead:
+      "نەشتەرگەری بە نازوور — نەشتەرگەری کونی بچووک — بە چەند کونێکی بچووک بە کامێرا کاردەکات لەجیاتی یەک برینی گەورە. بۆ زۆربەی نەشتەرگەری سک یعنی ئازاری کەمتر، چەکنی بچووکتر و گەڕانەوەی خێراتر بۆ ژیانی ئاسایی. ئەم ڕێنمایییە دەیچێنێتەوە چۆن کاردەکات، بۆ چی بەکار دێت، و کەی نەشتەرگەری ئاسایی ڕاستی هەڵبژاردنێکی سەلامەتتر و باشترە.",
+    credentialNote: "بۆردی عێراقی (FICMS-GS) · FICS · FMAS و DMAS لە نەشتەرگەری کەم ئازار",
+    overviewTitle: "نەشتەرگەری بە نازوور چییە؟",
+    overview: [
+      "لەجیاتی برینێکی درێژ، نەشتەرگەر بە چەند کونێکی بچووک کاردەکات — کامێرایەک (لاپرۆسکۆپ) وێنەیەکی گەورەکراو نیشانی شاشە دەدات، و ئامرازی نەرم کارەکە دەکات. تەواوی نەشتەرگەرییەکە نەشتەرگەرییەکی ڕاستەقینەیە، بە هەمان پەیوەندی وەک نەشتەرگەری ئاسایی — تەنها بە دەرگایەکی جیاواز.",
+      "بۆ هەموو بوارێک بەکار دێت: نەشتەرگەری تورەگە و بۆری زەرداو، چارەسەری هەموو جۆرە فتقێک، نەشتەرگەری ئەپەندیس، نەشتەرگەری پشکنینی، لێکەوتەکان، نەشتەرگەری گەدە و ڕیخۆڵە، نەشتەرگەری قەڵەوی، و زۆر نەشتەرگەری فریاکەوتنی. شێوازی کونی بچووک گونجایی زۆربەی نەشتەرگەری گشتییە.",
+      "تێبینی ڕاستەقینە: نەهەموو دۆخێک گونجای نەشتەرگەری کونی بچووکە. تومەری گەورە، هەوکردنی توند، یان نەشتەرگەری زۆری پێشتر دەکرێت نەشتەرگەری ئاسایی سەلامەتتر و باشتر بێت. ئەگەر نەشتەرگەری بە نازوور دەستپێکرا و سەلامەتی پێویستی بە شێوازی ئاسایی بوو، دەیگۆڕین — ئەوە بڕیاری سەلامەتییە، نەک شکست. پلانەکە بۆ دۆخی تۆ دیار دەکرێت، نەک بۆ تەکنیکەکە.",
+    ],
+    symptomsTitle: "کەی سەردانی ڕاوێژی نەشتەرگەری بە نازوور بەسوودە؟",
+    symptomsLead: "ڕاوێژیەک بیر لێبکەرەوە ئەگەر یەکێک یان زیاتر لەم دۆخانەت هەیە:",
+    symptoms: [
+      "پێشنیارت کراوە نەشتەرگەری سک بکەیت (تورەگە، فتق، ئەپەندیس، ڕیخۆڵە) و دەتەوێت هەڵبژاردنی کونی بچووک تێبگەیت.",
+      "دەتەوێت دوایم بیرۆکەیەکی تر لە نەشتەرگەری ئاسایی و بە نازوور بۆ دۆخی تۆ بگریتەوە.",
+      "کێشی سکی دووبارەبووەوەت هەیە و نەشتەرگەری پشکنینی پێشنیار کراوە.",
+      "کاتی چاکبوونەوە و چەکن لەگەڵ هۆکارە پزیشکییەکان کێڵ دەکەیت.",
+      "نەشتەرگەری سکی پێشترت بووە و دەتەوێت لەسەر لێکەوت و سەلامەتترین شێواز قسە بکەیت.",
+      "پێویستیت بە وەڵامێکی ڕاستەقینەیە لەسەر ئەوەی ئایا دۆخەکەت گونجای نەشتەرگەری کونی بچووکە — لەوانەشە ئەوەی نا.",
+    ],
+    redFlagsTitle: "نیشانە فریاکەوتنییەکان — یەکسەر بڕۆ بۆ فریاکەوتنی",
+    redFlagsLead: "زۆربەی چاکبوونەوەکان ئاسایین — بەڵام دوای هەر نەشتەرگەری سکێک، ئەمانە وەک فریاکەوتنی وەربگریت:",
+    redFlags: [
+      "تێکردن، زیادبوونی ئازاری سک، یان دووبارەبوونەوەی هەڵەی دوای نەشتەرگەری.",
+      "سوربوونەوە، وەرمکردن، یان دەرچوون لە هەر برینێکەوە.",
+      "کەمی هەناسە، ئازاری سینگ، یان وەرمکردنی وێچکە (لەوانەیە خوێن دەبەزێت — فریاکەوتنی).",
+      "ئازاری سک لەگەڵ سکێکی توند و هەستیار، یان نەتوانینی تێپەڕینی بای یان کاکڵ.",
+      "زەردبوونی چاو یان پێست، کاکڵی ڕەش، یان خوێن لە هەڵەییەوە لە هەر کاتێکدا.",
+    ],
+    redFlagsAction:
+      "ئەمانە دەکرێت جدی بن دوای هەر نەشتەرگەرییەک — ئاسایی یان بە نازوور. یەکسەر بڕۆ بۆ بەشی فریاکەوتنی؛ چاوەڕێی کاتی کلینیک یان وەڵامی واتساپ مەکە.",
+    optionsTitle: "ڕێڕەوی چارەسەر: دەرگای ڕاست هەڵبژێرە، پاشان نەشتەرگەری بکە",
+    optionsLead: "شێوازەکە شوێنی دۆخەکە دەکەوێت — نەک بەرەڤەری:",
+    options: [
+      {
+        title: "هەڵسەنگاندن و وێنەگرتن",
+        body:
+          "پشکنینێکی ورد و سکانەکانت دیاری دەکەن چی ڕاستی ڕوودەدات — و ئایا ڕێگای کونی بچووک بە سەلامەتی دەگونجێت. هۆکارەکەت پێدەڵێین: بۆچی بە نازوور، بۆچی ئاسایی، یان بۆچی هەردووکیان دەکرێت ڕاست بێن بۆ دۆخی تۆ.",
+      },
+      {
+        title: "نەشتەرگەری بە نازوور",
+        body:
+          "ژێر بێهێستانی گشتی، چەند کونێکی بچووک کەندەکرێن، سک بە ئارامی کرایەوە بۆ بۆشایی، و نەشتەرگەری بە ڕێنمایی کامێرا لە هەر هەنگاوێکدا جێبەجێ دەکرێت. ئازار بە ئاسایی کەمترە لە نەشتەرگەری ئاسایی و چەکنەکان بچووکن — گەرچی چاکبوونەوە بە کەس جیاوازە. گۆڕین بۆ نەشتەرگەری ئاسایی، ئەگەر سەلامەتی پێویستی ببێت، لە کاتی ڕێژەدانەوەدا پێش ڕۆژەکە ڕوون دەکرێتەوە.",
+      },
+      {
+        title: "نەشتەرگەری ئاسایی — کاتێک هەڵبژاردنێکی باشترە",
+        body:
+          "هەندێک دۆخ ڕاستی باشترن بە شێوازی ئاسایی: تومەری زۆر گەورە یان ئاڵۆز، هەوکردنی توند، لێکەوتی چڕ، یان نەدیاری. نەشتەرگەری ئاسایی هەڵەیەکی نییە — ئامرازێکی ڕاستەیە کاتێک بەراورد بکرێت. پەیوەندی ئۆنکۆلۆجی یان سەلامەتی هەرگیز لەگەڵ شێوازەکە ناگۆڕێت.",
+      },
+      {
+        title: "چاکبوونەوە و بەدواداچوون",
+        body:
+          "زۆر نەشتەرگەری کونی بچووک ماندنی کورتی نەخۆشخانە یان ڕۆژی نەشتەرگەری دەخەن؛ گەورەترەکان درێژتر. بە ڕێنماییەکی نووسراو لەسەر برینەکان، چالاکی، کەمکردنەوەی ئازار و نیشانەی ئاگاداری دەڕۆیت، و نۆرەی بەدواداچوون. کاتی گەڕانەوە بۆ کار بە ڕاستەقینە بۆ کار و نەشتەرگەری تایبەتی تۆ دەکرێتەوە.",
+      },
+    ],
+    prepareTitle: "چی بەگەڵ ببهێنیت و چۆن ئامادە بیت",
+    prepareLead: "بۆ یەکەم سەردانی نەشتەرگەری بە نازوور لە CMC:",
+    prepare: [
+      "هەموو راپۆرت و سی دیی سکان (سۆنار، CT، وێنەی وەرز) و تۆماری نەشتەرگەرییەکانی پێشتر.",
+      "لیستی دەرمانەکانت — بەتایبەت دەرمانی کێکردنەوەی خوێن، دەرمانی شەکرە و ژەمەکان.",
+      "وێنەیەکی ڕوون لە تەندروستیت: بێهێستانی پێشتر، هەستیاری، نەخۆشییەکانی درێژخایەن.",
+      "پرسیارەکانت: بۆچی ئەم شێوازە بۆ دۆخی تۆ، پلانی گۆڕین، کۆنترۆڵی ئازار، و چاکبوونەوەی ڕاستەقینە بۆ کار و ژیانت.",
+    ],
+    faqTitle: "پرسیارەکانی نەخۆش دەربارەی نەشتەرگەری بە نازوور",
+    faqs: [
+      {
+        q: "ئایا نەشتەرگەری بە نازوور هەمیشە باشترە لە ئاسایی؟",
+        a: "نەخێر — زۆرجار باشترە، بەڵام هەمیشە نا. شێوازی ڕاست بە نەخۆشییەکە، ئەندام و تەندروستی گشتیتەوە دەکرێت. نەشتەرگەرێک کە تەنها یەک تەکنیک پێشنیار دەکات، بە تەکنیکەکە وەڵام دەدات، نەک بە دۆخی تۆ.",
+      },
+      {
+        q: "ئەگەر نەشتەرگەرییەکە پێویست بوو بگۆڕدرێت بۆ ئاسایی چی ڕوودەدات؟",
+        a: "گۆڕین یعنی گۆڕینەوە بۆ برینێکی ئاسایی لە ناو نەشتەرگەرییەکەدا چونکە سەلامەتی پێویستی پێیەت — وەک هەوکردنی چاوەڕوان نەکراو یان کۆنترۆڵی خوێن. لە کاتی ڕێژەدانەوەدا بۆی پلان دەکرێت، بۆ سەلامەتیت ئەنجام دەدرێت، و نایەڵێت شتێک هەڕەشی کردووە.",
+      },
+      {
+        q: "چەند ئازارە؟ و کاتی چاکبوونەوە چەندە؟",
+        a: "نەشتەرگەری بە نازوور بە ئاسایی ئازاری کەمتری دوای نەشتەرگەری هەیە و برینەکان بچووکترن لە ئاسایی — بەڵام هەر کەس و هەر نەشتەرگەرییەک جیاوازە. زۆر نەخۆش لە چەند ڕۆژەوە تا چەند هەفتەیەکدا بۆ چالاکی سووک دەگەڕێنەوە؛ ژمارەی ڕاستەقینە بۆ دەستکردە تایبەتی تۆ لە ڕاوێژییەکەدا دەڵێین.",
+      },
+      {
+        q: "ئایا چەکنم هەیە؟",
+        a: "کەوتەکان بچووکن — بە ئاسایی چەند میلیمەترەوە تا یەک سانتیمەتر — و بۆ زۆربەی خەڵک باش دەچاکێت، گەرچی چاکبوونەوەی چەکن کەسییە. ئەگەر نەشتەرگەری ئاسایی پێویست بوو، یەک چەکنی درێژتر دەبێتەوە؛ شوێنەکە لەگەڵت دەکرێتەوە.",
+      },
+      {
+        q: "ئایا هەموو نەشتەرگەری سکێک دەکرێت بە کونی بچووک بکرێت؟",
+        a: "نەخێر. زۆریان دەکرێت — بەڵام هەندێک نەشتەرگەری سەلامەتتر یان کاریگەرترن بە شێوازی ئاسایی. ناسینەوەی ئەوەی کامیان ڕاستە ڕاستی ئەوەیەی هەڵسەنگاندن بۆیە.",
+      },
+      {
+        q: "ئایا نەشتەرگەرییەکە سەلامەتە لەگەڵ نەشتەرگەری پێشتر؟",
+        a: "نەشتەرگەری پێشتر دەکرێت لێکەوت دروست بکات (بافتی چەکن لە ناو سکدا)، کە ئاڵۆزی هەر شێوازێک بەرز دەبات. بە ڕاستەقینە هەڵسەنگاندن دەکرێت — هەندێک جار پلان دەگۆڕێت بۆ ئاسایی، هەندێک جاریش کونی بچووک هێشتا باشترین ڕێگایە بە وردی زیاتر.",
+      },
+    ],
+    ctaTitle: "بیر دەکەیتەوە نەشتەرگەری کونی بچووک — یان پێشکەشکراویت نەشتەرگەری بکات؟",
+    ctaBody:
+      "ڕاپۆرتەکانەکانت بەگەڵ ببهێنە — بە ڕاستەقینە سەیری دۆخی تۆ دەکەین، ڕوون دەکەینەوە کام شێواز گونجایە و بۆچی، و نەشتەرگەری بەسەر سەلامەتیت ڕێکدەخەین: لە نەخۆشخانەی تایبەتی CMC، هەولێر.",
+    whatsappPrefill: "سڵاو کلینیک د. هەرمان، دەمەوێت نۆرەیەکی ڕاوێژی نەشتەرگەری بە نازوور داوا بکەم (بە ڕێنمایی نەشتەرگەری بە نازوور).",
+    schemaConditionName: "Abdominal surgical condition",
+    schemaConditionAlt: ["Gallstones", "Hernia", "Appendicitis"],
+    schemaProcedureName: "Laparoscopy",
+    schemaProcedureDescription: "Minimally invasive keyhole surgery of the abdomen using a camera and fine instruments.",
+    schemaBodyLocation: "Abdomen",
+  },
+  ar: {
+    metaTitle: "الجراحة التنظيرية (بالمنظار) في أربيل | د. هرمان صابر نانەکەلی",
+    metaDescription:
+      "الجراحة بالمنظار في أربيل — المرارة، الفتوق، الزائدة وعمليات البطن عبر شقوق صغيرة، مع إرشاد صادق متى تكون الجراحة المفتوحة الخيار الأفضل.",
+    keywords: [
+      "الجراحة التنظيرية أربيل",
+      "جراحة بالمنظار",
+      "التنظير البصري",
+      "الجراحة قليلة التدخل",
+    ],
+    eyebrow: "الجراحة التنظيرية · دليل المريض",
+    h1: "الجراحة التنظيرية (بالمنظار) في أربيل",
+    lead:
+      "الجراحة التنظيرية — الجراحة بالمنظار — تتم عبر شقوق صغيرة بكاميرا بدلاً من شق واحد كبير. في معظم عمليات البطن تعني ألماً أقل، وندبات أصغر، وعودة أسرع للحياة الطبيعية. يشرح هذا الدليل كيف تعمل، ومتى تُستخدم، ومتى تكون الجراحة المفتوحة فعلاً الخيار الآمن والأفضل.",
+    credentialNote: "البورد العراقي (FICMS-GS) · FICS · زمالة ودبلوم الجراحة قليلة التدخل (FMAS، DMAS)",
+    overviewTitle: "ما هي الجراحة التنظيرية؟",
+    overview: [
+      "بدلاً من شق طويل، يعمل الجرّاح عبر عدة فتحات صغيرة — كاميرا (منظار) ترسل صورة مكبّرة إلى شاشة، وأدوات دقيقة تنفّذ العملية. العملية كاملة جراحة حقيقية، بالمعايير نفسها كالمفتوحة — لكن من باب مختلف.",
+      "تُستخدم عبر الطيف: جراحة المرارة والقنوات الصفراوية، إصلاح جميع أنواع الفتوق، جراحة الزائدة، التنظير التشخيصي، الالتصاقات، عمليات المعدة والأمعاء، جراحة السمنة، وعمليات الطوارئ الكثيرة. النهج بالمنظار يغطي كثيراً من الجراحة العامة.",
+      "ملاحظة صادقة: ليست كل الحالة مناسبة للجراحة بالمنظار. الأورام الكبيرة، الالتهاب الشديد، أو عمليات بطنية سابقة كثيرة قد تجعل الجراحة المفتوحة آمنة وأفضل. إذا بدأت العملية بالمنظار واحتاجت السلامة للنهج المفتوح، نتحوّل — قرار سلامة، لا فشل. الخطة تُختار لحالتك، لا للتقنية.",
+    ],
+    symptomsTitle: "متى تحجز استشارة الجراحة التنظيرية؟",
+    symptomsLead: "فكّر في الاستشارة إذا كان واحداً أو أكثر من هذه ينطبق عليك:",
+    symptoms: [
+      "نُصحَت بإجراء عملية بطنية (مرارة، فتق، زائدة، أمعاء) وتريد فهم خيار المنظار.",
+      "تريد رأياً ثانياً في الجراحة المفتوحة مقابل التنظيرية لحالتك.",
+      "لديك مشاكل بطنية متكررة واقتُرِح تنظير تشخيصي.",
+      "تزن وقت التعافي والندبات إلى الأسباب الطبية.",
+      "لديك جراحة بطنية سابقة وتريد مناقشة الالتصاقات والأنجح آمناً.",
+      "تحتاج إجابة صادقة حول ملاءمة حالتك للجراحة بالمنظار — بما فيها متى لا تكون مناسبة.",
+    ],
+    redFlagsTitle: "علامات تستدعي الطوارئ",
+    redFlagsLead: "معظم حالات التعافي سلسة — لكن بعد أي جراحة بطنية، عامل هذه على أنها طوارئ:",
+    redFlags: [
+      "حمى، تفاقم ألم البطن، أو قيء متكرر بعد الجراحة.",
+      "احمرار أو تورم أو إفراز من أي جرح.",
+      "ضيق تنفس، ألم صدر، أو تورم الساق (احتمال جلطة — طوارئ).",
+      "ألم بطن مع بطن صلب وحساس، أو عدم القدرة على تمرير الغاز أو البراز.",
+      "يرقان، براز أسود، أو دم في القيء في أي وقت.",
+    ],
+    redFlagsAction:
+      "قد تكون خطيرة بعد أي عملية — مفتوحة أو بالمنظار. اذهب إلى قسم الطوارئ الآن؛ لا تنتظر موعد العيادة أو ردّ واتساب.",
+    optionsTitle: "مسار الرعاية: اختر الباب الصحيح، ثم اعمل",
+    optionsLead: "النهج يتبع الحالة — لا العكس:",
+    options: [
+      {
+        title: "التقييم والتصوير",
+        body:
+          "فحص دقيق وصورك تقرر ما يحدث فعلاً — وهل يناسب مسار المنظار بأمان. يُشرح لك التعليل: لماذا بالمنظار، لماذا مفتوح، أو لماذا كلاهما صحيح في حالتك.",
+      },
+      {
+        title: "العملية التنظيرية",
+        body:
+          "تحت تخدير عام، تُجرى شقوق صغيرة، يُنفَّخ البطن بلطف لإفساح المجال، وتُنفَّذ العملية بإرشاد الكاميرا في كل خطوة. الألم عادةً أقل من الجراحة المفتوحة والندبات صغيرة — وإن كان التعافي يختلف بين الأفراد. التحويل إلى الجراحة المفتوحة، إذا احتاجته السلامة، يُشرح عند الموافقة قبل اليوم المحدد.",
+      },
+      {
+        title: "الجراحة المفتوحة — متى تكون الخيار الأفضل",
+        body:
+          "بعض الحالات أفضل فعلاً مفتوحة: كتل كبيرة أو معقدة جداً، التهاب شديد، التصاقات كثيفة، أو عدم استقرار. الجراحة المفتوحة ليست تنازلاً — بل الأداة الصحيحة عندما تكون هي الأداة الصحيحة. المعيار الأورامي أو الأمني لا يتغير مع النهج.",
+      },
+      {
+        title: "التعافي والمتابعة",
+        body:
+          "كثير من العمليات التنظيرية تتضمن إقامة قصيرة أو خروج اليوم نفسه؛ والأكبر تحتاج أطول. تغادر بإرشادات مكتوبة عن الجروح والنشاط والمسكنات وعلامات التحذير، وموعد متابعة. والعودة إلى العمل تُناقش بصدق لعملك وعمليتك المحددة.",
+      },
+    ],
+    prepareTitle: "ماذا تحضر وكيف تستعد؟",
+    prepareLead: "لزيارتك الأولى للجراحة التنظيرية في CMC:",
+    prepare: [
+      "كل التقارير وأقراص الصور (الموجات فوق الصوتية، الأشعة المقطعية، الأشعة السينية) وسجلات العمليات السابقة.",
+      "أدويةك — خاصة المميعات وأدوية السكري والمكمّلات.",
+      "صورة واضحة عن صحتك: تخدير سابق، حساسية، أمراض مزمنة.",
+      "أسئلتك: لماذا هذا النهج لحالتك، خطة التحويل، السيطرة على الألم، والتعافي الواقعي لعملك وحياتك.",
+    ],
+    faqTitle: "أسئلة المرضى عن الجراحة التنظيرية",
+    faqs: [
+      {
+        q: "هل الجراحة التنظيرية دائماً أفضل من المفتوحة؟",
+        a: "لا — غالباً أفضل، لكن ليس دائماً. النهج الصحيح يعتمد على المرض والتشريح وصحتك العامة. جرّاح يعرض تقنية واحدة فقط يجيب بالتقنية، لا بحالتك.",
+      },
+      {
+        q: "ماذا يحدث إذا اضطررت العملية للتحويل إلى المفتوح؟",
+        a: "التحويل يعني التبديل إلى شق مفتوح أثناء العملية لأن السلامة تتطلبه — مثلاً التهاب غير متوقع أو التحكم بالنزيف. يُخطط له عند الموافقة، ويُجرى لسلامتك، ولا يعني أن شيئاً ما سار على ما يرام.",
+      },
+      {
+        q: "ما مقدار الألم، وكم مدة التعافي؟",
+        a: "الجراحة بالمنظار عادةً تعني ألماً أقل بعد العملية وجروحاً أصغر من المفتوحة — لكن كل شخص وعملية يختلفان. كثير من المرضى يعودون لنشاط خفيف خلال أيام إلى أسبوعين؛ نعطي أرقاماً واقعية لإجراءك المحدد عند الاستشارة.",
+      },
+      {
+        q: "هل سأبقى بندبات؟",
+        a: "الشقوق صغيرة — عادةً بضعة مليمترات إلى سنتيمتر — وتلتئم جيداً لدى معظم الناس، وإن كان التئام الندبات فردياً. العملية المفتوحة، عند الحاجة، تعطي ندبة واحدة أطول؛ ويُناقش موضعها معك.",
+      },
+      {
+        q: "هل كل عملية بطن يمكن إجراؤها بالمنظار؟",
+        a: "لا. كثير منها يمكن — لكن بعض العمليات أكثر أماناً أو فعالية مفتوحة. معرفة أيها وأيها هو جوهر التقييم.",
+      },
+      {
+        q: "هل الجراحة آمنة مع العمليات السابقة؟",
+        a: "الجراحة السابقة قد تعني التصاقات (نسيج ندبي داخل البطن)، مما يزيد صعوبة أي نهج. تُقيَّم بصدق — أحياناً تغيّر الخطة إلى المفتوح، وأحياناً يبقى المنظار أفضل طريق بحذر إضافي.",
+      },
+    ],
+    ctaTitle: "تفكر الجراحة بالمنظار — أو قيل لك إنك تحتاج عملية؟",
+    ctaBody:
+      "أحضر تقاريرك — ننظر في حالتك بصدق، ونشرح أي نهج يناسب ولماذا، ونخطط للعملية حول سلامتك: في مستشفى CMC الأهلي، أربيل.",
+    whatsappPrefill: "مرحباً عيادة د. هرمان، أودّ طلب موعد استشارة الجراحة التنظيرية (عبر دليل التنظير).",
+    schemaConditionName: "Abdominal surgical condition",
+    schemaConditionAlt: ["Gallstones", "Hernia", "Appendicitis"],
+    schemaProcedureName: "Laparoscopy",
+    schemaProcedureDescription: "Minimally invasive keyhole surgery of the abdomen using a camera and fine instruments.",
+    schemaBodyLocation: "Abdomen",
+  },
+};
+
+const WOUNDS: Record<Lang, ConditionCopy> = {
+  en: {
+    metaTitle: "Wound Care & Wound Surgery in Erbil | Dr. Harman Saber Nanekeli",
+    metaDescription:
+      "Acute and chronic wounds in Erbil — diabetic foot, pressure ulcers, infected wounds and abscesses — assessed, treated and followed up with an honest, cause-first approach.",
+    keywords: [
+      "wound care Erbil",
+      "diabetic foot Erbil",
+      "pressure ulcer treatment",
+      "abscess drainage",
+      "chronic wound",
+    ],
+    eyebrow: "Wound Care · Patient Guide",
+    h1: "Wound Care & Wound Surgery in Erbil",
+    lead:
+      "Wounds range from a fresh cut to an ulcer that has been open for months — and the treatment is nothing like the same. Healing a wound starts with finding why it is not healing: infection, sugar, pressure or blood flow. This guide explains how wounds are assessed and treated — and when a wound is a hospital emergency, not a clinic visit.",
+    credentialNote: "Iraqi Board (FICMS-GS) · FICS · Senior Specialist in General & Laparoscopic Surgery",
+    overviewTitle: "What is wound care about?",
+    overview: [
+      "Acute wounds — cuts, lacerations, surgical wounds, burns — usually heal with the right cleaning, closure and dressings. Chronic wounds — diabetic ulcers, pressure ulcers, venous ulcers — are wounds that stall, and they stall for a reason.",
+      "Finding the reason is the treatment: sugar control for diabetic foot, pressure relief for bedsores, circulation assessment, infection control, and careful debridement (cleaning away dead tissue) so healthy tissue can grow. Dressings are chosen for the wound, not by habit.",
+      "An honest note: chronic wounds take weeks to months and need patience and follow-up — anyone promising quick cures is not telling you the truth. Diabetic foot disease is genuinely urgent: a small diabetic wound can become limb-threatening quickly, which is why diabetic patients are assessed fast and followed closely.",
+    ],
+    symptomsTitle: "When to book a wound assessment",
+    symptomsLead: "Consider an assessment if one or more of these apply:",
+    symptoms: [
+      "A wound that has not healed after two weeks — or any ulcer that keeps reopening.",
+      "Increasing pain, redness, swelling or warmth around a wound.",
+      "Discharge, pus or a bad smell from the wound.",
+      "A foot wound, numbness or crack in a diabetic patient.",
+      "A pressure sore from bedrest or a wheelchair — especially over the tailbone, heels or hips.",
+      "A painful lump that is red, hot and swollen (possible abscess).",
+    ],
+    redFlagsTitle: "Urgent symptoms — seek emergency care",
+    redFlagsLead: "Treat these as emergencies — do not wait for a clinic appointment:",
+    redFlags: [
+      "Spreading redness, red streaks, or a wound with fever and shivering.",
+      "A diabetic foot wound with swelling, blackening, or a foul smell (possible limb-threatening infection).",
+      "Severe pain out of proportion to the wound's size.",
+      "A wound exposing deep tissue, muscle or bone, or bleeding that does not stop.",
+      "Sudden confusion, drowsiness or collapse alongside any infected wound (possible sepsis).",
+    ],
+    redFlagsAction:
+      "A spreading infection or a diabetic foot emergency is a same-day hospital matter. Go to the emergency department now; do not soak, do not wait for clinic hours or WhatsApp replies.",
+    optionsTitle: "Care pathway: find the cause, then heal the wound",
+    optionsLead: "Wound care is cause-led — the dressing follows the diagnosis:",
+    options: [
+      {
+        title: "Assessment & finding the cause",
+        body:
+          "The wound is examined and measured, and the cause is worked up: sugar control, circulation, pressure points, infection. Tests — swabs, blood tests, vascular assessment — are used when they change the plan. A wound without a cause-workup is just a bandage.",
+      },
+      {
+        title: "Cleaning, debridement & dressings",
+        body:
+          "Dead and infected tissue is removed so healthy tissue can grow — in clinic, under local anaesthetic when needed. Dressings are matched to the wound's stage and moisture, and changed on a planned schedule with clear home instructions.",
+      },
+      {
+        title: "Infection control & antibiotics",
+        body:
+          "Not every wound needs antibiotics — unneeded antibiotics cause resistance and side effects. When infection is present, it is treated properly: drainage of pus, targeted antibiotics, and review to confirm the infection is actually clearing.",
+      },
+      {
+        title: "Minor surgery & follow-up",
+        body:
+          "Abscesses are drained, wounds debrided, and skin/soft-tissue problems dealt with (see the skin & nail guide) — all as minor procedures where possible. Chronic wounds are followed on a written plan with realistic milestones; complex vascular cases are coordinated or referred honestly.",
+      },
+    ],
+    prepareTitle: "What to bring & how to prepare",
+    prepareLead: "For your first CMC wound visit:",
+    prepare: [
+      "The wound's story: when it started, how it changed, what has been tried, and all previous reports.",
+      "Your sugar records (HbA1c if available) and medicines — especially diabetes medicines and blood thinners.",
+      "A photo of the wound at its worst, if you have one — healing is a journey and photos help compare.",
+      "Your questions: the cause, how long healing takes realistically, dressing frequency, and warning signs at home.",
+    ],
+    faqTitle: "Wound questions patients ask",
+    faqs: [
+      {
+        q: "Why won't my wound heal?",
+        a: "There is always a reason: infection, sugar, pressure, poor circulation, or a mixture. Finding the reason is the first treatment — and it is why wound care starts with assessment, not with a bandage.",
+      },
+      {
+        q: "Do I need antibiotics?",
+        a: "Only if the wound is actually infected — redness, warmth, discharge, fever. Antibiotics on uninfected wounds do not speed healing; they cause side effects and resistance. When they are needed, they are prescribed deliberately.",
+      },
+      {
+        q: "How serious is a diabetic foot wound?",
+        a: "Serious enough to be assessed immediately. Diabetes hides pain and damages circulation, so small wounds can deepen quickly. Never treat a diabetic foot wound as a minor problem — bring it in the same week, the same day if it is red, swollen or smelly.",
+      },
+      {
+        q: "When does a wound need surgery?",
+        a: "When there is an abscess to drain, dead tissue to remove, or a wound that needs proper closure or coverage. Most wound care is non-operative — surgery is for when it genuinely helps.",
+      },
+      {
+        q: "Can old ulcers really heal?",
+        a: "Many can — with the right cause-treatment, offloading, dressings and patience. Some need longer or specialist vascular input. We give an honest timeline and review it as the wound changes.",
+      },
+      {
+        q: "How often should dressings be changed?",
+        a: "It depends on the wound and the dressing — from daily for infected wounds to every few days for clean ones. You leave with a written schedule, not a guess.",
+      },
+    ],
+    ctaTitle: "A wound that is not healing?",
+    ctaBody:
+      "Bring it in — we will find why it stalled, treat the cause as well as the wound, and follow it with you until it is closed: at CMC Private Hospital, Erbil.",
+    whatsappPrefill:
+      "Hello Dr. Harman's clinic, I would like to request a wound care consultation appointment (via the wound care guide).",
+    schemaConditionName: "Wound",
+    schemaConditionAlt: ["Chronic ulcer", "Diabetic foot ulcer", "Pressure ulcer"],
+    schemaProcedureName: "Wound care and debridement",
+    schemaProcedureDescription: "Assessment, cleaning, debridement and dressings for acute and chronic wounds.",
+    schemaBodyLocation: "Skin",
+  },
+  ku: {
+    metaTitle: "چاودێری برین و نەشتەرگەری برین لە هەولێر | د. هەرمان صابر نانەکەلی",
+    metaDescription:
+      "برینی نوێ و درێژخایەن لە هەولێر — پێی شەکرە، برینی سەرجێ، برینی هاودراو و خوێنلێکراو — هەڵسەنگاندن، چارەسەر و بەدواداچوون بە شێوازی ڕاستەقینەی سەرەتا هۆکار.",
+    keywords: [
+      "چاودێری برین هەولێر",
+      "پێی شەکرە",
+      "برینی سەرجێ",
+      "دەردانی خوێنلێکراو",
+      "برینی درێژخایەن",
+    ],
+    eyebrow: "چاودێری برین · ڕێنمایی نەخۆش",
+    h1: "چاودێری برین و نەشتەرگەری برین لە هەولێر",
+    lead:
+      "برین لە برینێکی نوێوە تا ئەلسرێک کە چەند مانگێک کراوەیە دەگەڕێت — و چارەسەریان تەواو ناوازەیەکە. چاککردنەوەی برین دەستپێدەکات بە دۆزینەوەی ئەوەی بۆچی چاک نابێتەوە: هاودراوی، شەکرە، فشار یان گەڕانەوەی خوێن. ئەم ڕێنمایییە دەیچێنێتەوە برین چۆن هەڵسەنگاندن و چارەسەر دەکرێن — و کەی برین فریاکەوتنی نەخۆشخانەیە، نەک سەردانی کلینیک.",
+    credentialNote: "بۆردی عێراقی (FICMS-GS) · FICS · پسپۆری نەشتەرگەری گشتی و نەشتەرگەری بە نازوور (لاپرۆسکۆپ)",
+    overviewTitle: "چاودێری برین دەربارەی چییە؟",
+    overview: [
+      "برینی نوێ — برین، شکان، برینی نەشتەرگەری،благо — بە ئاسایی بە پاککردنەوەی ڕاست، داخستن و دەستبەندی گونجاو چاک دەبنەوە. برینی درێژخایەن — ئەلسری پێی شەکرە، برینی سەرجێ، ئەلسری وەینی — برینەکانی وەستانراون، و بە هۆکارێکی دیار وەستاون.",
+      "دۆزینەوەی هۆکارەکە چارەسەرەکەیە: کۆنترۆڵی شەکرە بۆ پێی شەکرە، کەمکردنەوەی فشار بۆ برینی سەرجێ، هەڵسەنگاندنی گەڕانەوەی خوێن، کۆنترۆڵی هاودراوی، و پاککردنەوەی ورد (لابردنی بافتی مردوو) تا بافتی تەندروست گەشە بکات. دەستبەند بۆ برینەکە هەڵدەبژێرێت، نەک بە عەت.",
+      "تێبینی ڕاستەقینە: برینی درێژخایەن مانگەکان دەخایەنێت و پێویستی بە ئارامی و بەدواداچوونی — هەر کەس بەڵێنی چاکبوونەوەی خێرا دەدات ڕاستی ناڵێت. نەخۆشی پێی شەکرە ڕاستی فریاکەوتنییە: برینێکی بچووکی پێی شەکرە دەکرێت بە خێرایی مەترسی لە لەش بکات، بۆیە نەخۆشانی شەکرە بە خێرایی هەڵسەنگاندن دەکرێن و بە نزیکی شوێنیان کرێت.",
+    ],
+    symptomsTitle: "کەی سەردانی هەڵسەنگاندنی برین بەسوودە؟",
+    symptomsLead: "ئەگەر یەکێک یان زیاتر لەم دۆخانەت هەیە، هەڵسەنگاندن بکە:",
+    symptoms: [
+      "برینێک کە دوای دوو هەفتە چاک نەبووەتەوە — یان ئەلسرێک کە بەردەوام دەکرێتەوە.",
+      "زیادبوونی ئازار، سوربوونەوە، وەرمکردن یان گەرمی دەوروبەری برین.",
+      "دەرچوون، پوس یان بۆنی خراپ لە برینەکەوە.",
+      "برین، بێهێزی یان شکستنەبوونی پێ لە نەخۆشی شەکرەدا.",
+      "برینی سەرجێ لە خەوتن یان چەرخی لەستۆرەوە — بەتایبەت لەسەر پشتی خواروو، پاشوانە یان ئەشکەوان.",
+      "گرێیەکی ئازاردار کە سوور، گەرم و وەرمکراوە (لەوانەیە خوێنلێکراو).",
+    ],
+    redFlagsTitle: "نیشانە فریاکەوتنییەکان — یەکسەر بڕۆ بۆ فریاکەوتنی",
+    redFlagsLead: "ئەمانە وەک فریاکەوتنی وەربگریت — چاوەڕێی نۆرەی کلینیک مەکە:",
+    redFlags: [
+      "بوەڵایی سوور، هێڵی سوور، یان برینێک لەگەڵ تێکردن و بۆڕینەوە.",
+      "برینی پێی شەکرە لەگەڵ وەرمکردن، ڕەشبوونەوە، یان بۆنی خراپ (لەوانەیە هاودراویەکی مەترسی بۆ لەش).",
+      "ئازاری توندی زیاتر لە قەبارەی برینەکە.",
+      "برینێک کە بافتی قووڵ، ماسولکە یان ئێسک دەبینێت، یان خوێنی وەستانراو.",
+      "پریشانی کاتی، ماندووبون یان کەوتن لەگەڵ هەر برینێکی هاودراو (لەوانەیە سێپسیس).",
+    ],
+    redFlagsAction:
+      "هاودراوی بڵاو بوونەوە یان فریاکەوتنی پێی شەکرە کاری یەک ڕۆژەی نەخۆشخانەیە. یەکسەر بڕۆ بۆ بەشی فریاکەوتنی؛ مەخەنە، چاوەڕێی کاتی کلینیک یان وەڵامی واتساپ مەکە.",
+    optionsTitle: "ڕێڕەوی چارەسەر: هۆکارەکە بدۆزەوە، پاشان برینەکە چاک بکەرەوە",
+    optionsLead: "چاودێری برین بە هۆکار دەستپێدەکات — دەستبەندەکە شوێنی دیاریکردنەوەکە دەکەوێت:",
+    options: [
+      {
+        title: "هەڵسەنگاندن و دۆزینەوەی هۆکار",
+        body:
+          "برینەکە پشکنین و پێوانە دەکرێت، و هۆکارەکە دەکرێتەوە: کۆنترۆڵی شەکرە، گەڕانەوەی خوێن، خاڵەکانی فشار، هاودراوی. تاقیکردنەوەکان — پاکە، تاقیکردنەوەی خوێن، هەڵسەنگاندنی وەینی — کاتێک بەکار دێن کە پلان دەگۆڕن. برینێک بەبێ گەڕانەوە بەدوای هۆکار تەنها دەستبەندێکە.",
+      },
+      {
+        title: "پاککردنەوە، لابردنی بافتی مردوو و دەستبەند",
+        body:
+          "بافتی مردوو و هاودراو لادەبرێت تا بافتی تەندروست گەشە بکات — لە کلینیکدا، ژێر بێهێستانی ناوەڕاست کاتێک پێویست بوو. دەستبەند بە پلەی برینەکە و چڕی دەستنیشان دەکرێت، و بە پلانێکی ڕێکخراو دەگۆڕدرێت لەگەڵ ڕێنمایی ڕوونی ماڵەوە.",
+      },
+      {
+        title: "کۆنترۆڵی هاودراوی و دەرمانی میکرۆبی",
+        body: "نەهەموو برینێک پێویستی بە دەرمانی میکرۆبییە — دەرمانی ناپێویست قورسی و کاری لایەن دروست دەکات. کاتێک هاودراوی هەیە، بە ڕاستی چارەسەر دەکرێت: دەردانی پوس، دەرمانی تایبەتی، و پێداچوونەوە بۆ دڵنیابوون لەوەی هاودراوییەکە ڕاستی دەچێتەوە.",
+      },
+      {
+        title: "نەشتەرگەری بچووک و بەدواداچوون",
+        body:
+          "خوێنلێکراو دەدەرێت، برین پاک دەکرێتەوە، و کێشەکانی پێست/شانەی نەرم ڕێکدەکرێن (ڕێنمایی پێست و ناوک ببینە) — هەمووی وەک دەستکردی بچووک کاتێک بکرێت. برینی درێژخایەن بە پلانێکی نووسراو لەگەڵ مانی ڕاستەقینە شوێنی کرێت؛ دۆخە ئاڵۆزەکانی وەینی بە ڕاستەقینە هاوکار یان نێردراو دەکرێن.",
+      },
+    ],
+    prepareTitle: "چی بەگەڵ ببهێنیت و چۆن ئامادە بیت",
+    prepareLead: "بۆ یەکەم سەردانی برین لە CMC:",
+    prepare: [
+      "چیرۆکی برینەکە: کەی دەستی پێکرد، چۆن گۆڕی، چی تاقی کراوەتەوە، و هەموو راپۆرتەکانی پێشتر.",
+      "تۆماری شەکرەکەت (HbA1c ئەگەر هەیە) و دەرمانەکانت — بەتایبەت دەرمانی شەکرە و کێکردنەوەی خوێن.",
+      "وێنەیەکی برینەکە لە خراپترین دۆخیدا، ئەگەرت هەیە — چاکبوونەوە گەشتێکە و وێنە یارمەتی بەراورد دەدات.",
+      "پرسیارەکانت: هۆکارەکە، چەند کاتی چاکبوونەوە ڕاستەقینە، دووبارەکردنەوەی دەستبەند، و نیشانەی ئاگاداری لە ماڵەوە.",
+    ],
+    faqTitle: "پرسیارەکانی نەخۆش دەربارەی برین",
+    faqs: [
+      {
+        q: "بۆچی برینەکەم چاک نابێتەوە؟",
+        a: "هەمیشە هۆکارێک هەیە: هاودراوی، شەکرە، فشار، خراپی گەڕانەوەی خوێن، یان تێکەڵەیەک. دۆزینەوەی هۆکارەکە یەکەم چارەسەرە — و بۆیە چاودێری برین بە هەڵسەنگاندن دەستپێدەکات، نەک بە دەستبەند.",
+      },
+      {
+        q: "ئایا پێویستم بە دەرمانی میکرۆبییە؟",
+        a: "تەنها ئەگەر برینەکە ڕاستی هاودراو بووبێت — سوربوونەوە، گەرمی، دەرچوون، تێکردن. دەرمان لەسەر برینی بێ هاودراو چاکبوونەوە خێرا ناکات؛ کاری لایەن و قورسی دروست دەکات. کاتێک پێویستن، بە تەمەنی دەنرێت.",
+      },
+      {
+        q: "برینی پێی شەکرە چەند جدییە؟",
+        a: "ئەوەندە جدییە کە یەکسەر هەڵسەنگاندن بکرێت. شەکرە ئازار شاردەوە و گەڕانەوەی خوێن تێکدەدات، بۆیە برینی بچووک دەکرێت بە خێرایی قووڵ ببێتەوە. هەرگیز برینی پێی شەکرە وەک کێشەیەکی بچووک مەنێنە — هەفتەکەی ئێستا بیبهێنە، ئەو ڕۆژە ئەگەر سوور، وەرمکراو یان بۆندار بوو.",
+      },
+      {
+        q: "کەی برین پێویستی بە نەشتەرگەری هەیە؟",
+        a: "کاتێک خوێنلێکراو هەبێت بەدەر بکرێت، بافتی مردوو بکرێتەوە، یان برین پێویستی بە داخستن یان داپۆشانی ڕاست دا بێت. زۆربەی چاودێری برین بەبێ نەشتەرگەرییە — نەشتەرگەری بۆ ئەوەیە کە ڕاستی یارمەتی دەدات.",
+      },
+      {
+        q: "ئایا ئەلسرە کۆنەکان ڕاستی دەکرێن چاک ببنەوە؟",
+        a: "زۆریان دەکرێن — بە چارەسەری ڕاستی هۆکار، کەمکردنەوەی فشار، دەستبەندی گونجاو و ئارامی. هەندێک پێویستیان بە درێژتر یان یارمەتی تایبەتی وەینی هەیە. ڕێنمایی ڕاستەقینەی کات دەڵێین و لەگەڵ گۆڕینی برینەکە پێداچوونەوەی دەکەین.",
+      },
+      {
+        q: "چەند جار دەستبەند دەبایە گۆڕدرێت؟",
+        a: "بە برینەکە و دەستبەندەکەوە دەکرێت — لە ڕۆژانە بۆ برینی هاودراو تا چەند ڕۆژێک بۆ پاکەکان. بە پلانێکی نووسراو دەڕۆیت، نەک بە بیرۆکە.",
+      },
+    ],
+    ctaTitle: "برینێکت هەیە کە چاک نابێتەوە؟",
+    ctaBody:
+      "بیبهێنە — دەڵێین بۆچی وەستاوە، هۆکارەکەش وەک برینەکە چارەسەر دەکەین، و لەگەڵت شوێنی دەکەین تا داخراو بێت: لە نەخۆشخانەی تایبەتی CMC، هەولێر.",
+    whatsappPrefill: "سڵاو کلینیک د. هەرمان، دەمەوێت نۆرەیەکی ڕاوێژی چاودێری برین داوا بکەم (بە ڕێنمایی چاودێری برین).",
+    schemaConditionName: "Wound",
+    schemaConditionAlt: ["Chronic ulcer", "Diabetic foot ulcer", "Pressure ulcer"],
+    schemaProcedureName: "Wound care and debridement",
+    schemaProcedureDescription: "Assessment, cleaning, debridement and dressings for acute and chronic wounds.",
+    schemaBodyLocation: "Skin",
+  },
+  ar: {
+    metaTitle: "العناية بالجروح وجراحة الجروح في أربيل | د. هرمان صابر نانەکەلی",
+    metaDescription:
+      "الجروح الحادة والمزمنة في أربيل — القدم السكري، قرح الفراش، الجروح الملتهبة والدمامل — تُقيَّم وتُعالج وتُتابَع بنهج صادق يبدأ بالسبب.",
+    keywords: [
+      "العناية بالجروح أربيل",
+      "القدم السكري",
+      "قرحة الفراش",
+      "تصريف الدمل",
+      "جرح مزمن",
+    ],
+    eyebrow: "العناية بالجروح · دليل المريض",
+    h1: "العناية بالجروح وجراحة الجروح في أربيل",
+    lead:
+      "تمتد الجروح من قطع جديد إلى قرحة مفتوحة منذ أشهر — والعلاج ليس هو نفسه إطلاقاً. التئام الجرح يبدأ بمعرفة لماذا لا يلتئم: عدوى، سكر، ضغط أو تدفق دموي. يشرح هذا الدليل كيف تُقيَّم الجروح وتُعالج — ومتى يكون الجرح حالة طارئة في المستشفى، لا زيارة عيادة.",
+    credentialNote: "البورد العراقي (FICMS-GS) · FICS · أخصائي أول في الجراحة العامة والجراحة بالمنظار",
+    overviewTitle: "ما هي العناية بالجروح؟",
+    overview: [
+      "الجروح الحادة — القطع والشقوق والجروح الجراحية والحروق — تُلتئم عادةً بالتنظيف والإغلاق المناسبين والضمادات. الجروح المزمنة — قرح القدم السكري وقرح الفراش والقرح الوريدية — جروح تتعثر، وتنكفئ لسبب.",
+      "إيجاد السبب هو العلاج: ضبط السكر للقدم السكري، تخفيف الضغط لقرح الفراش، تقييم الدورة الدموية، السيطرة على العدوى، والتنظيف الجراحي الدقيق (إزالة النسيج الميت) لينمو النسيج الصحي. الضمادة تُختار للجرح، لا بالعادة.",
+      "ملاحظة صادقة: الجروح المزمنة تأخذ أسابيع إلى أشهر وتتطلب صبراً ومتابعة — من يعد بشفاء سريع لا يقول لك الحقيقة. مرض القدم السكري عاجل فعلاً: جرح صغير قد يهدد الطرف بسرعة، ولهذا يُقيَّم مرضى السكر بسرعة ويُتابَعون عن كثب.",
+    ],
+    symptomsTitle: "متى تحجز تقييم جرح؟",
+    symptomsLead: "فكّر في التقييم إذا كان واحداً أو أكثر من هذه ينطبق عليك:",
+    symptoms: [
+      "جرح لم يلتئم بعد أسبوعين — أو قرحة تظل تعود.",
+      "زيادة الألم أو الاحمرار أو التورم أو الحرارة حول الجرح.",
+      "إفراز أو صديد أو رائحة كريهة من الجرح.",
+      "جرح القدم أو خدر أو شقوق عند مريض السكر.",
+      "قرحة فراش من الفراش أو الكرسي المتحرك — خاصة فوق عظم العصعص أو الكعبين أو الوركين.",
+      "كتلة مؤلمة حمراء ساخنة ملتهبة (احتمال دمل).",
+    ],
+    redFlagsTitle: "علامات تستدعي الطوارئ",
+    redFlagsLead: "عامل هذه على أنها طوارئ — لا تنتظر موعد العيادة:",
+    redFlags: [
+      "انتشار الاحمرار أو خطوط حمراء، أو جرح مع حمى وقشعريرة.",
+      "جرح القدم السكري مع تورم أو اسوداد أو رائحة كريهة (احتمال عدوى تهدد الطرف).",
+      "ألم شديد أكبر من حجم الجرح.",
+      "جرح يكشف نسيجاً عميقاً أو عضلاً أو عظماً، أو نزيف لا يتوقف.",
+      "ارتباك مفاجئ أو نعاس أو انهيار مع أي جرح ملتهب (احتمال إنتان).",
+    ],
+    redFlagsAction:
+      "العدوى المنتشرة أو طوارئ القدم السكري شأن المستشفى اليوم نفسه. اذهب إلى قسم الطوارئ الآن؛ لا تنقع الجرح، ولا تنتظر موعد العيادة أو ردّ واتساب.",
+    optionsTitle: "مسار الرعاية: أوجد السبب، ثم أشفِ الجرح",
+    optionsLead: "العناية بالجروح يقودها السبب — الضمادة تتبع التشخيص:",
+    options: [
+      {
+        title: "التقييم وإيجاد السبب",
+        body:
+          "يُفحص الجرح ويُقاس، ويُبحث عن السبب: ضبط السكر، الدورة الدموية، نقاط الضغط، العدوى. تُستخدم الفحوصات — المسحات، تحاليل الدم، تقييم الأوعية — عندما تغيّر الخطة. جرح بدون بحث عن السبب هو مجرد ضمادة.",
+      },
+      {
+        title: "التنظيف والجراحة الصغيرة والضمادات",
+        body:
+          "يُزال النسيج الميت والمعدى لينمو النسيج الصحي — في العيادة، تحت تخدير موضعي عند الحاجة. وتُطابق الضمادات مع مرحلة الجرح ورطوبته، وتُغيَّر حسب جدول مخطط مع تعليمات منزلية واضحة.",
+      },
+      {
+        title: "السيطرة على العدوى والمضادات الحيوية",
+        body:
+          "ليس كل جرح يحتاج مضادات حيوية — غير الضرورية تسبب مقاومة وآثاراً جانبية. وعند وجود عدوى تُعالج بشكل صحيح: تصريف الصديد، مضادات موجهة، ومتابعة للتأكد من انحسار العدوى فعلاً.",
+      },
+      {
+        title: "جراحة صغيرة ومتابعة",
+        body:
+          "تُصرَّف الدمامل، وتُنظَّف الجروح، وتُحل مشاكل الجلد والأنسجة الرخوة (انظر دليل الجلد والأظافر) — كلها إجراءات طفيفة حيثما أمكن. الجروح المزمنة تُتابَع بخطة مكتوبة بمحطات واقعية؛ والحالات الوعائية المعقّدة تُنسَّق أو تُحال بصدق.",
+      },
+    ],
+    prepareTitle: "ماذا تحضر وكيف تستعد؟",
+    prepareLead: "لزيارتك الأولى للجروح في CMC:",
+    prepare: [
+      "قصة الجرح: متى بدأ، كيف تغيّر، ما الذي جُرِّب، وكل التقارير السابقة.",
+      "سجلات السكر (HbA1c إن وُجد) وأدويةك — خاصة أدوية السكري والميعات.",
+      "صورة للجرح في أسوأ حالاته، إن وُجدت — الالتئام رحلة والصور تساعد المقارنة.",
+      "أسئلتك: السبب، كم يستغرق الالتئم واقعياً، وتكرار الضمادات، وعلامات التحذير في المنزل.",
+    ],
+    faqTitle: "أسئلة المرضى عن الجروح",
+    faqs: [
+      {
+        q: "لماذا لا يلتئم جرحي؟",
+        a: "هناك سبب دائماً: عدوى، سكر، ضغط، ضعف الدورة الدموية، أو خليط. إيجاد السبب هو العلاج الأول — ولهذا تبدأ العناية بالتقييم، لا بالضماد.",
+      },
+      {
+        q: "هل أحتاج مضادات حيوية؟",
+        a: "فقط إذا كان الجرح مصاباً فعلاً — احمرار، حرارة، إفراز، حمى. المضادات على الجروح غير المعدية لا تسرّع الالتئم؛ تسبب آثاراً جانبية ومقاومة. وعند الحاجة تُصفَّ عن قصد.",
+      },
+      {
+        q: "ما خطورة جرح القدم السكري؟",
+        a: "خطير بما يكفي ليُقيَّم فوراً. السكري يخفي الألم ويضر بالدورة الدموية، فالجروح الصغيرة قد تتعمق بسرعة. لا تعامل جرح القدم السكري كمشكلة طفيفة — أحضره في نفس الأسبوع، ونفس اليوم إذا كان أحمر أو ملتهباً أو كريه الرائحة.",
+      },
+      {
+        q: "متى يحتاج الجرح إلى جراحة؟",
+        a: "عند وجود دمل يجب تصريفه، أو نسيج ميت يجب إزالته، أو جرح يحتاج إغلاقاً أو تغطية صحيحة. معظم العناية غير جراحية — الجراحة لما يفيد فعلاً.",
+      },
+      {
+        q: "هل يمكن للقرح القديمة أن تلتئم حقاً؟",
+        a: "كثير منها يمكن — بالعلاج الصحيح للسبب، وتخفيف الضغط، والضمادات والصبر. بعضها يحتاج أطول أو تدخلاً وعائياً متخصصاً. نعطي جدولاً واقعياً ونراجعه مع تغير الجرح.",
+      },
+      {
+        q: "كم مرة تُغيَّر الضمادات؟",
+        a: "يعتمد على الجرح والضمادة — من يومياً للجروح المعدية إلى كل بضعة أيام للنظيفة. تغادر بجدول مكتوب، لا بتخمين.",
+      },
+    ],
+    ctaTitle: "جرح لا يلتئم؟",
+    ctaBody:
+      "أحضره — نعرف لماذا تعثّر، ونعالج السبب كما الجرح، ونتابعه معك حتى يُغلق: في مستشفى CMC الأهلي، أربيل.",
+    whatsappPrefill: "مرحباً عيادة د. هرمان، أودّ طلب موعد استشارة العناية بالجروح (عبر دليل العناية بالجروح).",
+    schemaConditionName: "Wound",
+    schemaConditionAlt: ["Chronic ulcer", "Diabetic foot ulcer", "Pressure ulcer"],
+    schemaProcedureName: "Wound care and debridement",
+    schemaProcedureDescription: "Assessment, cleaning, debridement and dressings for acute and chronic wounds.",
+    schemaBodyLocation: "Skin",
+  },
+};
+
+const SKIN: Record<Lang, ConditionCopy> = {
+  en: {
+    metaTitle: "Skin, Soft Tissue & Nail Surgery in Erbil | Dr. Harman Saber Nanekeli",
+    metaDescription:
+      "Skin lumps, cysts, lipomas, abscesses and nail surgery in Erbil — including ingrown toenail removal and the special procedure that stops it growing back. Minor surgery under local anaesthetic.",
+    keywords: [
+      "skin surgery Erbil",
+      "ingrown toenail surgery Erbil",
+      "nail removal",
+      "lipoma removal",
+      "cyst removal",
+      "skin lump Erbil",
+    ],
+    eyebrow: "Skin, Soft Tissue & Nail Surgery · Patient Guide",
+    h1: "Skin, Soft Tissue & Nail Surgery in Erbil",
+    lead:
+      "Most skin and soft-tissue problems are minor — a lump, a cyst, an ingrown toenail — but 'minor' still deserves proper care. This guide covers lumps and bumps, skin lesions, abscesses, and nail surgery: including the special procedure for ingrown toenails that removes the offending nail edge and stops it growing back.",
+    credentialNote: "Iraqi Board (FICMS-GS) · FICS · Senior Specialist in General & Laparoscopic Surgery",
+    overviewTitle: "What do we treat?",
+    overview: [
+      "Skin & soft tissue: lumps under the skin (lipomas, cysts), moles and skin lesions, abscesses and infected swellings, and scars. Most are benign — but a growing, changing or suspicious lump is assessed properly, removed when indicated, and sent for laboratory testing (histopathology) rather than assumed.",
+      "Nails — the special section: an ingrown toenail happens when the nail edge grows into the surrounding skin — pain, redness, then infection and proud flesh. Mild cases settle with careful home care; but for recurring or infected ingrown nails there is a real procedure: under local anaesthetic, the offending strip of nail is removed (partial nail avulsion) and the nail root under it is treated (matricectomy) so that strip does not grow back. That last step is what makes the difference — it is the difference between fixing it and fixing it for good.",
+      "An honest note: nail procedures sound small and are small — but technique decides whether the problem returns. And any lump or lesion that is growing, bleeding or changing is never 'just removed' without knowing what it is first.",
+    ],
+    symptomsTitle: "When to book a skin & nail assessment",
+    symptomsLead: "Consider an assessment if one or more of these apply:",
+    symptoms: [
+      "A lump under the skin that is growing, painful, or simply bothering you.",
+      "A mole or skin lesion changing in size, shape, colour — or bleeding, itching or not healing.",
+      "A painful red swelling that may be an abscess.",
+      "An ingrown toenail: pain at the nail edge, redness, swelling, or discharge — especially if it keeps coming back.",
+      "A thickened, curved or recurring problem nail after previous nail treatment.",
+      "A scar that is thick, painful or restricting movement.",
+    ],
+    redFlagsTitle: "Urgent symptoms — seek prompt care",
+    redFlagsLead: "Most of these are not emergencies — but treat these as urgent:",
+    redFlags: [
+      "A mole or lesion changing quickly — asymmetry, ragged borders, mixed colours, bleeding or ulceration (possible skin cancer — needs urgent review).",
+      "A hot, red, spreading swelling with fever (possible spreading infection).",
+      "An abscess with fever or severe pain — do not wait for it to 'come to a head'.",
+      "Any foot or nail infection in a diabetic patient or someone with poor circulation — same-week, ideally same-day.",
+      "A lump that is hard, fixed to deeper tissue, and growing fast.",
+    ],
+    redFlagsAction:
+      "A changing mole or a spreading infection needs hospital review this week. Go to the emergency department for fever with swelling; book urgently at CMC otherwise.",
+    optionsTitle: "Care pathway: assess, then treat simply and properly",
+    optionsLead: "Minor surgery done right is small surgery with big standards:",
+    options: [
+      {
+        title: "Assessment — and knowing what it is",
+        body:
+          "Most lumps are diagnosed by examination and ultrasound. Anything suspicious is planned for removal with margins and sent for histopathology — the lab decides what it is. Skin cancers are treated on oncological principles; advanced cases are coordinated with the right centres honestly.",
+      },
+      {
+        title: "Minor excision under local anaesthetic",
+        body:
+          "Lipomas, cysts, moles and small lesions are removed in a minor-procedure room under local anaesthetic — you are awake, the area is numb, and most people go home shortly after. The scar is discussed with you beforehand, and stitches/wound care instructions are given in writing.",
+      },
+      {
+        title: "Nail surgery — ingrown toenail & nail removal",
+        body:
+          "For an ingrown toenail: the toe is numbed (local anaesthetic), the ingrown strip of nail is removed (partial nail avulsion), and the underlying nail root is treated (matricectomy) so that edge does not regrow — the special part of the procedure that prevents recurrence. Full nail removal is reserved for severely damaged or fungal nails. You walk out the same day; aftercare is simple and written down.",
+      },
+      {
+        title: "Infection care & follow-up",
+        body:
+          "Abscesses are drained, antibiotics are used only when truly infected, and wounds are followed to closure (see the wound care guide). Follow-up checks healing and the histopathology result — you are told the answer, whatever it is.",
+      },
+    ],
+    prepareTitle: "What to bring & how to prepare",
+    prepareLead: "For your first CMC skin & nail visit:",
+    prepare: [
+      "The story of the lump or nail: when it appeared, how it changed, and any previous treatment.",
+      "Your medicines — especially blood thinners, and anything for diabetes.",
+      "Photos over time, if the lesion or nail has been changing.",
+      "Your questions: whether it needs removal, whether it will be tested, the scar, and — for nails — the regrowth-prevention plan.",
+    ],
+    faqTitle: "Skin & nail questions patients ask",
+    faqs: [
+      {
+        q: "Does every lump need to be removed?",
+        a: "No. Many lumps are watched safely or need nothing at all. Removal is recommended when a lump grows, hurts, looks suspicious, or bothers you — and anything removed is sent for testing when indicated. Assess first, cut second.",
+      },
+      {
+        q: "Will the surgery leave a scar?",
+        a: "Every incision leaves a scar — that is honest surgery. For minor excisions it is usually small and placed to heal well; for nails it is at the toe's edge and barely visible. Scar placement and care are discussed before the procedure.",
+      },
+      {
+        q: "Does ingrown toenail surgery hurt?",
+        a: "The toe is fully numbed first — the procedure itself is pressure, not pain. There is mild soreness for a few days afterwards, managed with simple painkillers and written aftercare. The treatment is quick; the relief is usually immediate.",
+      },
+      {
+        q: "Will my nail grow back after the procedure?",
+        a: "After partial nail avulsion with matricectomy, the treated strip usually does not grow back — that is exactly why the root is treated. The rest of the nail grows normally. Without treating the root, the same problem tends to return — this is the difference between a temporary fix and the proper operation.",
+      },
+      {
+        q: "Can I walk after nail surgery?",
+        a: "Yes — most people walk out of the clinic. Wear open or roomy shoes for the first days, keep the toe dressed and elevated when resting, and follow the written aftercare. Return to sport and tight shoes is discussed at follow-up.",
+      },
+      {
+        q: "Are skin cancers treated here?",
+        a: "Suspected skin cancers are properly assessed, excised on oncological principles with margins and histopathology, and staged. Advanced or complex cases are coordinated with specialist centres transparently — including referral when that is the better care. No promises, no assumptions — tissue is the answer.",
+      },
+    ],
+    ctaTitle: "A lump, a lesion or an ingrown toenail that needs sorting?",
+    ctaBody:
+      "Book an assessment — most of these are simple to fix when done properly, and anything suspicious gets answered, not guessed: at CMC Private Hospital, Erbil.",
+    whatsappPrefill:
+      "Hello Dr. Harman's clinic, I would like to request a skin/soft tissue/nail consultation appointment (via the skin & nail guide).",
+    schemaConditionName: "Ingrown toenail",
+    schemaConditionAlt: ["Sebaceous cyst", "Lipoma", "Skin abscess"],
+    schemaProcedureName: "Nail avulsion and matricectomy",
+    schemaProcedureDescription:
+      "Minor surgery under local anaesthetic: removal of an ingrown nail strip with treatment of the nail root to prevent regrowth.",
+    schemaBodyLocation: "Toe",
+  },
+  ku: {
+    metaTitle: "نەشتەرگەری پێست، شانەی نەرم و ناوک لە هەولێر | د. هەرمان صابر نانەکەلی",
+    metaDescription:
+      "گرێ، کیسە، لیپۆما، خوێنلێکراو و نەشتەرگەری ناوک لە هەولێر — لەوانە لابردنی ناوکی گیراو (ingrown toenail) و ئەو دەستکردە تایبەتەی بەرگری لە گەشەکردنەوەی دووبارە. نەشتەرگەری بچووک ژێر بێهێستانی ناوەڕاست.",
+    keywords: [
+      "نەشتەرگەری پێست هەولێر",
+      "نەشتەرگەری ناوکی گیراو",
+      "لابردنی ناوک",
+      "لابردنی لیپۆما",
+      "لابردنی کیسە",
+      "گرێی پێست",
+    ],
+    eyebrow: "نەشتەرگەری پێست، شانەی نەرم و ناوک · ڕێنمایی نەخۆش",
+    h1: "نەشتەرگەری پێست، شانەی نەرم و ناوک لە هەولێر",
+    lead:
+      "زۆربەی کێشەکانی پێست و شانەی نەرم بچووکن — گرێیەک، کیسەیەک، ناوکی گیراوەیەک — بەڵام «بچووک» هێشتا شایستەی چاودێرییەکی ڕاستە. ئەم ڕێنمایییە گرێ و شکەکان، گۆڕانکاری پێست، خوێنلێکراو، و نەشتەرگەری ناوک دەگونجێنێت: لەوانە ئەو دەستکردە تایبەتە بۆ ناوکی گیراو کە لێواری گوندی ناوکەکە دەدات و بەرگری لە گەشەکردنەوەی دووبارەکەی دەکات.",
+    credentialNote: "بۆردی عێراقی (FICMS-GS) · FICS · پسپۆری نەشتەرگەری گشتی و نەشتەرگەری بە نازوور (لاپرۆسکۆپ)",
+    overviewTitle: "چی چارەسەر دەکەین؟",
+    overview: [
+      "پێست و شانەی نەرم: گرێ ژێر پێست (لیپۆما، کیسە)، ماسک و گۆڕانکارییەکانی پێست، خوێنلێکراو و وەرمکردنی هاودراو، و چەکن. زۆربەیان گونجاون — بەڵام گرێیەکی بەردەوام گەشەدەکات، دەگۆڕێت یان گومان لێدەکرێتەوە بە ڕاستی هەڵسەنگاندن دەکرێت، کاتێک پێویست بوو دەکرێتەوە و بۆ تاقیکردنەوەی تێکۆشانە (histopathology) دەنێردرێت، نەک بە بیرۆکە.",
+      "ناوک — ئەو بەشە تایبەتە: ناوکی گیراو (ingrown toenail) کاتێک ڕوودەدات کە لێواری ناوکەکە ژێر پێستی دەوروبەر گەشە دەکات — ئازار، سوربوونەوە، پاشان هاودراوی و بافتی زیادە. دۆخی نەرم بە چاودێری وردی ماڵەوە چاک دەبێتەوە؛ بەڵام بۆ ناوکی گیراوی دووبارەبووەوە یان هاودراو دەستکردێکی ڕاستەقینە هەیە: ژێر بێهێستانی ناوەڕاست، ئەو پارچە ناوکەی گوند دەکرێتەوە (partial nail avulsion) و بەری ناوکی ژێری چارەسەر دەکرێت (matricectomy) تا ئەو پارچەیە دووبارە نەگەشێتەوە. ئەو هەنگاوەی کۆتایی ئەوەیەی جیاوازی دەکات — جیاوازیی نێوان چارەسەرکردن و چارەسەرکردنی بۆ هەمیشە.",
+      "تێبینی ڕاستەقینە: دەستکردەکانی ناوک بچووک دیار دەکەن و بچووکن — بەڵام تەکنیک دیاری دەکات ئایا کێشەکە دەگەڕێتەوە. و هەر گرێ یان گۆڕانکارییەک کە گەشە دەکات، خوێن دەباتەوە یان دەگۆڕێت هەرگیز «تەنها دەکرێتەوە» بەبێ ناسینەوەی ئەوەی چییە.",
+    ],
+    symptomsTitle: "کەی سەردانی هەڵسەنگاندنی پێست و ناوک بەسوودە؟",
+    symptomsLead: "ئەگەر یەکێک یان زیاتر لەم دۆخانەت هەیە، هەڵسەنگاندن بکە:",
+    symptoms: [
+      "گرێیەک ژێر پێست کە گەشە دەکات، ئازاردارە، یان بە سادەیی ئازاریت پێ دەدات.",
+      "ماسکێک یان گۆڕانکاری پێست کە لە قەبارە، شێوە، ڕەنگدا دەگۆڕێت — یان خوێن دەداتەوە، ئازاری دەکات یان چاک نابێتەوە.",
+      "وەرمکردنێکی سووری ئازاردار کە لەوانەیە خوێنلێکراو بێت.",
+      "ناوکی گیراو: ئازار لە لێواری ناوکەکە، سوربوونەوە، وەرمکردن، یان دەرچوون — بەتایبەت ئەگەر بەردەوام دەگەڕێتەوە.",
+      "ناوکێکی قورسکراو، چەماوە یان کێشی دووبارەبووەوە دوای چارەسەری پێشتری ناوک.",
+      "چەکنێکی چڕ، ئازاردار یان ڕاگری چالاکی.",
+    ],
+    redFlagsTitle: "نیشانە فریاکەوتنییەکان — بە خێرایی پێداچوونەوە بکە",
+    redFlagsLead: "زۆربەی ئەمانە فریاکەوتنی نییە — بەڵام ئەمانە بە خێرایی وەربگریت:",
+    redFlags: [
+      "ماسکێک یان گۆڕانکارییەک کە بە خێرایی دەگۆڕێت — نائاسایی، لێواری نائاسایی، ڕەنگە تێکەڵە، خوێن یان برینبوون (لەوانەیە شێرپەنجەی پێست — پێویستی بە پێداچوونەوەی خێرا).",
+      "وەرمکردنێکی گەرم، سوور، بڵاو بووەوە لەگەڵ تێکردن (لەوانەیە هاودراوی بڵاو بوونەوە).",
+      "خوێنلێکراو لەگەڵ تێکردن یان ئازاری توند — چاوەڕێ مەکە تا «بەسەر بکەوێت».",
+      "هەر هاودراوییەکی پێ یان ناوک لە نەخۆشی شەکرەدا یان کەسێکی خراپی گەڕانەوەی خوێن — هەفتەکەی ئێستا، باشتر ئەو ڕۆژە.",
+      "گرێیەکی توند، جێگیر لە بافتی قووڵ، و بە خێرایی گەورە دەبێتەوە.",
+    ],
+    redFlagsAction:
+      "ماسکێکی دەگۆڕێت یان هاودراوییەکی بڵاو بووەوە پێویستی بە پێداچوونەوەی نەخۆشخانەی ئەم هەفتەیە. بۆ تێکردن لەگەڵ وەرمکردن بڕۆ بۆ فریاکەوتنی؛ جیاتی ئەوە بە خێرایی نۆرە لە CMC بکە.",
+    optionsTitle: "ڕێڕەوی چارەسەر: هەڵسەنگاندن، پاشان چارەسەری سادە و ڕاست",
+    optionsLead: "نەشتەرگەری بچووکی ڕاست ئەنجامدراو نەشتەرگەرییەکی بچووکە بە ستانداردی گەورە:",
+    options: [
+      {
+        title: "هەڵسەنگاندن — و ناسینەوەی ئەوەی چییە",
+        body:
+          "زۆربەی گرێکان بە پشکنین و سۆنار دەناسدرێتەوە. هەر شتێکی گومانلێکراو بۆ لابردنی لەگەڵ لێواری پارێزراو پلان دەکرێت و بۆ تاقیکردنەوەی تێکۆشانە دەنێردرێت — تێکۆشانەکە دیاری دەکات چییە. شێرپەنجەی پێست لەسەر پەیوەندی ئۆنکۆلۆجی چارەسەر دەکرێن؛ دۆخە پێشکەوتووەکان بە ڕوونی لەگەڵ ناوەندە گونجاوەکان هاوکار دەکرێن.",
+      },
+      {
+        title: "لابردنی بچووک ژێر بێهێستانی ناوەڕاست",
+        body:
+          "لیپۆما، کیسە، ماسک و گۆڕانکاری بچووک لە ژووری دەستکردی بچووکدا ژێر بێهێستانی ناوەڕاست دەکرێنەوە — تۆ دەتەناسیت، شوێنەکە بێهێستە، و زۆربەی خەڵک لە دوای کورتییەک دەچنە ماڵەوە. چەکنەکە پێش دەستکردەکە لەگەڵت دەکرێتەوە، و ڕێنمایی دەرمان/چاودێری برین بە نووسراو دەدرێت.",
+      },
+      {
+        title: "نەشتەرگەری ناوک — ناوکی گیراو و لابردنی ناوک",
+        body:
+          "بۆ ناوکی گیراو: پێنجەکە بێهێست دەکرێت (بێهێستانی ناوەڕاست)، ئەو پارچە ناوکەی گوند دەکرێتەوە (partial nail avulsion)، و بەری ناوکی ژێری چارەسەر دەکرێت (matricectomy) تا ئەو لێوارییە دووبارە نەگەشێتەوە — ئەو بەشە تایبەتەی دەستکردەکەی کە بەرگری لە دووبارەبوونەوە دەکات. لابردنی تەواوی ناوک بۆ ناوکی زۆر تێکچوو یان قارچووق دەمێنێتەوە. هەو ڕۆژەکە دەڕۆیتە دەرەوە؛ چاودێری دوایی سادە و نووسراوە.",
+      },
+      {
+        title: "چاودێری هاودراوی و بەدواداچوون",
+        body:
+          "خوێنلێکراو دەدەرێت، دەرمانی میکرۆبی تەنها کاتێک بەکار دێت کە ڕاستی هاودراو بێت، و برینەکان تا داخستن شوێنیان کرێت (ڕێنمایی چاودێری برین ببینە). بەدواداچوون چاکبوونەوە و ئەنجامی تاقیکردنەوەی تێکۆشانە دەپشکنێت — وەڵامەکەت پێدەڵێین، هەرچی بێت.",
+      },
+    ],
+    prepareTitle: "چی بەگەڵ ببهێنیت و چۆن ئامادە بیت",
+    prepareLead: "بۆ یەکەم سەردانی پێست و ناوک لە CMC:",
+    prepare: [
+      "چیرۆکی گرێ یان ناوکەکە: کەی دەردەکەوێت، چۆن گۆڕی، و هەر چارەسەرێکی پێشتر.",
+      "لیستی دەرمانەکانت — بەتایبەت دەرمانی کێکردنەوەی خوێن، و هەر شتێک بۆ شەکرە.",
+      "وێنە بە کاتەوە، ئەگەر گۆڕانکارییەکە یان ناوکەکە دەگۆڕیوە.",
+      "پرسیارەکانت: ئایا پێویستی بە لابردنە، ئایا تاقی دەکرێتەوە، چەکنەکە، و — بۆ ناوک — پلانی بەرگری لە گەشەکردنەوە.",
+    ],
+    faqTitle: "پرسیارەکانی نەخۆش دەربارەی پێست و ناوک",
+    faqs: [
+      {
+        q: "ئایا هەموو گرێیەک پێویستی بە لابردنە؟",
+        a: "نەخێر. زۆر گرێ بە سەلامەتی چاودێری دەکرێن یان هیچ پێویستیان نییە. لابردن کاتێک پێشنیار دەکرێت کە گرێیەک گەشە بکات، ئازار بدات، گومان لێبکرێتەوە، یان ئازاریت پێ بدات — و هەر شتێک دەکرێتەوە کاتێک پێویست بوو بۆ تاقیکردنەوە دەنێردرێت. سەرەتا هەڵسەنگاندن، پاشان بڕین.",
+      },
+      {
+        q: "ئایا نەشتەرگەرییەکە چەکن دەهێنێت؟",
+        a: "هەر برینێک چەکن دەهێنێت — ئەوە نەشتەرگەرییەکی ڕاستەقینەیە. بۆ لابردنی بچووک بە ئاسایی بچووکە و بە شێوازێک دادەنرێت کە باش چاک بێتەوە؛ بۆ ناوک لە لێواری پێنجەیە و بەزووی دیار دەبێت. شوێن و چاودێری چەکن پێش دەستکردەکە دەکرێتەوە.",
+      },
+      {
+        q: "ئایا نەشتەرگەری ناوکی گیراو ئازارە؟",
+        a: "پێنجەکە سەرەتا بە تەواوی بێهێست دەکرێت — دەستکردەکە پەستانە، نەک ئازار. ماندووبونێکی سووکی چەند ڕۆژییە دواییدا هەیە، بە مسکنی سادە و چاودێری نووسراو ڕێکدەکرێت. چارەسەرەکە خێرایە؛ سووربوونەوەکە بە ئاسایی یەکسەرە.",
+      },
+      {
+        q: "ئایا ناوکەکەم دووبارە دەگەشێتەوە دوای دەستکردەکە؟",
+        a: "دوای partial nail avulsion لەگەڵ matricectomy، ئەو پارچە چارەسەرکراوە بە ئاسایی دووبارە ناگەشێتەوە — ڕاستی بۆیە بەرەکە چارەسەر دەکرێت. ماوەی ناوکەکە بە ئاسایی دەگەشێت. بەبێ چارەسەرکردنی بەرەکە، هەمان کێشە دووبارە دەگەڕێتەوە — ئەوە جیاوازیی نێوان چارەسەری کاتی و نەشتەرگەرییە ڕاستەقینەکەیە.",
+      },
+      {
+        q: "ئایا دەتوانم ڕوو بکەم دوای نەشتەرگەری ناوک؟",
+        a: "بەڵێ — زۆربەی خەڵک لە کلینیکەوە ڕوودەکەن. لە چەند ڕۆژەی سەرەتادا پێڵاوی کراوە یان فراوان بەکاربهێنە، پێنجەکە بە دەستبەند هەڵبگرە و کاتێک پشوودەدەیت بەرزی بکەرەوە، و شوێنی چاودێری نووسراوەکە بکە. گەڕانەوە بۆ وەرزش و پێڵاوی تەنگ لە بەدواداچووندا دەکرێتەوە.",
+      },
+      {
+        q: "ئایا شێرپەنجەی پێست لێرە چارەسەر دەکرێت؟",
+        a: "گۆڕانکارییەکانی گومانلێکراوی پێست بە ڕاستی هەڵسەنگاندن دەکرێن، لەسەر پەیوەندی ئۆنکۆلۆجی لەگەڵ لێواری و تاقیکردنەوەی تێکۆشانە دەکرێنەوە، و پلەبەندی دەکرێن. دۆخە پێشکەوتوو یان ئاڵۆزەکان بە ڕوونی لەگەڵ ناوەندە تایبەتەکان هاوکار دەکرێن — لەوانەشە نێردن کاتێک ئەوە چاودێرییەکی باشترە. هیچ بەڵێنێک، هیچ بیرۆکەیەک — بافتە وەڵامەکەیە.",
+      },
+    ],
+    ctaTitle: "گرێیەک، گۆڕانکارییەک یان ناوکی گیراو کە پێویستی بە چارەسەرە؟",
+    ctaBody:
+      "نۆرەی هەڵسەنگاندن بکە — زۆربەی ئەمانە ئاسان چارەسەر دەکرێن کاتێک بە ڕاستی ئەنجام بدرێن، و هەر شتێکی گومانلێکراو وەڵامی دەدەدرێت، نەک بە بیرۆکە: لە نەخۆشخانەی تایبەتی CMC، هەولێر.",
+    whatsappPrefill: "سڵاو کلینیک د. هەرمان، دەمەوێت نۆرەیەکی ڕاوێژی پێست/شانەی نەرم/ناوک داوا بکەم (بە ڕێنمایی پێست و ناوک).",
+    schemaConditionName: "Ingrown toenail",
+    schemaConditionAlt: ["Sebaceous cyst", "Lipoma", "Skin abscess"],
+    schemaProcedureName: "Nail avulsion and matricectomy",
+    schemaProcedureDescription:
+      "Minor surgery under local anaesthetic: removal of an ingrown nail strip with treatment of the nail root to prevent regrowth.",
+    schemaBodyLocation: "Toe",
+  },
+  ar: {
+    metaTitle: "جراحة الجلد والأنسجة الرخوة والأظافر في أربيل | د. هرمان صابر نانەکەلی",
+    metaDescription:
+      "أورام الجلد والأكياس والدهون والدمامل وجراحة الأظافر في أربيل — بما فيها إزالة الظفر النامي والإجراء الخاص الذي يمنع عودته. جراحة طفيفة تحت تخدير موضعي.",
+    keywords: [
+      "جراحة الجلد أربيل",
+      "جراحة الظفر النامي",
+      "إزالة الظفر",
+      "إزالة الدهون",
+      "إزالة الكيس",
+    ],
+    eyebrow: "جراحة الجلد والأنسجة الرخوة والأظافر · دليل المريض",
+    h1: "جراحة الجلد والأنسجة الرخوة والأظافر في أربيل",
+    lead:
+      "معظم مشاكل الجلد والأنسجة الرخوة طفيفة — كتلة، كيس، ظفر نامٍ — لكن «طفيفة» تستحق عناية صحيحة. يغطي هذا الدليل الكتل والنتوءات، آفات الجلد، الدمامل، وجراحة الأظافر: بما فيها الإجراء الخاص للظفر النامي الذي يزيل حافة الظفر المسببة ويمنع نموها مجدداً.",
+    credentialNote: "البورد العراقي (FICMS-GS) · FICS · أخصائي أول في الجراحة العامة والجراحة بالمنظار",
+    overviewTitle: "ماذا نعالج؟",
+    overview: [
+      "الجلد والأنسجة الرخوة: كتل تحت الجلد (دهون، أكياس)، الشامات وآفات الجلد، الدمامل والتورمات المعدية، والندبات. معظمها حميدة — لكن كتلة تنمو أو تتغير أو مشبوهة تُقيَّم بشكل صحيح، وتُزال عند الحاجة، وتُرسل للفحص المخبري (الأنسجة) بدلاً من الافتراض.",
+      "الأظافر — القسم الخاص: يحدث الظفر النامي عندما تنمو حافة الظفر في الجلد المحيط — ألم، احمرار، ثم عدوى ونسيج زائد. الحالات الخفيفة تهدأ برعاية منزلية دقيقة؛ أما الظفر النامي المتكرر أو المصاب فله إجراء حقيقي: تحت تخدير موضعي، يُزال شريط الظفر المسبب (استئصال جزئي للظفر) وتُعالج جذور الظفر تحته (استئصال المصفاة) حتى لا ينمو ذلك الجزء مجدداً. تلك الخطوة الأخيرة هي الفارق — الفرق بين معالجته ومعالجته للأبد.",
+      "ملاحظة صادقة: إجراءات الأظافر تبدو صغيرة وهي صغيرة — لكن التقنية تحدد هل تعود المشكلة. وأي كتلة أو آفة تنمو أو تنزف أو تتغير لا «تُزال» أبداً دون معرفة ما هي أولاً.",
+    ],
+    symptomsTitle: "متى تحجز تقييم الجلد والأظافر؟",
+    symptomsLead: "فكّر في التقييم إذا كان واحداً أو أكثر من هذه ينطبق عليك:",
+    symptoms: [
+      "كتلة تحت الجلد تنمو، تؤلم، أو تزعجك ببساطة.",
+      "شامة أو آفة جلدية تتغير في الحجم أو الشكل أو اللون — أو تنزف أو تحك أو لا تلتئم.",
+      "تورم أحمر مؤلم قد يكون دملاً.",
+      "ظفر نامٍ: ألم عند حافة الظفر، احمرار، تورم، أو إفراز — خاصة إذا كان يتكرر.",
+      "ظفر سميك أو مقوّس أو مشكلة متكررة بعد علاج أظافر سابق.",
+      "ندبة سميكة أو مؤلمة أو تحدّ الحركة.",
+    ],
+    redFlagsTitle: "علامات تستدعي عناية سريعة",
+    redFlagsLead: "معظمها ليست طوارئ — لكن عامل هذه على أنها عاجلة:",
+    redFlags: [
+      "شامة أو آفة تتغير بسرعة — عدم تناظر، حواف غير منتظمة، ألوان متعددة، نزف أو تقرّح (احتمال سرطان الجلد — يحتاج مراجعة عاجلة).",
+      "تورم حار أحمر منتشر مع حمى (احتمال عدوى منتشرة).",
+      "دمل مع حمى أو ألم شديد — لا تنتظر «حتى ينضج».",
+      "أي عدوى القدم أو الأظافر عند مريض السكر أو ضعف الدورة الدموية — نفس الأسبوع، ويفضل نفس اليوم.",
+      "كتلة صلبة مثبتة في الأنسجة العميقة وتنمو بسرعة.",
+    ],
+    redFlagsAction:
+      "شامة متغيرة أو عدوى منتشرة تحتاج مراجعة مستشفى هذا الأسبوع. اذهب إلى الطوارئ عند الحمى مع التورم؛ واحجز بسرعة في CMC خلاف ذلك.",
+    optionsTitle: "مسار الرعاية: قيّم، ثم عالج ببساطة وصحيح",
+    optionsLead: "الجراحة الطفيفة الصحيحة جراحة صغيرة بمعايير كبيرة:",
+    options: [
+      {
+        title: "التقييم — ومعرفة ما هي",
+        body:
+          "معظم الكتل تُشخَّص بالفحص والموجات فوق الصوتية. وأي شيء مشبوه يُخطط لإزالته مع هوامش ويُرسل للأنسجة — المختبر يقرر ما هي. سرطانات الجلد تُعالج على المبادئ الأورامية؛ والحالات المتقدمة تُنسَّق مع المراكز المناسبة بصدق.",
+      },
+      {
+        title: "استئصال طفيف تحت تخدير موضعي",
+        body:
+          "تُزال الدهون والأكياس والشامات والآفات الصغيرة في غرفة إجراءات طفيفة تحت تخدير موضعي — تكون واعياً، المنطقة مخدّرة، ومعظم الناس يعودون إلى المنزل بعد وقت قصير. الندبة تُناقش معك مسبقاً، وتُعطى تعليمات الغرز والعناية بالجرح مكتوبة.",
+      },
+      {
+        title: "جراحة الأظافر — الظفر النامي وإزالة الظفر",
+        body:
+          "للظفر النامي: يُخدَّر الإصبع (تخدير موضعي)، يُزال شريط الظفر النامي (استئصال جزئي)، وتُعالج جذور الظفر تحته (استئصال المصفاة) حتى لا تنمو تلك الحافة مجدداً — الجزء الخاص من الإجراء الذي يمنع التكرار. الإزالة الكاملة للظفر تُحفظ للأظافر المتضررة بشدة أو الفطرية. تمشي في اليوم نفسه؛ والعناية اللاحقة بسيطة ومكتوبة.",
+      },
+      {
+        title: "العناية بالعدوى والمتابعة",
+        body:
+          "تُصرَّف الدمامل، وتُستخدم المضادات الحيوية فقط عند العدوى الحقيقية، وتُتابَع الجروح حتى الإغلاق (انظر دليل العناية بالجروح). المتابعة تفحص الالتئام ونتيجة الأنسجة — تُخبر بالجواب، أيّاً كان.",
+      },
+    ],
+    prepareTitle: "ماذا تحضر وكيف تستعد؟",
+    prepareLead: "لزيارتك الأولى للجلد والأظافر في CMC:",
+    prepare: [
+      "قصة الكتلة أو الظفر: متى ظهر، كيف تغيّر، وأي علاج سابق.",
+      "أدويةك — خاصة المميعات، وأي شيء للسكري.",
+      "صور عبر الزمن، إذا كانت الآفة أو الظفر يتغيران.",
+      "أسئلتك: هل يحتاج إزالة، هل سيُفحص، الندبة، و — للأظافر — خطة منع النمو المجدد.",
+    ],
+    faqTitle: "أسئلة المرضى عن الجلد والأظافر",
+    faqs: [
+      {
+        q: "هل كل كتلة يجب إزالتها؟",
+        a: "لا. كثير من الكتل تُراقب بأمان أو لا تحتاج شيئاً. تُنصح الإزالة عندما تنمو الكتلة أو تؤلم أو تبدو مشبوهة أو تزعجك — وأي شيء يُزال يُرسل للفحص عند الحاجة. قيّم أولاً، اقطع ثانياً.",
+      },
+      {
+        q: "هل تترك الجراحة ندبة؟",
+        a: "كل شق يترك ندبة — هذه جراحة صادقة. للإستئصالات الطفيفة عادةً صغيرة وتوضع لتلتئم جيداً؛ وللأظافر عند حافة الإصبع وبالكاد تُرى. موضع الندبة ورعايتها تُناقش قبل الإجراء.",
+      },
+      {
+        q: "هل جراحة الظفر النامي مؤلمة؟",
+        a: "يُخدَّر الإصبع أولاً بالكامل — الإجراء نفسه ضغط، ليس ألماً. هناك ألم خفيف لبضعة أيام بعده، يُدار بمسكنات بسيطة وعناية مكتوبة. العلاج سريع؛ والراحة عادةً فورية.",
+      },
+      {
+        q: "هل ينمو ظفري مجدداً بعد الإجراء؟",
+        a: "بعد الاستئصال الجزئي مع استئصال المصفاة، الشريط المعالج عادةً لا ينمو مجدداً — لهذا تُعالج الجذور فعلاً. باقي الظفر ينمو بشكل طبيعي. وبدون معالجة الجذور، تعود المشكلة نفسها — هذا هو الفرق بين إصلاح مؤقت والعملية الصحيحة.",
+      },
+      {
+        q: "هل يمكنني المشي بعد جراحة الأظافر؟",
+        a: "نعم — معظم الناس يمشون من العيادة. ارتدِ أحذية مفتوحة أو واسعة في الأيام الأولى، وأبقِ الإصبع مضمّداً وارفعه عند الراحة، واتبع العناية المكتوبة. والعودة للرياضة والأحذية الضيقة تُناقش في المتابعة.",
+      },
+      {
+        q: "هل تُعالج سرطانات الجلد هنا؟",
+        a: "تُقيَّم الآفات المشبوهة بشكل صحيح، وتُستأصل على المبادئ الأورامية مع هوامش وفحص أنسجة، وتُدرَّج. والحالات المتقدمة أو المعقّدة تُنسَّق مع المراكز المتخصصة بشفافية — بما فيها الإحالة عندما تكون رعاية أفضل. لا وعود، لا افتراضات — النسيج هو الجواب.",
+      },
+    ],
+    ctaTitle: "كتلة أو آفة أو ظفر نامٍ يحتاج ترتيباً؟",
+    ctaBody:
+      "احجز تقييماً — معظم هذه سهلة الإصلاح عندما تُجرى بشكل صحيح، وأي شيء مشبوه يُجاب عليه، لا يُخمَّن: في مستشفى CMC الأهلي، أربيل.",
+    whatsappPrefill:
+      "مرحباً عيادة د. هرمان، أودّ طلب موعد استشارة الجلد/الأنسجة الرخوة/الأظافر (عبر دليل الجلد والأظافر).",
+    schemaConditionName: "Ingrown toenail",
+    schemaConditionAlt: ["Sebaceous cyst", "Lipoma", "Skin abscess"],
+    schemaProcedureName: "Nail avulsion and matricectomy",
+    schemaProcedureDescription:
+      "Minor surgery under local anaesthetic: removal of an ingrown nail strip with treatment of the nail root to prevent regrowth.",
+    schemaBodyLocation: "Toe",
+  },
+};
+
 export const CONDITIONS: Record<ConditionSlug, Record<Lang, ConditionCopy>> = {
   gallbladder: GALLBLADDER,
   bariatric: BARIATRIC,
@@ -3171,6 +4197,9 @@ export const CONDITIONS: Record<ConditionSlug, Record<Lang, ConditionCopy>> = {
   gi: GI,
   thyroid: THYROID,
   breast: BREAST,
+  laparoscopy: LAPAROSCOPY,
+  wounds: WOUNDS,
+  skin: SKIN,
 };
 
 export const OTHER_CONDITION: Record<ConditionSlug, ConditionSlug> = {
@@ -3183,4 +4212,7 @@ export const OTHER_CONDITION: Record<ConditionSlug, ConditionSlug> = {
   gi: "colorectal",
   thyroid: "breast",
   breast: "thyroid",
+  laparoscopy: "gallbladder",
+  wounds: "skin",
+  skin: "wounds",
 };
