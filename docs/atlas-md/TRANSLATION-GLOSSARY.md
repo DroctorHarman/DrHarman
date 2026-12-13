@@ -124,6 +124,22 @@ expanded ×3 — 🟡 one-tap to approve the renamed card).
 «دەوروبەری ناوک» = around the navel) is a DIFFERENT word from nail «نینۆک». Never swap one for
 the other in either direction.
 
+## ✅ Rulings 2026-12-13 (2) — gallbladder red-flag list (KU verbatim) — authoritative
+
+Dr. Harman replaced the /gallbladder red-flag list with his exact wording (6 items). **His strings are law — never "correct" them** (incl. his spellings «سگ» … «سکت» in one sentence, «بخایەنیت», «لەگەل», «رەنگ تۆخ» with space):
+
+| # | His verbatim line |
+|---|---|
+| 1 | ژانی توند یان ژانی بەردەوام لە بەشی سەرەوەی سگ، زیاتر لە ٤-٦ کاتژمێر بخایەنیت، یان وەکی دەست دەخەیتە سەر بەشی سەرەوەی سکت، |
+| 2 | ژانەکی زۆر دەبێت و نارەحەت ببی |
+| 3 | تا یان رشانەوە، لەگەل ژانی سک |
+| 4 | زەردبوونی چاو یان پێست، میزی رەنگ تۆخ یان پیسایی رەنگ کال |
+| 5 | رشانەوەی بەردەوام یان ووشکبونەوە |
+| 6 | بێهۆشبوون، لەخۆچوون، گێژبوون، یان ژانێکی توند کە بۆ پشت بچی. |
+
+**Word notes (his forms):** «رشانەوە» = vomiting (this list; site also uses «پۆرینەوە/بۆڕینەوە/بەهۆڕینەوە» elsewhere — normalize only on his word) · «میزی رەنگ تۆخ» = dark urine (was «میزی ڕەنگتۆخ») · «پیسایی رەنگ کال» = clay-coloured pale stools (was «کاکڵی زۆر کاڵ ڕەنگ») · «ووشکبونەوە» = dehydration · «لەخۆچوون، گێژبوون» = confusion, disorientation. Superseded in this list: «بخایەنێت», «بۆڕینەوە لەگەڵ», «هەڵگرتندا» phrasing.
+EN/AR mirrors updated for content parity (6 items) — AR = translation (**MT + human review pending**).
+
 ## ✅ ROUND 7 resolutions (2026-12-13, Dr. Harman verbatim — authoritative)
 
 | Concept | Ruling | Applied |
