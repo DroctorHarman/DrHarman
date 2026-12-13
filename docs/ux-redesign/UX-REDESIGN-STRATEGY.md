@@ -587,7 +587,7 @@ SUCCESS STATE (replaces form in place; focus → H3[tabindex=-1]; role="status")
    - *"Keyhole surgery"* → lead with recognized **جراحة المنظار** (AR) / **نەشتەرگەری لاپاراسکۆپی (نازوور)** (KU); gloss as small-incision surgery, never literal "key hole".
    - *"Board-certified"* → **حاصل على البورد العراقي** / **خاوەنی بۆردی عێراقی** (Iraqi Board is the recognized credential in Iraq/KRG, not US "board certified" phrasing).
    - *"Book now"* → **اطلب موعداً / داواکردنی نۆرە** ("Request an appointment"), because confirmation happens by phone — avoids promising an instant confirmed slot.
-   - *"Piles"* → **البواسير / بەواسیر** (patient-recognized terms) paired with fissure/fistula and laser.
+   - *"Piles"* → **البواسير** (AR, unchanged) / **مایەسیری** (KU — Dr. Harman's approved term, 2026-12-13; «بەواسیر» remains as an SEO search keyword only). Full approved KU card wording: «چارەسەری کێشەکانی کۆم و رێکە، بە شێوازی ئاسایی و بە لەیزەر» / «مایەسیری، ناسور، درزی کۆم، شەقبووونی کۆم، کیسەی مووینە (ناسور)، بە شێوازی نەشتەرگەری ئاسایه و بە لەیزەر».
    - *Name transliteration* → current site `د. هەرمان صابر نانەکەلی` vs brief suggestion `د. هارمان صابر نانەکەلی` / `د. هارمان سابیر نانەکەلی`: **flagged for Dr. Harman's explicit sign-off per script** before shipping.
 
 ## 5.7 RTL QA & Trilingual Copy QA sign-off checklists

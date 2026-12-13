@@ -15,6 +15,8 @@ generators (site copy, brand kit, scripts, ads, decks) MUST use these terms.
 | "Keeping results after surgery" | **ئەنجامەکانی پاش نەشتەرگەری، لای خۆت هەلبگرە** | پاشەکەوت · پاشەکەوتکردنی (maintenance sense) | 2026-12-13 | Round-2 verbatim; spelling variant هەلبگرە/هەلیگرە recorded below |
 | Professional title (intro statements) | **د. هەرمان صابر نانەکەلی — پسپۆری نەشتەرگەری گشتی و نەشتەرگەری بە نازوور (لاپرۆسکۆپ) لە هەولێر** | پسپۆڕی باڵای نەشتەرگەری گشتی و لاپاراسکۆپی… (old phrasing, in intro statements) | 2026-12-13 | Round-3 verbatim («پسپۆری» plain ر; «نەشتەرگەری بە نازوور (لاپرۆسکۆپ)»). Badge lists / passing mentions unchanged per "the rest is okay" |
 | Credential line (intro statements) | **پزیشکی پسپۆری نەشتەرگەری، خاوەن بۆردی عێراقی (FICMS-GS)، و هاوەڵی کۆلێژی نێودەوڵەتی نەشتەرگەران (FICS)** | نەشتەرگەری خاوەنی بۆردی عێراقی… (old opening) | 2026-12-13 | Round-3 verbatim. He typed «FICMS - GS»; kept **FICMS-GS** (the form in the endorsed design + all credential records) — one tap to switch |
+| Colorectal/anal service card — title | **چارەسەری کێشەکانی کۆم و رێکە، بە شێوازی ئاسایی و بە لەیزەر** | چارەسەری ڕیخۆڵەی کۆتایی بە لەیزەر | 2026-12-13 | Round-4 verbatim |
+| Colorectal/anal service card — conditions | **مایەسیری، ناسور، درزی کۆم، شەقبووونی کۆم، کیسەی مووینە (ناسور)، بە شێوازی نەشتەرگەری ئاسایه و بە لەیزەر** | بەواسیر، ناسوور، درزی قوون و کیسەی مووینە بە لەیزەر. | 2026-12-13 | Round-4 verbatim. Clinical terms: **مایەسیری** = piles/hemorrhoids (in copy; «بەواسیر» = SEO keyword only), **ناسور** = fistula/sinus (his spelling, not ناسوور), **درزی کۆم** = fissure (not درزی قوون), **شەقبووونی کۆم** — all verbatim, never "corrected" |
 
 ## Arabic — current usage (no corrections received yet)
 

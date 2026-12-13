@@ -28,6 +28,7 @@ agent-produced, human-reviewable, and version-controlled.
 | **AR/KU native review round 1 (Dr. Harman): سۆنار · هەلیگرە لای خۆت** | ✅ APPLIED | `TRANSLATION-GLOSSARY.md` — site copy live, brand assets regenerated |
 | **Round 2: هەلبگرە maintenance phrasing + full bariatric spectrum (RYGB, MGB, BPD/DS, SASI)** | ✅ APPLIED | guides/cards/schema EN from Dr. Harman's program statement; KU/AR flagged for review |
 | **Round 3: professional intro (title + credential line) — Dr. Harman's verbatim KU wording; «the rest is okay and correct»** | ✅ KURDISH APPROVED | glossary rows 5–6; all KU strings approved — AR review pending |
+| **Round 4: colorectal/anal card — مایەسیری · ناسور · درزی کۆم · شەقبووونی کۆم (his terms)** | ✅ APPLIED | glossary rows 7–8; KU service card live |
 | **Telegram lead alerts (Dr. Harman's channel choice)** | ✅ CODE LIVE | 2 env vars away — `phase-1/TELEGRAM-ALERT-SETUP.md` (4-min setup) |
 | 60-minute Phase-1 growth sprint | ✅ PART 1 SHIPPED | `phase-1/WHAT-CHANGED.md` (lead alerts, emergency banner, IndexNow, homepage FAQ+FAQPage) |
 | Condition guides batch 2–3 (hernia, colorectal, thyroid, breast, GI-onc) | ⏳ QUEUED | next window |
