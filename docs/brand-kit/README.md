@@ -4,7 +4,7 @@ Calm Authority design system applied to ready-to-post **PNGs** and **Figma-impor
 
 > **Clinical sign-off required:** All symptom lists, red flags and care statements are conservative educational drafts for **Dr. Harman Saber Nanekeli's medical review** before paid boosting or clinic-wide distribution. See [`../brand-qa/README.md`](../brand-qa/README.md).
 
-![Contact sheet of all 19 designs](preview/contact-sheet.jpg)
+![Contact sheet of all 25 designs](preview/contact-sheet.jpg)
 
 ## 1. Deliverables
 
@@ -13,9 +13,10 @@ Calm Authority design system applied to ready-to-post **PNGs** and **Figma-impor
 | `instagram/carousel-1-gallbladder-red-flags/` | `slide-01-cover` … `slide-05-cta-save` (`.png` + `.svg`) | **1080 × 1350** (4:5) | Saveable symptom/red-flag carousel; pairs with Reel 01–03 & Carousel 1 in `docs/instagram-growth/02-30-day-content-calendar-scripts.md`. |
 | `instagram/carousel-2-appointment-checklist/` | `slide-01-cover` … `slide-05-book-whatsapp` (`.png` + `.svg`) | **1080 × 1350** (4:5) | "4 things to bring to CMC" checklist; drives bio-link taps & pre-visit WhatsApp reports. |
 | `instagram/reel-kit/` | `reel-cover-gallbladder-9x16`, `reel-end-card-cta-9x16` (`.png` + `.svg`) | **1080 × 1920** (9:16) | Cover frame + 2–3 s end card for Reels. End card holds hours, closed days, phone & bio-link CTA. |
+| `instagram/reel-covers-batch-2/` | `reel-07-cover-recovery` … `reel-12-cover-qa` (`-9x16` `.png` + `.svg`) | **1080 × 1920** (9:16) | Hook covers for calendar Reels 7–12 (weeks 3–4); `reel-11-cover-ercp` carries the «هاوکاری لەگەڵ @cmch.private.hospital» collab credit. Captions + schedule: [`../instagram-growth/05-batch-2-posting-pack.md`](../instagram-growth/05-batch-2-posting-pack.md). |
 | `instagram/highlights/` | `highlight-1-booking` (`نۆرە \| حجز`), `highlight-2-gallbladder-hernia` (`زەرداو و فتق`), `highlight-3-bariatric` (`قەڵەوی \| السمنة`), `highlight-4-credentials` (`بروانامەکان`) | **1080 × 1080** (1:1) | Highlight covers; all icon + type sit inside the central circle-safe zone (`r ≤ 300 px` inside a `r = 430 px` ring). |
 | `print/` | `cmc-reception-qr-a6-print.pdf`, `cmc-reception-qr-a6-300dpi.png`, `cmc-reception-qr-a6.svg` | **105 × 148 mm** · **1240 × 1748 px @ 300 DPI** | CMC reception counter card (KU / AR / EN) with real portrait, ORCID-verified credentials, hours & tracked QR. |
-| `preview/contact-sheet.jpg` | 19-up overview | 1650 × 1880 | Fast review in chat / Figma / WhatsApp. |
+| `preview/contact-sheet.jpg` | 25-up overview | auto grid | Fast review in chat / Figma / WhatsApp. |
 
 ## 2. Figma import (no font breakage)
 
