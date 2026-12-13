@@ -33,7 +33,8 @@ agent-produced, human-reviewable, and version-controlled.
 | **Guide #4: فتق (hernia) — 3 locales + schema + red flags + mesh honesty** | ✅ SHIPPED | `/ku/hernia` etc.; glossary hernia table; 2 proposed KU terms flagged |
 | **Telegram lead alerts — bot DrHarmanClinicBot** | ✅ LIVE | token + chat ids in Vercel vault only; multi-chat fan-out; test alert verified |
 | 60-minute Phase-1 growth sprint | ✅ PART 1 SHIPPED | `phase-1/WHAT-CHANGED.md` (lead alerts, emergency banner, IndexNow, homepage FAQ+FAQPage) |
-| Condition guides remaining (thyroid, breast, GI-onc) | ⏳ QUEUED | next window (gallbladder, bariatric, colorectal, hernia = live) |
+| **Guides #5–7: HPB · Hiatal Hernia (فتقی گەدە) · GIT cancers (شێرپەنجە)** | ✅ SHIPPED | `/hpb` `/hiatal-hernia` `/gi`; new hpb service card; glossary table |
+| Condition guides remaining (thyroid, breast) | ⏳ QUEUED | next window (7 guides live) |
 | Journey / publications / privacy pages + opt-in strip | ⏳ QUEUED | next window |
 | Consent-gated analytics (GA4 + Meta Pixel) | ⏳ QUEUED | required before ads |
 | Ads / webinar / YouTube / CRM automation | ⏳ BLUEPRINTED | GHL+Make wiring waits on the account; spend gate = $0 |

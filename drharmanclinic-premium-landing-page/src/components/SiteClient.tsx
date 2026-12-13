@@ -475,6 +475,15 @@ export default function SiteClient({ lang }: { lang: Lang }) {
                   <Link href={`/${lang}/hernia`} className="inline-flex min-h-11 items-center underline-offset-4 hover:text-on-dark hover:underline">
                     {t.services.items.hernia.title}
                   </Link>
+                  <Link href={`/${lang}/hpb`} className="inline-flex min-h-11 items-center underline-offset-4 hover:text-on-dark hover:underline">
+                    {t.services.items.hpb.title}
+                  </Link>
+                  <Link href={`/${lang}/hiatal-hernia`} className="inline-flex min-h-11 items-center underline-offset-4 hover:text-on-dark hover:underline">
+                    {CONDITION_UI[lang].hiatalGuideLabel}
+                  </Link>
+                  <Link href={`/${lang}/gi`} className="inline-flex min-h-11 items-center underline-offset-4 hover:text-on-dark hover:underline">
+                    {t.services.items.gi.title}
+                  </Link>
                 </li>
               </ul>
             </div>

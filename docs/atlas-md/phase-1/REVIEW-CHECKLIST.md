@@ -68,6 +68,15 @@
 > added to option 2 + mesh FAQ ×3; «هەلیگرە» spelling unified; هاوەل/هاوەڵ both correct;
 > FMAS never CMAS.
 
+> **Guides #5–7 (2026-12-13) — 🆕 three new sections shipped (3 locales each):**
+> `/hpb` (liver-pancreas-bile duct — jaundice, duct stones/strictures, tumours, ERCP
+> coordination, honest complex-cancer framing), `/hiatal-hernia` («فتقی گەدە» — reflux
+> pathway, PPI honesty, laparoscopic repair ± fundoplication, chest-pain = heart first),
+> `/gi` (GIT cancers — pathology-first diagnosis, staging-before-treatment, stoma honesty,
+> team care, screening). New bookable service key **hpb** (+ card ×3). 🟡 NEEDS REVIEW:
+> all new KU + AR strings; glossary Guides-#5–7 table flags proposed coinages
+> («دەرگای خواردن», «ناوپەنچک/کونی ناوپەنچک», loanwords) for one-tap.
+
 Per repo policy and the ATLAS-MD compliance gates, these agent-drafted Arabic and Kurdish
 strings ship flagged **NEEDS DOCTOR/NATIVE REVIEW**. English sources are recombinations of
 already-approved site copy (no new clinical claims). To approve: reply "AR/KU approved" or
