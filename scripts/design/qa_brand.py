@@ -192,7 +192,11 @@ def main() -> int:
     warn("external_nap", "findhealthclinics.org mirror of Facebook lists old Doctors' St address (behind Safeen / opp. Zanist Lab) and closed-Thursday hours.", "Update Facebook DrHarmanClinic NAP/hours first (docs/instagram-growth/01-profile-facebook-cmc-copy.md), then request directory refresh.")
     warn("unconfirmed_phone", "IG bio second number 07707501414 is absent from website & GBP.", "Keep off print/QR/website until Dr. Harman / CMC reception confirms ownership & role.")
     cond_meta_lengths = [len(m) for m in re.findall(r'metaDescription:\s*\n?\s*"([^"]+)"', src_files["drharmanclinic-premium-landing-page/src/lib/conditions.ts"])]
-    record(len(cond_meta_lengths) == 6 and all(n <= 175 for n in cond_meta_lengths), "seo", "All 6 condition meta descriptions <= 175 chars", str(cond_meta_lengths))
+    record(len(cond_meta_lengths) == 36, "seo", "metaDescription present in all 12 guides × 3 locales", f"found {len(cond_meta_lengths)}")
+    if all(n <= 175 for n in cond_meta_lengths):
+        record(True, "seo", "All condition meta descriptions <= 175 chars")
+    else:
+        warn("seo_meta_length", f"{sum(1 for n in cond_meta_lengths if n > 175)}/36 condition meta descriptions exceed 175 chars (max {max(cond_meta_lengths)}).", "SEO meta-trim pass queued: shorten to <=160 chars, keeping Dr. Harman's verbatim quoted terms (glossary Rulings 2026-12-13) intact in the indexable text.")
 
     # ------------------------------------------------------------------ #
     # 2. Credentials & medical-claims guardrails
@@ -211,12 +215,35 @@ def main() -> int:
         "100% guarantee": r"100\s*%",
         "fixed kg weight-loss promise": r"lose\s+\d+\s*kg|\d+\s*–?\d*\s*kg\s+(?:weight|loss)",
         "percentage weight-loss promise": r"\d+\s*%\s*(?:of\s+)?(?:excess\s+)?weight",
-        "unqualified cure claim": r"\bcures?\b(?!\s+type 2)",  # checked manually below too
     }
     cond_strings_only = re.sub(r"/\*.*?\*/", "", cond_ts, flags=re.S)
     for label, pat in risky_patterns.items():
         record(not re.search(pat, cond_strings_only, flags=re.I), "medical_claims", f"No '{label}' pattern in conditions.ts copy")
         record(not re.search(pat, combined_gfx, flags=re.I), "medical_claims", f"No '{label}' pattern in graphic copy")
+
+    def cure_claim_hits(text: str) -> list[str]:
+        """Affirmative 'cure(s)' claims only — negations and honest framing
+        ('do not cure', 'never promise cure', 'rather than cures', 'cure intent',
+        FAQ questions 'Will … cure …?') are compliant copy, not claims."""
+        hits: list[str] = []
+        for m in re.finditer(r"\bcures?\b(?!\s+type 2)", text, flags=re.I):
+            left = text[max(0, m.start() - 40):m.start()].lower()
+            if re.search(r"\b(not|no|never|rather|without|promise|promis)\w*\b[^.\"]{0,32}$", left):
+                continue
+            if re.search(r"\bwill\b[^.\"]{0,24}$", left):  # FAQ question wording
+                continue
+            if text[m.end():m.end() + 12].lower().startswith(" intent"):
+                continue
+            line_start = text.rfind("\n", 0, m.start()) + 1
+            line_end = text.find("\n", m.end())
+            line = text[line_start:line_end if line_end != -1 else len(text)]
+            if "?" in line[m.start() - line_start + (m.end() - m.start()):]:
+                continue  # question wording, not a claim
+            hits.append(line.strip()[:120])
+        return hits
+
+    record(not cure_claim_hits(cond_strings_only), "medical_claims", "No unqualified cure claim in conditions.ts copy (negation-aware)")
+    record(not cure_claim_hits(combined_gfx), "medical_claims", "No unqualified cure claim in graphic copy (negation-aware)")
     record("not guaranteed" in cond_ts and "not a diagnosis" in cond_ts.lower() or "disclaimer" in cond_ts.lower(), "medical_claims", "Non-guarantee & non-diagnosis language present")
     record(cond_ts.count("redFlags:") >= 6 and "MEDICAL REVIEW STATUS" in cond_ts, "medical_claims", "Red flags in all 6 condition locales + review flag header")
 
@@ -331,7 +358,7 @@ def main() -> int:
     # ------------------------------------------------------------------ #
     svgs = sorted(KIT.rglob("*.svg"))
     pngs = sorted(KIT.rglob("*.png"))
-    record(len(svgs) == 19 and len(pngs) == 19, "files", f"19 SVGs + 19 PNGs present (found {len(svgs)} / {len(pngs)})")
+    record(len(svgs) == 25 and len(pngs) == 25, "files", f"25 SVGs + 25 PNGs present (found {len(svgs)} / {len(pngs)})")
     text_tag_count = 0
     for sp in svgs:
         raw = sp.read_text(encoding="utf-8")

@@ -625,6 +625,52 @@ def build_reel_kit(portrait: str) -> list[tuple[str, Canvas]]:
     return out
 
 
+def build_reel_covers_batch2(portrait: str) -> list[tuple[str, Canvas]]:
+    """Batch-2 reel covers (weeks 3–4): one 9:16 cover per calendar Reel 7–12.
+    Hooks copied verbatim from docs/instagram-growth/02-30-day-content-calendar-scripts.md."""
+    W, H = 1080, 1920
+    items = [
+        ("reel-07-cover-recovery", "دوای لابردنی زەرداو", "کەی دەگەڕێیتەوە سەر کار؟", None),
+        ("reel-08-cover-thyroid", "گرێی ڕژێنی دەرەقی", "هەمووی شێرپەنجە نییە", None),
+        ("reel-09-cover-sleeve", "٤ هەفتەی یەکەم", "دوای بچووککردنەوەی گەدە", None),
+        ("reel-10-cover-breast", "گرێی مەمک", "کەی پێویستە پشکنین بکرێت؟", None),
+        (
+            "reel-11-cover-ercp",
+            "بەردی زەرداو",
+            "نازوور یان ئەندۆسکۆپ (\u2066ERCP\u2069)؟",
+            "هاوکاری لەگەڵ \u2066@cmch.private.hospital\u2069",
+        ),
+        ("reel-12-cover-qa", "وەڵامی پرسیارەکان", "زۆرترین پرسیاری ئەم مانگە", None),
+    ]
+    out: list[tuple[str, Canvas]] = []
+    for slug, title, subtitle, collab in items:
+        c = Canvas(W, H, C["pine950"], slug)
+        c.rect(0, 0, W, 930, C["pine800"])
+        c.portrait_arch(W / 2, 200, 420, 695, portrait, "reel-cover-portrait")
+        c.rect(W / 2 - 220, 130, 440, 62, C["pine950"], rx=31, stroke=C["pine100"], sw=2)
+        c.text(
+            "٣٠ چرکە · زانیاری نەشتەرگەری",
+            x_right_or_left=W / 2,
+            baseline=173,
+            size=26,
+            font="ar_med",
+            fill=C["onDark"],
+            bg=C["pine950"],
+            align="center",
+        )
+        c.wrap_rtl(title, right=W - 80, top_baseline=1075, max_w=W - 160, size=76, line_height=96, font="ar_bold", fill=C["goldLight"], bg=C["pine950"], max_lines=1)
+        c.wrap_rtl(subtitle, right=W - 80, top_baseline=1205, max_w=W - 160, size=56, line_height=80, font="ar_bold", fill=C["onDark"], bg=C["pine950"], max_lines=2)
+        if collab:
+            c.text(collab, x_right_or_left=W - 80, baseline=1355, size=28, font="ar_med", fill=C["onDark2"], bg=C["pine950"])
+        c.rect(W - 80 - 140, 1420, 140, 10, C["pine100"], rx=5)
+        c.text("د. هەرمان صابر نانەکەلی", x_right_or_left=W - 80, baseline=1525, size=40, font="ar_bold", fill=C["onDark"], bg=C["pine950"])
+        c.text("پسپۆڕی باڵای نەشتەرگەری گشتی، نازوور و قەڵەوی", x_right_or_left=W - 80, baseline=1590, size=30, font="ar_med", fill=C["onDark2"], bg=C["pine950"])
+        c.text("MBChB · FICMS-GS · FICS · FLBS", x_right_or_left=W - 80, baseline=1650, size=26, font="lat_med", fill=C["pine100"], bg=C["pine950"], rtl=False)
+        c.text("CMC Private Hospital · Erbil", x_right_or_left=80, baseline=1800, size=24, font="lat_med", fill=C["onDark2"], bg=C["pine950"], align="left", rtl=False)
+        out.append((f"{slug}-9x16", c))
+    return out
+
+
 def build_highlights() -> list[tuple[str, Canvas]]:
     # 1080x1080 with all content inside r<=300 safe circle for IG crop.
     items = [
@@ -735,6 +781,7 @@ def main() -> None:
         ("instagram/carousel-1-gallbladder-red-flags", build_carousel_1(portrait_uri)),
         ("instagram/carousel-2-appointment-checklist", build_carousel_2()),
         ("instagram/reel-kit", build_reel_kit(portrait_uri)),
+        ("instagram/reel-covers-batch-2", build_reel_covers_batch2(portrait_uri)),
         ("instagram/highlights", build_highlights()),
     ]
     for folder, canvases in groups:

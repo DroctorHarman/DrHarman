@@ -1051,6 +1051,307 @@
       "min": 4.5
     },
     {
+      "context": "reel-07-cover-recovery: ٣٠ چرکە · زانیاری نەشتەرگەری",
+      "fg": "#F5F8F7",
+      "bg": "#0E2A28",
+      "ratio": 14.24,
+      "min": 4.5
+    },
+    {
+      "context": "reel-07-cover-recovery: دوای لابردنی زەرداو",
+      "fg": "#F3E6C8",
+      "bg": "#0E2A28",
+      "ratio": 12.29,
+      "min": 4.5
+    },
+    {
+      "context": "reel-07-cover-recovery: کەی دەگەڕێیتەوە سەر کار؟",
+      "fg": "#F5F8F7",
+      "bg": "#0E2A28",
+      "ratio": 14.24,
+      "min": 4.5
+    },
+    {
+      "context": "reel-07-cover-recovery: د. هەرمان صابر نانەکەلی",
+      "fg": "#F5F8F7",
+      "bg": "#0E2A28",
+      "ratio": 14.24,
+      "min": 4.5
+    },
+    {
+      "context": "reel-07-cover-recovery: پسپۆڕی باڵای نەشتەرگەری گشتی",
+      "fg": "#D7EAE5",
+      "bg": "#0E2A28",
+      "ratio": 12.16,
+      "min": 4.5
+    },
+    {
+      "context": "reel-07-cover-recovery: MBChB · FICMS-GS · FICS · FL",
+      "fg": "#D7EAE5",
+      "bg": "#0E2A28",
+      "ratio": 12.16,
+      "min": 4.5
+    },
+    {
+      "context": "reel-07-cover-recovery: CMC Private Hospital · Erbil",
+      "fg": "#D7EAE5",
+      "bg": "#0E2A28",
+      "ratio": 12.16,
+      "min": 4.5
+    },
+    {
+      "context": "reel-08-cover-thyroid: ٣٠ چرکە · زانیاری نەشتەرگەری",
+      "fg": "#F5F8F7",
+      "bg": "#0E2A28",
+      "ratio": 14.24,
+      "min": 4.5
+    },
+    {
+      "context": "reel-08-cover-thyroid: گرێی ڕژێنی دەرەقی",
+      "fg": "#F3E6C8",
+      "bg": "#0E2A28",
+      "ratio": 12.29,
+      "min": 4.5
+    },
+    {
+      "context": "reel-08-cover-thyroid: هەمووی شێرپەنجە نییە",
+      "fg": "#F5F8F7",
+      "bg": "#0E2A28",
+      "ratio": 14.24,
+      "min": 4.5
+    },
+    {
+      "context": "reel-08-cover-thyroid: د. هەرمان صابر نانەکەلی",
+      "fg": "#F5F8F7",
+      "bg": "#0E2A28",
+      "ratio": 14.24,
+      "min": 4.5
+    },
+    {
+      "context": "reel-08-cover-thyroid: پسپۆڕی باڵای نەشتەرگەری گشتی",
+      "fg": "#D7EAE5",
+      "bg": "#0E2A28",
+      "ratio": 12.16,
+      "min": 4.5
+    },
+    {
+      "context": "reel-08-cover-thyroid: MBChB · FICMS-GS · FICS · FL",
+      "fg": "#D7EAE5",
+      "bg": "#0E2A28",
+      "ratio": 12.16,
+      "min": 4.5
+    },
+    {
+      "context": "reel-08-cover-thyroid: CMC Private Hospital · Erbil",
+      "fg": "#D7EAE5",
+      "bg": "#0E2A28",
+      "ratio": 12.16,
+      "min": 4.5
+    },
+    {
+      "context": "reel-09-cover-sleeve: ٣٠ چرکە · زانیاری نەشتەرگەری",
+      "fg": "#F5F8F7",
+      "bg": "#0E2A28",
+      "ratio": 14.24,
+      "min": 4.5
+    },
+    {
+      "context": "reel-09-cover-sleeve: ٤ هەفتەی یەکەم",
+      "fg": "#F3E6C8",
+      "bg": "#0E2A28",
+      "ratio": 12.29,
+      "min": 4.5
+    },
+    {
+      "context": "reel-09-cover-sleeve: دوای بچووککردنەوەی گەدە",
+      "fg": "#F5F8F7",
+      "bg": "#0E2A28",
+      "ratio": 14.24,
+      "min": 4.5
+    },
+    {
+      "context": "reel-09-cover-sleeve: د. هەرمان صابر نانەکەلی",
+      "fg": "#F5F8F7",
+      "bg": "#0E2A28",
+      "ratio": 14.24,
+      "min": 4.5
+    },
+    {
+      "context": "reel-09-cover-sleeve: پسپۆڕی باڵای نەشتەرگەری گشتی",
+      "fg": "#D7EAE5",
+      "bg": "#0E2A28",
+      "ratio": 12.16,
+      "min": 4.5
+    },
+    {
+      "context": "reel-09-cover-sleeve: MBChB · FICMS-GS · FICS · FL",
+      "fg": "#D7EAE5",
+      "bg": "#0E2A28",
+      "ratio": 12.16,
+      "min": 4.5
+    },
+    {
+      "context": "reel-09-cover-sleeve: CMC Private Hospital · Erbil",
+      "fg": "#D7EAE5",
+      "bg": "#0E2A28",
+      "ratio": 12.16,
+      "min": 4.5
+    },
+    {
+      "context": "reel-10-cover-breast: ٣٠ چرکە · زانیاری نەشتەرگەری",
+      "fg": "#F5F8F7",
+      "bg": "#0E2A28",
+      "ratio": 14.24,
+      "min": 4.5
+    },
+    {
+      "context": "reel-10-cover-breast: گرێی مەمک",
+      "fg": "#F3E6C8",
+      "bg": "#0E2A28",
+      "ratio": 12.29,
+      "min": 4.5
+    },
+    {
+      "context": "reel-10-cover-breast: کەی پێویستە پشکنین بکرێت؟",
+      "fg": "#F5F8F7",
+      "bg": "#0E2A28",
+      "ratio": 14.24,
+      "min": 4.5
+    },
+    {
+      "context": "reel-10-cover-breast: د. هەرمان صابر نانەکەلی",
+      "fg": "#F5F8F7",
+      "bg": "#0E2A28",
+      "ratio": 14.24,
+      "min": 4.5
+    },
+    {
+      "context": "reel-10-cover-breast: پسپۆڕی باڵای نەشتەرگەری گشتی",
+      "fg": "#D7EAE5",
+      "bg": "#0E2A28",
+      "ratio": 12.16,
+      "min": 4.5
+    },
+    {
+      "context": "reel-10-cover-breast: MBChB · FICMS-GS · FICS · FL",
+      "fg": "#D7EAE5",
+      "bg": "#0E2A28",
+      "ratio": 12.16,
+      "min": 4.5
+    },
+    {
+      "context": "reel-10-cover-breast: CMC Private Hospital · Erbil",
+      "fg": "#D7EAE5",
+      "bg": "#0E2A28",
+      "ratio": 12.16,
+      "min": 4.5
+    },
+    {
+      "context": "reel-11-cover-ercp: ٣٠ چرکە · زانیاری نەشتەرگەری",
+      "fg": "#F5F8F7",
+      "bg": "#0E2A28",
+      "ratio": 14.24,
+      "min": 4.5
+    },
+    {
+      "context": "reel-11-cover-ercp: بەردی زەرداو",
+      "fg": "#F3E6C8",
+      "bg": "#0E2A28",
+      "ratio": 12.29,
+      "min": 4.5
+    },
+    {
+      "context": "reel-11-cover-ercp: نازوور یان ئەندۆسکۆپ (⁦ERCP⁩",
+      "fg": "#F5F8F7",
+      "bg": "#0E2A28",
+      "ratio": 14.24,
+      "min": 4.5
+    },
+    {
+      "context": "reel-11-cover-ercp: هاوکاری لەگەڵ ⁦@cmch.private",
+      "fg": "#D7EAE5",
+      "bg": "#0E2A28",
+      "ratio": 12.16,
+      "min": 4.5
+    },
+    {
+      "context": "reel-11-cover-ercp: د. هەرمان صابر نانەکەلی",
+      "fg": "#F5F8F7",
+      "bg": "#0E2A28",
+      "ratio": 14.24,
+      "min": 4.5
+    },
+    {
+      "context": "reel-11-cover-ercp: پسپۆڕی باڵای نەشتەرگەری گشتی",
+      "fg": "#D7EAE5",
+      "bg": "#0E2A28",
+      "ratio": 12.16,
+      "min": 4.5
+    },
+    {
+      "context": "reel-11-cover-ercp: MBChB · FICMS-GS · FICS · FL",
+      "fg": "#D7EAE5",
+      "bg": "#0E2A28",
+      "ratio": 12.16,
+      "min": 4.5
+    },
+    {
+      "context": "reel-11-cover-ercp: CMC Private Hospital · Erbil",
+      "fg": "#D7EAE5",
+      "bg": "#0E2A28",
+      "ratio": 12.16,
+      "min": 4.5
+    },
+    {
+      "context": "reel-12-cover-qa: ٣٠ چرکە · زانیاری نەشتەرگەری",
+      "fg": "#F5F8F7",
+      "bg": "#0E2A28",
+      "ratio": 14.24,
+      "min": 4.5
+    },
+    {
+      "context": "reel-12-cover-qa: وەڵامی پرسیارەکان",
+      "fg": "#F3E6C8",
+      "bg": "#0E2A28",
+      "ratio": 12.29,
+      "min": 4.5
+    },
+    {
+      "context": "reel-12-cover-qa: زۆرترین پرسیاری ئەم مانگە",
+      "fg": "#F5F8F7",
+      "bg": "#0E2A28",
+      "ratio": 14.24,
+      "min": 4.5
+    },
+    {
+      "context": "reel-12-cover-qa: د. هەرمان صابر نانەکەلی",
+      "fg": "#F5F8F7",
+      "bg": "#0E2A28",
+      "ratio": 14.24,
+      "min": 4.5
+    },
+    {
+      "context": "reel-12-cover-qa: پسپۆڕی باڵای نەشتەرگەری گشتی",
+      "fg": "#D7EAE5",
+      "bg": "#0E2A28",
+      "ratio": 12.16,
+      "min": 4.5
+    },
+    {
+      "context": "reel-12-cover-qa: MBChB · FICMS-GS · FICS · FL",
+      "fg": "#D7EAE5",
+      "bg": "#0E2A28",
+      "ratio": 12.16,
+      "min": 4.5
+    },
+    {
+      "context": "reel-12-cover-qa: CMC Private Hospital · Erbil",
+      "fg": "#D7EAE5",
+      "bg": "#0E2A28",
+      "ratio": 12.16,
+      "min": 4.5
+    },
+    {
       "context": "highlight-1-booking: نۆرە | حجز",
       "fg": "#F5F8F7",
       "bg": "#0E2A28",

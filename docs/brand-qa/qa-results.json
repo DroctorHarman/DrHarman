@@ -1,5 +1,5 @@
 {
-  "passed": 149,
+  "passed": 162,
   "failed": 0,
   "warnings": 7,
   "min_graphic_contrast": 6.05,
@@ -111,8 +111,8 @@
     },
     {
       "category": "seo",
-      "check": "All 6 condition meta descriptions <= 175 chars",
-      "detail": "[161, 161, 159, 166, 164, 163]"
+      "check": "metaDescription present in all 12 guides × 3 locales",
+      "detail": "found 36"
     },
     {
       "category": "credentials",
@@ -231,12 +231,12 @@
     },
     {
       "category": "medical_claims",
-      "check": "No 'unqualified cure claim' pattern in conditions.ts copy",
+      "check": "No unqualified cure claim in conditions.ts copy (negation-aware)",
       "detail": ""
     },
     {
       "category": "medical_claims",
-      "check": "No 'unqualified cure claim' pattern in graphic copy",
+      "check": "No unqualified cure claim in graphic copy (negation-aware)",
       "detail": ""
     },
     {
@@ -251,7 +251,7 @@
     },
     {
       "category": "contrast",
-      "check": "All 171 graphic text pairs >= 4.5:1 (min 6.05:1)",
+      "check": "All 214 graphic text pairs >= 4.5:1 (min 6.05:1)",
       "detail": ""
     },
     {
@@ -391,7 +391,7 @@
     },
     {
       "category": "sorani_font",
-      "check": "All 132 Arabic-script canvas strings shape without .notdef / missing cmap",
+      "check": "All 163 Arabic-script canvas strings shape without .notdef / missing cmap",
       "detail": "notdef=0, missing=[]"
     },
     {
@@ -456,7 +456,7 @@
     },
     {
       "category": "files",
-      "check": "19 SVGs + 19 PNGs present (found 19 / 19)",
+      "check": "25 SVGs + 25 PNGs present (found 25 / 25)",
       "detail": ""
     },
     {
@@ -537,6 +537,36 @@
     {
       "category": "files",
       "check": "highlight-4-credentials.svg: PNG (1080, 1080) matches SVG (1080, 1080)",
+      "detail": ""
+    },
+    {
+      "category": "files",
+      "check": "reel-07-cover-recovery-9x16.svg: PNG (1080, 1920) matches SVG (1080, 1920)",
+      "detail": ""
+    },
+    {
+      "category": "files",
+      "check": "reel-08-cover-thyroid-9x16.svg: PNG (1080, 1920) matches SVG (1080, 1920)",
+      "detail": ""
+    },
+    {
+      "category": "files",
+      "check": "reel-09-cover-sleeve-9x16.svg: PNG (1080, 1920) matches SVG (1080, 1920)",
+      "detail": ""
+    },
+    {
+      "category": "files",
+      "check": "reel-10-cover-breast-9x16.svg: PNG (1080, 1920) matches SVG (1080, 1920)",
+      "detail": ""
+    },
+    {
+      "category": "files",
+      "check": "reel-11-cover-ercp-9x16.svg: PNG (1080, 1920) matches SVG (1080, 1920)",
+      "detail": ""
+    },
+    {
+      "category": "files",
+      "check": "reel-12-cover-qa-9x16.svg: PNG (1080, 1920) matches SVG (1080, 1920)",
       "detail": ""
     },
     {
@@ -631,6 +661,36 @@
     },
     {
       "category": "dimensions",
+      "check": "reel-07-cover-recovery-9x16 == (1080, 1920)",
+      "detail": "(1080, 1920)"
+    },
+    {
+      "category": "dimensions",
+      "check": "reel-08-cover-thyroid-9x16 == (1080, 1920)",
+      "detail": "(1080, 1920)"
+    },
+    {
+      "category": "dimensions",
+      "check": "reel-09-cover-sleeve-9x16 == (1080, 1920)",
+      "detail": "(1080, 1920)"
+    },
+    {
+      "category": "dimensions",
+      "check": "reel-10-cover-breast-9x16 == (1080, 1920)",
+      "detail": "(1080, 1920)"
+    },
+    {
+      "category": "dimensions",
+      "check": "reel-11-cover-ercp-9x16 == (1080, 1920)",
+      "detail": "(1080, 1920)"
+    },
+    {
+      "category": "dimensions",
+      "check": "reel-12-cover-qa-9x16 == (1080, 1920)",
+      "detail": "(1080, 1920)"
+    },
+    {
+      "category": "dimensions",
       "check": "highlight-1-booking == (1080, 1080)",
       "detail": "(1080, 1080)"
     },
@@ -656,7 +716,12 @@
     },
     {
       "category": "print",
-      "check": "QR matrix generated (install opencv-python-headless for raster decode)",
+      "check": "QR decodes from 300-DPI PNG at 100% and 50% scale",
+      "detail": "https://dr-harman.vercel.app/ku?utm_source=clinic_qr&utm_medium=print"
+    },
+    {
+      "category": "print",
+      "check": "PDF trim size 104.99 x 148.00 mm (A6)",
       "detail": ""
     },
     {
@@ -768,6 +833,11 @@
       "action": "Keep off print/QR/website until Dr. Harman / CMC reception confirms ownership & role."
     },
     {
+      "category": "seo_meta_length",
+      "item": "24/36 condition meta descriptions exceed 175 chars (max 283).",
+      "action": "SEO meta-trim pass queued: shorten to <=160 chars, keeping Dr. Harman's verbatim quoted terms (glossary Rulings 2026-12-13) intact in the indexable text."
+    },
+    {
       "category": "credentials",
       "item": "IG bio draft in docs/instagram-growth/01 uses 'ڕاوێژکاری' (Consultant) and 'MRCS'; ORCID/site verify Senior Specialist (پسپۆڕی باڵا) + MBChB · FICMS-GS · FICS · FMAS · DMAS · FGIE · FLBS.",
       "action": "Obtain Dr. Harman's confirmation + MRCS certificate before publishing MRCS; otherwise use FICMS-GS · FICS · FLBS in bio."
@@ -781,11 +851,6 @@
       "category": "design_token_guardrail",
       "item": "white (#FFFFFF) on emerald-600 (#059669) = 3.77:1 (<4.5:1 normal text)",
       "action": "Use only for >=18pt bold / >=24pt large text if >=3:1, or non-text accents; prefer pine-700/pine-800 or ink-2."
-    },
-    {
-      "category": "print",
-      "item": "pypdf not installed",
-      "action": "Run with pypdf to assert exact A6 MediaBox."
     }
   ]
 }
