@@ -176,7 +176,7 @@
       "min": 4.5
     },
     {
-      "context": "carousel-1-slide-03: تا یان بۆڕینەوە لەگەڵ ژانی س",
+      "context": "carousel-1-slide-03: تا یان رشانەوە لەگەڵ ژانی سک",
       "fg": "#445250",
       "bg": "#F8F7F4",
       "ratio": 7.63,
@@ -253,7 +253,7 @@
       "min": 4.5
     },
     {
-      "context": "carousel-1-slide-04: هەناسەڕەشک، میزی ڕەنگتۆخ یان",
+      "context": "carousel-1-slide-04: هەناسەڕەشک، میزی رەنگ تۆخ یا",
       "fg": "#445250",
       "bg": "#F8F7F4",
       "ratio": 7.63,
@@ -316,21 +316,21 @@
       "min": 4.5
     },
     {
-      "context": "carousel-1-slide-05: بەهۆڕینەوەی دووبارەبوونەوە",
+      "context": "carousel-1-slide-05: رشانەوەی بەردەوام",
       "fg": "#14201F",
       "bg": "#F8F7F4",
       "ratio": 15.6,
       "min": 4.5
     },
     {
-      "context": "carousel-1-slide-05: ئەگەر بەهۆڕینەوە ڕێگەت نەدات",
+      "context": "carousel-1-slide-05: ئەگەر رشانەوە ڕێگەت نەدات خو",
       "fg": "#445250",
       "bg": "#F8F7F4",
       "ratio": 7.63,
       "min": 4.5
     },
     {
-      "context": "carousel-1-slide-05: بخۆیتەوە، یان لەگەڵ ژان و تا",
+      "context": "carousel-1-slide-05: یان لەگەڵ ژان و تا بێت، پشکن",
       "fg": "#445250",
       "bg": "#F8F7F4",
       "ratio": 7.63,
