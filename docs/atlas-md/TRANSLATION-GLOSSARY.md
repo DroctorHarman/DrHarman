@@ -124,6 +124,25 @@ expanded ×3 — 🟡 one-tap to approve the renamed card).
 «دەوروبەری ناوک» = around the navel) is a DIFFERENT word from nail «نینۆک». Never swap one for
 the other in either direction.
 
+## ✅ Rulings 2026-12-13 (3) — EN→KU terminology table (his verbatim) — authoritative
+
+Dr. Harman's term pairs (2026-12-13). **Applied site-wide (KU) — his terms are law:**
+
+| English | KU (his) | Note |
+|---|---|---|
+| Severe pain | ژانی توند | |
+| Continuous pain | ژانی بەردەوام | |
+| Abdomen | سک یان زگ | **both correct** («سگ» also appears in his red-flag text — same family) |
+| Fever | تا | |
+| Shivering | لەرزین | |
+| Vomiting | **رشانەوە** | supersedes «بۆڕینەوە / بەهۆڕینەوە / بەهۆڕین» everywhere |
+| Feces / fecal materials | **پیسایی** | supersedes «کاکڵ» everywhere |
+| Dehydration | ووشکبونەوە | |
+| Fainting | بێهۆشبوون یان لەخۆچوون | **both correct** |
+| Confusion | **گێژبوون** | supersedes «تێکچوونی هۆش» («دڵتێکچوون» = nausea — different word, kept) |
+
+Dark urine = «میزی رەنگ تۆخ» (his spacing) · pale/clay stools = «پیسایی رەنگ کال». All KU surfaces updated: conditions.ts red-flag lists (gallbladder done in ruling #2; hiatal/HPB/GI/laparoscopy/wounds aligned here) + brand graphics (carousel-1) + calendar doc.
+
 ## ✅ Rulings 2026-12-13 (2) — gallbladder red-flag list (KU verbatim) — authoritative
 
 Dr. Harman replaced the /gallbladder red-flag list with his exact wording (6 items). **His strings are law — never "correct" them** (incl. his spellings «سگ» … «سکت» in one sentence, «بخایەنیت», «لەگەل», «رەنگ تۆخ» with space):
