@@ -316,7 +316,7 @@ def main() -> int:
 
     # Right-joining letters (ڕ U+0695, ژ U+0698) must never force the following dual-joining
     # letter into a medial form (e.g. هەرمان -> م initial, never medial).
-    for word in ["هەرمان", "ڕێنمایی", "پرسیار", "ژان", "چارەسەری", "بروانامەکان", "زەرداو", "قەڵەوی", "ئەڵتڕاساوند", "ڤیتامین"]:
+    for word in ["هەرمان", "ڕێنمایی", "پرسیار", "ژان", "چارەسەری", "بروانامەکان", "زەرداو", "قەڵەوی", "سۆنار", "ڤیتامین"]:
         glyphs, missing = shape(packs["ar_bold"], word)
         record(not missing and all(gid != 0 for gid, _g, _c in glyphs), "sorani_font", f"HarfBuzz shapes '{word}' with real glyphs")
         for i in range(len(glyphs) - 1):

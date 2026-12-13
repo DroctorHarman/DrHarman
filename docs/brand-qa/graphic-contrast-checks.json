@@ -365,7 +365,7 @@
       "min": 4.5
     },
     {
-      "context": "carousel-1-slide-05: ئەڵتڕاساوندەکەت ئامادە بێت",
+      "context": "carousel-1-slide-05: سۆنارەکەت ئامادە بێت",
       "fg": "#F5F8F7",
       "bg": "#0F4C48",
       "ratio": 9.15,
@@ -379,21 +379,21 @@
       "min": 4.5
     },
     {
-      "context": "carousel-1-slide-05: ئەڵتڕاساوند دادەنرێت.",
+      "context": "carousel-1-slide-05: سۆنار دادەنرێت.",
       "fg": "#D7EAE5",
       "bg": "#0F4C48",
       "ratio": 7.82,
       "min": 4.5
     },
     {
-      "context": "carousel-1-slide-05: ١. ئەم پۆستە پاشەکەوت بکە یا",
+      "context": "carousel-1-slide-05: ١. هەلیگرە لای خۆت یان بینێر",
       "fg": "#14201F",
       "bg": "#FFFFFF",
       "ratio": 16.72,
       "min": 4.5
     },
     {
-      "context": "carousel-1-slide-05: ٢. ئەڵتڕاساوند و پشکنینی خوێ",
+      "context": "carousel-1-slide-05: ٢. سۆنار و پشکنینی خوێنەکانت",
       "fg": "#14201F",
       "bg": "#FFFFFF",
       "ratio": 16.72,
@@ -561,14 +561,14 @@
       "min": 4.5
     },
     {
-      "context": "carousel-2-slide-02: ئەڵتڕاساوند و خوێن",
+      "context": "carousel-2-slide-02: سۆنار و خوێن",
       "fg": "#14201F",
       "bg": "#F8F7F4",
       "ratio": 15.6,
       "min": 4.5
     },
     {
-      "context": "carousel-2-slide-02: نوێترین ڕاپۆرتی ئەڵتڕاساوند،",
+      "context": "carousel-2-slide-02: نوێترین ڕاپۆرتی سۆنار، سیتي ",
       "fg": "#445250",
       "bg": "#F8F7F4",
       "ratio": 7.63,
@@ -925,14 +925,14 @@
       "min": 4.5
     },
     {
-      "context": "carousel-2-slide-05: پاشەکەوتکردنی ئەم پۆستە یارم",
+      "context": "carousel-2-slide-05: ئەم پۆستە هەلیگرە لای خۆت — ",
       "fg": "#D7EAE5",
       "bg": "#0E2A28",
       "ratio": 12.16,
       "min": 4.5
     },
     {
-      "context": "carousel-2-slide-05: نەچێت.",
+      "context": "carousel-2-slide-05: لەبیر نەچێت.",
       "fg": "#D7EAE5",
       "bg": "#0E2A28",
       "ratio": 12.16,

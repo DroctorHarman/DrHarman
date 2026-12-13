@@ -495,14 +495,14 @@ def build_carousel_1(portrait: str) -> list[tuple[str, Canvas]]:
     c = Canvas(W, H, C["canvas"], "carousel-1-slide-05")
     c.rect(0, 0, W, 430, C["pine800"])
     c.text("هەنگاوی داهاتوو", x_right_or_left=W - M, baseline=120, size=30, font="ar_med", fill=C["onDark2"], bg=C["pine800"])
-    c.wrap_rtl("ئەڵتڕاساوندەکەت ئامادە بێت", right=W - M, top_baseline=235, max_w=W - 2 * M, size=62, line_height=84, font="ar_bold", fill=C["onDark"], bg=C["pine800"], max_lines=1)
+    c.wrap_rtl("سۆنارەکەت ئامادە بێت", right=W - M, top_baseline=235, max_w=W - 2 * M, size=62, line_height=84, font="ar_bold", fill=C["onDark"], bg=C["pine800"], max_lines=1)
     c.wrap_rtl(
-        "بڕیاری چاودێری یان نەشتەرگەری بە نازوور، دوای پشکنین و بینینی ئەڵتڕاساوند دادەنرێت.",
+        "بڕیاری چاودێری یان نەشتەرگەری بە نازوور، دوای پشکنین و بینینی سۆنار دادەنرێت.",
         right=W - M, top_baseline=330, max_w=W - 2 * M, size=34, line_height=54, font="ar_med", fill=C["onDark2"], bg=C["pine800"], max_lines=2,
     )
     for i, line in enumerate([
-        "١. ئەم پۆستە پاشەکەوت بکە یان بینێرە بۆ کەسێکی خێزانەکەت",
-        "٢. ئەڵتڕاساوند و پشکنینی خوێنەکانت کۆ بکەرەوە",
+        "١. هەلیگرە لای خۆت یان بینێرە بۆ کەسێکی خێزانەکەت",
+        "٢. سۆنار و پشکنینی خوێنەکانت کۆ بکەرەوە",
         "٣. نۆرە لە لینکی بایۆ وەربگرە یان لە واتساپ پرسیار بکە",
     ]):
         yy = 515 + i * 118
@@ -543,7 +543,7 @@ def build_carousel_2() -> list[tuple[str, Canvas]]:
     slides.append(("slide-01-cover", c))
 
     items = [
-        ("١", "ئەڵتڕاساوند و خوێن", "نوێترین ڕاپۆرتی ئەڵتڕاساوند، سیتي سکان یان پشکنینی خوێنەکانت بهێنە — تەنانەت ئەگەر لە نەخۆشخانەیەکی تر ئەنجام درابن."),
+        ("١", "سۆنار و خوێن", "نوێترین ڕاپۆرتی سۆنار، سیتي سکان یان پشکنینی خوێنەکانت بهێنە — تەنانەت ئەگەر لە نەخۆشخانەیەکی تر ئەنجام درابن."),
         ("٢", "لیستی دەرمانەکان", "ناوی هەموو دەرمان و ڤیتامینێک بنووسە، بەتایبەت تەنککەرەوەکانی خوێن و دەرمانی شەکرە."),
         ("٣", "مێژووی نەشتەرگەری", "ڕاپۆرتی هەر نەشتەرگەرییەکی پێشوو یان هەستیاری بە دەرمان و سرکاری، ئەگەر هەبێت."),
         ("٤", "پرسیارەکانت", "گرنگترین ٢–٣ پرسیارەکەت لە مۆبایلت بنووسە بۆ ئەوەی لە کاتی سەردان لەبیرت نەچن."),
@@ -584,7 +584,7 @@ def build_carousel_2() -> list[tuple[str, Canvas]]:
     c.rect(M, 880, W - 2 * M, 120, C["white"], rx=24)
     c.text("کرتە لە لینکی بایۆ بکە · \u2066@doctorharman\u2069", x_right_or_left=W - M - 32, baseline=935, size=30, font="ar_bold", fill=C["pine800"], bg=C["white"])
     c.text("+964 750 357 7951", x_right_or_left=W / 2, baseline=982, size=30, font="lat_bold", fill=C["pine950"], bg=C["white"], align="center", rtl=False)
-    c.wrap_rtl("پاشەکەوتکردنی ئەم پۆستە یارمەتیت دەدات پێش ڕۆیشتن هیچت لەبیر نەچێت.", right=W - M, top_baseline=1105, max_w=W - 2 * M, size=34, line_height=56, font="naskh", fill=C["onDark2"], bg=C["pine950"], max_lines=2)
+    c.wrap_rtl("ئەم پۆستە هەلیگرە لای خۆت — یارمەتیت دەدات پێش ڕۆیشتن هیچت لەبیر نەچێت.", right=W - M, top_baseline=1105, max_w=W - 2 * M, size=34, line_height=56, font="naskh", fill=C["onDark2"], bg=C["pine950"], max_lines=2)
     footer_carousel(c, 5, 5, dark=True)
     slides.append(("slide-05-book-whatsapp", c))
     return slides

@@ -1,7 +1,7 @@
 {
-  "passed": 152,
+  "passed": 149,
   "failed": 0,
-  "warnings": 6,
+  "warnings": 7,
   "min_graphic_contrast": 6.05,
   "results": [
     {
@@ -446,18 +446,8 @@
     },
     {
       "category": "sorani_font",
-      "check": "HarfBuzz shapes 'ئەڵتڕاساوند' with real glyphs",
+      "check": "HarfBuzz shapes 'سۆنار' with real glyphs",
       "detail": ""
-    },
-    {
-      "category": "sorani_font",
-      "check": "'ئەڵتڕاساوند': no medial form joined after 'ڕ'",
-      "detail": "next=uni0631.fina"
-    },
-    {
-      "category": "sorani_font",
-      "check": "'ئەڵتڕاساوند': no medial form joined after 'ڕ'",
-      "detail": "next=twodotshorizontalabovear"
     },
     {
       "category": "sorani_font",
@@ -666,12 +656,7 @@
     },
     {
       "category": "print",
-      "check": "QR decodes from 300-DPI PNG at 100% and 50% scale",
-      "detail": "https://dr-harman.vercel.app/ku?utm_source=clinic_qr&utm_medium=print"
-    },
-    {
-      "category": "print",
-      "check": "PDF trim size 104.99 x 148.00 mm (A6)",
+      "check": "QR matrix generated (install opencv-python-headless for raster decode)",
       "detail": ""
     },
     {
@@ -796,6 +781,11 @@
       "category": "design_token_guardrail",
       "item": "white (#FFFFFF) on emerald-600 (#059669) = 3.77:1 (<4.5:1 normal text)",
       "action": "Use only for >=18pt bold / >=24pt large text if >=3:1, or non-text accents; prefer pine-700/pine-800 or ink-2."
+    },
+    {
+      "category": "print",
+      "item": "pypdf not installed",
+      "action": "Run with pypdf to assert exact A6 MediaBox."
     }
   ]
 }

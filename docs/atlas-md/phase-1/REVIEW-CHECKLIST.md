@@ -1,5 +1,12 @@
 # AR/KU REVIEW CHECKLIST — strings awaiting native clinical sign-off
 
+> **Round 1 corrections received from Dr. Harman (2026-12-13) — ✅ APPLIED everywhere:**
+> - Ultrasound = **سۆنار** (banned: ئەڵتڕاساوند) — fixed in site copy (`conditions.ts`, live),
+>   IG scripts, DM flows, brand-kit generator + all 3 regenerated slides, QA suites.
+> - "Save this post" = **هەلیگرە لای خۆت** (banned: پاشەکەوت بکە) — fixed in both carousel
+>   CTAs + IG scripts; brand assets regenerated (149 QA PASS · 0 FAIL).
+> - Locked into `docs/atlas-md/TRANSLATION-GLOSSARY.md`. Two open questions listed there.
+
 Per repo policy and the ATLAS-MD compliance gates, these agent-drafted Arabic and Kurdish
 strings ship flagged **NEEDS DOCTOR/NATIVE REVIEW**. English sources are recombinations of
 already-approved site copy (no new clinical claims). To approve: reply "AR/KU approved" or

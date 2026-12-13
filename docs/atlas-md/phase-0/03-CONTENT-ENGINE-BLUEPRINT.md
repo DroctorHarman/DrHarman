@@ -57,6 +57,9 @@ week 4 onward, and its first job is the **blog/condition pipeline**, not social.
 Banned-phrase checker runs automatically on every draft (COMPLIANCE-SENTINEL):
 `cure · guaranteed · 100% · painless · best · safest · permanent · miracle · risk-free`
 (plus Arabic/Kurdish equivalents) → auto-halt + review flag.
+**Kurdish banned terms** (native-approved corrections by Dr. Harman) are enforced via
+`docs/atlas-md/TRANSLATION-GLOSSARY.md` — e.g. ultrasound is **سۆنار**, never ئەڵتڕاساوند;
+"save this post" is **هەلیگرە لای خۆت**, never پاشەکەوت بکە.
 
 ## 3.5 ARTICLE PIPELINE (where long-form lives)
 
