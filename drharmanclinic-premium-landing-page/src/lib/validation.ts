@@ -13,6 +13,7 @@ export const SERVICE_ORDER: readonly ServiceKey[] = [
   "bariatric",
   "laparoscopy",
   "gi",
+  "hpb",
   "wounds",
   "skin",
 ] as const;

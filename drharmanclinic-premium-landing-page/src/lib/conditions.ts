@@ -13,11 +13,19 @@ import type { Lang } from "./i18n";
  * Titles and credentials use only ORCID-verified entries in lib/qualifications.ts.
  */
 
-export const CONDITION_SLUGS = ["gallbladder", "bariatric", "colorectal", "hernia"] as const;
+export const CONDITION_SLUGS = ["gallbladder", "bariatric", "colorectal", "hernia", "hpb", "hiatal-hernia", "gi"] as const;
 export type ConditionSlug = (typeof CONDITION_SLUGS)[number];
 
 export function isConditionSlug(value: string | undefined | null): value is ConditionSlug {
-  return value === "gallbladder" || value === "bariatric" || value === "colorectal" || value === "hernia";
+  return (
+    value === "gallbladder" ||
+    value === "bariatric" ||
+    value === "colorectal" ||
+    value === "hernia" ||
+    value === "hpb" ||
+    value === "hiatal-hernia" ||
+    value === "gi"
+  );
 }
 
 export type CareOption = { title: string; body: string };
@@ -60,6 +68,7 @@ export type ConditionCopy = {
 };
 
 export type ConditionUi = {
+  hiatalGuideLabel: string;
   backHome: string;
   backServices: string;
   guides: string;
@@ -77,6 +86,7 @@ export type ConditionUi = {
 
 export const CONDITION_UI: Record<Lang, ConditionUi> = {
   en: {
+    hiatalGuideLabel: "Hiatal Hernia & Reflux",
     backHome: "Clinic home",
     backServices: "All conditions & surgery",
     guides: "Patient guides",
@@ -92,6 +102,7 @@ export const CONDITION_UI: Record<Lang, ConditionUi> = {
       "Educational information only — not a diagnosis or a personal treatment plan. Whether observation, medication, endoscopy or surgery is right for you is decided after examination and test review.",
   },
   ku: {
+    hiatalGuideLabel: "فتقی گەدە و گەڕانەوەی ژەم",
     backHome: "سەرەکیی نۆرینگە",
     backServices: "هەموو نەخۆشی و نەشتەرگەرییەکان",
     guides: "ڕێنمایی نەخۆش",
@@ -107,6 +118,7 @@ export const CONDITION_UI: Record<Lang, ConditionUi> = {
       "ئەم ناودێرە تەنها بۆ زانیاری گشتییە، نە دیاریکردنی نەخۆشییە و نە پلانی چارەسەری تایبەت بە تۆ. بڕیاری چاودێری، دەرمان، ئەندۆسکۆپی یان نەشتەرگەری دوای پشکنین و بینینی پشکنینەکان دادەنرێت.",
   },
   ar: {
+    hiatalGuideLabel: "الفتق الحجابي والارتجاع",
     backHome: "الرئيسية",
     backServices: "جميع الحالات والعمليات",
     guides: "أدلة المرضى",
@@ -923,7 +935,7 @@ const COLORECTAL: Record<Lang, ConditionCopy> = {
     overview: [
       "کێشەکانی کۆم و رێکە زۆر باوە و چارەسەریان هەیە: خوێن لەگەڵ جوڵە، ئازار لە کاتی جوڵەکردن یان دوای ئەوە، گرێ، خەڵە یان تەریی بەردەوام، یان وشکبوونەیەکی ئازاردار لە سەرووی شەقام — هەموویان هۆکاری سەردانی نۆرینگەن.",
       "هەمان نیشانە دەتوانێت هۆکارەکانی جیاواز هەبێت — خوێنەکە بە خۆی «مایەسیری» نییە، و گرێیەکی بچووکیش بە خۆی زیانلێک نییە. تەنها پیشانەی ڕاستەوخۆ (± ئەندۆسکۆپی ڕێکە) جیاکردنەوە دەکات؛ لە چاتدا ناتوانرێت.",
-      "کاتێک خوێنەکە بەردەوام بێت یان بگەڕێتەوە، یان ڕێژەی جوڵەکردن گۆڕبێت، لەوانەیە پشکنینی زیاتر وەک کۆلۆنۆسکۆپی پێشنیار بکرێت بۆ پشکنینی ڕیخۆڵەیەکە — ئەمە لە نۆرینگەدا بەپێی تەمەن و مێژووت بڕیار دەکرێت.",
+      "کاتێک خوێنەکە بەردەوام بێت یان بگەڕێتەوە، یان ڕێژەی جوڵەکردن گۆڕبێت، لەوانەیە پشکنینی زیاتر وەک کۆڵۆنۆسکۆپی پێشنیار بکرێت بۆ پشکنینی ڕیخۆڵەیەکە — ئەمە لە نۆرینگەدا بەپێی تەمەن و مێژووت بڕیار دەکرێت.",
     ],
     symptomsTitle: "کەی سەردانی نۆرینگە بەسوودە؟",
     symptomsLead: "ئەگەر یەکێک یان زیاتر لەم دۆخانەت هەیە، هەڵسەنگاندن بکە:",
@@ -951,7 +963,7 @@ const COLORECTAL: Record<Lang, ConditionCopy> = {
     options: [
       {
         title: "١. مێژوو، پیشانە و پشکنین کاتێک پێویست بوو",
-        body: "مێژووی ورد و پیشانەی مەسکینانه (± ئەندۆسکۆپی ڕێکە) جۆری کێشەکە دیار دەکات. کۆلۆنۆسکۆپی یان پشکنینی تر کاتێک پێویست بوو ڕێک دەکرێن — وەک خوێنبەربوونی بەردەوام، گۆڕینی ڕێژەی جوڵەکردن، یان پێوەستی تەمەن و مێژووی خێزانەکەت.",
+        body: "مێژووی ورد و پیشانەی مەسکینانه (± ئەندۆسکۆپی ڕێکە) جۆری کێشەکە دیار دەکات. کۆڵۆنۆسکۆپی یان پشکنینی تر کاتێک پێویست بوو ڕێک دەکرێن — وەک خوێنبەربوونی بەردەوام، گۆڕینی ڕێژەی جوڵەکردن، یان پێوەستی تەمەن و مێژووی خێزانەکەت.",
       },
       {
         title: "٢. چارەسەری ڕێکخراوی نانەشتەرگەری و دەرمانی",
@@ -971,7 +983,7 @@ const COLORECTAL: Record<Lang, ConditionCopy> = {
     prepare: [
       "مێژووی ڕوونی نیشانەکە: کەی دەستی پێکرد، چەند جار، چی باشی دەکات یان خراپتری دەکات.",
       "لیستی دەرمانەکانت — بەتایبەت تەنککەرەوەی خوێن و ئاسن — و هەر شتێکی تاقیت کردووەتەوە.",
-      "ڕاپۆرتی کۆلۆنۆسکۆپی/ئەندۆسکۆپی پێشوو یان نەشتەرگەری ڕێکە، ئەگەر هەبووە.",
+      "ڕاپۆرتی کۆڵۆنۆسکۆپی/ئەندۆسکۆپی پێشوو یان نەشتەرگەری ڕێکە، ئەگەر هەبووە.",
       "گرنگترین پرسیارەکانت دەربارەی ئازار، کاتی چاکبوونەوە، گەڕانەوە و چاودێری.",
     ],
     faqTitle: "پرسیارە باوەکان دەربارەی کۆم و رێکە",
@@ -993,7 +1005,7 @@ const COLORECTAL: Record<Lang, ConditionCopy> = {
         a: "زۆربەی نەخۆشان هەمان ڕۆژ دەچنە ماڵەوە. ئازاری کەم، دارۆکەی گەرم و نەرمکەرەوەی جوڵە بەشێکی ڕۆژەکانی یەکەمن؛ شیاکردنەوە هەفتەکان دەخایەنێت، و برینی ڕێکە یان کیسەی مووینە لەوانەیە درێژتر خایەنێت لەوەی نەخۆش چاوەڕوانی دەکات.",
       },
       {
-        q: "ئایا پێویستم بە کۆلۆنۆسکۆپییە؟",
+        q: "ئایا پێویستم بە کۆڵۆنۆسکۆپییە؟",
         a: "هەمیشە نا. کاتێک خوێنەکە بەردەوام بێت یان بگەڕێتەوە، گۆڕینی ڕێژەی جوڵەکردن هەبێت، یان پێوەستی تەمەن و مێژووی خێزانەکەت هەبێت بیر دەکرێتەوە. بڕیار لە نۆرینگەدا دوای پیشانە دەکرێت — نەک بۆ هەموو نیشانەیەک.",
       },
       {
@@ -1456,16 +1468,1030 @@ const HERNIA: Record<Lang, ConditionCopy> = {
   },
 };
 
+const HPB: Record<Lang, ConditionCopy> = {
+  en: {
+    metaTitle: "Liver, Pancreas & Bile Duct Surgery (HPB) in Erbil | Dr. Harman",
+    metaDescription:
+      "Jaundice, bile-duct stones and strictures, gallstones, liver and pancreatic tumours and cysts — assessment, laparoscopic and open HPB surgery at CMC Hospital, Koya St, Erbil with Dr. Harman Saber Nanekeli (FICMS-GS, FICS). Diagnosis first — never guesswork.",
+    keywords: [
+      "HPB surgery Erbil",
+      "bile duct surgery Erbil",
+      "pancreas surgery Erbil",
+      "liver tumour Erbil",
+      "jaundice Erbil",
+    ],
+    eyebrow: "Liver, Pancreas & Bile Duct Surgery · Patient Guide",
+    h1: "Liver, Pancreas & Bile Duct (HPB) Surgery in Erbil",
+    lead:
+      "The liver, pancreas and bile ducts sit deep in the abdomen and share one drainage system — which is why their problems overlap: pain under the ribs, jaundice, digestion trouble, or a mass found incidentally on a scan. HPB conditions range from gallstones in the bile duct to tumours; the first and most important step is a precise diagnosis, never a rushed operation.",
+    credentialNote: "Iraqi Board (FICMS-GS) · FICS · Senior Specialist in General & Laparoscopic Surgery",
+    overviewTitle: "What is HPB surgery about?",
+    overview: [
+      "The liver makes bile; the bile ducts carry it to the intestine; the pancreas sits behind the stomach and shares that drainage. A stone, stricture or mass anywhere in this system can block the flow — causing pain, jaundice (yellowing), infection, or indigestion.",
+      "The spectrum is wide: gallstones and stones in the bile duct (choledocholithiasis), bile-duct strictures (including after earlier surgery), acute and chronic pancreatitis and its complications, pancreatic cysts and tumours, liver tumours (primary or spread from elsewhere), liver cysts and abscesses, and lesions where the bile duct meets the intestine.",
+      "An honest note: many findings on scans are benign — cysts and small liver lesions are common and often need review and follow-up, not panic. But jaundice, or a growing mass, is never 'watch and wait' without a proper workup. Complex cancer operations are planned individually and, where a wider team is needed, coordinated transparently — including referral to super-specialized centers when the case requires it.",
+    ],
+    symptomsTitle: "When to book an HPB assessment",
+    symptomsLead: "Consider an assessment if one or more of these apply:",
+    symptoms: [
+      "Yellowing of the eyes or skin, dark tea-coloured urine, or unusually pale stools — any jaundice deserves prompt review.",
+      "Persistent pain under the ribs or upper abdomen, especially pain that reaches the back or wakes you at night.",
+      "Unexplained weight loss, loss of appetite, or new persistent indigestion.",
+      "Abnormal liver or pancreas enzymes on blood tests, or a mass/cyst/incidental finding on ultrasound, CT or MRI.",
+      "Known gallstones now with new pain, fever, or signs of duct blockage; or a history of pancreatitis with ongoing trouble.",
+      "New-onset diabetes together with weight loss in an older adult — a signal worth checking the pancreas.",
+    ],
+    redFlagsTitle: "Urgent symptoms — seek emergency care",
+    redFlagsLead: "HPB conditions can become emergencies quickly. Treat these as such:",
+    redFlags: [
+      "Jaundice with fever, shivering or severe pain (possible infected bile-duct blockage — cholangitis).",
+      "Severe, unrelenting upper-abdominal pain, especially with vomiting (possible acute pancreatitis or obstruction).",
+      "Vomiting blood, or black tarry stools.",
+      "High fever with right-upper-abdominal pain or tenderness.",
+      "Drowsiness, confusion or marked weakness alongside jaundice.",
+    ],
+    redFlagsAction:
+      "Jaundice with fever or severe pain is a same-day hospital emergency. Go to the emergency department now; do not wait for clinic hours or WhatsApp replies.",
+    optionsTitle: "Care pathway: find the cause, then match the treatment",
+    optionsLead:
+      "HPB treatment is diagnosis-led — the same symptom can need medication, endoscopy or surgery. The plan follows the findings:",
+    options: [
+      {
+        title: "1. Assessment, blood tests & imaging",
+        body: "A careful history and examination, liver and pancreatic enzymes, tumour markers where indicated, and imaging — ultrasound first, then CT or MRI when needed. A scan reports a finding; the diagnosis comes from the full picture, which is why decisions are made in clinic with your reports in front of us.",
+      },
+      {
+        title: "2. Endoscopic treatment (ERCP) when the duct is the problem",
+        body: "ERCP clears stones from the bile duct, opens strictures with stents, and takes samples — through the mouth, without an incision. It is often arranged before or alongside surgery, and by the appropriate endoscopy team when needed. When the duct is the problem, ERCP is frequently the first and definitive step.",
+      },
+      {
+        title: "3. Laparoscopic & open HPB surgery",
+        body: "Gallbladder removal and bile-duct exploration, drainage of pancreatic fluid collections, liver resection for selected tumours and cysts, and pancreatic surgery for selected tumours or chronic pancreatitis — open or laparoscopic, chosen by the anatomy and the disease. Complex cancer resections are planned individually with honest discussion of risks and benefits, and coordinated with the oncology team and referral centers where the case requires.",
+      },
+      {
+        title: "4. Non-surgical & supportive care",
+        body: "Many benign cysts and small lesions are safely monitored rather than cut. Pancreatitis is treated with fluids, nutrition and treating the cause. In cancer care, surgery is one pillar alongside oncology and symptom control. When surgery is not the right answer, we say so plainly.",
+      },
+    ],
+    prepareTitle: "What to bring & how to prepare",
+    prepareLead: "For your first CMC HPB visit:",
+    prepare: [
+      "All reports and scan images/discs (ultrasound, CT, MRI) and recent blood tests — especially liver and pancrease enzymes.",
+      "A clear timeline: when the pain or jaundice started, what makes it better or worse, fevers, weight change.",
+      "Your medicines — especially blood-thinning medicines — and alcohol and smoking history, honestly; they change the plan.",
+      "Your top questions about the finding itself: what it is, what the next test is, and what the treatment options are.",
+    ],
+    faqTitle: "HPB questions patients ask",
+    faqs: [
+      {
+        q: "A cyst or mass was found on my scan — do I need surgery?",
+        a: "Not automatically. Many liver and pancreatic cysts and small lesions are benign and need review, sometimes repeat imaging, and sometimes nothing more. Size, features, growth and blood tests decide. No one should decide on an operation from a report alone — bring it to the assessment.",
+      },
+      {
+        q: "What is jaundice and why is it urgent?",
+        a: "Jaundice is yellowing of the eyes and skin from bile pigment backing up — usually because the bile duct is blocked (stone, stricture or mass) or the liver itself is unwell. Painless, progressive jaundice needs fast evaluation; jaundice with fever or severe pain is a same-day emergency.",
+      },
+      {
+        q: "Do stones in the bile duct need ERCP or surgery?",
+        a: "Both can be right, and often they are combined. ERCP removes duct stones through an endoscope; surgery removes the gallbladder and can explore the duct when indicated. The sequence is decided after assessment — not by habit.",
+      },
+      {
+        q: "Is pancreatic surgery very big?",
+        a: "Yes — pancreatic resections are major operations with real risks, done in selected patients where the expected benefit justifies them. When surgery is recommended, the benefits, risks and alternatives (including non-surgical cancer care) are compared openly at consent. Nothing is sugar-coated.",
+      },
+      {
+        q: "Will I need chemotherapy?",
+        a: "It depends entirely on the diagnosis. Benign disease needs none. In cancer, chemotherapy is a team decision alongside surgery and other modalities. We never promise cure — we promise a fast, honest plan and coordination with the oncology team.",
+      },
+      {
+        q: "Can liver tumours be removed?",
+        a: "Some can — selected primary tumours and limited deposits — with open or laparoscopic liver resection. Others are better treated with ablation, oncology, or managed on specialized pathways. Selection happens only after proper staging.",
+      },
+    ],
+    ctaTitle: "Book an honest assessment",
+    ctaBody:
+      "Request an HPB (liver, pancreas, bile duct) consultation at CMC Private Hospital, Koya Street, Erbil. The booking form opens with this service preselected.",
+    whatsappPrefill:
+      "Hello Dr. Harman's clinic, I would like to request an HPB (liver, pancreas, bile duct) consultation appointment (via the HPB guide).",
+    schemaConditionName: "Hepatopancreatobiliary diseases",
+    schemaConditionAlt: ["Choledocholithiasis", "Pancreatitis", "Liver tumour", "Pancreatic tumour", "Jaundice", "بۆری زەرداو", "زەردبوونی چاو یان پێست"],
+    schemaProcedureName: "HPB surgery (liver, pancreas, bile duct)",
+    schemaProcedureDescription:
+      "Laparoscopic and open surgery of the liver, pancreas and biliary tract — gallbladder and bile-duct surgery, ERCP coordination, liver resection and pancreatic surgery — selected individually after clinical examination and imaging, with honest risk discussion and team coordination for complex cases.",
+    schemaBodyLocation: "Liver, pancreas and biliary tract",
+  },
+  ku: {
+    metaTitle: "نەشتەرگەری جگەر، پانکریاس و بۆری زەرداو (HPB) لە هەولێر | د. هەرمان صابر نانەکەلی",
+    metaDescription:
+      "زەردبوونی چاو یان پێست، بەرد و تەسکبوونەوەی بۆری زەرداو، بەردی زەرداو، شێرپەنجە و کیسەەکانی جگەر و پانکریاس — هەڵسەنگاندن و نەشتەرگەری بە نازوور و کراوەی HPB لە نەخۆشخانەی تایبەتی CMC، شەقامی کۆیە، هەولێر لەگەڵ د. هەرمان صابر نانەکەلی (FICMS-GS، FICS). سەرەتا دیاریکردنی ڕاستەقینە.",
+    keywords: [
+      "نەشتەرگەری جگەر و پانکریاس هەولێر",
+      "بۆری زەرداو هەولێر",
+      "زەردبوونی چاو هەولێر",
+      "شێرپەنجەی جگەر هەولێر",
+      "HPB هەولێر",
+    ],
+    eyebrow: "نەشتەرگەری جگەر، پانکریاس و بۆری زەرداو · ڕێنمایی نەخۆش",
+    h1: "نەشتەرگەری جگەر، پانکریاس و بۆری زەرداو (HPB) لە هەولێر",
+    lead:
+      "جگەر، پانکریاس و بۆری زەرداو لە قووڵای شیکمدا دانراون و هەموویان لە یەک ڕێگای دەرچوون هاوبەشن — بۆیە کێشەکانیان لە یەکتردا تێدەکەون: ئازار لە ژێر قاپکەش، زەردبوونی چاو یان پێست، کێشەی ھەرسکردن، یان گرێیەک کە بە هەڕەمەکی لە وێنەدا دەزرێتەوە. نەخۆشییەکانی HPB لە بەردی ناو بۆری زەرداوەوە تا شێرپەنجە دەگەڕێن؛ یەکەم و گرنگترین هەنگاو دیاریکردنی ڕاستەقینەیە، نەک نەشتەرگەری لەستە.",
+    credentialNote: "بۆردی عێراقی (FICMS-GS) · FICS · پسپۆری نەشتەرگەری گشتی و نەشتەرگەری بە نازوور (لاپرۆسکۆپ)",
+    overviewTitle: "نەشتەرگەری HPB دەربارەی چییە؟",
+    overview: [
+      "جگەر زەرداو دروست دەکات؛ بۆری زەرداو دەیباتە ئەستەرەوە؛ پانکریاس لە پشتی گەدەدا دانراوە و لەگەڵ ئەو ڕێگایە هاوبەتە. بەردێک، تەسکبوونەوە یان گرێیەک لە هەر شوێنێک لەم سیستەمەدا دەتوانێت ڕێگاکە دابگرێت — کە ئەنجامی ئازار، زەردبوون (زەردبوونی چاو یان پێست)، هەوکردن، یان کێشەی ھەرسکردن دەبێت.",
+      "دەورەپێچەکە فراوانە: بەردی زەرداو و بەردی ناو بۆری زەرداو، تەسکبوونەوەی بۆری زەرداو (لەوانەیە پاش نەشتەرگەری پێشتر)، هەوکردنی توند یان درێژخایەنی پانکریاس و لێکەوتەکانی، کیسە و شێرپەنجەی پانکریاس، شێرپەنجەی جگەر (سەرەکی یان گەیشتنی لە شوێنێکی ترەوە)، کیسە و خوێنلێکراوەکانی جگەر، و لێسەرەکانی شوێنی بەرکەوتنی بۆری زەرداو بە ئەستەر.",
+      "تێبینی ڕاستەقینە: زۆر دۆزراوەوەکان لە وێنەکاندا چاکن — کیسە و گرێی بچووکی جگەر باون و زۆرجار پێویستیان بە پشکنین و بەدواداچوونە، نەک ترس. بەڵام زەردبوون، یان گرێیەکی گەورەبووەوە، هەرگیز «چاوەڕێ بکە» نییە بەبێ هەڵسەنگاندنی ڕێکخراو. نەشتەرگەرییە گەورەکانی شێرپەنجە بە تایبەتی پلان دەکرێن و کاتێک پێویستی بە تیمێکی بەرچاو بوو، هاوکارییەکە بە ڕوونی ئەنجام دەدرێت — لەوانەیە ئاگادارکردنەوەی ناوەندی پسپۆڕتریش تێبگایە.",
+    ],
+    symptomsTitle: "کەی سەردانی هەڵسەنگاندنی HPB بەسوودە؟",
+    symptomsLead: "ئەگەر یەکێک یان زیاتر لەم دۆخانەت هەیە، هەڵسەنگاندن بکە:",
+    symptoms: [
+      "زەردبوونی چاو یان پێست، میزی ڕەنگتۆخ، یان کاکڵی زۆر کاڵ ڕەنگ — هەموو زەردبوونێک پێویستی بە پشکنینی خێرا هەیە.",
+      "ئازاری بەردەوام لە ژێر قاپکەش یان سەرەوەی شیکم، بەتایبەت ئازارێک کە بۆ پشت دەگات یان شەو تۆ دەهێنێتەوە.",
+      "کەمبوونەوەی وزنی ڕوونکراوە، لەدەستدانی ئارەزووی خواردن، یان کێشەی ھەرسکردنی بەردەوامی نوێ.",
+      "ئەنزایمە گونجاو نەبوونی جگەر یان پانکریاس لە تاقیگەی خوێندا، یان گرێ/کیسەێک کە لە سۆنار، CT یان MRIدا دەزرێتەوە.",
+      "بەردی زەرداوت پێشتر دیاریکراوە و ئێستا ئازاری نوێ، تا، یان نیشانەی گیرانی بۆری زەرداو هەیە؛ یان مێژووی هەوکردنی پانکریاس لەگەڵ کێشەی بەردەوام.",
+      "شەکرەی نوێی دەستپێکراو لەگەڵ کەمبوونەوەی وزن لە تەمەنی پێشچوودا — ئاماژەیەکە کە پانکریاس پێویستی بە پشکنینی هەیە.",
+    ],
+    redFlagsTitle: "نیشانە فریاکەوتنییەکان — یەکسەر بڕۆ بۆ فریاکەوتنی",
+    redFlagsLead: "نەخۆشییەکانی HPB دەتوانن بە خێرایی فریاکەوتنی بن. ئەمانە وەک فریاکەوتنی وەربگریت:",
+    redFlags: [
+      "زەردبوون لەگەڵ تا، بۆڕینەوە یان ئازاری توند (لەوانەیە گیرانی هەوکراوی بۆری زەرداو بێت — cholangitis).",
+      "ئازاری توندی بەردەوامی سەرەوەی شیکم، بەتایبەت لەگەڵ بەهۆڕینەوە (لەوانەیە هەوکردنی توندی پانکریاس یان گیران بێت).",
+      "بەهۆڕینەوەی خوێن، یان کاکڵی ڕەشی زەیتوونی.",
+      "تای بەرز لەگەڵ ئازار یان هەستیاری لای ڕاستی سک.",
+      "نوستنەوە، شێواوی یان لاوازی سەرەکی لەگەڵ زەردبوون.",
+    ],
+    redFlagsAction:
+      "زەردبوون لەگەڵ تا یان ئازاری توند فریاکەوتنی نەخۆشخانەی هەمان ڕۆژە. ئێستا بڕۆ بۆ بەشی فریاکەوتنی؛ چاوەڕێی کاتی نۆرینگە یان وەڵامی واتساپ مەکە.",
+    optionsTitle: "ڕێڕەوی چارەسەر: سەرەتا دۆخەکە بزانەوە، پاشان چارەسەری گونجاو",
+    optionsLead:
+      "چارەسەری HPB بەپێی دیاریکردنەوەیە — هەمان نیشانە دەتوانێت پێویستی بە دەرمان، ئەندۆسکۆپی یان نەشتەرگەری بێت. پلانەکە شوێنی دۆزراوەکان دەکەوێت:",
+    options: [
+      {
+        title: "١. هەڵسەنگاندن، تاقیگەی خوێن و وێنەکردن",
+        body: "مێژوو و پیشانەی ورد، ئەنزایمەکانی جگەر و پانکریاس، نیشانەرەکانی شێرپەنجە کاتێک پێویست بوو، و وێنەکردن — سۆرەتا سۆنار، پاشان CT یان MRI کاتێک پێویست بوو. وێنەکە دۆزراوەیەک دەڵێت؛ دیاریکردنەوە لە تەواوی وێنەکەوە دێتەوە، بۆیە بڕیارەکان لە نۆرینگەدا لەپێش رووی ڕاپۆرتەکانت دادەنرێت.",
+      },
+      {
+        title: "٢. چارەسەری ئەندۆسکۆپی (ERCP) کاتێک بۆری زەرداو کێشەکەیە",
+        body: "ERCP بەردی ناو بۆری زەرداو دەرهێنێت، تەسکبوونەوەکان بە قاڵب دەکاتەوە، و نموونە دەگرێت — لە ڕێگەی دەمەوە، بەبێ برین. زۆرجار پێش یان لەگەڵ نەشتەرگەری ڕێک دەکرێت، و لە لایەن تیمی گونجاوی ئەندۆسکۆپییەوە کاتێک پێویست بوو. کاتێک بۆری زەرداو کێشەکەیە، ERCP زۆرجار یەکەم و کۆتایی هەنگاوە.",
+      },
+      {
+        title: "٣. نەشتەرگەری بە نازوور و کراوەی HPB",
+        body: "هەڵگردنی تورەگە و پشکنینی بۆری زەرداو، دەرچوونی کۆکەی شلەی پانکریاس، لابردنی بەشی جگەر بۆ شێرپەنجە و کیسەی هەڵبژێردراو، و نەشتەرگەری پانکریاس بۆ شێرپەنجەی هەڵبژێردراو یان هەوکردنی درێژخایەن — کراوە یان بە نازوور، بەپێی شێوازی ئەندامەکە و نەخۆشییەکە. نەشتەرگەرییە گەورەکانی شێرپەنجە بە تایبەتی پلان دەکرێن لەگەڵ باسی ڕاستەقینەی مەترسی و سوود، و هاوکاری لەگەڵ تیمی ئۆنکۆلۆژی و ناوەندی پسپۆڕ کاتێک پێویستی نەخۆشییەکەیە.",
+      },
+      {
+        title: "٤. چارەسەری نانەشتەرگەری و پشتگیری",
+        body: "زۆر کیسە و گرێی چاک بە ئاسایی چاودێری دەکرێن، نەک لەبردن. هەوکردنی پانکریاس بە ئاو و خۆراک و چارەسەری هۆکارەکە چارەسەر دەکرێت. لە چارەسەری شێرپەنجەدا، نەشتەرگەری ستوونێکە لە پێگای ئۆنکۆلۆژی و کۆنترۆڵی نیشانەکان. کاتێک نەشتەرگەری وەڵامی گونجاو نییە، بە ڕوونی دەڵێین.",
+      },
+    ],
+    prepareTitle: "چی بەگەڵ ببهێنیت و چۆن ئامادە بیت",
+    prepareLead: "بۆ یەکەم سەردانی HPB لە CMC:",
+    prepare: [
+      "هەموو ڕاپۆرت و وێنە/پەپکەکانی وێنە (سۆنار، CT، MRI) و تاقیکردنەوەی نوێی خوێن — بەتایبەت ئەنزایمەکانی جگەر و پانکریاس.",
+      "سەردێڕێکی ڕوون: کەی ئازار یان زەردبوون دەستی پێکرد، چی باشی دەکات یان خراپتر، تاکان، گۆڕینی وزن.",
+      "دەرمانەکانت — بەتایبەت دەرمانەکانی تەنککەرەوەی خوێن — و مێژووی خواردنەوەی کحول و جگەرەکێشان، بە ڕاستی؛ پلانەکە دەگۆڕێن.",
+      "سەرەکییەکانت دەربارەی ئەو دۆزراوەیە: چییە، پشکنینی داهاتوو چییە، و هەڵبژاردنەکانی چارەسەر کامانەن.",
+    ],
+    faqTitle: "پرسیارەکانی نەخۆش دەربارەی HPB",
+    faqs: [
+      {
+        q: "کیسە یان گرێیەک لە وێنەکەمدا دۆزرایەوە — پێویستم بە نەشتەرگەرییە؟",
+        a: "بە ئاسایی نەخێر. زۆر کیسە و گرێی بچووکی جگەر و پانکریاس چاکن و پێویستیان بە پشکنینە، هەندێک جار دووبارە وێنەکردن، و هەندێک جار هیچی زیاتر. قەبارە، تایبەتمەندی، گەورەبوونەوە و تاقیکردنەوەکان بڕیار دەدەن. هیچ کەس نابێت لەسەر نەشتەرگەری لە ڕاپۆرتێکەوە بڕیار ببات — بیهێنە بۆ هەڵسەنگاندن.",
+      },
+      {
+        q: "زەردبوون چییە و بۆچی خێرایە؟",
+        a: "زەردبوون ئەوەیە چاو و پەست زەرد دەبن بەهۆی کۆکردنەوەی ڕەنگی زەرداوەوە — زۆرجار چونکە بۆری زەرداو گیراوە (بەرد، تەسکبوونەوە یان گرێ) یان خۆی جگەرەکە ناسازە. زەردبوونی بەبێ ئازار و بەردەوام پێویستی بە هەڵسەنگاندنی خێرا هەیە؛ زەردبوون لەگەڵ تا یان ئازاری توند فریاکەوتنی هەمان ڕۆژە.",
+      },
+      {
+        q: "بەردی ناو بۆری زەرداو پێویستی بە ERCP یان نەشتەرگەری هەیە؟",
+        a: "هەردووکیان دەکرێت ڕاست بێت، و زۆرجار لەگەڵ یەکتر بەکاردێن. ERCP بەردی ناو بۆری زەرداو بە ئەندۆسکۆپ دەرهێنێت؛ نەشتەرگەری تورەگە دەباتەوە و دەتوانێت بۆری زەرداو بپشکنێت کاتێک پێویست بوو. ڕیزبەندییەکە دوای هەڵسەنگاندن دیار دەکرێت — نەک بە عەت.",
+      },
+      {
+        q: "ئایا نەشتەرگەری پانکریاس زۆر گەورەیە؟",
+        a: "بەڵێ — لابردنی بەشی پانکریاس نەشتەرگەرییەکی گەورەیە بە مەترسی ڕاستەقینە، بۆ نەخۆشی هەڵبژێردراو کە سوودەکە مەترسییەکە دەبرژێنێت. کاتێک نەشتەرگەری پێشنیار دەکرێت، سوود، مەترسی و هەڵبژاردنەکانی تر (لەوانەیە چارەسەری نانەشتەرگەری شێرپەنجە) لە کاتی دادەنرێتەوە بە ڕوونی بەراورد دەکرێن. هیچ شتێک شکۆنەکرێتەوە.",
+      },
+      {
+        q: "ئایا پێویستم بە کیمۆتێراپی دەبێت؟",
+        a: "بە تەواوی بەپێی دیاریکردنەوەکەیە. نەخۆشی چاک پێویستی بە هیچ نییە. لە شێرپەنجەدا، کیمۆتێراپی بڕیاری تیمەکەیە لە پێگای نەشتەرگەری و ڕێگاکانی تر. ئێمە هەرگیز چاوەڕێی چاکبوون نادەین — چاوەڕێی پلانێکی خێرا و ڕاستەقینە و هاوکاری لەگەڵ تیمی ئۆنکۆلۆژی دەکەین.",
+      },
+      {
+        q: "ئایا شێرپەنجەی جگەر دەکرێت لەبرێت؟",
+        a: "هەندێکیان دەکرێت — شێرپەنجەی سەرەکیی هەڵبژێردراو و دابەشبوونەوەی کەم — بە لابردنی بەشی جگەر کراوە یان بە نازوور. هەندێکیان باشتر بە چارەسەری تر، ئۆنکۆلۆژی، یان لەسەر ڕێگای پسپۆڕ چارەسەر دەکرێن. هەڵبژاردن تەنها دوای پلانکردنی ڕاستەقینەی نەخۆشییەکە.",
+      },
+    ],
+    ctaTitle: "هەڵسەنگاندنی ڕاستەقینە بکە",
+    ctaBody:
+      "داواکردنی نۆرەی HPB (جگەر، پانکریاس، بۆری زەرداو) لە نەخۆشخانەی تایبەتی CMC، شەقامی کۆیە، هەولێر. فۆڕمی نۆرە بە هەڵبژاردنی ئەم خزمەتگوزارییە دەکرێتەوە.",
+    whatsappPrefill: "سڵاو نۆرینگەی د. هەرمان، دەمەوێت نۆرەیەکی هەڵسەنگاندنی HPB (جگەر، پانکریاس، بۆری زەرداو) داوا بکەم (بە هۆی ڕێنمایی HPB).",
+    schemaConditionName: "Hepatopancreatobiliary diseases",
+    schemaConditionAlt: ["Choledocholithiasis", "Pancreatitis", "Liver tumour", "Pancreatic tumour", "Jaundice", "بۆری زەرداو", "زەردبوونی چاو یان پێست"],
+    schemaProcedureName: "HPB surgery (liver, pancreas, bile duct)",
+    schemaProcedureDescription:
+      "Laparoscopic and open surgery of the liver, pancreas and biliary tract — gallbladder and bile-duct surgery, ERCP coordination, liver resection and pancreatic surgery — selected individually after clinical examination and imaging, with honest risk discussion and team coordination for complex cases.",
+    schemaBodyLocation: "Liver, pancreas and biliary tract",
+  },
+  ar: {
+    metaTitle: "جراحة الكبد والبنكرياس والقنوات الصفراوية (HPB) في أربيل | د. هرمان",
+    metaDescription:
+      "اليرقان، حصيات وضيق القنوات الصفراوية، حصيات المرارة، أورام وأكياس الكبد والبنكرياس — التقييم والجراحة بالمنظار والمفتوحة في مستشفى CMC، شارع كويه، أربيل مع د. هرمان صابر نانكلي (FICMS-GS، FICS). التشخيص أولاً — لا اجتهاد.",
+    keywords: [
+      "جراحة HPB أربيل",
+      "جراحة القنوات الصفراوية أربيل",
+      "جراحة البنكرياس أربيل",
+      "ورم الكبد أربيل",
+      "اليرقان أربيل",
+    ],
+    eyebrow: "جراحة الكبد والبنكرياس والقنوات الصفراوية · دليل المريض",
+    h1: "جراحة الكبد والبنكرياس والقنوات الصفراوية (HPB) في أربيل",
+    lead:
+      "الكبد والبنكرياس والقنوات الصفراوية عميقة داخل البطن وتتشارك مجرى تصريف واحد — لذلك تتشابك مشاكلها: ألم تحت الأضلاع، أو يرقان، أو اضطراب الهضم، أو كتلة اكتُشفت بالصدفة في صورة. أمراض HPB تمتد من حصيات القنوات الصفراوية إلى الأورام؛ الخطوة الأولى والأهم هي تشخيص دقيق، لا عملية متسرعة.",
+    credentialNote: "البورد العراقي (FICMS-GS) · FICS · أخصائي أول في الجراحة العامة والجراحة بالمنظار",
+    overviewTitle: "ما هي جراحة HPB؟",
+    overview: [
+      "الكبد يصنع العصارة الصفراوية؛ والقنوات الصفراوية تحملها إلى الأمعاء؛ والبنكرياس خلف المعدة ويتشارك هذا المجرى. حصاة أو ضيق أو كتلة في أي نقطة من هذا النظام قد تسدّ المرور — مسبباً ألم، أو يرقان (اصفرار)، أو التهاباً، أو اضطراب هضم.",
+      "الطيف واسع: حصيات المرارة وحصيات القنوات الصفراوية، ضيق القنوات (بما فيها بعد جراحات سابقة)، التهاب البنكرياس الحاد والمزمن ومضاعفاته، أكياس وأورام البنكرياس، أورام الكبد (الأولية أو المنتشرة من مكان آخر)، أكياس وخراجات الكبد، والآفات عند التقاء القناة بالأمعاء.",
+      "ملاحظة صادقة: كثير من الموجودات في الصور حميدة — الأكياس والآفات الصغيرة في الكبد شائعة وغالباً تحتاج مراجعة ومتابعة لا هلعاً. لكن اليرقان أو كتلة تكبر ليسا أبداً «انتظاراً» بدون فحص متكامل. العمليات المعقدة للسرطان تُخطط بشكل فردي، وعند الحاجة إلى فريق أوسع تُنسَّق بشفافية — بما في ذلك الإحالة إلى مراكز متخصصة.",
+    ],
+    symptomsTitle: "متى يُستحسن حجز تقييم HPB؟",
+    symptomsLead: "فكّر في التقييم إذا كان واحداً أو أكثر مما يلي ينطبق عليك:",
+    symptoms: [
+      "اصفرار العينين أو الجلد، بول بلون الشاي الداكن، أو براز شاحب بشكل غير مألوف — أي يرقان يستحق مراجعة سريعة.",
+      "ألم مستمر تحت الأضلاع أو في أعلى البطن، خاصة ألم يمتد إلى الظهر أو يوقظك ليلاً.",
+      "فقدان وزن غير مفسَّر، فقدان الشهية، أو عسر هضم مستمر جديد.",
+      "إنزيمات كبدية أو بنكرياسية غير طبيعية في تحاليل الدم، أو كتلة/كيس/موجود بالصدفة في السونار أو CT أو MRI.",
+      "حصيات مرارة معروفة مع ألم جديد أو حمى أو علامات انسداد القناة؛ أو تاريخ التهاب بنكرياس مع استمرار المشاكل.",
+      "داء سكري جديد مع فقدان وزن عند مسن — إشارة تستحق فحص البنكرياس.",
+    ],
+    redFlagsTitle: "علامات تستدعي الطوارئ",
+    redFlagsLead: "أمراض HPB قد تصبح طارئة بسرعة. عامل هذه العلامات على أنها طوارئ:",
+    redFlags: [
+      "يرقان مع حمى أو قشعريرة أو ألم شديد (احتمال انسداد ملتهب للقناة الصفراوية — التهاب الأقنية).",
+      "ألم شديد مستمر في أعلى البطن خاصة مع قيء (احتمال التهاب بنكرياس حاد أو انسداد).",
+      "قيء دموي، أو براز أسود قاري.",
+      "حمى مرتفعة مع ألم أو ألمس في أعلى البطن الأيمن.",
+      "نعاس أو ارتباك أو ضعف شديد مع اليرقان.",
+    ],
+    redFlagsAction:
+      "اليرقان مع الحمى أو الألم الشديد حالة طارئة في اليوم نفسه. اذهب إلى قسم الطوارئ الآن؛ لا تنتظر موعد العيادة أو ردّ واتساب.",
+    optionsTitle: "مسار العلاج: اعرف السبب أولاً، ثم العلاج المناسب",
+    optionsLead:
+      "علاج HPB يقوده التشخيص — العرض نفسه قد يحتاج دواء أو منظار أو جراحة. الخطة تتبع الموجودات:",
+    options: [
+      {
+        title: "١. التقييم والتحاليل والتصوير",
+        body: "تاريخ وفحص دقيق، إنزيمات الكبد والبنكرياس، مؤشرات الأورام عند الحاجة، والتصوير — السونار أولاً، ثم CT أو MRI عند الضرورة. الصورة تصف موجوداً؛ التشخيص يأتي من الصورة الكاملة، ولهذا تُتخذ القرارات في العيادة وتقاريرك أمامنا.",
+      },
+      {
+        title: "٢. العلاج بالمنظار (ERCP) عندما تكون القناة هي المشكلة",
+        body: "يُخرج ERCP الحصيات من القناة الصفراوية، ويفتح الضيقات بالدعامات، ويأخذ عينات — عبر الفم، بدون شق. غالباً يُرتَّب قبل الجراحة أو معها، وبالتعاون مع فريق التنظير المناسب. عندما تكون القناة هي المشكلة، يكون ERCP غالباً الخطوة الأولى والحاسمة.",
+      },
+      {
+        title: "٣. جراحة HPB بالمنظار والمفتوحة",
+        body: "استئصال المرارة واستكشاف القناة الصفراوية، تصريف تجمعات سوائل البنكرياس، استئصال كبد لبعض الأورام والأكياس المختارة، وجراحة البنكرياس للأورام المختارة أو التهاب البنكرياس المزمن — مفتوحة أو بالمنظار، بحسب التشريح والمرض. عمليات السرطان المعقدة تُخطط فردياً بمناقشة صادقة للمخاطر والفوائد، وبالتنسيق مع فريق الأورام ومراكز الإحالة عند الحاجة.",
+      },
+      {
+        title: "٤. العلاج غير الجراحي والدعم",
+        body: "كثير من الأكياس والآفات الصغيرة الحميدة تُراقَب بأمان بدلاً من استئصالها. التهاب البنكرياس يُعالج بالسوائل والتغذية وعلاج السبب. في علاج السرطان، الجراحة ركيزة واحدة إلى جانب الأورام والسيطرة على الأعراض. عندما لا تكون الجراحة الجواب الصحيح، نقول ذلك بوضوح.",
+      },
+    ],
+    prepareTitle: "ماذا تحضر وكيف تستعد؟",
+    prepareLead: "لزيارتك الأولى لـ HPB في CMC:",
+    prepare: [
+      "جميع التقارير والصور/الأقراص (سونار، CT، MRI) والتحاليل الحديثة — خاصة إنزيمات الكبد والبنكرياس.",
+      "خط زمني واضح: متى بدأ الألم أو اليرقان، وما يحسّنه أو يسوّئه، الحميات، تغير الوزن.",
+      "أدويةك — خاصة مميعات الدم — وتاريخ الكحول والتدخين بصراحة؛ فهي تغيّر الخطة.",
+      "أهم أسئلتك عن الموجود نفسه: ما هو، وما الفحص التالي، وما خيارات العلاج.",
+    ],
+    faqTitle: "أسئلة المرضى عن HPB",
+    faqs: [
+      {
+        q: "اكتُشف كيس أو كتلة في صورتي — هل أحتاج جراحة؟",
+        a: "ليس تلقائياً. كثير من أكياس وآفات الكبد والبنكرياس الصغيرة حميدة وتحتاج مراجعة، وأحياناً تصويراً متكرراً، وأحياناً لا شيء أكثر. الحجم والصفات والنمو والتحاليل تقرر. لا يجوز لأحد أن يقرر العملية من تقرير وحده — أحضره إلى التقييم.",
+      },
+      {
+        q: "ما هو اليرقان ولماذا هو عاجل؟",
+        a: "اليرقان اصفرار العينين والجلد من تراكم صبغة العصارة الصفراوية — عادةً لأن القناة الصفراوية مسدودة (حصاة أو ضيق أو كتلة) أو الكبد نفسه غير سليم. اليرقان غير المؤلم المتقدم يحتاج تقييماً سريعاً؛ اليرقان مع الحمى أو الألم الشديد طوارئ اليوم نفسه.",
+      },
+      {
+        q: "هل حصيات القناة الصفراوية تحتاج ERCP أم جراحة؟",
+        a: "كلاهما قد يكون صحيحاً، وغالباً يُدمجان. ERCP يُخرج حصيات القناة بالمنظار؛ والجراحة تُزيل المرارة وتستكشف القناة عند الحاجة. التسلسل يُقرر بعد التقييم — لا بالعادة.",
+      },
+      {
+        q: "هل جراحة البنكرياس كبيرة جداً؟",
+        a: "نعم — استئصال البنكرياس عملية كبرى بمخاطر حقيقية، تُجرى لمرضى مختارة حيث تبرر الفائدة المخاطر. عند التوصية بالجراحة، تُقارن الفوائد والمخاطر والبدائل (بما فيها العلاج غير الجراحي للأورام) بوضوح عند الموافقة. لا شيء يُجمَّل.",
+      },
+      {
+        q: "هل سأحتاج كيماوي؟",
+        a: "يعتمد كلياً على التشخيص. المرض الحميد لا يحتاج شيئاً. في السرطان، الكيميائي قرار فريق إلى جانب الجراحة وغيرها. لا نعد أبداً بالشفاء — نعد بخطة سريعة وصادقة وتنسيق مع فريق الأورام.",
+      },
+      {
+        q: "هل يمكن إزالة أورام الكبد؟",
+        a: "بعضها يمكن — أورام أولية مختارة ونقائل محدودة — باستئصال كبدي مفتوح أو بالمنظار. وبعضها يُعالج بوسائل أخرى (الإتقاء، الأورام، أو مسارات متخصصة). الاختيار يتم بعد التدريج الكامل فقط.",
+      },
+    ],
+    ctaTitle: "احجز تقييماً صادقاً",
+    ctaBody:
+      "اطلب استشارة HPB (الكبد، البنكرياس، القنوات الصفراوية) في مستشفى CMC الأهلي، شارع كويه، أربيل. يفتح نموذج الحجز مع تحديد هذه الخدمة مسبقاً.",
+    whatsappPrefill: "مرحباً عيادة د. هرمان، أودّ طلب موعد استشارة HPB (الكبد، البنكرياس، القنوات الصفراوية) (عبر دليل HPB).",
+    schemaConditionName: "Hepatopancreatobiliary diseases",
+    schemaConditionAlt: ["Choledocholithiasis", "Pancreatitis", "Liver tumour", "Pancreatic tumour", "Jaundice", "بۆری زەرداو", "زەردبوونی چاو یان پێست"],
+    schemaProcedureName: "HPB surgery (liver, pancreas, bile duct)",
+    schemaProcedureDescription:
+      "Laparoscopic and open surgery of the liver, pancreas and biliary tract — gallbladder and bile-duct surgery, ERCP coordination, liver resection and pancreatic surgery — selected individually after clinical examination and imaging, with honest risk discussion and team coordination for complex cases.",
+    schemaBodyLocation: "Liver, pancreas and biliary tract",
+  },
+};
+
+const HIATAL: Record<Lang, ConditionCopy> = {
+  en: {
+    metaTitle: "Hiatal Hernia & Reflux: Diagnosis and Laparoscopic Repair in Erbil | Dr. Harman",
+    metaDescription:
+      "Hiatal (stomach) hernia, acid reflux and heartburn — endoscopy-based assessment, medical treatment and laparoscopic repair (fundoplication) at CMC Hospital, Koya St, Erbil with Dr. Harman Saber Nanekeli (FICMS-GS, FICS). Chest pain? Exclude the heart first.",
+    keywords: [
+      "hiatal hernia Erbil",
+      "acid reflux surgery Erbil",
+      "heartburn Erbil",
+      "fundoplication Erbil",
+      "فتقی گەدە هەولێر",
+    ],
+    eyebrow: "Hiatal Hernia & Reflux · Patient Guide",
+    h1: "Hiatal Hernia & Reflux — Medical & Laparoscopic Care in Erbil",
+    lead:
+      "A hiatal hernia means part of the stomach slides upward through the diaphragm — the muscle that separates the chest from the abdomen. It often brings acid reflux (heartburn, regurgitation), but the size of the hernia does not always match the symptoms. Care is stepwise: confirm the anatomy and the reflux, treat with lifestyle and medication, and reserve surgery (laparoscopic repair ± fundoplication) for the right indications.",
+    credentialNote: "Iraqi Board (FICMS-GS) · FICS · Senior Specialist in General & Laparoscopic Surgery",
+    overviewTitle: "What is a hiatal hernia?",
+    overview: [
+      "The diaphragm has a natural opening (the hiatus) for the food pipe to pass from chest to stomach. In a hiatal hernia, the opening widens and part of the stomach slides or rolls upward. The sliding type is the common one; the paraesophageal type (stomach rolling beside the food pipe) is less common but carries a risk of trapping or twisting, and is treated more proactively.",
+      "Typical symptoms: heartburn and acid burning in the chest, regurgitation of food or sour fluid, discomfort after meals, difficulty swallowing, belching and bloating, night cough or hoarseness — and sometimes silent anaemia from small ulcers at the hernia line, discovered only when the blood count drops.",
+      "An honest frame: reflux has many drivers — weight, meal size and timing, smoking, and the hiatus anatomy itself. Medication controls acid and heals inflammation but does not close the hole; surgery repairs the anatomy but is not for every reflux patient, and recurrence is higher than with abdominal wall hernias. Chest pain is never assumed to be reflux until cardiac causes are excluded.",
+    ],
+    symptomsTitle: "When to book an assessment",
+    symptomsLead: "Consider an assessment if one or more of these apply:",
+    symptoms: [
+      "Heartburn or acid regurgitation that keeps returning, especially if you reach for antacids often.",
+      "Reflux symptoms despite regular medication, or needing higher and higher doses.",
+      "Difficulty swallowing — especially to solids — or food that sticks.",
+      "Anaemia or unexplained fatigue, or a hiatal hernia already found on endoscopy or a scan.",
+      "Night cough, hoarseness or asthma-like symptoms with heartburn.",
+      "A previous repair with symptoms returning, or a large/paraesophageal hernia found incidentally.",
+    ],
+    redFlagsTitle: "Urgent symptoms — seek emergency care",
+    redFlagsLead: "Most reflux is not an emergency — but treat these as one:",
+    redFlags: [
+      "New, severe or crushing chest pain — this is a heart emergency until proven otherwise; call an ambulance or go to the ER first.",
+      "Vomiting that will not stop, or inability to swallow even liquids.",
+      "Vomiting blood, or black tarry stools.",
+      "Severe shortness of breath or difficulty breathing alongside a known large hernia.",
+      "Sudden severe upper-abdominal or chest pain with vomiting (possible trapped or twisted stomach).",
+    ],
+    redFlagsAction:
+      "Never assume chest pain is reflux or the hernia until the heart has been checked. New or severe chest pain means the emergency department now — not the clinic and not WhatsApp.",
+    optionsTitle: "Care pathway: stepwise and honest",
+    optionsLead:
+      "Hiatal hernia care escalates only as far as it needs to. Most patients are well served by steps 1 and 2:",
+    options: [
+      {
+        title: "1. Assessment & endoscopy-based diagnosis",
+        body: "History and examination first, then upper endoscopy to see the food pipe and stomach directly (± biopsy when needed). A barium swallow can map the anatomy, and reflux testing (pH study) or pressure studies (manometry) are arranged before any anti-reflux surgery. When chest pain is part of the picture, cardiac assessment comes first.",
+      },
+      {
+        title: "2. Lifestyle & medication",
+        body: "Weight management, smaller and earlier meals, raising the head of the bed, stopping smoking, and avoiding personal triggers. Acid-suppressing medication (PPIs) heals inflammation and controls symptoms well for most patients. The honest part: medication manages the acid — it does not close the hernia, and stopping it often brings symptoms back, so the long-term plan is individualized.",
+      },
+      {
+        title: "3. Laparoscopic hiatal hernia repair ± fundoplication (Nissen/Toupet)",
+        body: "Surgery is considered for large or paraesophageal hernias, complications (bleeding, ulcers, anaemia), or severe symptoms despite proper medical therapy — or an informed patient preference after open discussion. The stomach is returned below the diaphragm, the hiatus is narrowed, and a partial or full wrap (fundoplication) is added to control reflux — all through keyhole surgery. Benefits, side-effects (early swallowing tightness, gas-bloat) and the real risk of recurrence are compared openly at consent.",
+      },
+      {
+        title: "4. Follow-up & long-term plan",
+        body: "Some patients need periodic endoscopy (for ulcers or surveillance), medication tailoring, and weight support. Repair is treatment, not immunity — reflux-friendly habits still matter afterwards. The plan is written down and reviewed with you.",
+      },
+    ],
+    prepareTitle: "What to bring & how to prepare",
+    prepareLead: "For your first CMC hiatal hernia visit:",
+    prepare: [
+      "Any previous endoscopy, barium or scan reports, and your blood count if anaemia was found.",
+      "Your medication list — especially PPIs, antacids and anything for the heart — and what doses you take.",
+      "A short symptom diary: what burns or sticks, when it is worse (meals, night, bending), and what helps.",
+      "Your top questions about medication-versus-surgery, recovery, and the possibility of recurrence.",
+    ],
+    faqTitle: "Hiatal hernia questions patients ask",
+    faqs: [
+      {
+        q: "Do I need surgery for my hiatal hernia?",
+        a: "Not automatically. Size, symptoms, complications and response to medication decide. Many patients live well with lifestyle changes and acid suppression. Surgery is recommended when the hernia is large or paraesophageal, causes complications, or symptoms remain severe despite proper medical therapy.",
+      },
+      {
+        q: "Is my chest pain from the hernia or my heart?",
+        a: "It cannot be told apart with certainty without assessment. New or severe chest pain is treated as a heart emergency first. Once cardiac causes are excluded, reflux, the hernia and chest-wall causes are evaluated properly.",
+      },
+      {
+        q: "Will PPIs cure the hernia?",
+        a: "No. PPIs reduce acid, heal inflammation and control symptoms — the anatomy is unchanged. Stopping them often brings symptoms back. That does not make them wrong; it makes the plan individual, and reviewed rather than improvised.",
+      },
+      {
+        q: "How is laparoscopic repair done, and what is recovery like?",
+        a: "Through several small keyholes, usually with a short hospital stay; a soft diet for a few weeks, then gradual return to normal eating and activity. Some swallowing tightness in the first weeks is common and settles. Exact expectations are explained at consent.",
+      },
+      {
+        q: "Can the hernia come back after repair?",
+        a: "Yes — recurrence after hiatal hernia repair is a real risk, higher than with abdominal wall hernias, and it depends on the anatomy, the technique and long-term pressure factors (weight, cough, constipation). It is discussed openly before surgery; recurrences can often be managed, sometimes again by keyhole.",
+      },
+      {
+        q: "What is a paraesophageal hernia?",
+        a: "It is when part of the stomach rolls up beside the food pipe instead of sliding. It carries a risk of trapping or twisting, which is why repair is often advised even when symptoms are few — a decision individualized after proper assessment.",
+      },
+    ],
+    ctaTitle: "Book an honest assessment",
+    ctaBody:
+      "Request a hiatal hernia / reflux consultation at CMC Private Hospital, Koya Street, Erbil. The booking form opens with the hernia service preselected.",
+    whatsappPrefill:
+      "Hello Dr. Harman's clinic, I would like to request a hiatal hernia / reflux consultation appointment (via the hiatal hernia guide).",
+    schemaConditionName: "Hiatal hernia",
+    schemaConditionAlt: ["Hiatus hernia", "Gastroesophageal reflux disease", "فتقی گەدە", "الفتق الحجابي"],
+    schemaProcedureName: "Laparoscopic hiatal hernia repair and fundoplication",
+    schemaProcedureDescription:
+      "Keyhole repair of hiatal and paraesophageal hernias with return of the stomach below the diaphragm, narrowing of the hiatus, and partial or full fundoplication (Nissen/Toupet) for reflux — selected individually after endoscopy-based assessment, with open discussion of side-effects and recurrence risk.",
+    schemaBodyLocation: "Diaphragm, food pipe and stomach",
+  },
+  ku: {
+    metaTitle: "فتقی گەدە و گەڕانەوەی ژەم: دیاریکردنەوە و چارەسەری بە نازوور لە هەولێر | د. هەرمان صابر نانەکەلی",
+    metaDescription:
+      "فتقی گەدە، ترشێتی لە دەمدا و گەڕانەوەی ژەم — هەڵسەنگاندن بە ئەندۆسکۆپی، چارەسەری دەرمانی و چارەسەری بە نازوور (فندۆپلیکەیشن) لە نەخۆشخانەی تایبەتی CMC، شەقامی کۆیە، هەولێر لەگەڵ د. هەرمان صابر نانەکەلی (FICMS-GS، FICS). ئازاری سینگ؟ سەرەتا دڵ پشکنین بکە.",
+    keywords: [
+      "فتقی گەدە هەولێر",
+      "چارەسەری ترشێتی لە دەمدا هەولێر",
+      "گەڕانەوەی ژەم هەولێر",
+      "فندۆپلیکەیشن هەولێر",
+      "فتقی گەدە چارەسەر",
+    ],
+    eyebrow: "فتقی گەدە و گەڕانەوەی ژەم · ڕێنمایی نەخۆش",
+    h1: "فتقی گەدە و گەڕانەوەی ژەم — چارەسەری دەرمانی و بە نازوور لە هەولێر",
+    lead:
+      "فتقی گەدە ئەوەیە کە بەشێک لە گەدە بەهۆی ناوپەنچکەکەوە بەرز دەچێتە سەرەوە — ئەو ماسولکەی سینگ لە شیکم دەجیاکاتەوە. زۆرجار گەڕانەوەی ژەم (ترشێتی لە دەمدا) لەگەڵدا دێت، بەڵام قەبارەی فتقەکە هەمیشە لەگەڵ قورسی نیشانەکان ناگونجێت. چارەسەر بە هەنگاوە: سەرەتا شێوازی ئەندام و گەڕانەوەکە دیار بکەوە، بە ژیانڕەوانی و دەرمان چارەسەر بکە، و نەشتەرگەری (چارەسەری بە نازوور ± فندۆپلیکەیشن) بۆ ئەو دۆخانەی گونجاون هەڵیبگرە.",
+    credentialNote: "بۆردی عێراقی (FICMS-GS) · FICS · پسپۆری نەشتەرگەری گشتی و نەشتەرگەری بە نازوور (لاپرۆسکۆپ)",
+    overviewTitle: "فتقی گەدە چییە؟",
+    overview: [
+      "ناوپەنچکەکە کونێکی سروشتی هەیە (کونی ناوپەنچک) بۆ تێپەڕینی دەرگای خواردن لە سینگەوە بۆ گەدە. لە فتقی گەدەدا، ئەو کونە فراوانتر دەبێت و بەشێک لە گەدە یان لێدەپەڕێت یان دەخاتە سەرەوە. جۆری لێدانی باوترینە؛ جۆری تر (گەدە لە تەنی دەرگای خواردنەکەوە دەردەکەوێت) کەمترە بەڵام مەترسی خستنەوە یان پێچاندنەوەی هەیە و زیاتر بە چالاکی چارەسەر دەکرێت.",
+      "نیشانە تایبەتەکان: ترشێتی لە دەمدا و سووزانی ترشی لە سینگدا، گەڕانەوەی خواردن یان شلەی ترش، ناڕەحەتی دوای خواردن، ئاستەنگی لە دەرگەکردن، ئەگەر و دروونبوون، کۆکەی شەوە یان قەراغی دەنگ — و هەندێک جار خوێنبەربوونی بێدەنگ لە تاپووشەکانی شوێنی فتقەکە، تەنها کاتێک دەزرێتەوە کە ژمارەی خوێن دادەبەزێت.",
+      "چوارچێوەی ڕاستەقینە: گەڕانەوەی ژەم هۆکارەکانی زۆری هەیە — وزن، قەبارە و کاتی خواردن، جگەرەکێشان، و خۆی شێوازی کونی ناوپەنچکەکە. دەرمان ترشی دەکاتەوە و لوەکە چاک دەکات بەڵام کونەکە داناکاتەوە؛ نەشتەرگەری ئەندامەکە ڕێک دەخاتەوە بەڵام بۆ هەموو نەخۆشی گەڕانەوەی ژەم نییە، و دووبارەبوونەوە لە فتقی دیواری شیکم زیاترە. ئازاری سینگ هەرگیز گەڕانەوەی ژەم وانا ناکرێت تا دڵ بە تەواوی پشکنین نەکرێتەوە.",
+    ],
+    symptomsTitle: "کەی سەردانی هەڵسەنگاندن بەسوودە؟",
+    symptomsLead: "ئەگەر یەکێک یان زیاتر لەم دۆخانەت هەیە، هەڵسەنگاندن بکە:",
+    symptoms: [
+      "ترشێتی لە دەمدا یان گەڕانەوەی ترشی کە بەردەوام دەگەڕێتەوە، بەتایبەت ئەگەر زۆرجار دەرمانی ترشی دەستپێکەیت.",
+      "نیشانەی گەڕانەوەی ژەم تەنانەت لەگەڵ دەرمانی بەردەوام، یان پێویستی بە دۆزی زیاتر و زیاتر.",
+      "ئاستەنگی لە دەرگەکردن — بەتایبەت بۆ جامەتان — یان خواردنێک کە دەکەوێتەوە.",
+      "خوێنکەمی یان ماندووبونی ڕوونکراوە، یان فتقی گەدەیەک کە پێشتر لە ئەندۆسکۆپی یان وێنەیەکدا دۆزرایەوە.",
+      "کۆکەی شەوە، قەراغی دەنگ یان نیشانەی ئەسمای لەگەڵ ترشێتی لە دەمدا.",
+      "چارەسەری پێشتر لەگەڵ گەڕانەوەی نیشانەکان، یان فتقی گەورەیەک کە بە هەڕەمەکی دۆزرایەوە.",
+    ],
+    redFlagsTitle: "نیشانە فریاکەوتنییەکان — یەکسەر بڕۆ بۆ فریاکەوتنی",
+    redFlagsLead: "زۆربەی گەڕانەوەی ژەم فریاکەوتنی نییە — بەڵام ئەمانە وەک فریاکەوتنی وەربگریت:",
+    redFlags: [
+      "ئازاری سینگی نوێ، توند یان کێشر — ئەوە فریاکەوتنی دڵە تا ئەوەی دیار نەکرێتەوە؛ یەکسەر ژەندنەی 115 یان بڕۆ بۆ فریاکەوتنی.",
+      "بەهۆڕینەوەیەک کە وەستانا، یان نەتوانینی دەرگەکردنی تەنانەت شلە.",
+      "بەهۆڕینەوەی خوێن، یان کاکڵی ڕەشی زەیتوونی.",
+      "بێهێنانی دڵگیرانەی توند لەگەڵ فتقی گەورەی ناسراو.",
+      "ئازاری توندی ناگەانی سینگ یان سەرەوەی شیکم لەگەڵ بەهۆڕینەوە (لەوانەیە گەدەیەکی خستراو یان پێچراو).",
+    ],
+    redFlagsAction:
+      "هەرگیز مەزانە ئازاری سینگ گەڕانەوەی ژەم یان فتقە تا دڵ بە تەواوی پشکنین نەکرێتەوە. ئازاری سینگی نوێ یان توند یعنی بەشی فریاکەوتنی ئێستا — نەک نۆرینگە و نەک واتساپ.",
+    optionsTitle: "ڕێڕەوی چارەسەر: بە هەنگاو و ڕاستەقینە",
+    optionsLead:
+      "چارەسەری فتقی گەدە تەنها تا ئەو پێویستییە بەرز دەچێت. زۆربەی نەخۆشان لە هەنگاوی ١ و ٢ ەوە باش دەبن:",
+    options: [
+      {
+        title: "١. هەڵسەنگاندن و دیاریکردنەوە بە ئەندۆسکۆپی",
+        body: "سەرەتا مێژوو و پیشانە، پاشان ئەندۆسکۆپی سەرەوە بۆ بینینی ڕاستەوخۆی دەرگای خواردن و گەدە (± بایۆپسی کاتێک پێویست بوو). وێنەی باریۆم دەتوانێت شێوازی ئەندامەکە بنێرێت، و تاقیکردنەوەی گەڕانەوە (pH) یان پەستان (manometry) پێش هەموو نەشتەرگەری دژی گەڕانەوە ڕێک دەکرێن. کاتێک ئازاری سینگش لە وێنەکەدایە، پشکنینی دڵ سەرەتایە.",
+      },
+      {
+        title: "٢. ژیانڕەوانی و دەرمان",
+        body: "بەڕێوەبردنی وزن، خواردنی بچووک و زوو، بەرزکردنەوەی سەری جەخت، وازهێنانی جگەرەکێشان، و دوورکەوتن لە ئەو شتانەی تۆ بەتایبەت تۆش دەکەیت. دەرمانی کەمکەرەوەی ترشی (PPI) لوەکە چاک دەکات و نیشانەکان بۆ زۆربەی نەخۆشان باش دەکات. ئەو بەشەی ڕاستەقینەیە: دەرمان ترشی دەکاتەوە — فتقەکە ناداتەوە، و وازهێنانی زۆرجار نیشانەکان دەگەڕێنێتەوە، بۆیە پلانی درێژمەودەت بە تایبەتی دیار دەکرێت و پێداچوونەوەی دەکرێت، نەک لە دەستکرد.",
+      },
+      {
+        title: "٣. چارەسەری بە نازووری فتقی گەدە ± فندۆپلیکەیشن (Nissen/Toupet)",
+        body: "نەشتەرگەری کاتێک ئارەزوو دەکرێت کە فتقەکە گەورە بێت یان جۆری تر بێت، لێکەوت هەبێت (خوێنبەربوون، تاپووش، خوێنکەمی)، یان نیشانەکان توند بن تەنانەت لەگەڵ چارەسەری دەرمانی گونجاو — یان هەڵبژاردنی زانیاری نەخۆش دوای باسی کراوە. گەدەکە دەگەڕێنرێتە ژێر ناوپەنچکەکەوە، کونی ناوپەنچکەکە دەکرێتەوە، و پێچاندنەوەیەکی بەشی یان تەواو (فندۆپلیکەیشن) زیاد دەکرێت بۆ کۆنترۆڵی گەڕانەوە — هەمووی لە ڕێگەی نەشتەرگەری بە کونی بچووکەوە. سوودەکان، کاریگەرییەکانی لایەن (توندبوونی سەرەتای دەرگەکردن، دروونبوون) و مەترسی ڕاستەقینەی دووبارەبوونەوە لە کاتی دادەنرێتەوە بە ڕوونی بەراورد دەکرێن.",
+      },
+      {
+        title: "٤. بەدواداچوون و پلانی درێژمەودەت",
+        body: "هەندێک نەخۆش پێویستی بە ئەندۆسکۆپی بەردەوام (بۆ تاپووش یان چاودێری)، ڕێکخستنی دەرمان، و پشتگیری وزنەوە. چارەسەرکردن چارەسەرە، نەک بێزاری — ژیانڕەوانی گونجاوی گەڕانەوەی ژەم لە دواییدا گرنگن. پلانەکە دەنوسرێتەوە و لەگەڵت پێداچوونەوەی دەکرێت.",
+      },
+    ],
+    prepareTitle: "چی بەگەڵ ببهێنیت و چۆن ئامادە بیت",
+    prepareLead: "بۆ یەکەم سەردانی فتقی گەدە لە CMC:",
+    prepare: [
+      "هەموو ڕاپۆرتەکانی ئەندۆسکۆپی، باریۆم یان وێنەی پێشتر، و ژمارەی خوێنت ئەگەر خوێنکەمی دۆزرایەوە.",
+      "لیستی دەرمانەکانت — بەتایبەت PPI و دەرمانی ترشی و هەر شتێک بۆ دڵ — و چ دۆزێک دەخۆیت.",
+      "کورتەیەکی ڕۆژنامەی نیشانەکان: چی دەسووزێت یان دەکەوێتەوە، کەی خراپترە (خواردن، شەو، خمبوون)، و چی یارمەتی دەدات.",
+      "سەرەکییەکانت دەربارەی دەرمان-دژ-نەشتەرگەری، چاکبوونەوە، و ئەگەری دووبارەبوونەوە.",
+    ],
+    faqTitle: "پرسیارەکانی نەخۆش دەربارەی فتقی گەدە",
+    faqs: [
+      {
+        q: "ئایا پێویستم بە نەشتەرگەری بۆ فتقی گەدەمە؟",
+        a: "بە ئاسایی نەخێر. قەبارە، نیشانەکان، لێکەوتەکان و وەڵامی بە دەرمان بڕیار دەدەن. زۆر نەخۆش لەگەڵ گۆڕینی ژیانڕەوانی و کەمکردنەوەی ترشی باش دەژین. نەشتەرگەری کاتێک پێشنیار دەکرێت کە فتقەکە گەورە بێت یان جۆری تر بێت، لێکەوت دروست بکات، یان نیشانەکان توند بن تەنانەت لەگەڵ چارەسەری دەرمانی گونجاو.",
+      },
+      {
+        q: "ئایا ئازاری سینگەکەم لە فتقەکەیە یان لە دڵەکەمەوە؟",
+        a: "بە دڵنیایی ناتوانرێت جیا بکرێتەوە بەبێ هەڵسەنگاندن. ئازاری سینگی نوێ یان توند سەرەتا وەک فریاکەوتنی دڵ ڕابگیرێت. کاتێک هۆکارەکانی دڵ لادەبرێن، گەڕانەوەی ژەم، فتقەکە و هۆکارەکانی دیواری سینگ بە تەواوی هەڵسەنگاندن دەکرێن.",
+      },
+      {
+        q: "ئایا PPI فتقەکە چاک دەکات؟",
+        a: "نەخێر. PPI ترشی دەکاتەوە، لوەکە چاک دەکات و نیشانەکان دەکاتەوە — ئەندامەکە بەبێ گۆڕانکاری دەمێنێتەوە. وازهێنانی زۆرجار نیشانەکان دەگەڕێنێتەوە. ئەوە نایەڵێت هەڵەن؛ ئەوە یعنی پلانەکە تایبەتییە، و پێداچوونەوەی دەکرێت، نەک لە دەستکرد.",
+      },
+      {
+        q: "چارەسەری بە نازوور چۆن ئەنجام دەدرێت و چاکبوونەوە چۆنە؟",
+        a: "لە ڕێگەی چەند کونێکی بچووکەوە، زۆرجار لەگەڵ ماندنی کورتی نەخۆشخانە؛ خواردنی نەرم بۆ چەند هەفتەیەک، پاشان بە هێواشی گەڕانەوە بۆ خواردن و چالاکی ئاسایی. توندبوونی سەرەتای دەرگەکردن لە یەکەم هەفتەکاندا باوە و دەدەچێتەوە. چاوەڕێی ورد لە کاتی دادەنرێتەوە ڕوون دەکرێتەوە.",
+      },
+      {
+        q: "ئایا فتقەکە دووبارە دەبێتەوە دوای چارەسەر؟",
+        a: "بەڵێ — دووبارەبوونەوە دوای چارەسەری فتقی گەدە مەترسییەکی ڕاستەقینەیە، لە فتقی دیواری شیکم زیاترە، و بەپێی ئەندامەکە، شێوازەکە و هۆکارەکانی فشاری درێژمەودەت (وزن، کۆکە، قەبووکردن) دەگۆڕێت. پێش نەشتەرگەری بە ڕوونی باس دەکرێت؛ دووبارەبووەوەکان زۆرجار دەکرێن ڕێکبخرێن، هەندێک جار دووبارە بە نازوور.",
+      },
+      {
+        q: "فتقی جۆری تر چییە؟",
+        a: "ئەوەیە کە بەشێک لە گەدە لە تەنی دەرگای خواردنەکەوە دەردەکەوێت، نەک لێدەپەڕێت. مەترسی خستنەوە یان پێچاندنەوەی هەیە، بۆیە زۆرجار چارەسەرکردن پێشنیار دەکرێت تەنانەت کاتێک نیشانەکان کەمن — بڕیارێکی تایبەتی دوای هەڵسەنگاندنی ڕاستەقینە.",
+      },
+    ],
+    ctaTitle: "هەڵسەنگاندنی ڕاستەقینە بکە",
+    ctaBody:
+      "داواکردنی نۆرەی فتقی گەدە / گەڕانەوەی ژەم لە نەخۆشخانەی تایبەتی CMC، شەقامی کۆیە، هەولێر. فۆڕمی نۆرە بە هەڵبژاردنی خزمەتگوزاری فتق دەکرێتەوە.",
+    whatsappPrefill: "سڵاو نۆرینگەی د. هەرمان، دەمەوێت نۆرەیەکی هەڵسەنگاندنی فتقی گەدە / گەڕانەوەی ژەم داوا بکەم (بە هۆی ڕێنمایی فتقی گەدە).",
+    schemaConditionName: "Hiatal hernia",
+    schemaConditionAlt: ["Hiatus hernia", "Gastroesophageal reflux disease", "فتقی گەدە", "الفتق الحجابي"],
+    schemaProcedureName: "Laparoscopic hiatal hernia repair and fundoplication",
+    schemaProcedureDescription:
+      "Keyhole repair of hiatal and paraesophageal hernias with return of the stomach below the diaphragm, narrowing of the hiatus, and partial or full fundoplication (Nissen/Toupet) for reflux — selected individually after endoscopy-based assessment, with open discussion of side-effects and recurrence risk.",
+    schemaBodyLocation: "Diaphragm, food pipe and stomach",
+  },
+  ar: {
+    metaTitle: "الفتق الحجابي والارتجاع: التشخيص والإصلاح بالمنظار في أربيل | د. هرمان",
+    metaDescription:
+      "الفتق الحجابي (فتق المعدة)، الحموضة والارتجاع — تقييم بالتنظير، علاج دوائي وجراحة بالمنظار (الفولدوبل) في مستشفى CMC، شارع كويه، أربيل مع د. هرمان صابر نانكلي (FICMS-GS، FICS). ألم الصدر؟ استبعد القلب أولاً.",
+    keywords: [
+      "الفتق الحجابي أربيل",
+      "جراحة ارتجاع المريء أربيل",
+      "الحموضة أربيل",
+      "الفولدوبل أربيل",
+      "فتق المعدة أربيل",
+    ],
+    eyebrow: "الفتق الحجابي والارتجاع · دليل المريض",
+    h1: "الفتق الحجابي والارتجاع — علاج دوائي وبالمنظار في أربيل",
+    lead:
+      "الفتق الحجابي يعني انزلاق جزء من المعدة إلى الأعلى عبر الحجاب الحاجز — العضلة التي تفصل الصدر عن البطن. غالباً يصاحبه ارتجاع حمضي (حرقة، ارتجاع)، لكن حجم الفتق لا يطابق الأعراض دائماً. العلاج تدريجي: تأكيد التشريح والارتجاع، العلاج بنمط الحياة والدواء، والجراحة (الإصلاح بالمنظار ± الفولدوبل) للاستطاعات المناسبة فقط.",
+    credentialNote: "البورد العراقي (FICMS-GS) · FICS · أخصائي أول في الجراحة العامة والجراحة بالمنظار",
+    overviewTitle: "ما هو الفتق الحجابي؟",
+    overview: [
+      "الحجاب الحاجز فيه فتحة طبيعية (الفتق الحجابي) يمر منها المريء من الصدر إلى المعدة. في الفتق الحجابي، تتسع الفتحة وتنزلق أوتدحرج المعدة أو جزء منها إلى الأعلى. النوع الانزلاقي هو الأشيع؛ أما النوع المحيط بالمريء فهو أقل شيوعاً لكنه يحمل خطر الحبس أو التلوّث (التواء) ويُعالج بنشاط أكبر.",
+      "الأعراض المعتادة: حرقة واحتراق حمضي في الصدر، ارتجاع الطعام أو السوائل الحامضة، انزعاج بعد الأكل، صعوبة البلع، تجشؤ وانتفاخ، سعال ليلي أو بحة الصوت — وأحياناً فقر دم صامت من قرح صغيرة عند خط الفتق، لا يُكتشف إلا عندما ينخفض الدم.",
+      "إطار صادق: للارتجاع محرّات كثيرة — الوزن، حجم الوجبات وتوقيتها، التدخين، وتشريح الفتحة نفسها. الدواء يسيطر على الحمض ويشفي الالتهاب لكنه لا يغلق الفتحة؛ والجراحة تُصلح التشريح لكنها ليست لكل مريض ارتجاع، وخطر العود أعلى من فتوق جدار البطن. ألم الصدر لا يُفترض أبداً أنه ارتجاع قبل استبعاد القلب.",
+    ],
+    symptomsTitle: "متى يُستحسن حجز تقييم؟",
+    symptomsLead: "فكّر في التقييم إذا كان واحداً أو أكثر مما يلي ينطبق عليك:",
+    symptoms: [
+      "حرقة أو ارتجاع حمضي يتكرر، خاصة إن كنت تمتص الأدوية المضادة للحموضة كثيراً.",
+      "أعراض ارتجاع رغم العلاج المنتظم، أو الحاجة إلى جرعات أعلى فأعلى.",
+      "صعوبة البلع — خاصة الصلبات — أو طعام يعلق.",
+      "فقر دم أو تعب غير مفسَّر، أو فتق حجابي اكتُشف سابقاً في تنظير أو صورة.",
+      "سعال ليلي، بحة أو أعراض شبيهة بالربو مع الحرقة.",
+      "إصلاح سابق مع عودة الأعراض، أو فتق كبير/محيط بالمريء اكتُشف بالصدفة.",
+    ],
+    redFlagsTitle: "علامات تستدعي الطوارئ",
+    redFlagsLead: "معظم الارتجاع ليس طارئاً — لكن عامل هذه العلامات على أنها طوارئ:",
+    redFlags: [
+      "ألم صدر جديد أو شديد أو حاصر — هذه حالة قلبية طارئة حتى يثبت العكس؛ اتصل بالإسعاف أو اذهب إلى الطوارئ أولاً.",
+      "قيء لا يتوقف، أو عدم القدرة على بلع السوائل حتى.",
+      "قيء دموي، أو براز أسود قاري.",
+      "ضيق تنفس شديد مع فتق كبير معروف.",
+      "ألم مفاجئ شديد في أعلى البطن أو الصدر مع قيء (احتمال حصر أو التواء المعدة).",
+    ],
+    redFlagsAction:
+      "لا تفترض أبداً أن ألم الصدر ارتجاع أو فتق قبل فحص القلب. ألم الصدر الجديد أو الشديد يعني قسم الطوارئ الآن — لا العيادة ولا واتساب.",
+    optionsTitle: "مسار العلاج: تدريجي وصادق",
+    optionsLead:
+      "علاج الفتق الحجابي لا يتصاعد إلا بالقدر اللازم. معظم المرضى يكفيهم الخطوة ١ و ٢:",
+    options: [
+      {
+        title: "١. التقييم والتشخيص بالتنظير",
+        body: "التاريخ والفحص أولاً، ثم تنظير الجهاز الهضمي العلوي لرؤية المريء والمعدة مباشرة (± خزعة عند الحاجة). صورة الباريوم قد ترسم التشريح، وتحاليل الارتجاع (pH) أو ضغط المريء (manometry) تُرتَّب قبل أي جراحة مضادة للارتجاع. وعندما يكون ألم الصدر جزءاً من الصورة، تأتي مراعاة القلب أولاً.",
+      },
+      {
+        title: "٢. نمط الحياة والدواء",
+        body: "إدارة الوزن، وجبات أصغر وأبكر، رفع رأس السرير، الإقلاع عن التدخين، وتجنب محفزاتك الشخصية. أدوية كبح الحمض (PPI) تشفّي الالتهاب وتسيطر على الأعراض جيداً لمعظم المرضى. الجزء الصادق: الدواء يتحكم بالحمض — ولا يغلق الفتق، وإيقافه غالباً يعيد الأعراض، لذا الخطة طويلة الأمد فردية.",
+      },
+      {
+        title: "٣. الإصلاح بالمنظار للفتق الحجابي ± الفولدوبل (Nissen/Toupet)",
+        body: "تُفكَّر الجراحة في الفتق الكبير أو المحيط بالمريء، أو المضاعفات (نزيف، قرح، فقر دم)، أو الأعراض الشديدة رغم العلاج الدوائي الصحيح — أو تفضيل مستنير للمريض بعد نقاش مفتوح. تُعاد المعدة تحت الحجاب الحاجز، وتُضيَّق الفتحة، وتُضاف لفّة جزئية أو كاملة (فولدوبل) للسيطرة على الارتجاع — كلها بالمنظار. الفوائد والآثار الجانبية (ضيق البلع المبكر، انتفاخ) وخطر العود الحقيقي تُقارن بوضوح عند الموافقة.",
+      },
+      {
+        title: "٤. المتابعة والخطة طويلة الأمد",
+        body: "بعض المرضى يحتاجون تنظيراً دوريًا (للقرح أو المراقبة)، وتعديل الدواء، ودعماً للوزن. الإصلاح علاج وليس مناعة — عادات صديقة للارتجاع تبقى مهمة بعده. الخطة تُكتب وتُراجع معك.",
+      },
+    ],
+    prepareTitle: "ماذا تحضر وكيف تستعد؟",
+    prepareLead: "لزيارتك الأولى للفتق الحجابي في CMC:",
+    prepare: [
+      "تقارير التنظير أو الباريوم أو الصور السابقة، وصورة دمك إن وُجد فقر دم.",
+      "قائمة أدويةك — خاصة PPI والمضادات للحموضة وأي دواء للقلب — والجرعات.",
+      "مذكرة أعراض قصيرة: ما يحرق أو يعلق، ومتى يزداد (الأكل، الليل، الانحناء)، وما يساعد.",
+      "أهم أسئلتك عن الدواء مقابل الجراحة، التعافي، وإمكانية العود.",
+    ],
+    faqTitle: "أسئلة المرضى عن الفتق الحجابي",
+    faqs: [
+      {
+        q: "هل أحتاج جراحة لفتق الحجابي؟",
+        a: "ليس تلقائياً. الحجم والأعراض والمضاعفات والاستجابة للدواء تقرر. كثير من المرضى يعيشون جيداً بتغيير نمط الحياة وكبح الحمض. الجراحة تُوصى بها عندما يكون الفتق كبيراً أو محيطاً بالمريء، أو يسبب مضاعفات، أو تبقى الأعراض شديدة رغم العلاج الدوائي الصحيح.",
+      },
+      {
+        q: "ألم صدري من الفتق أم من قلبي؟",
+        a: "لا يمكن التمييز بيقين بدون تقييم. ألم الصدر الجديد أو الشديد يُعالج كحالة قلبية طارئة أولاً. وبعد استبعاد القلب، تُقيَّم الأسباب الهضمية والصدرية بدقة.",
+      },
+      {
+        q: "هل أدوية PPI تشفي الفتق؟",
+        a: "لا. PPI يقلل الحمض ويشفي الالتهاب ويسيطر على الأعراض — التشريح دون تغيير. إيقافه غالباً يعيد الأعراض. هذا لا يجعله خطأً؛ بل يجعل الخطة فردية، وتُراجع لا تُرتجل.",
+      },
+      {
+        q: "كيف يتم الإصلاح بالمنظار وما التعافي؟",
+        a: "عبر عدة منافذ صغيرة، عادةً بإقامة قصيرة في المستشفى؛ نظام غذائي لين لأسابيع قليلة، ثم عودة تدريجية للأكل والنشاط الطبيعي. بعض ضيق البلع في الأسابيع الأولى شائع ويزول. التوقعات الدقيقة تُشرح عند الموافقة.",
+      },
+      {
+        q: "هل يمكن أن يعود الفتق بعد الإصلاح؟",
+        a: "نعم — العود بعد إصلاح الفتق الحجابي خطر حقيقي، أعلى من فتوق جدار البطن، ويعتمد على التشريح والتقنية وعوامل الضغط طويلة الأمد (الوزن، السعال، الإمساك). يُناقش بوضوح قبل الجراحة؛ ويمكن إدارة العودات، وأحياناً مجدداً بالمنظار.",
+      },
+      {
+        q: "ما هو الفتق المحيط بالمريء؟",
+        a: "هو انزلاق جزء من المعدة بجانب المريء بدلاً من الانزلاق. يحمل خطر الحبس أو الالتواء، ولهذا غالباً يُنصح بالإصلاح حتى مع قلة الأعراض — قرار يُتخذ فردياً بعد تقييم متكامل.",
+      },
+    ],
+    ctaTitle: "احجز تقييماً صادقاً",
+    ctaBody:
+      "اطلب استشارة الفتق الحجابي / الارتجاع في مستشفى CMC الأهلي، شارع كويه، أربيل. يفتح نموذج الحجز مع تحديد خدمة الفتوق مسبقاً.",
+    whatsappPrefill: "مرحباً عيادة د. هرمان، أودّ طلب موعد استشارة الفتق الحجابي / الارتجاع (عبر دليل الفتق الحجابي).",
+    schemaConditionName: "Hiatal hernia",
+    schemaConditionAlt: ["Hiatus hernia", "Gastroesophageal reflux disease", "فتقی گەدە", "الفتق الحجابي"],
+    schemaProcedureName: "Laparoscopic hiatal hernia repair and fundoplication",
+    schemaProcedureDescription:
+      "Keyhole repair of hiatal and paraesophageal hernias with return of the stomach below the diaphragm, narrowing of the hiatus, and partial or full fundoplication (Nissen/Toupet) for reflux — selected individually after endoscopy-based assessment, with open discussion of side-effects and recurrence risk.",
+    schemaBodyLocation: "Diaphragm, food pipe and stomach",
+  },
+};
+
+const GI: Record<Lang, ConditionCopy> = {
+  en: {
+    metaTitle: "GI & Oncologic Surgery: Digestive Tract Cancers in Erbil | Dr. Harman",
+    metaDescription:
+      "Cancers of the oesophagus, stomach, colon, rectum, liver, pancreas and bile ducts — fast diagnosis (endoscopy + biopsy + staging), surgical treatment and coordinated cancer care at CMC Hospital, Koya St, Erbil with Dr. Harman Saber Nanekeli (FICMS-GS, FICS).",
+    keywords: [
+      "GI cancer surgery Erbil",
+      "colon cancer surgery Erbil",
+      "stomach cancer Erbil",
+      "liver tumour Erbil",
+      "oncologic surgeon Erbil",
+    ],
+    eyebrow: "GI & Oncologic Surgery · Patient Guide",
+    h1: "Digestive Tract (GIT) Cancers — Diagnosis & Surgical Care in Erbil",
+    lead:
+      "Cancers of the digestive tract — oesophagus, stomach, colon, rectum, liver, pancreas and bile ducts — are often silent early, and the outcome depends heavily on how early they are found and how carefully treatment is planned. This guide explains what to watch for, how diagnosis actually works (tissue first, never guesswork), and where surgery fits in cancer care.",
+    credentialNote: "Iraqi Board (FICMS-GS) · FICS · Senior Specialist in General & Laparoscopic Surgery",
+    overviewTitle: "What are digestive tract cancers?",
+    overview: [
+      "GIT cancers can arise anywhere along the digestive tract: the food pipe (oesophagus), stomach, colon and rectum (colorectal — among the commonest), liver, pancreas and bile ducts. Many are silent at first, which is exactly why persistent alarm symptoms deserve proper testing rather than reassurance by chat.",
+      "The honest core of cancer care: no one can diagnose cancer from a chat or a scan alone. The answer comes from tissue (endoscopy + biopsy) plus staging imaging — a map of exactly where the disease is. Only then is treatment planned: surgery for many localized cancers, ± chemotherapy and other modalities, as a team decision.",
+      "What we promise and what we do not: we do not promise cure — nobody honestly can. We promise speed where it matters, honest staging, a clear plan, and coordination with the oncology team. Complex cases (for example oesophageal or major pancreatic resections) are coordinated with super-specialized centers transparently, including referral when the case requires it. Minimally invasive (laparoscopic) surgery follows the same oncologic principles as open surgery for selected cancers.",
+    ],
+    symptomsTitle: "Symptoms that deserve prompt review",
+    symptomsLead: "Most of these have innocent causes — but if they persist, they need testing, not guesswork:",
+    symptoms: [
+      "Difficulty or pain with swallowing, or food that sticks — especially to solids.",
+      "Unintentional weight loss, loss of appetite, or new persistent fatigue.",
+      "Persistent indigestion or upper-abdominal discomfort — especially age 55+ or with alarm features.",
+      "Bleeding: vomiting blood, black stools, or blood with stool — any bleeding needs review.",
+      "Change in bowel habit lasting more than a few weeks: thinner stools, frequency, urgency, incomplete emptying.",
+      "Yellowing of the eyes or skin (jaundice), dark urine or pale stools.",
+      "Anaemia found on blood tests (especially in men and postmenopausal women) without an obvious explanation.",
+      "A family history of bowel, stomach, pancreatic or related cancers, or previous polyps at colonoscopy.",
+    ],
+    redFlagsTitle: "Urgent symptoms — seek emergency care",
+    redFlagsLead: "These can mean bleeding, obstruction or infection — treat them as emergencies:",
+    redFlags: [
+      "Vomiting blood, or black tarry stools — especially with dizziness, fainting or racing heartbeat.",
+      "Complete inability to swallow, or vomiting everything including fluids.",
+      "Severe abdominal pain with swelling and vomiting, or inability to pass stool or wind (possible obstruction).",
+      "Jaundice with fever and pain (possible infected bile-duct blockage).",
+      "Sudden fainting, marked pallor or collapse alongside any bleeding.",
+    ],
+    redFlagsAction:
+      "Acute bleeding or obstruction is a hospital emergency. Go to the emergency department now; do not wait for clinic hours or WhatsApp replies.",
+    optionsTitle: "How cancer diagnosis & treatment actually work",
+    optionsLead:
+      "The order matters: diagnosis, then staging, then treatment. Skipping steps costs time and accuracy:",
+    options: [
+      {
+        title: "1. Diagnosis first: endoscopy + biopsy + staging",
+        body: "Gastroscopy or colonoscopy to see the area directly and take tissue samples — pathology is the answer, not impressions. CT (± MRI, ± other imaging) stages the disease; blood tests and tumour markers support but never replace tissue. The plan depends on the full map, which is why staging comes before treatment decisions.",
+      },
+      {
+        title: "2. Surgery — the mainstay for many localized cancers",
+        body: "Open or laparoscopic resections of colon and rectum, stomach, selected oesophagus, liver segments and selected pancreatic disease — with lymph-node clearance to oncologic standards. Sometimes surgery is urgent (obstruction, perforation, bleeding); sometimes it relieves symptoms rather than cures (bypass, stents, drainage). Stoma possibility is discussed before surgery — never as a surprise.",
+      },
+      {
+        title: "3. Cancer care is team care",
+        body: "Medical oncology (chemotherapy ± other agents), radiotherapy where relevant, nutrition support and pain control are part of the same plan. Sequencing — treatment before or after surgery — is a team decision. Second opinions are welcome; and where a case needs super-specialized surgery, referral and coordination happen openly.",
+      },
+      {
+        title: "4. Follow-up, surveillance & prevention",
+        body: "After treatment: a written surveillance schedule, symptom awareness, nutrition and weight support. Prevention genuinely matters — removing polyps at colonoscopy prevents bowel cancer; treating H. pylori lowers stomach-cancer risk; smoking, alcohol and weight change risk across the tract. The best cancer operation is the one you never need.",
+      },
+    ],
+    prepareTitle: "What to bring & how to prepare",
+    prepareLead: "For your first CMC cancer-focused visit — and bring a relative:",
+    prepare: [
+      "Every report you have: endoscopy, pathology, CT/MRI discs and reports, blood tests — originals matter.",
+      "A clear symptom timeline: what changed, when, and how fast.",
+      "Your medicines — especially blood thinners — allergies, and past surgeries.",
+      "Your questions — about the diagnosis, the stage, the plan, stoma possibility, chemotherapy, recovery. Write them down.",
+    ],
+    faqTitle: "Cancer questions patients ask",
+    faqs: [
+      {
+        q: "Does this symptom mean I have cancer?",
+        a: "Most alarm symptoms have innocent causes — but persistent alarm symptoms deserve proper testing, not reassurance by chat. The only way to know is the assessment pathway; and if it is cancer, finding it early is the single biggest thing in your favour.",
+      },
+      {
+        q: "Can a scan diagnose cancer?",
+        a: "No. Imaging suspects and stages; only tissue — a biopsy — diagnoses. This is why endoscopy and biopsy come first, and why no treatment should start on a guess.",
+      },
+      {
+        q: "Will I need a stoma?",
+        a: "Many resections do not need one; some do, and some need one temporarily. When it is likely, it is discussed and planned before surgery, and you are taught to manage it properly. It is never sprung on you.",
+      },
+      {
+        q: "Is laparoscopic cancer surgery as good as open?",
+        a: "For selected cancers and stages, laparoscopic resection follows the same oncologic principles — same margins, same lymph-node clearance — with smaller wounds and faster recovery. The selection is individualized; the oncologic standard never changes.",
+      },
+      {
+        q: "What if the cancer is advanced?",
+        a: "The goals shift honestly: controlling the disease where possible (chemotherapy, selected surgery), and quality of life — relieving obstruction, bleeding or pain (stents, bypass, drainage, nutrition, pain control). Hope without promises, and a plan at every step.",
+      },
+      {
+        q: "Why does speed matter?",
+        a: "In symptomatic cancer workup, delays cost staging and outcomes. Urgent cases are prioritized for assessment and tests. If you have persistent alarm symptoms, book now — not next month.",
+      },
+    ],
+    ctaTitle: "Book an honest assessment",
+    ctaBody:
+      "Request a GI & oncologic surgery consultation at CMC Private Hospital, Koya Street, Erbil. The booking form opens with this service preselected.",
+    whatsappPrefill:
+      "Hello Dr. Harman's clinic, I would like to request a GI / oncologic surgery consultation appointment (via the GI cancers guide).",
+    schemaConditionName: "Gastrointestinal cancers",
+    schemaConditionAlt: ["Colorectal cancer", "Gastric cancer", "Oesophageal cancer", "Liver cancer", "Pancreatic cancer", "شێرپەنجە"],
+    schemaProcedureName: "GI cancer surgery",
+    schemaProcedureDescription:
+      "Open and laparoscopic oncologic resections of the digestive tract — colorectal, gastric, oesophageal, liver and pancreatic surgery with lymph-node clearance — planned after endoscopic diagnosis (biopsy) and staging, as part of coordinated cancer care with oncology, with honest discussion of cure intent, symptom control and stoma possibility.",
+    schemaBodyLocation: "Digestive tract",
+  },
+  ku: {
+    metaTitle: "نەشتەرگەری ڕیخۆڵە و ئۆنکۆلۆژی: شێرپەنجەکانی سیستەمی ھەرس لە هەولێر | د. هەرمان صابر نانەکەلی",
+    metaDescription:
+      "شێرپەنجەکانی دەرگای خواردن، گەدە، کۆڵۆن، رێکە، جگەر، پانکریاس و بۆری زەرداو — دیاریکردنەوەی خێرا (ئەندۆسکۆپی + بایۆپسی + پلانکردنی نەخۆشی)، چارەسەری نەشتەرگەری و چارەسەری هاوکراوی شێرپەنجە لە نەخۆشخانەی تایبەتی CMC، شەقامی کۆیە، هەولێر لەگەڵ د. هەرمان صابر نانەکەلی (FICMS-GS، FICS).",
+    keywords: [
+      "نەشتەرگەری شێرپەنجەی گەدە و ڕیخۆڵە هەولێر",
+      "شێرپەنجەی کۆڵۆن هەولێر",
+      "شێرپەنجەی گەدە هەولێر",
+      "شێرپەنجەی جگەر هەولێر",
+      "نەشتەرگەری ئۆنکۆلۆژی هەولێر",
+    ],
+    eyebrow: "نەشتەرگەری ڕیخۆڵە و ئۆنکۆلۆژی · ڕێنمایی نەخۆش",
+    h1: "شێرپەنجەکانی سیستەمی ھەرس (GIT) — دیاریکردنەوە و چارەسەری نەشتەرگەری لە هەولێر",
+    lead:
+      "شێرپەنجەکانی سیستەمی ھەرس — دەرگای خواردن، گەدە، کۆڵۆن و رێکە، جگەر، پانکریاس و بۆری زەرداو — لە سەرەتادا زۆرجار بێدەنگن، و ئەنجامەکەان بە زۆری بەپێی زووی دەستنیشانکردن و وردی پلانی چارەسەر گۆڕان دەدەن. ئەم ڕێنمایییە باسی ئەوە دەکات چی بە چاو بگیرێت، دیاریکردنەوە چۆن کاردەکات (نموونە سەرەتا، نەک گومان)، و نەشتەرگەری لە کوودای چارەسەری شێرپەنجەدا شوێنی کودایە.",
+    credentialNote: "بۆردی عێراقی (FICMS-GS) · FICS · پسپۆری نەشتەرگەری گشتی و نەشتەرگەری بە نازوور (لاپرۆسکۆپ)",
+    overviewTitle: "شێرپەنجەکانی سیستەمی ھەرس چین؟",
+    overview: [
+      "شێرپەنجەی سیستەمی ھەرس دەتوانێت لە هەر شوێنێک لە ڕێگای ھەرسدا دروست بێت: دەرگای خواردن، گەدە، کۆڵۆن و رێکە (کۆڵۆن-رێکە — لە نێوان باوترینەکاندا)، جگەر، پانکریاس و بۆری زەرداو. زۆریان لە سەرەتادا بێدەنگن، و هەر بۆیە نیشانە ئاگادارکەرەوەی بەردەوام شایستەی تاقیکردنەوەن، نەک دڵنیایی لە چات.",
+      "بەرەکەی ڕاستەقینەی چارەسەری شێرپەنجە: هیچ کەس ناتوانێت شێرپەنجە لە چات یان تەنها وێنەیەکەوە دیاری بکاتەوە. وەڵامەکە لە بافتەوە دێت (ئەندۆسکۆپی + بایۆپسی) لەگەڵ وێنەی پلانکردن — نەخشەیەکی وردی شوێنی نەخۆشییەکە. تەنها ئەوسا چارەسەر پلان دەکرێت: نەشتەرگەری بۆ زۆر شێرپەنجەی ناوچەیی، ± کیمۆتێراپی و ڕێگاکانی تر، وەک بڕیاری تیمەکە.",
+      "ئەوەی چاوەڕێ بکە و ئەوەی ناکەین: ئێمە چاوەڕێی چاکبوون نادەین — هیچ کەسی ڕاستەقینە ناتوانێت. ئێمە چاوەڕێی خێرایی کاتێک گرنگە، پلانکردنی ڕاستەقینە، پلانێکی ڕوون، و هاوکاری لەگەڵ تیمی ئۆنکۆلۆژی دەکەین. دۆخە ئاڵۆزەکان (وەک لابردنی گەورەی دەرگای خواردن یان پانکریاس) لەگەڵ ناوەندی پسپۆڕتر بە ڕوونی هاوکاری دەکرێن، لەوانەیە ئاگادارکردنەوەی بۆ ناوەندی پسپۆڕتریش تێبگایە. نەشتەرگەری کەم ئازار (نازوور) هەمان پێوەنەکانی ئۆنکۆلۆژی وەک نەشتەرگەری کراوە بەدواداچوون دەکات بۆ شێرپەنجەی هەڵبژێردراو.",
+    ],
+    symptomsTitle: "نیشانەکانی شایستەی پشکنینی خێرا",
+    symptomsLead: "زۆربەی ئەمانە هۆکارەکانی بێگوناهیان هەیە — بەڵام ئەگەر بەردەوام بوون، شایستەی تاقیکردنەوەن، نەک گومان:",
+    symptoms: [
+      "ئاستەنگی یان ئازار لە دەرگەکردن، یان خواردنێک کە دەکەوێتەوە — بەتایبەت بۆ جامەتان.",
+      "کەمبوونەوەی وزنی نەخوازراو، لەدەستدانی ئارەزووی خواردن، یان ماندووبونی بەردەوامی نوێ.",
+      "کێشەی ھەرسکردنی بەردەوام یان ناڕەحەتی سەرەوەی شیکم — بەتایبەت لە تەمەنی ٥٥ ساڵ یان زیاتر یان لەگەڵ نیشانە ئاگادارکەرەوە.",
+      "خوێنبەربوون: بەهۆڕینەوەی خوێن، کاکڵی ڕەش، یان خوێن لەگەڵ کاکڵ — هەموو خوێنبەربوونێک پێویستی بە پشکنینی هەیە.",
+      "گۆڕینی ڕێژەی جوڵەکردن کە زیاتر لە چەند هەفتەیەک دەمێنێت: کاکڵی باریک، زۆربوون، خێرایی، بەتاڵ نەبوون.",
+      "زەردبوونی چاو یان پێست، میزی ڕەنگتۆخ یان کاکڵی کاڵ.",
+      "خوێنکەمی لە تاقیکردنەوەکاندا دۆزرایەوە (بەتایبەت لە پیاوان و ئافرەتانی دوای مەنۆپۆز) بەبێ ڕوونکردنەوەی ڕوون.",
+      "مێژووی خێزانی شێرپەنجەی کۆڵۆن، گەدە، پانکریاس یان نەخۆشی پەیوەندیدار، یان کەلەپ پێشتر لە کۆڵۆنۆسکۆپیدا.",
+    ],
+    redFlagsTitle: "نیشانە فریاکەوتنییەکان — یەکسەر بڕۆ بۆ فریاکەوتنی",
+    redFlagsLead: "ئەمانە دەتوانن ئەوەبن خوێنبەربوون، گیران یان هەوکردن — وەک فریاکەوتنی وەربگریت:",
+    redFlags: [
+      "بەهۆڕینەوەی خوێن، یان کاکڵی ڕەشی زەیتوونی — بەتایبەت لەگەڵ سەرگێژی، بێهۆشبوون یان خێرایی لێدانی دڵ.",
+      "بە تەواوی نەتوانینی دەرگەکردن، یان بەهۆڕینەوەی هەموو شتێک تەنانەت شلە.",
+      "ئازاری توندی شیکم لەگەڵ وشکبوون و بەهۆڕینەوە، یان نەتوانینی جوڵە یان باد (لەوانەیە گیران بێت).",
+      "زەردبوون لەگەڵ تا و ئازار (لەوانەیە گیرانی هەوکراوی بۆری زەرداو بێت).",
+      "بێهۆشبوونی ناگەانی، سپیبوونی بەرچاو یان لەدەستچوون لەگەڵ هەر خوێنبەربوونێک.",
+    ],
+    redFlagsAction:
+      "خوێنبەربوونی توند یان گیران فریاکەوتنی نەخۆشخانەیە. ئێستا بڕۆ بۆ بەشی فریاکەوتنی؛ چاوەڕێی کاتی نۆرینگە یان وەڵامی واتساپ مەکە.",
+    optionsTitle: "دیاریکردنەوە و چارەسەری شێرپەنجە چۆن کاردەکات",
+    optionsLead:
+      "ڕیزبەندییەکە گرنگە: دیاریکردنەوە، پاشان پلانکردن، پاشان چارەسەر. بازنەی هەنگاو کات و وردی لەدەست دەدات:",
+    options: [
+      {
+        title: "١. دیاریکردنەوە سەرەتا: ئەندۆسکۆپی + بایۆپسی + پلانکردن",
+        body: "گاستروسکۆپی یان کۆڵۆنۆسکۆپی بۆ بینینی ڕاستەوخۆی ناوچەکە و گرتنی نموونەی بافتە — پاتۆلۆژی وەڵامەکەیە، نەک بیرکردنەوە. CT (± MRI) نەخۆشییەکە پلان دەکات؛ تاقیکردنەوەی خوێن و نیشانەرەکانی شێرپەنجە پشتگیری دەکەن بەڵام هەرگیز جێگری بافتە نابن. پلانەکە بەپێی تەواوی نەخشەکەیە، بۆیە پلانکردن پێش بڕیاری چارەسەر دێت.",
+      },
+      {
+        title: "٢. نەشتەرگەری — ستوونی سەرەکی بۆ زۆر شێرپەنجەی ناوچەیی",
+        body: "لابردنی کۆڵۆن و رێکە، گەدە، بەشی دەرگای خواردنی هەڵبژێردراو، بەشەکانی جگەر و نەخۆشی پانکریاسی هەڵبژێردراو — کراوە یان بە نازوور، لەگەڵ پاککردنەوەی بن کەوش بەپێی پێوەنەکانی ئۆنکۆلۆژی. هەندێک جار نەشتەرگەری خێرایە (گیران، کونبوونەوە، خوێنبەربوون)؛ هەندێک جار نیشانەکان دەکاتەوە نەک چاک دەکات (بایپاس، قاڵب، دەرچوون). ئەگەری دانانی چەندە (Stoma) پێش نەشتەرگەری باس دەکرێت — هەرگیز وەک سوپرایز.",
+      },
+      {
+        title: "٣. چارەسەری شێرپەنجە چارەسەری تیمە",
+        body: "ئۆنکۆلۆژی پزیشکی (کیمۆتێراپی ± دەرمانەکانی تر)، تەراپیا تیشکی کاتێک گونجاوە، پشتگیری خۆراک و کۆنترۆڵی ئازار لە هەمان پلاندان. ڕیزبەندی — چارەسەر پێش یان دوای نەشتەرگەری — بڕیاری تیمەکەیە. وەڵامی دووەم پێشوازی دەکرێت؛ و کاتێک دۆخێک پێویستی بە نەشتەرگەری پسپۆڕتری هەیە، ئاگادارکردنەوە و هاوکاری بە ڕوونی ئەنجام دەدرێت.",
+      },
+      {
+        title: "٤. بەدواداچوون، چاودێری و پێشگیری",
+        body: "دوای چارەسەر: خشتەی چاودێریی نووسراو، ئاگاداری لە نیشانەکان، پشتگیری خۆراک و وزن. پێشگیری ڕاستەقینە گرنگە — لابردنی کەلەپ لە کۆڵۆنۆسکۆپیدا لە شێرپەنجەی کۆڵۆن دەپارێزێت؛ چارەسەری H. pylori مەترسی شێرپەنجەی گەدە دەکاتەوە؛ جگەرەکێشان، کحول و وزن مەترسی لە تەواوی ڕێگاکە دەگۆڕن. باشترین نەشتەرگەری شێرپەنجە ئەوەیە کە هەرگیز پێویستت پێ نابێت.",
+      },
+    ],
+    prepareTitle: "چی بەگەڵ ببهێنیت و چۆن ئامادە بیت",
+    prepareLead: "بۆ یەکەم سەردانی پەیوەندیدار بە شێرپەنجە لە CMC — و خزمەتگوزارێکی نزیک بەگەڵ ببهێنە:",
+    prepare: [
+      "هەموو ڕاپۆرتەکانیت: ئەندۆسکۆپی، پاتۆلۆژی، پەپکە و ڕاپۆرتی CT/MRI، تاقیکردنەوەکانی خوێن — ڕەسەنەکان گرنگن.",
+      "سەردێڕێکی ڕوونی نیشانەکان: چی گۆڕی، کەی، و چەند خێرا.",
+      "دەرمانەکانت — بەتایبەت تەنککەرەوەکانی خوێن — هەستیارییەکان، و نەشتەرگەرییەکانی پێشتر.",
+      "پرسیارەکانت — دەربارەی دیاریکردنەوە، قۆناغ، پلان، ئەگەری چەندە، کیمۆتێراپی، چاکبوونەوە. بنووسەران.",
+    ],
+    faqTitle: "پرسیارەکانی نەخۆش دەربارەی شێرپەنجە",
+    faqs: [
+      {
+        q: "ئایا ئەم نیشانەیە یعنی شێرپەنجەم هەیە؟",
+        a: "زۆربەی نیشانە ئاگادارکەرەوەکان هۆکارەکانی بێگوناهیان هەیە — بەڵام نیشانە ئاگادارکەرەوەی بەردەوام شایستەی تاقیکردنەوەن، نەک دڵنیایی لە چات. تەنها ڕێگای زانین ڕێڕەوی هەڵسەنگاندنە؛ و ئەگەر شێرپەنجە بوو، زووی دەستنیشانکردنی گەورەترین شتێکە لەلایەن تۆوە.",
+      },
+      {
+        q: "ئایا وێنەیەک دەتوانێت شێرپەنجە دیاری بکاتەوە؟",
+        a: "نەخێر. وێنەکردن گومان و پلان دەکات؛ تەنها بافتە — بایۆپسی — دیاری دەکاتەوە. بۆیە ئەندۆسکۆپی و بایۆپسی سەرەتان، و هیچ چارەسەرێک نابێت لەسەر گومان دەستپێبکرێت.",
+      },
+      {
+        q: "ئایا پێویستم بە چەندە (Stoma) دەبێت؟",
+        a: "زۆر لابردن پێویستیان بە چەندە نییە؛ هەندێک پێویستیان هەیە، و هەندێک کاتییە. کاتێک لەوانەیە، پێش نەشتەرگەری باس و پلان دەکرێت، و شێوازی بەڕێوەبردنی باش فێر دەکرێیت. هەرگیز سوپرایز نابێت.",
+      },
+      {
+        q: "ئایا نەشتەرگەری شێرپەنجە بە نازوور وەک کراوە باشە؟",
+        a: "بۆ شێرپەنجە و قۆناغی هەڵبژێردراو، لابردنی بە نازوور هەمان پێوەنەکانی ئۆنکۆلۆژی بەدواداچوون دەکات — هەمان لێوار، هەمان پاککردنەوەی بن کەوش — بە برینی بچووک و چاکبوونەوەی خێراتر. هەڵبژاردن تایبەتییە؛ پێوەنی ئۆنکۆلۆژی هەرگیز ناگۆڕێت.",
+      },
+      {
+        q: "ئەگەر شێرپەنجەکە پەخشی بوو چی؟",
+        a: "ئامانجەکان بە ڕاستی دەگۆڕێن: کۆنترۆڵی نەخۆشییەکە کاتێک دەکرێت (کیمۆتێراپی، نەشتەرگەری هەڵبژێردراو)، و کوالیتی ژیان — کەمکردنەوەی گیران، خوێنبەربوون یان ئازار (قاڵب، بایپاس، دەرچوون، خۆراک، کۆنترۆڵی ئازار). هیوای بێ چاوەڕێی، و پلانێک لە هەر هەنگاوێکدا.",
+      },
+      {
+        q: "بۆچی خێرایی گرنگە؟",
+        a: "لە پشکنینی نیشانەکانی شێرپەنجەدا، درێژبوونەوە پلان و ئەنجام لەدەست دەدات. دۆخە خێراکان سەرەتا بۆ هەڵسەنگاندن و تاقیکردنەوە دادەنرێن. ئەگەر نیشانە ئاگادارکەرەوەی بەردەوامت هەیە، ئێستا نۆرە بکە — نەک مانگی داهاتوو.",
+      },
+    ],
+    ctaTitle: "هەڵسەنگاندنی ڕاستەقینە بکە",
+    ctaBody:
+      "داواکردنی نۆرەی نەشتەرگەری ڕیخۆڵە و ئۆنکۆلۆژی لە نەخۆشخانەی تایبەتی CMC، شەقامی کۆیە، هەولێر. فۆڕمی نۆرە بە هەڵبژاردنی ئەم خزمەتگوزارییە دەکرێتەوە.",
+    whatsappPrefill: "سڵاو نۆرینگەی د. هەرمان، دەمەوێت نۆرەیەکی نەشتەرگەری ڕیخۆڵە/ئۆنکۆلۆژی داوا بکەم (بە هۆی ڕێنمایی شێرپەنجەکانی سیستەمی ھەرس).",
+    schemaConditionName: "Gastrointestinal cancers",
+    schemaConditionAlt: ["Colorectal cancer", "Gastric cancer", "Oesophageal cancer", "Liver cancer", "Pancreatic cancer", "شێرپەنجە"],
+    schemaProcedureName: "GI cancer surgery",
+    schemaProcedureDescription:
+      "Open and laparoscopic oncologic resections of the digestive tract — colorectal, gastric, oesophageal, liver and pancreatic surgery with lymph-node clearance — planned after endoscopic diagnosis (biopsy) and staging, as part of coordinated cancer care with oncology, with honest discussion of cure intent, symptom control and stoma possibility.",
+    schemaBodyLocation: "Digestive tract",
+  },
+  ar: {
+    metaTitle: "جراحة الجهاز الهضمي والأورام: سرطانات الجهاز الهضمي في أربيل | د. هرمان",
+    metaDescription:
+      "سرطانات المريء والمعدة والقولون والمستقيم والكبد والبنكرياس والقنوات الصفراوية — تشخيص سريع (تنظير + خزعة + تدريج)، علاج جراحي ورعاية منسقة في مستشفى CMC، شارع كويه، أربيل مع د. هرمان صابر نانكلي (FICMS-GS، FICS).",
+    keywords: [
+      "جراحة أورام الجهاز الهضمي أربيل",
+      "جراحة سرطان القولون أربيل",
+      "سرطان المعدة أربيل",
+      "ورم الكبد أربيل",
+      "جراح أورام أربيل",
+    ],
+    eyebrow: "جراحة الجهاز الهضمي والأورام · دليل المريض",
+    h1: "سرطانات الجهاز الهضمي — التشخيص والرعاية الجراحية في أربيل",
+    lead:
+      "سرطانات الجهاز الهضمي — المريء، المعدة، القولون والمستقيم، الكبد، البنكرياس والقنوات الصفراوية — غالباً صامتة في البداية، والنتيجة تعتمد كثيراً على سرعة اكتشافها ودقة تخطيط العلاج. يشرح هذا الدليل ما يجب الانتباه إليه، وكيف يعمل التشخيص فعلاً (النسيج أولاً، لا اجتهاد)، وأين تقع الجراحة في علاج السرطان.",
+    credentialNote: "البورد العراقي (FICMS-GS) · FICS · أخصائي أول في الجراحة العامة والجراحة بالمنظار",
+    overviewTitle: "ما هي سرطانات الجهاز الهضمي؟",
+    overview: [
+      "قد تنشأ سرطانات الجهاز الهضمي في أي نقطة على طول الهضم: المريء، المعدة، القولون والمستقيم (سرطان القولون — من الأشيع)، الكبد، البنكرياس والقنوات الصفراوية. كثير منها صامت في البداية، ولهذا تستحق الأعراض التحذيرية المستمرة فحوصات حقيقية لا طمأنينة عبر الدردشة.",
+      "جوهر علاج السرطان الصادق: لا أحد يشخص السرطان من دردشة أو صورة وحدها. الجواب يأتي من النسيج (تنظير + خزعة) مع تصوير التدريج — خريطة دقيقة للمرض. عندها فقط يُخطط العلاج: الجراحة لكثير من السرطانات الموضعية، ± الكيميائي ووسائل أخرى، بقرار فريق.",
+      "ما نعد به وما لا نعد: لا نعد بالشفاء — لا يستطيع أحد بصدق. نعد بالسرعة حيث يهم، تدريجاً صادقاً، خطة واضحة، وتنسيقاً مع فريق الأورام. الحالات المعقدة (كاستئصال المريء أو البنكرياس الكبير) تُنسَّق مع مراكز متخصصة بشفافية، بما فيها الإحالة. الجراحة بالمنظار تتبع المبادئ الأورامية نفسها للجراحة المفتوحة في السرطانات المختارة.",
+    ],
+    symptomsTitle: "أعراض تستحق مراجعة سريعة",
+    symptomsLead: "معظمها أسباب بريئة — لكن إن استمرت، تستحق فحصاً لا اجتهاداً:",
+    symptoms: [
+      "صعوبة أو ألم في البلع، أو طعام يعلق — خاصة الصلبات.",
+      "فقدان وزن غير مقصود، فقدان الشهية، أو تعب مستمر جديد.",
+      "عسر هضم مستمر أو انزعاج أعلى البطن — خاصة فوق 55 أو مع علامات تحذيرية.",
+      "نزيف: قيء دموي، براز أسود، أو دم مع البراز — أي نزيف يستحق مراجعة.",
+      "تغير في طبيعة الإخراج لأكثر من أسابيع: براز أنكر، تكرار، استعجال، إفراغ غير مكتمل.",
+      "اصفرار العينين أو الجلد، بول داكن أو براز شاحب.",
+      "فقر دم في التحاليل (خاصة عند الرجال والنساء بعد سن اليأس) بدون تفسير واضح.",
+      "تاريخ عائلي لسرطان القولون أو المعدة أو البنكرياس أو ما يرتبط بها، أو قرح سابقة في التنظير.",
+    ],
+    redFlagsTitle: "علامات تستدعي الطوارئ",
+    redFlagsLead: "قد تعني نزيفاً أو انسداداً أو التهاباً — عاملها على أنها طوارئ:",
+    redFlags: [
+      "قيء دموي، أو براز أسود قاري — خاصة مع دوخة أو إغماء أو خفقان.",
+      "عدم القدرة الكاملة على البلع، أو قيء كل شيء حتى السوائل.",
+      "ألم بطن شديد مع انتفاخ وقيء، أو عدم القدرة على إخراج البراز أو الغاز (احتمال انسداد).",
+      "يرقان مع حمى وألم (احتمال انسداد ملتهب للقناة الصفراوية).",
+      "إغماء مفاجئ، شحوب واضح أو انهيار مع أي نزيف.",
+    ],
+    redFlagsAction:
+      "النزيف الحاد أو الانسداد حالة طارئة في المستشفى. اذهب إلى قسم الطوارئ الآن؛ لا تنتظر موعد العيادة أو ردّ واتساب.",
+    optionsTitle: "كيف يعمل التشخيص والعلاج فعلاً",
+    optionsLead:
+      "الترتيب يهم: التشخيص، ثم التدريج، ثم العلاج. تخطي الخطوات يكلّف الوقت والدقة:",
+    options: [
+      {
+        title: "١. التشخيص أولاً: تنظير + خزعة + تدريج",
+        body: "تنظير الجهاز الهضمي العلوي أو السفلي لرؤية المنطقة مباشرة وأخذ عينات — الخزعة هي الجواب لا الانطباعات. CT (± MRI) يُدرّج المرض؛ التحاليل ومؤشرات الأورام تدعم ولا تحل محل النسيج أبداً. الخطة تعتمد على الخريطة الكاملة، ولهذا يأتي التدريج قبل قرارات العلاج.",
+      },
+      {
+        title: "٢. الجراحة — الركيزة لكثير من السرطانات الموضعية",
+        body: "استئصالات القولون والمستقيم، المعدة، المريء المختار، أجزاء الكبد وأمراض البنكرياس المختارة — مفتوحة أو بالمنظار — مع تنظيف العقد وفق المعايير الأورامية. أحياناً الجراحة عاجلة (انسداد، انثقاب، نزيف)؛ وأحياناً تُخفف الأعراض بدلاً من الشفاء (تحويل، دعامات، تصريف). احتمال الفوهة (الستوما) يُناقش قبل الجراحة — لا كمفاجأة.",
+      },
+      {
+        title: "٣. علاج السرطان عمل فريق",
+        body: "العلاج الكيميائي (± أدوية أخرى)، العلاج الشعاعي حيث يلزم، دعم التغذية والسيطرة على الألم جزء من الخطة نفسها. الترتيب — العلاج قبل أو بعد الجراحة — قرار فريق. الآراء الثانية مرحّب بها؛ وعندما تحتاج الحالة جراحة فائقة التخصص، يحدث التنسيق والإحالة بوضوح.",
+      },
+      {
+        title: "٤. المتابعة والوقاية",
+        body: "بعد العلاج: جدول مراقبة مكتوب، وعي بالأعراض، دعم التغذية والوزن. الوقاية مهمة فعلاً — إزالة القرح في التنظير تمنع سرطان القولون؛ علاج H. pylori يخفض خطر سرطان المعدة؛ والتدخين والكحول والوزن تغيّر الخطر على طول الجهاز. أفضل عملية سرطان هي التي لا تحتاجها أبداً.",
+      },
+    ],
+    prepareTitle: "ماذا تحضر وكيف تستعد؟",
+    prepareLead: "لزيارتك الأولى المتعلقة بالسرطان في CMC — وأحضر قريباً:",
+    prepare: [
+      "كل تقرير لديك: تنظير، خزعة، أقراص وتقارير CT/MRI، تحاليل الدم — الأصول مهمة.",
+      "خط زمني واضح للأعراض: ما الذي تغير، ومتى، وكم سرعته.",
+      "أدويةك — خاصة المميعات — الحساسية، والجراحات السابقة.",
+      "أسئلتك — عن التشخيص، المرحلة، الخطة، احتمال الستوما، الكيميائي، التعافي. اكتبها.",
+    ],
+    faqTitle: "أسئلة المرضى عن السرطان",
+    faqs: [
+      {
+        q: "هل هذا العرض يعني أن لدي سرطاناً؟",
+        a: "معظم العلامات التحذيرية لها أسباب بريئة — لكن العلامات المستمرة تستحق فحصاً حقيقياً لا طمأنينة عبر الدردشة. الطريقة الوحيدة للمعرفة هي مسار التقييم؛ وإن كان سرطاناً، فإن اكتشافه مبكراً هو أقوى شيء لصالحك.",
+      },
+      {
+        q: "هل الصورة تشخص السرطان؟",
+        a: "لا. التصوير يشتبه ويُدرّج؛ فقط النسيج — الخزعة — يشخص. لهذا يأتي التنظير والخزعة أولاً، ولا يبدأ أي علاج على افتراض.",
+      },
+      {
+        q: "هل سأحتاج فوهة (ستوما)؟",
+        a: "كثير من الاستئصالات لا تحتاجها؛ وبعضها يحتاجها، وبعضها مؤقتاً. عندما يكون مرجحاً، يُناقش ويُخطط قبل الجراحة، وتُعلَّم إدارتها جيداً. لا تُفاجأ بها أبداً.",
+      },
+      {
+        q: "هل جراحة السرطان بالمنظار بنفس جودة المفتوحة؟",
+        a: "للسنطانات والمراحل المختارة، الاستئصال بالمنظار يتبع المبادئ الأورامية نفسها — الحواف نفسها وتنظيف العقد نفسه — بجروح أصغر وتعافٍ أسرع. الاختيار فردي؛ المعيار الأورامي لا يتغير.",
+      },
+      {
+        q: "ماذا لو كان السرطان متقدماً؟",
+        a: "تتغير الأهداف بصدق: السيطرة على المرض حيث أمكن (كيميائي، جراحة مختارة)، وجودة الحياة — تخفيف الانسداد أو النزيف أو الألم (دعامات، تحويل، تصريف، تغذية، مسكنات). أمل بدون وعود، وخطة في كل خطوة.",
+      },
+      {
+        q: "لماذا السرعة مهمة؟",
+        a: "في فحص الأعراض التحذيرية، التأخير يكلّف التدريج والنتائج. الحالات العاجلة تُعطى الأولوية. إن كانت لديك أعراض تحذيرية مستمرة، احجز الآن — لا الشهر القادم.",
+      },
+    ],
+    ctaTitle: "احجز تقييماً صادقاً",
+    ctaBody:
+      "اطلب استشارة جراحة الجهاز الهضمي والأورام في مستشفى CMC الأهلي، شارع كويه، أربيل. يفتح نموذج الحجز مع تحديد هذه الخدمة مسبقاً.",
+    whatsappPrefill: "مرحباً عيادة د. هرمان، أودّ طلب موعد استشارة جراحة الجهاز الهضمي/الأورام (عبر دليل سرطانات الجهاز الهضمي).",
+    schemaConditionName: "Gastrointestinal cancers",
+    schemaConditionAlt: ["Colorectal cancer", "Gastric cancer", "Oesophageal cancer", "Liver cancer", "Pancreatic cancer", "شێرپەنجە"],
+    schemaProcedureName: "GI cancer surgery",
+    schemaProcedureDescription:
+      "Open and laparoscopic oncologic resections of the digestive tract — colorectal, gastric, oesophageal, liver and pancreatic surgery with lymph-node clearance — planned after endoscopic diagnosis (biopsy) and staging, as part of coordinated cancer care with oncology, with honest discussion of cure intent, symptom control and stoma possibility.",
+    schemaBodyLocation: "Digestive tract",
+  },
+};
+
 export const CONDITIONS: Record<ConditionSlug, Record<Lang, ConditionCopy>> = {
   gallbladder: GALLBLADDER,
   bariatric: BARIATRIC,
   colorectal: COLORECTAL,
   hernia: HERNIA,
+  hpb: HPB,
+  "hiatal-hernia": HIATAL,
+  gi: GI,
 };
 
 export const OTHER_CONDITION: Record<ConditionSlug, ConditionSlug> = {
-  gallbladder: "bariatric",
+  gallbladder: "hpb",
   bariatric: "gallbladder",
-  colorectal: "hernia",
-  hernia: "colorectal",
+  colorectal: "gi",
+  hernia: "hiatal-hernia",
+  hpb: "gallbladder",
+  "hiatal-hernia": "hernia",
+  gi: "colorectal",
 };

@@ -141,7 +141,7 @@ export default function ConditionPageClient({ lang, slug }: { lang: Lang; slug: 
                   {ui.guides}
                 </Link>
                 <span aria-hidden="true" className="flip-rtl">/</span>
-                <span aria-current="page" className="font-semibold text-on-dark">{t.services.items[slug].title}</span>
+                <span aria-current="page" className="font-semibold text-on-dark">{slug === "hiatal-hernia" ? ui.hiatalGuideLabel : t.services.items[slug].title}</span>
               </nav>
               <p className="mt-4 inline-flex items-center rounded-full border border-pine-100/30 bg-white/5 px-4 py-2 text-sm font-medium text-pine-100">
                 {c.eyebrow}

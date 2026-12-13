@@ -49,6 +49,24 @@ below and the review process.
 | Ultrasound | السونار | ✅ unchanged — no objection raised (review pending with full AR pass) |
 | Save the post | احفظ المنشور | ✅ unchanged — review pending with full AR pass |
 
+## Guides #5–7 terms — HPB · Hiatal Hernia · GIT cancers (2026-12-13; proposed — pending Dr. Harman's one-tap)
+
+| Concept | KU (usage) | AR (MT + review pending) | Status |
+|---|---|---|---|
+| Liver / Pancreas | جگەر · پانکریاس (press variant پەنکریاس) | الكبد · البنكرياس | ✅ established |
+| Bile duct / bile | بۆری زەرداو (guide-1 form; press variant «بۆریی زراو») | القناة الصفراوية | ✅ established (guide #1 live) |
+| Gallstones / gallbladder | بەردی زەرداو · تورەگە | حصيات المرارة · المرارة | ✅ established (guide #1 live) |
+| Jaundice | زەردبوونی چاو یان پێست | اليرقان | ✅ established (guide #1 live) |
+| Stricture / blockage | تەسکبوونەوە · گیران | ضيق · انسداد | ✅ established (guide #1 + press; cf. تەسکبوونی کۆم family) |
+| Inflammation / abscess / cyst | هەوکردن · خوێنلێکراو · **کیسە** (per «کیسەی مووینە») | التهاب · خراج · كيس | ✅ established |
+| Tumour | شێرپەنجە | ورم/سرطان | ✅ established (breast/GI cards) |
+| Diaphragm / hiatus | ناوپەنچک (press) / «کونی ناوپەنچک» = hiatus | الحجاب الحاجز / الفتق الحجابي | 🟡 hiatus gloss proposed |
+| Esophagus (food pipe) | دەرگای خواردن (descriptive) | المريء | 🟡 PROPOSED |
+| Heartburn / reflux | ترشێتی لە دەمدا (press) · گەڕانەوەی ژەم | الحموضة · الارتجاع | ✅ press-sourced |
+| Weight loss / biopsy / stent / stent(dilation) | کەمبوونەوەی وزن · بایۆپسی · چەندە (Stoma) · قاڵب | فقدان الوزن · خزعة · فوهة · دعامة | 🟡 loanwords proposed |
+| Fundoplication | فندۆپلیکەیشن (Nissen/Toupet kept Latin) | الفولدوبل | 🟡 loanword proposed |
+| Colon | کۆڵۆن (live card spelling; unify any «کۆلۆن») | القولون | ✅ card-established |
+
 ## ✅ ROUND 7 resolutions (2026-12-13, Dr. Harman verbatim — authoritative)
 
 | Concept | Ruling | Applied |

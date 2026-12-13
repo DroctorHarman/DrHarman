@@ -76,6 +76,7 @@ export const SERVICE_KEYS = [
   "breast",
   "colorectal",
   "gi",
+  "hpb",
   "bariatric",
   "wounds",
   "skin",
