@@ -87,6 +87,16 @@
 > loanwords) for one-tap. Card-established terms (ڕژێنی دەرەقی/تەمبەڵی/ژەهراویبوون/
 > مەمک/بن کەوش) reused verbatim.
 
+> **Guides #10–12 (2026-12-13) — 🆕 COMPLETE the series (3 locales each):**
+> `/laparoscopy` (نەشتەرگەری بە نازوور — technique guide; honest open-vs-keyhole +
+> conversion-is-a-safety-decision framing), `/wounds` (چاودێری برین — cause-first;
+> diabetic foot = urgent; no quick-cure promises), `/skin` (**merged nails section** —
+> پێست/شانەی نەرم/ناوک: lumps + lesions + **ingrown toenail special surgery**
+> (partial nail avulsion ± matricectomy — the regrowth-prevention step) + nail removal).
+> Skin service card renamed/expanded ×3 («پێست، شانەی نەرم و ناوک») — 🟡 one-tap.
+> 🟡 NEEDS REVIEW: all new KU + AR strings; nail coinages (ناوک، ناوکی گیراو، بەری ناوک)
+> flagged for verification in the Guides-#10–12 table.
+
 Per repo policy and the ATLAS-MD compliance gates, these agent-drafted Arabic and Kurdish
 strings ship flagged **NEEDS DOCTOR/NATIVE REVIEW**. English sources are recombinations of
 already-approved site copy (no new clinical claims). To approve: reply "AR/KU approved" or

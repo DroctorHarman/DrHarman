@@ -169,7 +169,7 @@ const services = {
     hpb: { title: "Liver, Pancreas & Bile Duct (HPB)", desc: "Jaundice, bile-duct stones and strictures, liver and pancreatic tumours — assessed and treated to international standards." },
     bariatric: { title: "Weight-Loss Surgery", desc: "Metabolic & weight-loss surgery: sleeve, gastric bypass and more — tailored to each patient." },
     wounds: { title: "Wound Care", desc: "Acute and chronic wounds, diabetic foot and pressure ulcers." },
-    skin: { title: "Skin & Soft Tissue", desc: "Diagnosis and removal of skin lumps, cysts, lipomas and tumours." },
+    skin: { title: "Skin, Soft Tissue & Nail Surgery", desc: "Diagnosis and removal of skin lumps, cysts, lipomas and tumours, plus ingrown toenail and nail surgery." },
   },
   ku: {
     laparoscopy: { title: "نەشتەرگەری بە نازوور", desc: "نەشتەرگەری کەم ئازار بە کونی بچووک، چاکبوونەوەی خێراتر." },
@@ -182,7 +182,7 @@ const services = {
     hpb: { title: "جگەر، پانکریاس و بۆری زەرداو (HPB)", desc: "زەردبوونی چاو یان پێست، بەرد و تەسکبوونەوەی بۆری زەرداو، شێرپەنجەی جگەر و پانکریاس — بەپێی پێوەنەکانی نێودەوڵەتی هەڵسەنگاندن و چارەسەر دەکرێن." },
     bariatric: { title: "چارەسەری قەڵەوی", desc: "نەشتەرگەری میتابۆلیزم و قەڵەوی: سلیڤ، گۆڕینی ڕێڕەوی گەدە (بای‌پاس) و زیاتر — بەپێی دۆخی هەر نەخۆشێک." },
     wounds: { title: "چاودێری برین", desc: "برینی نوێ و درێژخایەن، پێی شەکرە و برینی سەرجێ." },
-    skin: { title: "پێست و شانەی نەرم", desc: "دەستنیشانکردن و لابردنی گرێ، کیسە و شێرپەنجەی پێست." },
+    skin: { title: "پێست، شانەی نەرم و ناوک", desc: "دەستنیشانکردن و لابردنی گرێ، کیسە و شێرپەنجەی پێست، لەگەڵ نەشتەرگەری ناوک و ناوکی گیراو (ingrown toenail)." },
   },
   ar: {
     laparoscopy: { title: "الجراحة التنظيرية", desc: "جراحة بالمنظار بجروح صغيرة وشفاء أسرع." },
@@ -195,7 +195,7 @@ const services = {
     hpb: { title: "الكبد والبنكرياس والقنوات الصفراوية (HPB)", desc: "اليرقان، حصيات وضيق القنوات الصفراوية، أورام الكبد والبنكرياس — تُقيَّم وتُعالج وفق المعايير الدولية." },
     bariatric: { title: "علاج السمنة", desc: "جراحة الاستقلاب والسمنة: تكميم المعدة، تحويل مسار المعدة والمزيد — مختارة لكل مريض." },
     wounds: { title: "العناية بالجروح", desc: "الجروح الحادة والمزمنة، القدم السكري وقرحة الفراش." },
-    skin: { title: "الجلد والأنسجة الرخوة", desc: "تشخيص ورفع الأورام والأكياس الجلدية." },
+    skin: { title: "الجلد والأنسجة الرخوة والأظافر", desc: "تشخيص ورفع الأورام والأكياس الجلدية، مع جراحة الأظافر والظفر النامي (ingrown toenail)." },
   },
 };
 
