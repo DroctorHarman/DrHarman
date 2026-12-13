@@ -495,6 +495,17 @@ export default function SiteClient({ lang }: { lang: Lang }) {
             </div>
             <div>
               <LanguageSwitcher lang={lang} location="footer" label={t.a11y.language} dark />
+              <div className="mt-3 flex flex-wrap gap-x-4 gap-y-1 text-sm">
+                <Link href={`/${lang}/publications`} className="inline-flex min-h-11 items-center underline-offset-4 hover:text-on-dark hover:underline">
+                  {lang === "ku" ? "بڵاوکردنەوەکان" : lang === "ar" ? "المنشورات" : "Publications"}
+                </Link>
+                <Link href={`/${lang}/privacy`} className="inline-flex min-h-11 items-center underline-offset-4 hover:text-on-dark hover:underline">
+                  {lang === "ku" ? "تایبەتمەندی" : lang === "ar" ? "الخصوصية" : "Privacy"}
+                </Link>
+                <Link href={`/${lang}/consent`} className="inline-flex min-h-11 items-center underline-offset-4 hover:text-on-dark hover:underline">
+                  {lang === "ku" ? "ڕێژە" : lang === "ar" ? "الموافقة" : "Consent"}
+                </Link>
+              </div>
               <div className="mt-4 flex flex-wrap gap-2 text-sm">
                 <ExternalPill href={whatsappUrl(t.contact.whatsappPrefill)} label={t.contact.whatsapp} dark onClick={() => trackEvent("whatsapp_tap", { locale: lang, location: "footer" })} />
                 <ExternalPill href={clinic.googleBusinessUrl} label={t.contact.google} dark onClick={() => trackEvent("google_profile_tap", { locale: lang, location: "footer" })} />
