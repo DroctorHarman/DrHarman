@@ -441,7 +441,7 @@ const GALLBLADDER: Record<Lang, ConditionCopy> = {
 
 const BARIATRIC: Record<Lang, ConditionCopy> = {
   en: {
-    metaTitle: "Weight-Loss & Sleeve Gastrectomy Surgery in Erbil | Dr. Harman",
+    metaTitle: "Metabolic & Weight-Loss Surgery in Erbil | Dr. Harman",
     metaDescription:
       "Metabolic & bariatric surgery at CMC Hospital, Koya St, Erbil — Dr. Harman Saber Nanekeli (FICMS-GS, FICS, FLBS). Sleeve, Roux-en-Y & mini gastric bypass, BPD/DS, SASI — tailored to you.",
     keywords: [
@@ -555,7 +555,7 @@ const BARIATRIC: Record<Lang, ConditionCopy> = {
     schemaBodyLocation: "Stomach",
   },
   ku: {
-    metaTitle: "چارەسەری قەڵەوی و بچووککردنەوەی گەدە لە هەولێر | د. هەرمان صابر",
+    metaTitle: "نەشتەرگەری میتابۆلیزم و قەڵەوی لە هەولێر | د. هەرمان صابر نانەکەلی",
     metaDescription:
       "نەشتەرگەری میتابۆلیزم و قەڵەوی لە CMC کۆیە، هەولێر لای د. هەرمان صابر نانەکەلی (FICMS-GS، FICS، FLBS). سلیڤ، گۆڕینی ڕێڕەوی گەدە (بای‌پاس) و BPD/DS — بەپێی دۆخی تۆ.",
     keywords: [
@@ -667,7 +667,7 @@ const BARIATRIC: Record<Lang, ConditionCopy> = {
     schemaBodyLocation: "Stomach",
   },
   ar: {
-    metaTitle: "جراحة السمنة وتكميم المعدة بالمنظار في أربيل | د. هەرمان صابر",
+    metaTitle: "جراحة الاستقلاب والسمنة في أربيل | د. هەرمان صابر نانەکەلی",
     metaDescription:
       "جراحة الاستقلاب والسمنة في مستشفى CMC شارع كويه، أربيل مع د. هەرمان صابر نانەکەلی (FICMS-GS، FICS، FLBS). تكميم المعدة، تحويل مسار Roux-en-Y والمصغر، BPD/DS وSASI — مختارة لحالتك.",
     keywords: [
