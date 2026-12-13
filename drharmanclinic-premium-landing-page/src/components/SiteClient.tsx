@@ -484,6 +484,12 @@ export default function SiteClient({ lang }: { lang: Lang }) {
                   <Link href={`/${lang}/gi`} className="inline-flex min-h-11 items-center underline-offset-4 hover:text-on-dark hover:underline">
                     {t.services.items.gi.title}
                   </Link>
+                  <Link href={`/${lang}/thyroid`} className="inline-flex min-h-11 items-center underline-offset-4 hover:text-on-dark hover:underline">
+                    {t.services.items.thyroid.title}
+                  </Link>
+                  <Link href={`/${lang}/breast`} className="inline-flex min-h-11 items-center underline-offset-4 hover:text-on-dark hover:underline">
+                    {t.services.items.breast.title}
+                  </Link>
                 </li>
               </ul>
             </div>

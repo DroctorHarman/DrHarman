@@ -67,6 +67,25 @@ below and the review process.
 | Fundoplication | فندۆپلیکەیشن (Nissen/Toupet kept Latin) | الفولدوبل | 🟡 loanword proposed |
 | Colon | کۆڵۆن (live card spelling; unify any «کۆلۆن») | القولون | ✅ card-established |
 
+## Guides #8–9 terms — Thyroid & Breast (2026-12-13; card-established + proposed)
+
+| Concept | KU (usage) | AR (MT + review pending) | Status |
+|---|---|---|---|
+| Thyroid gland | **ڕژێنی دەرەقی** (his card) | الغدة الدرقية | ✅ card-established |
+| Goitre / nodule | **تەمبەڵی** · **گرێ** (his card) | الغُؤور · عقدة | ✅ card-established |
+| Hyperthyroidism | **ژەهراویبوون** (his card) | فرط نشاط | ✅ card-established |
+| Hypothyroidism | کەمکاری ڕژێنی دەرەقی | خمول | 🟡 proposed |
+| Total thyroidectomy | **هەڵگرتنی تەواوی ڕژێنی دەرەقی** (his card) | استئصال كامل | ✅ card-established |
+| Parathyroid | ڕژێنەکانی بچووک (descriptive) | الجارات الدرقية | 🟡 proposed |
+| Breast | **مەمک** (his card) | الثدي | ✅ card-established |
+| Breast cancer | **شێرپەنجەی مەمک** (his card) | سرطان الثدي | ✅ card-established |
+| Early detection | **دەستنیشانکردنی زوو** (his card) | الكشف المبكر | ✅ card-established |
+| Axilla / axillary clearance | **بن کەوش** · **خاوێنکردنەوەی بن کەوش** (his card) | الإبط · تنظيف الإبط | ✅ card-established |
+| Breast-conserving / mastectomy | پاراستنی مەمک · دەرکردنی مەمک (pair lumpectomy/mastectomy) | المحافظة على الثدي · الاستئصال | 🟡 proposed |
+| Lymphedema | وەرمکردنی دەست (descriptive) | تورم الذراع | 🟡 proposed |
+| Mammography / levothyroxine / FNA | مامۆگرافی · حەبی هۆرمۆن (levothyroxine) · بایۆپسی (FNA) | الماموغرافيا · Levothyroxine · الخزعة | 🟡 loanwords proposed |
+| Nipple (tip) | سەری مەمک (descriptive) | الحلمة | 🟡 proposed |
+
 ## ✅ ROUND 7 resolutions (2026-12-13, Dr. Harman verbatim — authoritative)
 
 | Concept | Ruling | Applied |

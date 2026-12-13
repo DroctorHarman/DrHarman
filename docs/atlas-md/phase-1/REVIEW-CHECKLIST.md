@@ -77,6 +77,16 @@
 > all new KU + AR strings; glossary Guides-#5–7 table flags proposed coinages
 > («دەرگای خواردن», «ناوپەنچک/کونی ناوپەنچک», loanwords) for one-tap.
 
+> **Guides #8–9 (2026-12-13) — 🆕 two new sections shipped (3 locales each):**
+> `/thyroid` («ڕژێنی دەرەقی» — nodules/goitre/hyper, FNA-Bethesda honesty, nerve &
+> calcium risks at consent, lifelong-hormone honesty) and `/breast` («نەشتەرگەری مەمک» —
+> triple assessment, pathology-first cancer pathway, breast-conserving vs mastectomy,
+> sentinel node, stoma-equivalent: no surprises). Book under existing thyroid/breast
+> services; cards auto-link. 🟡 NEEDS REVIEW: all new KU + AR strings; glossary
+> Guides-#8–9 table flags proposed coinages (کەمکاری، پاراستنی مەمک، وەرمکردنی دەست،
+> loanwords) for one-tap. Card-established terms (ڕژێنی دەرەقی/تەمبەڵی/ژەهراویبوون/
+> مەمک/بن کەوش) reused verbatim.
+
 Per repo policy and the ATLAS-MD compliance gates, these agent-drafted Arabic and Kurdish
 strings ship flagged **NEEDS DOCTOR/NATIVE REVIEW**. English sources are recombinations of
 already-approved site copy (no new clinical claims). To approve: reply "AR/KU approved" or
