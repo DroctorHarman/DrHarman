@@ -26,7 +26,7 @@ agent-produced, human-reviewable, and version-controlled.
 | Phase 0 audit + engine blueprints (this folder) | ✅ DONE | `docs/atlas-md/phase-0/` |
 | **DECISION (2026-12-13): GO · GoHighLevel + Make · budget $0** | ✅ RECORDED | `phase-1/WHAT-CHANGED.md` |
 | **AR/KU native review round 1 (Dr. Harman): سۆنار · هەلیگرە لای خۆت** | ✅ APPLIED | `TRANSLATION-GLOSSARY.md` — site copy live, brand assets regenerated |
-| **Round 2: هەلبگرە maintenance phrasing + full bariatric spectrum (RYGB, MGB, BPD/DS, SASI)** | ✅ APPLIED | guides/cards/schema EN from Dr. Harman's program statement; KU/AR flagged for review |
+| **Round 2: هەلیگرە maintenance phrasing + full bariatric spectrum (RYGB, MGB, BPD/DS, SASI)** | ✅ APPLIED | guides/cards/schema EN from Dr. Harman's program statement; KU/AR flagged for review |
 | **Round 3: professional intro (title + credential line) — Dr. Harman's verbatim KU wording; «the rest is okay and correct»** | ✅ KURDISH APPROVED | glossary rows 5–6; all KU strings approved — AR review pending |
 | **Round 4: colorectal/anal card — مایەسیری · ناسور · درزی کۆم · شەقبووونی کۆم (his terms)** | ✅ APPLIED | glossary rows 7–8; KU service card live |
 | **Guide #3: کێشەکانی کۆم و رێکە (colorectal) — 3 locales + schema + red flags** | ✅ LIVE | `/ku/colorectal` etc.; KU/AR strings NEEDS REVIEW (شەقبووونی کۆم gloss flagged) |

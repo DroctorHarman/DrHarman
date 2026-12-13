@@ -8,7 +8,7 @@
 > - Locked into `docs/atlas-md/TRANSLATION-GLOSSARY.md`. Two open questions listed there.
 >
 > **Round 2 (2026-12-13) — ✅ APPLIED:**
-> - "Keep results after surgery" = **ئەنجامەکانی پاش نەشتەرگەری، لای خۆت هەلبگرە** — both
+> - "Keep results after surgery" = **ئەنجامەکانی پاش نەشتەرگەری، لای خۆت هەلیگرە** — both
 >   flagged IG script lines rewritten with his exact phrasing (glossary open-Q1 closed).
 > - Bariatric program scope confirmed: **full metabolic & bariatric spectrum** — sleeve,
 >   Roux-en-Y + mini (one-anastomosis) gastric bypass, BPD/DS incl. combined/variant
@@ -41,7 +41,7 @@
 > 6. **Telegram:** bot name = **`DrHarmanClinicBot`** (not the suggested name), on his
 >    account (07503577951). Setup guide updated. He still runs the 2 BotFather steps.
 >
-> Still open: **Arabic review**, هەلیگرە/هەلبگرە unify, هاوەل/هاوەڵی unify, EN distinction
+> Still open: **Arabic review**, EN distinction
 > between درزی کۆم / شەقبووونی کۆم (both currently "anal fissure").
 >
 > **Round 4 (2026-12-13) — ✅ colorectal/anal service card corrected:**
@@ -61,9 +61,12 @@
 > Full guide at `/ku/hernia` etc. (open mesh · laparoscopic TEP/TAPP · tissue repair ·
 > emergency strangulation red flags · 6 FAQs · schema). Uses native Sorani terms found
 > in Kurdish medical press (فتق · فتقی ناوک · فتقی نەشتەرگەری · فتقی سک · فتقی گەدە ·
-> دەرپەڕیو · بەستنی پشتوێنی · لێکەوتەکان). 🟡 **NEEDS REVIEW:** all KU + AR guide strings;
-> **two proposed KU coinages to confirm:** «فتقی ژێر ڕان» (inguinal/groin) and «مێش»
-> (surgical mesh) — one tap each to correct. AR entirely MT + human review pending.
+> دەرپەڕیو · بەستنی پشتوێنی · لێکەوتەکان). 🟡 **NEEDS REVIEW:** all KU + AR guide strings (AR entirely MT + human review pending).
+> ✅ **Round 7 (2026-12-13) resolved the two proposals:** inguinal = **«فتقی سەرمیزەلان»**
+> (his term, applied ×7); mesh = **«مێش» و «شەبەکە» both correct** (applied); mesh-quality
+> statement (best available quality mesh, international standards, open + laparoscopic)
+> added to option 2 + mesh FAQ ×3; «هەلیگرە» spelling unified; هاوەل/هاوەڵ both correct;
+> FMAS never CMAS.
 
 Per repo policy and the ATLAS-MD compliance gates, these agent-drafted Arabic and Kurdish
 strings ship flagged **NEEDS DOCTOR/NATIVE REVIEW**. English sources are recombinations of
