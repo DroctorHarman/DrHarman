@@ -1,0 +1,6 @@
+# Root — the app has its own .gitignore; this covers repo-level clutter.
+node_modules/
+.next/
+.env*.local
+*.zip
+.DS_Store

@@ -1,6 +1,7 @@
 import Link from "next/link";
 import { headers } from "next/headers";
 import { redirect } from "next/navigation";
+import { getClientIp } from "@/lib/request-guard";
 import {
   createAdminSession,
   isAdminAuthenticated,
@@ -11,6 +12,8 @@ import {
 export const dynamic = "force-dynamic";
 
 // Best-effort per-instance brute-force throttle (defense-in-depth alongside strong password + HTTPS).
+// NOTE: in-memory state does not survive across Vercel instances — use Vercel
+// Firewall / WAF rate limiting for production-grade protection.
 const FAILED_WINDOW_MS = 10 * 60 * 1000;
 const MAX_FAILED_ATTEMPTS = 8;
 const failedByIp = new Map<string, { count: number; resetAt: number }>();
@@ -18,11 +21,11 @@ const failedByIp = new Map<string, { count: number; resetAt: number }>();
 function checkAndRecordFailure(ip: string): boolean {
   const now = Date.now();
   const entry = failedByIp.get(ip);
-  if (entry && entry.resetAt > now && entry.count >= MAX_FAILED_ATTEMPTS) return true;
   if (!entry || entry.resetAt <= now) {
     failedByIp.set(ip, { count: 1, resetAt: now + FAILED_WINDOW_MS });
   } else {
     entry.count += 1;
+    if (entry.count >= MAX_FAILED_ATTEMPTS) return true;
   }
   if (failedByIp.size > 500) {
     for (const [key, val] of failedByIp) {
@@ -45,7 +48,8 @@ export default async function AdminLoginPage({
     "use server";
     if (!isAdminConfigured()) redirect("/admin/login");
     const hdrs = await headers();
-    const ip = (hdrs.get("x-forwarded-for")?.split(",")[0] ?? "unknown").trim();
+    // x-real-ip (Vercel edge) preferred; XFF first entry is spoofable.
+    const ip = getClientIp(hdrs);
     const prior = failedByIp.get(ip);
     if (prior && prior.resetAt > Date.now() && prior.count >= MAX_FAILED_ATTEMPTS) {
       redirect("/admin/login?error=rate");

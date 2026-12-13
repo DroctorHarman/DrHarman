@@ -1,6 +1,6 @@
 import { desc } from "drizzle-orm";
 import { redirect } from "next/navigation";
-import { db } from "@/db";
+import { getDb } from "@/db";
 import { appointments, messages } from "@/db/schema";
 import { clearAdminSession, isAdminAuthenticated } from "@/lib/admin-auth";
 
@@ -33,10 +33,12 @@ export default async function AdminPage() {
   let appts: (typeof appointments.$inferSelect)[] = [];
   let msgs: (typeof messages.$inferSelect)[] = [];
   try {
-    appts = await db.select().from(appointments).orderBy(desc(appointments.createdAt)).limit(100);
-    msgs = await db.select().from(messages).orderBy(desc(messages.createdAt)).limit(50);
-  } catch {
-    // tables not yet created
+    appts = await getDb().select().from(appointments).orderBy(desc(appointments.createdAt)).limit(100);
+    msgs = await getDb().select().from(messages).orderBy(desc(messages.createdAt)).limit(50);
+  } catch (err) {
+    // Do not silently swallow: log server-side so a missing migration /
+    // wrong DATABASE_URL is visible in Vercel logs, not a blank dashboard.
+    console.error("admin dashboard query failed", err);
   }
 
   return (

@@ -1,9 +1,10 @@
 import { NextResponse } from "next/server";
 import { and, desc, eq, gte, or } from "drizzle-orm";
-import { db } from "@/db";
+import { getDb } from "@/db";
 import { appointments } from "@/db/schema";
 import { getClinicDayForDate, isClinicOpenOn } from "@/lib/clinic";
 import { isAdminAuthenticated } from "@/lib/admin-auth";
+import { checkBodySize, getClientIp, isIpRateLimited } from "@/lib/request-guard";
 import {
   ANY_TIME,
   canonicalServiceLabel,
@@ -12,12 +13,15 @@ import {
   looksLikeBot,
   normalizePhone,
   TIME_SLOTS,
+  todayInIraq,
 } from "@/lib/validation";
 
 export const dynamic = "force-dynamic";
 
 const NO_STORE = { "Cache-Control": "private, no-store" };
 const MAX_PER_PHONE_24H = 3;
+const MAX_PER_IP_HOUR = 20;
+const MAX_BOOKING_HORIZON_DAYS = 90;
 
 function json(data: unknown, status = 200) {
   return NextResponse.json(data, { status, headers: NO_STORE });
@@ -28,7 +32,7 @@ export async function GET() {
     return json({ error: "unauthorized" }, 401);
   }
   try {
-    const rows = await db.select().from(appointments).orderBy(desc(appointments.createdAt)).limit(200);
+    const rows = await getDb().select().from(appointments).orderBy(desc(appointments.createdAt)).limit(200);
     return json({ appointments: rows });
   } catch {
     return json({ error: "server_error" }, 500);
@@ -37,6 +41,11 @@ export async function GET() {
 
 export async function POST(request: Request) {
   try {
+    const bodyError = checkBodySize(request);
+    if (bodyError) return json({ error: bodyError }, 413);
+    if (isIpRateLimited(getClientIp(request.headers), MAX_PER_IP_HOUR, 60 * 60 * 1000)) {
+      return json({ error: "rate_limited" }, 429);
+    }
     const body = (await request.json()) as Record<string, unknown>;
     const str = (v: unknown) => (typeof v === "string" ? v.trim() : "");
 
@@ -71,6 +80,14 @@ export async function POST(request: Request) {
       if (isPastDate(preferredDate)) {
         return json({ error: "past_date" }, 400);
       }
+      // Booking horizon: requests are confirmed by phone, so far-future
+      // dates are almost certainly mistakes/abuse. 90 days is generous.
+      const horizonDate = new Date(`${todayInIraq()}T00:00:00Z`);
+      horizonDate.setUTCDate(horizonDate.getUTCDate() + MAX_BOOKING_HORIZON_DAYS);
+      const horizon = horizonDate.toISOString().slice(0, 10);
+      if (preferredDate > horizon) {
+        return json({ error: "invalid_date" }, 400);
+      }
       if (!isClinicOpenOn(preferredDate)) {
         return json({ error: "closed_day" }, 400);
       }
@@ -88,8 +105,11 @@ export async function POST(request: Request) {
     }
 
     // Lightweight DB-backed abuse guard (max 3 requests per phone in 24h).
+    // NOTE: check-then-insert is not atomic — concurrent requests can race
+    // past this cap. This is a request queue (clinic confirms by phone),
+    // not a confirmed-slot system, so duplicates are triaged by staff.
     const since = new Date(Date.now() - 24 * 60 * 60 * 1000);
-    const recent = await db
+    const recent = await getDb()
       .select({ id: appointments.id })
       .from(appointments)
       .where(
@@ -104,7 +124,7 @@ export async function POST(request: Request) {
     }
 
     const language = ["en", "ar", "ku"].includes(str(body.language)) ? str(body.language) : "en";
-    const [row] = await db
+    const [row] = await getDb()
       .insert(appointments)
       .values({
         fullName: fullName.slice(0, 160),

@@ -1,3 +1,5 @@
+import type { ServiceKey } from "./clinic";
+
 export type Lang = "en" | "ar" | "ku";
 
 export const LANGS: { code: Lang; label: string }[] = [
@@ -77,7 +79,7 @@ type Dict = {
     unsureBody: string;
     showMore: string;
     showLess: string;
-    items: Record<string, { title: string; desc: string }>;
+    items: Record<ServiceKey, { title: string; desc: string }>;
   };
   hours: {
     title: string;
