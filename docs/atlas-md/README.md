@@ -30,9 +30,10 @@ agent-produced, human-reviewable, and version-controlled.
 | **Round 3: professional intro (title + credential line) — Dr. Harman's verbatim KU wording; «the rest is okay and correct»** | ✅ KURDISH APPROVED | glossary rows 5–6; all KU strings approved — AR review pending |
 | **Round 4: colorectal/anal card — مایەسیری · ناسور · درزی کۆم · شەقبووونی کۆم (his terms)** | ✅ APPLIED | glossary rows 7–8; KU service card live |
 | **Guide #3: کێشەکانی کۆم و رێکە (colorectal) — 3 locales + schema + red flags** | ✅ LIVE | `/ku/colorectal` etc.; KU/AR strings NEEDS REVIEW (شەقبووونی کۆم gloss flagged) |
-| **Telegram lead alerts (Dr. Harman's channel choice)** | ✅ CODE LIVE | 2 env vars away — `phase-1/TELEGRAM-ALERT-SETUP.md` (4-min setup) |
+| **Guide #4: فتق (hernia) — 3 locales + schema + red flags + mesh honesty** | ✅ SHIPPED | `/ku/hernia` etc.; glossary hernia table; 2 proposed KU terms flagged |
+| **Telegram lead alerts — bot DrHarmanClinicBot** | ✅ LIVE | token + chat ids in Vercel vault only; multi-chat fan-out; test alert verified |
 | 60-minute Phase-1 growth sprint | ✅ PART 1 SHIPPED | `phase-1/WHAT-CHANGED.md` (lead alerts, emergency banner, IndexNow, homepage FAQ+FAQPage) |
-| Condition guides batch 2–3 (hernia, colorectal, thyroid, breast, GI-onc) | ⏳ QUEUED | next window |
+| Condition guides remaining (thyroid, breast, GI-onc) | ⏳ QUEUED | next window (gallbladder, bariatric, colorectal, hernia = live) |
 | Journey / publications / privacy pages + opt-in strip | ⏳ QUEUED | next window |
 | Consent-gated analytics (GA4 + Meta Pixel) | ⏳ QUEUED | required before ads |
 | Ads / webinar / YouTube / CRM automation | ⏳ BLUEPRINTED | GHL+Make wiring waits on the account; spend gate = $0 |

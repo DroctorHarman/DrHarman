@@ -57,6 +57,14 @@
 > *"anal stenosis"* and AR as *"تضيق الشرج"* — one tap to correct if the intended meaning
 > differs (KU keeps his word verbatim, zero risk).
 
+> **Guide #4 (2026-12-13) — 🆕 patient guide #4 «فتق» (hernia) built (3 locales):**
+> Full guide at `/ku/hernia` etc. (open mesh · laparoscopic TEP/TAPP · tissue repair ·
+> emergency strangulation red flags · 6 FAQs · schema). Uses native Sorani terms found
+> in Kurdish medical press (فتق · فتقی ناوک · فتقی نەشتەرگەری · فتقی سک · فتقی گەدە ·
+> دەرپەڕیو · بەستنی پشتوێنی · لێکەوتەکان). 🟡 **NEEDS REVIEW:** all KU + AR guide strings;
+> **two proposed KU coinages to confirm:** «فتقی ژێر ڕان» (inguinal/groin) and «مێش»
+> (surgical mesh) — one tap each to correct. AR entirely MT + human review pending.
+
 Per repo policy and the ATLAS-MD compliance gates, these agent-drafted Arabic and Kurdish
 strings ship flagged **NEEDS DOCTOR/NATIVE REVIEW**. English sources are recombinations of
 already-approved site copy (no new clinical claims). To approve: reply "AR/KU approved" or

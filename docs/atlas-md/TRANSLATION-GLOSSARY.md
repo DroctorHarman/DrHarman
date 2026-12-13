@@ -26,6 +26,22 @@ below and the review process.
 | Gastric banding (service scope) | **Not offered.** Only **band removal** (for complications or failure) — «removal of gastric bands placed elsewhere when they cause complications or fail to work» | any "we do banding" phrasing | 2026-12-13 | Dr. Harman's decision; band-removal FAQ + option line live in the bariatric guide ×3 |
 | MRCS | **Never list** — Dr. Harman does not hold MRCS; ORCID list is the complete authority | MRCS anywhere | 2026-12-13 | Confirmed by Dr. Harman |
 
+## Guide #4 — hernia «فتق» terms (2026-12-13; proposed — pending Dr. Harman's one-tap)
+
+| Concept | KU (usage) | AR (MT + review pending) | Status |
+|---|---|---|---|
+| Hernia | فتق («چارەسەری فتق» = his service card, established) | فتق / الفتوق | ✅ established (card) |
+| Inguinal / groin hernia | فتقی ژێر ڕان | الفتق الإربي | 🟡 **PROPOSED** — from Kurdish health-press phrasing «لە ژێر ڕاندا»; one tap to correct |
+| Umbilical hernia | فتقی ناوک | الفتق السرّي | ✅ native usage (Kurdish medical press) |
+| Incisional hernia | فتقی نەشتەرگەری | الفتق الندبي | ✅ native usage |
+| Ventral hernia | فتقی سک | فتق جداري/بطني | ✅ native usage |
+| Hiatal hernia | فتقی گەدە | الفتق الحجابي | ✅ native usage (different pathway, named in guide) |
+| Protrusion / lump | دەرپەڕیو (also گرێ per colorectal guide) | انتفاخ | ✅ native usage |
+| Surgical mesh | مێش | الشبك | 🟡 **PROPOSED** loanword — one tap to correct |
+| Hernia belt / truss | بەستنی پشتوێنی | الأحزمة والدعامات | ✅ native usage (never presented as a cure) |
+| Complications | لێکەوتەکان | المضاعفات | ✅ native usage |
+| Strangulated | خەستراو (kept "Strangulated" in Latin on first use) | مختنق | 🟡 KU gloss proposed |
+
 ## Arabic — current usage (no corrections received yet)
 
 | Concept | Current usage | Status |

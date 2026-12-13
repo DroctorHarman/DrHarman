@@ -13,11 +13,11 @@ import type { Lang } from "./i18n";
  * Titles and credentials use only ORCID-verified entries in lib/qualifications.ts.
  */
 
-export const CONDITION_SLUGS = ["gallbladder", "bariatric", "colorectal"] as const;
+export const CONDITION_SLUGS = ["gallbladder", "bariatric", "colorectal", "hernia"] as const;
 export type ConditionSlug = (typeof CONDITION_SLUGS)[number];
 
 export function isConditionSlug(value: string | undefined | null): value is ConditionSlug {
-  return value === "gallbladder" || value === "bariatric" || value === "colorectal";
+  return value === "gallbladder" || value === "bariatric" || value === "colorectal" || value === "hernia";
 }
 
 export type CareOption = { title: string; body: string };
@@ -1125,14 +1125,347 @@ const COLORECTAL: Record<Lang, ConditionCopy> = {
   },
 };
 
+const HERNIA: Record<Lang, ConditionCopy> = {
+  en: {
+    metaTitle: "Hernia Repair: Open & Laparoscopic (Keyhole) Surgery in Erbil | Dr. Harman",
+    metaDescription:
+      "Inguinal, umbilical, femoral and incisional hernia repair — open mesh and laparoscopic (keyhole) surgery at CMC Hospital, Koya St, Erbil with Dr. Harman Saber Nanekeli (FICMS-GS, FICS). Assessment first; the technique is tailored to your hernia.",
+    keywords: [
+      "hernia repair Erbil",
+      "inguinal hernia surgery Erbil",
+      "laparoscopic hernia Erbil",
+      "umbilical hernia Erbil",
+      "hernia mesh Erbil",
+    ],
+    eyebrow: "Hernia Surgery · Patient Guide",
+    h1: "Hernia Repair — Open & Laparoscopic (Keyhole) Surgery in Erbil",
+    lead:
+      "A hernia is a weakness or gap in the abdominal wall or groin through which fat or bowel pushes forward, forming a lump that often appears when you stand or strain. Hernias do not repair themselves — but not every hernia needs surgery today. Examination identifies the type, the urgency, and the repair (open or laparoscopic) that suits you.",
+    credentialNote: "Iraqi Board (FICMS-GS) · FICS · Senior Specialist in General & Laparoscopic Surgery",
+    overviewTitle: "What is a hernia?",
+    overview: [
+      "A hernia is a defect — a weak point or a true gap — in the muscle wall of the abdomen or groin. Fat, or a loop of bowel, pushes through it and forms a soft lump under the skin. It typically grows when you stand, cough or strain, and settles when you lie down.",
+      "The common types are groin (inguinal) hernias — the most frequent, especially in men — umbilical hernias around the navel, femoral hernias (more common in women), incisional hernias after previous abdominal surgery, and other abdominal wall hernias. A hiatal ('stomach') hernia is a different condition inside the chest and is managed on its own pathway.",
+      "Left alone, a hernia tends to stay the same or slowly enlarge; the wall gap does not close by itself. The reason to treat is risk as well as symptoms: a hernia can suddenly trap bowel (obstruction or strangulation), and that is a surgical emergency.",
+    ],
+    symptomsTitle: "When a consultation is worth booking",
+    symptomsLead: "Consider an assessment if one or more of these apply:",
+    symptoms: [
+      "A lump in the groin, around the navel or along a previous surgical scar — even if it goes back when you lie down.",
+      "Dragging, heaviness or pain at the lump with standing, coughing, sneezing or lifting.",
+      "A lump that used to shrink when lying down but now stays out, or has grown noticeably.",
+      "A previous hernia repair with a bulge returning in the same area.",
+      "Burning or pressure after meals with regurgitation (possible hiatal hernia — assessed on its own pathway), or uncertainty about any lump.",
+    ],
+    redFlagsTitle: "Urgent symptoms — seek emergency care",
+    redFlagsLead: "Groin and abdominal wall hernias are usually planned conditions — but treat these as emergencies:",
+    redFlags: [
+      "A lump that suddenly becomes hard and painful and cannot be pushed back in.",
+      "Severe pain at the lump with nausea or vomiting, abdominal swelling, or inability to pass stool or wind.",
+      "Redness, darkening or blistering of the skin over the lump, or extreme tenderness.",
+      "A groin lump with sudden testicular pain or swelling (this too needs same-day assessment).",
+      "Fever or a racing heartbeat alongside worsening lump pain.",
+    ],
+    redFlagsAction:
+      "A strangulated hernia — trapped bowel whose blood supply is cut off — is a surgical emergency where hours matter. Go to the hospital emergency department now; do not wait for clinic hours or WhatsApp replies, and do not repeatedly force the lump back.",
+    optionsTitle: "Care pathway: assessment first, technique tailored to you",
+    optionsLead:
+      "Surgery is the only definitive repair of an abdominal wall hernia — belts and trusses ease symptoms but do not cure the gap. The right technique depends on the site, size, whether it is bilateral or recurrent, and your health:",
+    options: [
+      {
+        title: "1. History, examination & ultrasound when needed",
+        body: "The examination usually identifies the hernia. Ultrasound helps when the lump is small or uncertain, when a femoral hernia is possible, or to compare the other side. Your cough, constipation, urinary or smoking history — drivers of recurrence — are reviewed too.",
+      },
+      {
+        title: "2. Open mesh repair (e.g. Lichtenstein)",
+        body: "The most common operation for a groin hernia: the gap is reinforced with mesh under local, regional or general anaesthesia as a tension-free repair with a long evidence base. What mesh means for you — including the small risk of chronic discomfort or a repair you can feel — is discussed openly before consent.",
+      },
+      {
+        title: "3. Laparoscopic (keyhole) repair — TEP/TAPP",
+        body: "For bilateral or recurrent groin hernias and selected umbilical/abdominal wall hernias: the repair is done through small ports behind the muscle wall, with less early pain and a faster return to work for many patients. It requires general anaesthesia and real laparoscopic experience — a core part of Dr. Harman's practice.",
+      },
+      {
+        title: "4. Tissue (non-mesh) repair & emergency situations",
+        body: "Shouldice-type suture repairs suit selected patients (young, small hernias, sport, informed preference or mesh concerns). In an emergency — strangulated or obstructed bowel — saving the bowel comes first; mesh is avoided in contaminated fields and the repair may be staged. The plan is explained at consent: benefits, wound care, recovery and recurrence compared openly.",
+      },
+    ],
+    prepareTitle: "What to bring & how to prepare",
+    prepareLead: "For your first CMC hernia visit:",
+    prepare: [
+      "A short history of the lump: when it appeared, how it changed, and what makes it ache or bulge.",
+      "Your medicines — especially blood-thinning medicines — and any previous abdominal or groin surgery reports.",
+      "Problems that drive hernias — long-standing cough, constipation, difficulty passing urine, smoking — so the cause can be treated too.",
+      "Your top questions about mesh, pain relief, recovery time, return to work or sport, and recurrence.",
+    ],
+    faqTitle: "Hernia questions patients ask",
+    faqs: [
+      {
+        q: "Can a hernia heal or be repaired without surgery?",
+        a: "The wall gap does not close on its own, so only surgery repairs it definitively. For a small, minimally troublesome groin hernia, watching safely is sometimes reasonable after assessment; belts and trusses can support symptoms in patients unfit for surgery — they are not a cure. Non-surgical 'shrinking' claims are not evidence-based.",
+      },
+      {
+        q: "Open or laparoscopic — which is better?",
+        a: "Neither is better for every hernia. Laparoscopic repair often suits bilateral, recurrent or selected abdominal wall hernias better (faster early recovery); open mesh repair is an excellent, well-proven choice for most first-time groin hernias. The honest match depends on examination findings and your health — the right procedure for your hernia beats the newest one.",
+      },
+      {
+        q: "Is mesh safe? Will I feel it?",
+        a: "Mesh reinforcement is the global standard and most patients have no long-term problem with it. A minority feel the mesh or develop chronic discomfort — a real but small risk that is discussed openly before consent, and non-mesh options exist for selected cases.",
+      },
+      {
+        q: "How is recovery? When can I work and exercise again?",
+        a: "Most groin repairs go home the same day; walking starts immediately. Desk work is often possible within days; lifting and sport are usually limited for several weeks, tailored to the repair and your job. Written guidance is given, and heavy-lifting timelines are discussed individually.",
+      },
+      {
+        q: "Can the hernia come back after repair?",
+        a: "Recurrence risk exists with every technique — lower with mesh, and lower still when cough, constipation and straining are treated. Expected recurrence is discussed openly at consent; a recurrent hernia can be repaired again, often laparoscopically.",
+      },
+      {
+        q: "What is a strangulated hernia?",
+        a: "It is when trapped bowel or fat has its blood supply cut off inside the hernia: a hard, very painful lump with nausea or vomiting that does not go back. It is a surgical emergency — go to the hospital immediately; the operation cannot wait for clinic hours.",
+      },
+    ],
+    ctaTitle: "Book an honest assessment",
+    ctaBody:
+      "Request a hernia consultation at CMC Private Hospital, Koya Street, Erbil. The booking form opens with this service preselected.",
+    whatsappPrefill:
+      "Hello Dr. Harman's clinic, I would like to request a hernia consultation appointment (via the hernia guide).",
+    schemaConditionName: "Hernia",
+    schemaConditionAlt: ["Inguinal hernia", "Umbilical hernia", "Femoral hernia", "Incisional hernia", "فتق", "فتقی ژێر ڕان", "فتقی ناوک"],
+    schemaProcedureName: "Hernia repair surgery",
+    schemaProcedureDescription:
+      "Open mesh, laparoscopic (TEP/TAPP) and tissue suture repair of groin and abdominal wall hernias, selected individually after clinical examination, with wound-care, activity and follow-up instructions.",
+    schemaBodyLocation: "Abdominal wall and groin",
+  },
+  ku: {
+    metaTitle: "چارەسەری فتق، بە شێوازی ئاسایی و بە نازوور (لاپرۆسکۆپ) | د. هەرمان صابر نانەکەلی",
+    metaDescription:
+      "فتقی ژێر ڕان، فتقی ناوک، فتقی نەشتەرگەری — چارەسەری بە مێش و بە نازوور (لاپرۆسکۆپ) لە نەخۆشخانەی تایبەتی CMC، شەقامی کۆیە، هەولێر لەگەڵ د. هەرمان صابر نانەکەلی (FICMS-GS، FICS). سەرەتا هەڵسەنگاندن؛ شێوازی چارەسەر بەپێی فتقەکەت دیار دەکرێت.",
+    keywords: [
+      "چارەسەری فتق هەولێر",
+      "فتقی ژێر ڕان هەولێر",
+      "نەشتەرگەری فتق بە نازوور هەولێر",
+      "فتقی ناوک هەولێر",
+      "مێشی فتق هەولێر",
+    ],
+    eyebrow: "نەشتەرگەری فتق · ڕێنمایی نەخۆش",
+    h1: "چارەسەری فتق — بە شێوازی ئاسایی و بە نازوور (لاپرۆسکۆپ)",
+    lead:
+      "فتق ئەوەیە کە بۆشاییەک یان لاکێشەیەک لە دیواری شیکم یان ژێر ڕاندا هەبێت و چەوری یان بەشێک لە ئەستەر بەهۆی ئەوەوە دەردەپەڕێتە دەرەوە و گرێیەک دروست دەکات کە زۆرجار کاتی وەستان یان زەبر دەردەکەوێت. فتق بەخۆی چاک نابێت — بەڵام هەموو فتقێک ئەمڕۆ پێویستی بە نەشتەرگەری نییە. پیشانە جۆری فتق، فورسی کار و شێوازی گونجاوی چارەسەر (کراوە یان نازوور) دیار دەکات.",
+    credentialNote: "بۆردی عێراقی (FICMS-GS) · FICS · پسپۆری نەشتەرگەری گشتی و نەشتەرگەری بە نازوور (لاپرۆسکۆپ)",
+    overviewTitle: "فتق چییە؟",
+    overview: [
+      "فتق بۆشاییەکی ڕاستەقینە یان لاکێشەیەکیە لە دیواری ماسولکەی شیکم یان ژێر ڕاندا. چەوری، یان گۆڵێک لە ئەستەر، بەهۆی ئەو بۆشایییەوە دەردەپەڕێت و گرێیەکی نەرم لە ژێر پەستدا دروست دەکات کە زۆرجار کاتی وەستان، کۆکە یان زەبر گەورەتر دەبێت و کاتی نوستن دەچێتەوە.",
+      "جۆرە باوەکان: فتقی ژێر ڕان (ناوچەی نێوان شیکم و ڕان) کە باوترین جۆرەیە، بەتایبەت لە پیاوان؛ فتقی ناوک لە دەوروبەری ناوک؛ فتقێکی تر نزیک ڕان کە لە ئافرەتاندا زیاترە؛ فتقی نەشتەرگەری پاش نەشتەرگەری پێشتر لە ناوچەی سک؛ و فتقی سک. فتقی گەدە جیاوازە و لە ناو سنگدا ڕوودەدات و ڕێگای چارەسەری جیاوازی هەیە.",
+      "بەبێ چارەسەر، فتق زۆرجار هەمان دەمێنێتەوە یان بە هێواشی گەورەتر دەبێت؛ ئەو لاکێشانەی دیوارەکە بەخۆی داخڵ نابێتەوە. هۆکاری چارەسەرکردن تەنها نیشانەکان نین، مەترسیش هەیە: فتق دەتوانێت بەناگەانی بەشێک لە ئەستەر بگرێت (لێکەوت یان خەستن)، کە ئەوە فریاکەوتنی نەشتەرگەرییە.",
+    ],
+    symptomsTitle: "کەی سەردانی نۆرینگە بەسوودە؟",
+    symptomsLead: "ئەگەر یەکێک یان زیاتر لەم دۆخانەت هەیە، هەڵسەنگاندن بکە:",
+    symptoms: [
+      "گرێ لە ژێر ڕان، لە دەوروبەری ناوک یان لەسەر برینی نەشتەرگەری پێشتر — تەنانەت ئەگەر کاتی نوستن دەچێتەوە.",
+      "کێشان، قورسی یان ئازار لە شوێنی گرێکە کاتی وەستان، کۆکە، پێکەنین یان زەبر.",
+      "گرێیەک کە پێشتر کاتی نوستن دەچوویەوە بەڵام ئێستا دەمێنێتەوە، یان بە شێوەیەکی سەرەکی گەورە بووە.",
+      "فتقی پێشتر چارەسەرکراوە و دووبارە دەرپەڕیویەک لە هەمان شوێن دەردەکەوێت.",
+      "سووزان یان فشار لەسەر سینگ دوای خواردن لەگەڵ گەڕانەوەی ژەم (لەوانەیە فتقی گەدە بێت — بە ڕێگایەکی جیاواز هەڵسەنگاندن دەکرێت)، یان دڵنیانەبوون لە هەر گرێیەک.",
+    ],
+    redFlagsTitle: "نیشانە فریاکەوتنییەکان — یەکسەر بڕۆ بۆ فریاکەوتنی",
+    redFlagsLead: "فتقی ژێر ڕان و فتقی دیواری شیکم بەزۆری بە پلان چارەسەر دەکرێن — بەڵام ئەمانە وەک فریاکەوتنی وەربگریت:",
+    redFlags: [
+      "گرێیەک کە بەناگەانی توند و ئازاردار دەبێت و ناتوانرێت بخرێتەوە.",
+      "ئازاری توند لە شوێنی گرێکە لەگەڵ دڵتێکچوون یان ڕشانەوە، وشکبوونی شیکم، یان نەتوانینی جوڵە یان باد.",
+      "سووربوونەوە، ڕەشبوونە یان تاپووشەی پەست لەسەر گرێکە، یان ئازاری زۆری لێهاتوو.",
+      "گرێیەکی ژێر ڕان لەگەڵ ئازار یان وشکبوونی ناگەانی هێلکەسک (ئەوەش پێویستی بە هەڵسەنگاندنی هەمان ڕۆژ هەیە).",
+      "تا یان خێرایی لێدانی دڵ لەگەڵ زیادبوونی ئازاری گرێکە.",
+    ],
+    redFlagsAction:
+      "فتقی خەستراو (Strangulated) — ئەستەری خەستراو کە خوێنگەیانی لەبەرچووە — فریاکەوتنی نەشتەرگەرییە کە کاتژمێر گرنگن: یەکسەر بڕۆ بۆ بەشی فریاکەوتنی نەخۆشخانە؛ چاوەڕێی کاتی نۆرینگە یان وەڵامی واتساپ مەکە، و زۆرجار مەیگەزێنەوە بۆ خستنەوەی گرێکە.",
+    optionsTitle: "ڕێڕەوی چارەسەر: سەرەتا هەڵسەنگاندن، پاشان شێوازی گونجاو",
+    optionsLead:
+      "نەشتەرگەری تەنها چارەسەری ڕاستەقینەی فتقی دیواری شیکمە — بەستنی پشتوێنی نیشانەکان کەم دەکاتەوە بەڵام بۆشایییەکە چاک ناکات. شێوازی گونجاو بەپێی شوێن، قەبارە، دوو لا بوون یان دووبارەبوونەوە و دۆخی تەندروستیت دیار دەکرێت:",
+    options: [
+      {
+        title: "١. مێژوو، پیشانە و سۆنار کاتێک پێویست بوو",
+        body: "پیشانەکە بەزۆری جۆری فتقەکە دیار دەکات. سۆنار کاتێک یارمەتیدەرە کە گرێکە بچووک یان نادیار بێت، یان لەوانەیە فتقێکی نزیک ڕان بێت، یان بۆ بەراوردکردنی لاکەی تر. مێژووی کۆکە، قەبووکردن، کێشەی بەڵگەکردن یان جگەرەکێشان — هۆکارەکانی دووبارەبوونەوە — لەگەڵدا هەڵسەنگاندن دەکرێن.",
+      },
+      {
+        title: "٢. چارەسەری کراوە بە مێش (Lichtenstein)",
+        body: "باوترین نەشتەرگەری بۆ فتقی ژێر ڕان: بۆشایییەکە بە مێش بە بێ دەستنیشانی زەبر (Tension-free) بەهۆی بێهوشی لوکاڵ، نائۆسی یان گشتی بەرز دەکرێتەوە، بە بنەمایەکی زۆر باڵا. ئەوەی مێش بۆت بەدەڵت — لەوانەیە ئازاری درێژخایەنی کەم یان هەستکردن بە مێشەکە — پێش دادەنرێتەوە بە ڕوونی باس دەکرێت.",
+      },
+      {
+        title: "٣. چارەسەری بە نازوور (لاپرۆسکۆپ) — TEP/TAPP",
+        body: "بۆ فتقی دوو یان چەند ژێر ڕان یان دووبارەبوونەوە و هەندێک فتقی ناوک/سک: چارەسەر بە چەند کونێکی بچووک لە پشتی ماسولکەکەوە ئەنجام دەدرێت، بە ئازاری کەمتری سەرەتا و گەڕانەوەی خێراتر بۆ کار بۆ زۆربەی نەخۆشەکان. پێویستی بە بێهوشی گشتییە و پێویستی بە ئەزموونی ڕاستەقینەی نازوورە — لە کاری ڕۆژانەی د. هەرماندایە.",
+      },
+      {
+        title: "٤. چارەسەری بەبێ مێش و دۆخی فریاکەوتنی",
+        body: "چارەسەری دەورکردنەوە بە دەست (Shouldice) بۆ هەندێک نەخۆشی هەڵبژێردراو (گەنج، فتقی بچووک، وەرزش، هەڵبژاردنی زانیاری یان نیگەرانی دەربارەی مێش) گونجاوە. لە فریاکەوتنیدا — ئەستەری خەستراو یان گیراو — ڕزگارکردنی ئەستەر سەرەتایە: مێش لە شوێنی پیسدا نایەکرێت و لەوانەیە چارەسەر بە دوو هەنگام ئەنجام بدرێت. پلانەکە لە کاتی دادەنرێتەوە ڕوون دەکرێتەوە: سوودەکان، چاودێری برین، چاکبوونەوە و مەترسی دووبارەبوونەوە بە ڕوونی بەراورد دەکرێن.",
+      },
+    ],
+    prepareTitle: "چی بەگەڵ ببهێنیت و چۆن ئامادە بیت",
+    prepareLead: "بۆ یەکەم سەردانی فتق لە CMC:",
+    prepare: [
+      "کورتەیەک لە مێژووی گرێکە: کەی دەردەکەوت، چۆن گۆڕیوە، و چی دەیخاتە ئازار یان دەیخاتە دەرەوە.",
+      "دەرمانەکانت — بەتایبەت دەرمانەکانی تەنککەرەوەی خوێن — و ڕاپۆرتی نەشتەرگەری پێشتری شیکم یان ژێر ڕان، ئەگەر هەبووە.",
+      "ئەو کێشانەی هۆکاری فتقن — کۆکەی درێژخایەن، قەبووکردن، ئاستەنگی لە بەڵگەکردن، جگەرەکێشان — تا ئەو هۆکارانەش چارەسەر بکرێن.",
+      "سەرەکییەکانت دەربارەی مێش، کەمکردنەوەی ئازار، ماوەی چاکبوونەوە، گەڕانەوە بۆ کار/وەرزش و دووبارەبوونەوە.",
+    ],
+    faqTitle: "پرسیارەکانی نەخۆش دەربارەی فتق",
+    faqs: [
+      {
+        q: "ئایا فتق بەبێ نەشتەرگەری چاک دەبێت؟",
+        a: "ئەو لاکێشانەی دیوارەکە بەخۆی داخڵ نابێتەوە، بۆیە تەنها نەشتەرگەری چارەسەری ڕاستەقینەیە. بۆ فتقێکی بچووکی ژێر ڕان کە کەم کێشە دروست دەکات، چاوەڕێکردنی ئاسایی لە دوای هەڵسەنگاندن هەندێک جار گونجاوە؛ بەستنی پشتوێنی بۆ ئەو نەخۆشانەی توانای نەشتەرگەریان نییە یارمەتیدەرە — بەڵام چارەسەر نییە. وادانەکانی دەربارەی «کەمکردنەوەی فتق بەبێ نەشتەرگەری» پشتگیری زانیارییان نییە.",
+      },
+      {
+        q: "کراوە یان نازوور — کام باشترە؟",
+        a: "هیچیان بۆ هەموو فتقێک باشتر نییە. چارەسەری نازوور زۆرجار بۆ فتقی دوو لا یان دووبارەبوونەوە و هەندێک فتقی دیواری شیکم گونجاوترە (چاکبوونەوەی خێرای سەرەتا)؛ چارەسەری کراوە بە مێش هەڵبژاردنێکی نایاب و پشتگیریکراوە بۆ زۆربەی فتقی یەکەمجاری ژێر ڕان. گونجاوبوونی ڕاستەقینە بەپێی ئەنجامی پیشانە و تەندروستیت دیار دەبێت — شێوازی گونجاو بۆ فتقەکەت باشترە لە نووترین شێواز.",
+      },
+      {
+        q: "ئایا مێش ئاساییە؟ ئەی هەست بەو دەکەم؟",
+        a: "بەرزکردنەوە بە مێش ئاساییی نێودەوڵەتییە و زۆربەی نەخۆشان هیچ کێشەیەکی درێژمەودەتیان لەگەڵ نییە. کەمێک لە نەخۆشان هەست بە مێشەکە دەکەن یان ئازاری درێژخایەنیان دروست دەبێت — مەترسییەکی ڕاستەقینەی بچووک کە پێش دادەنرێتەوە بە ڕوونی باس دەکرێت، و بۆ هەندێک دۆخ هەڵبژاردنی بەبێ مێش هەیە.",
+      },
+      {
+        q: "چاکبوونەوە چۆنە؟ کەی دەتوانم بگەڕێمەوە بۆ کار و وەرزش؟",
+        a: "زۆربەی چارەسەری ژێر ڕان هەمان ڕۆژ دەچێتەوە ماڵەوە؛ پیاسپەران هەر سەرەتا دەستپێدەکات. کاری دانیشتوو زۆرجار لە چەند ڕۆژێکدا گونجاوە؛ زەبر و وەرزش زۆرجار بۆ چەند هەفتەیەک سنووردار دەکرێن، بەپێی شێوازی چارەسەر و کارەکەت. ڕێنمایی نووسراو دەدرێت، و ماوەی زەبری قورس بە تایبەتی باس دەکرێت.",
+      },
+      {
+        q: "ئایا فتق دووبارە دەبێتەوە؟",
+        a: "مەترسی دووبارەبوونەوە لە هەموو شێوازێکدا هەیە — بە مێش کەمترە، و کاتێک کۆکە، قەبووکردن و زەبر چارەسەر بکرێن کەمتریش دەبێت. ئەو مەترسییە لە کاتی دادەنرێتەوە بە ڕوونی باس دەکرێت؛ فتقی دووبارەبووەوەش دەکرێت دووبارە چارەسەر بکرێت، زۆرجار بە نازوور.",
+      },
+      {
+        q: "فتقی خەستراو (Strangulated) چییە؟",
+        a: "کاتێک ئەستەر یان چەوری خەستراو لە ناو فتقەکەدا خوێنگەیانی لەبەردەچێت: گرێیەکی توند و زۆر ئازاردار لەگەڵ دڵتێکچوون یان ڕشانەوە کە ناکرێتەوە. ئەوە فریاکەوتنی نەشتەرگەرییە — یەکسەر بڕۆ بۆ نەخۆشخانە؛ نەشتەرگەرییەکە ناتوانێت چاوەڕێی کاتی نۆرینگە بکات.",
+      },
+    ],
+    ctaTitle: "هەڵسەنگاندنی ڕاستەقینە بکە",
+    ctaBody:
+      "داواکردنی نۆرەی فتق لە نەخۆشخانەی تایبەتی CMC، شەقامی کۆیە، هەولێر. فۆڕمی نۆرە بە هەڵبژاردنی ئەم خزمەتگوزارییە دەکرێتەوە.",
+    whatsappPrefill: "سڵاو نۆرینگەی د. هەرمان، دەمەوێت نۆرەیەکی هەڵسەنگاندنی فتق داوا بکەم (بە هۆی ڕێنمایی فتق).",
+    schemaConditionName: "Hernia",
+    schemaConditionAlt: ["Inguinal hernia", "Umbilical hernia", "Femoral hernia", "Incisional hernia", "فتق", "فتقی ژێر ڕان", "فتقی ناوک"],
+    schemaProcedureName: "Hernia repair surgery",
+    schemaProcedureDescription:
+      "Open mesh, laparoscopic (TEP/TAPP) and tissue suture repair of groin and abdominal wall hernias, selected individually after clinical examination, with wound-care, activity and follow-up instructions.",
+    schemaBodyLocation: "Abdominal wall and groin",
+  },
+  ar: {
+    metaTitle: "إصلاح الفتوق: الجراحة المفتوحة وبالمنظار في أربيل | د. هرمان",
+    metaDescription:
+      "إصلاح الفتق الإربي والسرّي والفخذي والندبي — الجراحة بالشبك وبالمنظار في مستشفى CMC، شارع كويه، أربيل مع د. هرمان صابر نانكلي (FICMS-GS، FICS). الفحص أولاً؛ تُختار التقنية وفق حالتك.",
+    keywords: [
+      "إصلاح الفتق أربيل",
+      "جراحة الفتق الإربي أربيل",
+      "الفتق بالمنظار أربيل",
+      "الفتق السرّي أربيل",
+      "شبك الفتق أربيل",
+    ],
+    eyebrow: "جراحة الفتوق · دليل المريض",
+    h1: "إصلاح الفتوق — الجراحة المفتوحة وبالمنظار في أربيل",
+    lead:
+      "الفتق ضعف أو فجوة في جدار البطن أو الفخذ يبرز عبرها دهون أو أمعاء على شكل انتفاخ يظهر غالباً عند الوقوف أو التحمّل. الفتوق لا تلتئم من تلقاء نفسها — لكن ليس كل فتق يحتاج جراحة اليوم. الفحص يحدد النوع والإلحاح والتقنية المناسبة (مفتوحة أو بالمنظار).",
+    credentialNote: "البورد العراقي (FICMS-GS) · FICS · أخصائي أول في الجراحة العامة والجراحة بالمنظار",
+    overviewTitle: "ما هو الفتق؟",
+    overview: [
+      "الفتق عيب — نقطة ضعف أو فجوة حقيقية — في عضلة جدار البطن أو منطقة الفخذ. تبرز عبرها دهون أو حلقة من الأمعاء مكوّنة انتفاخاً ليناً تحت الجلد يكبر عادةً عند الوقوف أو السعال أو التحمّل ويستقر عند الاستلقاء.",
+      "الأنواع الشائعة: الفتق الإربي (في منطقة الفخذ) وهو الأشيع خاصةً عند الرجال، والفتق السرّي حول السرة، والفتق الفخذي (أكثر عند النساء)، والفتق الندبي بعد جراحات البطن السابقة، وفتوق جدار البطن الأخرى. أما الفتق الحجابي (فتق المعدة) فحالة مختلفة داخل الصدر وتُعالج بمسار مختلف.",
+      "إذا ترك الفتق فإما أن يبقى كما هو أو يتضخم ببطء؛ الفجوة في الجدار لا تلتئم من تلقاء نفسها. سبب العلاج هو المخاطر أيضاً وليس الأعراض فقط: قد يحبس الفتق أمعاءً فجأة (انغلاق أو اختناق)، وهذه حالة طارئة جراحية.",
+    ],
+    symptomsTitle: "متى يستحق الحجز استشارة؟",
+    symptomsLead: "فكّر في الفحص إذا كان واحداً أو أكثر مما يلي ينطبق عليك:",
+    symptoms: [
+      "انتفاخ في الفخذ أو حول السرة أو على أثر جرح جراحة سابقة — حتى لو كان يعود عند الاستلقاء.",
+      "شعور بالشدّ أو الثقل أو الألم عند الانتفاخ مع الوقوف أو السعال أو العطس أو رفع الأثقال.",
+      "انتفاخ كان يصغر عند الاستلقاء لكنه يبقى الآن بارزاً أو كبر بشكل ملحوظ.",
+      "إصلاح فتق سابق مع عودة انتفاخ في المنطقة نفسها.",
+      "حرقة أو ضغط بعد الأكل مع ارتجاع (قد يكون فتقاً حجابياً — يُقيَّم بمسار خاص)، أو التشكّك في أي انتفاخ.",
+    ],
+    redFlagsTitle: "علامات تستدعي الطوارئ",
+    redFlagsLead: "فتوق الفخذ وجدار البطن تُعالج غالباً بجراحة مخططة — لكن عامل هذه العلامات على أنها طوارئ:",
+    redFlags: [
+      "انتفاخ يصبح فجأة صلباً ومؤلماً ولا يمكن إعادته إلى مكانه.",
+      "ألم شديد عند الانتفاخ مع غثيان أو قيء، أو انتفاخ البطن، أو عدم القدرة على إخراج الغاز أو البراز.",
+      "احمرار أو اسمرار أو تقرّح الجلد فوق الانتفاخ، أو ألم شديد عند اللمس.",
+      "انتفاخ في الفخذ مع ألم أو تورّم مفاجئ في الخصية (يحتاج أيضاً تقييماً في اليوم نفسه).",
+      "حمّى أو تسارع ضربات القلب مع تزايد ألم الانتفاخ.",
+    ],
+    redFlagsAction:
+      "الفتق المختنق — أمعاء محبوسة يُقطع عنها الدم — حالة طارئة جراحية تُعدّ فيها الساعات بالدقائق. اذهب إلى قسم الطوارئ في المستشفى الآن؛ لا تنتظر موعد العيادة أو ردّ واتساب، ولا تُعد الانتفاخ إلى الداخل بالقوة مراراً.",
+    optionsTitle: "مسار العلاج: الفحص أولاً، والتقنية وفق حالتك",
+    optionsLead:
+      "الجراحة هي الإصلاح الوحيد الحاسم لفتق جدار البطن — الأحزمة والدعامات تُخفّف الأعراض ولا تُصلح الفجوة. تعتمد التقنية المناسبة على المكان والحجم وكون الفتق ثنائياً أو عائداً وعلى صحتك:",
+    options: [
+      {
+        title: "١. التاريخ المرضي والفحص والسونار عند الحاجة",
+        body: "يحدد الفحص عادةً نوع الفتق. يساعد السونار عندما يكون الانتفاخ صغيراً أو غير مؤكد، أو عند احتمال فتق فخذي، أو للمقارنة مع الجانب الآخر. تُراجع أيضاً أسباب السعال والإمساك وصعوبة التبول والتدخين — محرّكات العود.",
+      },
+      {
+        title: "٢. الإصلاح المفتوح بالشبك (مثل Lichtenstein)",
+        body: "العملية الأكثر شيوعاً لفتق الفخذ: تُعزَّز الفجوة بالشبك تحت تخدير موضعي أو إقليمي أو عام، بإصلاح بلا شدّ (Tension-free) وسجلّ أدلة طويل. ما يعنيه الشبك لك — بما في ذلك خطر الألم المزمن الصغير أو الشعور بالإصلاح — يُناقش بوضوح قبل الموافقة.",
+      },
+      {
+        title: "٣. الإصلاح بالمنظار — TEP/TAPP",
+        body: "للفتق الثنائي أو العائد في الفخذ وبعض فتوق السرّي وجدار البطن: الإصلاح يتم عبر منافذ صغيرة خلف العضلة، بألم أقل في البداية وعودة أسرع للعمل لكثير من المرضى. يتطلب تخديراً عاماً وخبرة منظار حقيقية — وهو جزء أساسي من ممارسة د. هرمان.",
+      },
+      {
+        title: "٤. الإصلاح بدون شبك وفي حالات الطوارئ",
+        body: "إصلاحات الغرز (مثل Shouldice) تناسب حالات مختارة (شباب، فتق صغير، رياضة، تفضيل مستنير أو تحفّظ على الشبك). في الطوارئ — أمعاء مختنقة أو محبوسة — إنقاذ الأمعاء يأتي أولاً؛ يُتجنّب الشبك في الحقول الملوّثة وقد يكون الإصلاح على مراحل. يُشرح الخطة عند الموافقة: الفوائد والعناية بالجرح والتعافي وخطر العود تُقارن بوضوح.",
+      },
+    ],
+    prepareTitle: "ماذا تحضر وكيف تستعد؟",
+    prepareLead: "لزيارتك الأولى للفتق في CMC:",
+    prepare: [
+      "ملخص تاريخ الانتفاخ: متى ظهر، وكيف تغيّر، ومتى يؤلم أو يبرز.",
+      "أدويةك — خاصة مميعات الدم — وتقارير جراحات البطن أو الفخذ السابقة إن وُجدت.",
+      "المساهمات المسببة — السعال المزمن، الإمساك، صعوبة التبول، التدخين — لتُعالج هي أيضاً.",
+      "أهم أسئلتك عن الشبك، تسكين الألم، مدة التعافي، العودة للعمل أو الرياضة، وخطر العود.",
+    ],
+    faqTitle: "أسئلة المرضى عن الفتوق",
+    faqs: [
+      {
+        q: "هل يلتئم الفتق بدون جراحة؟",
+        a: "الفجوة في الجدار لا تلتئم من تلقاء نفسها، لذا الجراحة وحدها هي الإصلاح الحاسم. لفتق فخذي صغير قليل الأعراض، أحياناً يكون المراقبة الآمنة معقولة بعد التقييم؛ الأحزمة والدعامات تُخفّف الأعراض لمرضى غير صالحين للجراحة — وهي ليست علاجاً. ادّعاءات «تصغير» الفتق بدون جراحة لا تستند إلى أدلة.",
+      },
+      {
+        q: "المفتوح أم بالمنظار — أيهما أفضل؟",
+        a: "لا أحد منهما أفضل لكل فتق. الإصلاح بالمنظار غالباً أنسب للفتق الثنائي أو العائد وبعض فتوق جدار البطن (تعافٍ أبكر أسرع)؛ والإصلاح المفتوح بالشبك خيار ممتاز ومثبَت لأغلب فتوق الفخذ الأولى. المطابقة الصادقة تعتمد على نتائج الفحص وصحتك — الإصلاح المناسب لفتقك أفضل من أحدث تقنية.",
+      },
+      {
+        q: "هل الشبك آمن؟ وهل سأشعر به؟",
+        a: "تعزيز الشبك هو المعيار العالمي ومعظم المرضى لا يعانون منه مشكلة طويلة الأمد. أقلية تشعر بالشبك أو تصاب بألم مزمن — خطر حقيقي صغير يُناقش بوضوح قبل الموافقة، وخيارات بدون شبك متاحة لحالات مختارة.",
+      },
+      {
+        q: "كيف يكون التعافي؟ متى أعود للعمل والرياضة؟",
+        a: "معظم إصلاحات الفخذ تعود للمنزل في اليوم نفسه؛ المشي يبدأ فوراً. العمل المكتبي غالباً ممكن خلال أيام؛ الرفع والرياضة تُقيَّد عادةً لأسابيع، وفق الإصلاح وعملك. تُعطى إرشادات مكتوبة، ومدة الرفع الثقيل تُناقش بشكل فردي.",
+      },
+      {
+        q: "هل يمكن أن يعود الفتق بعد الإصلاح؟",
+        a: "خطر العود موجود مع كل تقنية — أقل مع الشبك، وأقل عند علاج السعال والإمساك والتحمّل. يُناقش خطر العود المتوقع بوضوح عند الموافقة؛ ويمكن إصلاح الفتق العائد مرة أخرى، غالباً بالمنظار.",
+      },
+      {
+        q: "ما هو الفتق المختنق؟",
+        a: "هو انحباس أمعاء أو دهون داخل الفتق مع انقطاع ترويته: انتفاخ صلب ومؤلم جداً مع غثيان أو قيء لا يعود إلى مكانه. حالة طارئة جراحية — اذهب إلى المستشفى فوراً؛ العملية لا تحتمل انتظار موعد العيادة.",
+      },
+    ],
+    ctaTitle: "احجز تقييماً صادقاً",
+    ctaBody:
+      "اطلب استشارة للفتق في مستشفى CMC الأهلي، شارع كويه، أربيل. يفتح نموذج الحجز مع تحديد هذه الخدمة مسبقاً.",
+    whatsappPrefill: "مرحباً عيادة د. هرمان، أودّ طلب موعد استشارة للفتق (عبر دليل الفتوق).",
+    schemaConditionName: "Hernia",
+    schemaConditionAlt: ["Inguinal hernia", "Umbilical hernia", "Femoral hernia", "Incisional hernia", "فتق", "الفتق الإربي", "الفتق السرّي"],
+    schemaProcedureName: "Hernia repair surgery",
+    schemaProcedureDescription:
+      "Open mesh, laparoscopic (TEP/TAPP) and tissue suture repair of groin and abdominal wall hernias, selected individually after clinical examination, with wound-care, activity and follow-up instructions.",
+    schemaBodyLocation: "Abdominal wall and groin",
+  },
+};
+
 export const CONDITIONS: Record<ConditionSlug, Record<Lang, ConditionCopy>> = {
   gallbladder: GALLBLADDER,
   bariatric: BARIATRIC,
   colorectal: COLORECTAL,
+  hernia: HERNIA,
 };
 
 export const OTHER_CONDITION: Record<ConditionSlug, ConditionSlug> = {
   gallbladder: "bariatric",
   bariatric: "gallbladder",
-  colorectal: "gallbladder",
+  colorectal: "hernia",
+  hernia: "colorectal",
 };
