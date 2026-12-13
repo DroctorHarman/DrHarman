@@ -12,6 +12,9 @@ generators (site copy, brand kit, scripts, ads, decks) MUST use these terms.
 | "Save this post" (social CTA) | **هەلیگرە لای خۆت** ("keep it with yourself") | پاشەکەوت بکە · پاشەکەوتی بکە · خۆی پاشەکەوت بکە | 2026-12-13 | Fixed imperative CTA — use verbatim, don't re-inflect |
 | "Save/share this post" combined CTA | **هەلیگرە لای خۆت یان بینێرە بۆ کەسێکی خێزانەکەت** | ئەم پۆستە پاشەکەوت بکە یان بینێرە… | 2026-12-13 | Carousel-1 slide 5, regenerated |
 | "Keep this post…" (gerund sentence) | **ئەم پۆستە هەلیگرە لای خۆت — …** | پاشەکەوتکردنی ئەم پۆستە… | 2026-12-13 | Carousel-2 slide 5, regenerated |
+| "Keeping results after surgery" | **ئەنجامەکانی پاش نەشتەرگەری، لای خۆت هەلبگرە** | پاشەکەوت · پاشەکەوتکردنی (maintenance sense) | 2026-12-13 | Round-2 verbatim; spelling variant هەلبگرە/هەلیگرە recorded below |
+| Professional title (intro statements) | **د. هەرمان صابر نانەکەلی — پسپۆری نەشتەرگەری گشتی و نەشتەرگەری بە نازوور (لاپرۆسکۆپ) لە هەولێر** | پسپۆڕی باڵای نەشتەرگەری گشتی و لاپاراسکۆپی… (old phrasing, in intro statements) | 2026-12-13 | Round-3 verbatim («پسپۆری» plain ر; «نەشتەرگەری بە نازوور (لاپرۆسکۆپ)»). Badge lists / passing mentions unchanged per "the rest is okay" |
+| Credential line (intro statements) | **پزیشکی پسپۆری نەشتەرگەری، خاوەن بۆردی عێراقی (FICMS-GS)، و هاوەڵی کۆلێژی نێودەوڵەتی نەشتەرگەران (FICS)** | نەشتەرگەری خاوەنی بۆردی عێراقی… (old opening) | 2026-12-13 | Round-3 verbatim. He typed «FICMS - GS»; kept **FICMS-GS** (the form in the endorsed design + all credential records) — one tap to switch |
 
 ## Arabic — current usage (no corrections received yet)
 
@@ -28,7 +31,12 @@ generators (site copy, brand kit, scripts, ads, decks) MUST use these terms.
    Note: two spellings of the keep-verb were given by Dr. Harman in different messages —
    «هەلیگرە» (round 1, save-post CTA) and «هەلبگرە» (round 2, keep-results sentence).
    Both kept verbatim in their own contexts; if one spelling should be unified, say the word.
-2. Full AR + KU review of all remaining strings — `docs/atlas-md/phase-1/REVIEW-CHECKLIST.md`.
+2. ~~Full AR + KU review of all remaining strings~~ — **KU: ✅ CONFIRMED 2026-12-13 (round 3)**:
+   Dr. Harman reviewed and wrote «the rest is okay, and correct» — only the professional
+   intro (title + credential line) was corrected (rows 5–6 above, applied everywhere).
+   **AR review still pending** — `docs/atlas-md/phase-1/REVIEW-CHECKLIST.md`.
+3. KU intro spelling detail: «پسپۆری» (his spelling, plain ر) vs corpus «پسپۆڕی» (dotted ڕ)
+   in badge lists/qualifications records — kept both contexts as given; one tap to unify.
 
 ## RULE (COMPLIANCE-SENTINEL / TRANSLATION-BRIDGE)
 
