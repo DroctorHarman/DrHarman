@@ -16,7 +16,7 @@ below and the review process.
 | "Save this post" (social CTA) | **هەلیگرە لای خۆت** ("keep it with yourself") | پاشەکەوت بکە · پاشەکەوتی بکە · خۆی پاشەکەوت بکە | 2026-12-13 | Fixed imperative CTA — use verbatim, don't re-inflect |
 | "Save/share this post" combined CTA | **هەلیگرە لای خۆت یان بینێرە بۆ کەسێکی خێزانەکەت** | ئەم پۆستە پاشەکەوت بکە یان بینێرە… | 2026-12-13 | Carousel-1 slide 5, regenerated |
 | "Keep this post…" (gerund sentence) | **ئەم پۆستە هەلیگرە لای خۆت — …** | پاشەکەوتکردنی ئەم پۆستە… | 2026-12-13 | Carousel-2 slide 5, regenerated |
-| "Keeping results after surgery" | **ئەنجامەکانی پاش نەشتەرگەری، لای خۆت هەلبگرە** | پاشەکەوت · پاشەکەوتکردنی (maintenance sense) | 2026-12-13 | Round-2 verbatim; spelling variant هەلبگرە/هەلیگرە recorded below |
+| "Keeping results after surgery" | **ئەنجامەکانی پاش نەشتەرگەری، لای خۆت هەلیگرە** | پاشەکەوت · پاشەکەوتکردنی (maintenance sense) | 2026-12-13 | Round-2 verbatim; spelling unified to «هەلیگرە» per Dr. Harman (round 7) |
 | Professional title (intro statements) | **د. هەرمان صابر نانەکەلی — پسپۆری نەشتەرگەری گشتی و نەشتەرگەری بە نازوور (لاپرۆسکۆپ) لە هەولێر** | پسپۆڕی باڵای نەشتەرگەری گشتی و لاپاراسکۆپی… (old phrasing, in intro statements) | 2026-12-13 | Round-3 verbatim («پسپۆری» plain ر; «نەشتەرگەری بە نازوور (لاپرۆسکۆپ)»). Badge lists / passing mentions unchanged per "the rest is okay" |
 | Credential line (intro statements) | **پزیشکی پسپۆری نەشتەرگەری، خاوەن بۆردی عێراقی (FICMS-GS)، و هاوەڵی کۆلێژی نێودەوڵەتی نەشتەرگەران (FICS)** | نەشتەرگەری خاوەنی بۆردی عێراقی… (old opening) | 2026-12-13 | Round-3 verbatim. He typed «FICMS - GS»; kept **FICMS-GS** (the form in the endorsed design + all credential records) — one tap to switch |
 | Colorectal/anal service card — title | **چارەسەری کێشەکانی کۆم و رێکە، بە شێوازی ئاسایی و بە لەیزەر** | چارەسەری ڕیخۆڵەی کۆتایی بە لەیزەر | 2026-12-13 | Round-4 verbatim |
@@ -31,13 +31,13 @@ below and the review process.
 | Concept | KU (usage) | AR (MT + review pending) | Status |
 |---|---|---|---|
 | Hernia | فتق («چارەسەری فتق» = his service card, established) | فتق / الفتوق | ✅ established (card) |
-| Inguinal / groin hernia | فتقی ژێر ڕان | الفتق الإربي | 🟡 **PROPOSED** — from Kurdish health-press phrasing «لە ژێر ڕاندا»; one tap to correct |
+| Inguinal / groin hernia | **فتقی سەرمیزەلان** (Dr. Harman's term; earlier proposal «فتقی ژێر ڕان» superseded) | الفتق الإربي | ✅ **APPROVED round 7** |
 | Umbilical hernia | فتقی ناوک | الفتق السرّي | ✅ native usage (Kurdish medical press) |
 | Incisional hernia | فتقی نەشتەرگەری | الفتق الندبي | ✅ native usage |
 | Ventral hernia | فتقی سک | فتق جداري/بطني | ✅ native usage |
 | Hiatal hernia | فتقی گەدە | الفتق الحجابي | ✅ native usage (different pathway, named in guide) |
 | Protrusion / lump | دەرپەڕیو (also گرێ per colorectal guide) | انتفاخ | ✅ native usage |
-| Surgical mesh | مێش | الشبك | 🟡 **PROPOSED** loanword — one tap to correct |
+| Surgical mesh | **مێش و شەبەکە** (both correct) | الشبك | ✅ **APPROVED round 7** |
 | Hernia belt / truss | بەستنی پشتوێنی | الأحزمة والدعامات | ✅ native usage (never presented as a cure) |
 | Complications | لێکەوتەکان | المضاعفات | ✅ native usage |
 | Strangulated | خەستراو (kept "Strangulated" in Latin on first use) | مختنق | 🟡 KU gloss proposed |
@@ -49,14 +49,28 @@ below and the review process.
 | Ultrasound | السونار | ✅ unchanged — no objection raised (review pending with full AR pass) |
 | Save the post | احفظ المنشور | ✅ unchanged — review pending with full AR pass |
 
+## ✅ ROUND 7 resolutions (2026-12-13, Dr. Harman verbatim — authoritative)
+
+| Concept | Ruling | Applied |
+|---|---|---|
+| Inguinal / groin hernia | **«فتقی سەرمیزەلان»** (his term) — proposal «فتقی ژێر ڕان» superseded | hernia guide KU ×7 sites |
+| Surgical mesh | **«شەبەکە» یان «مێش» — both are correct** | hernia guide KU (مێش (شەبەکە)) |
+| Keep-verb spelling | **«هەلیگرە» is THE correct one** — «هەلبگرە» superseded | unified everywhere |
+| هاوەل / هاوەڵ (transplant line vs FICS line) | **Both of them are correct** — no unification needed; keep each verbatim in its context | question closed, zero changes |
+| Degrees | **FMAS — never CMAS** (repo already FMAS-only; rule locked for all future materials) | rule row below |
+| Mesh quality statement | "we usually do hernia repair using best available quality mesh, according to the international standards... for both open and laparoscopic surgeries" | hernia guide option 2 + mesh FAQ ×3 locales |
+
+| Rule | Canonical | Never use | Date | Note |
+|---|---|---|---|---|
+| FMAS degree | **FMAS** | CMAS | 2026-12-13 | Dr. Harman: "FMAS and not CMAS, in the degrees" |
+
 ## 🟡 OPEN QUESTIONS for Dr. Harman's full review (flagged, NOT changed)
 
 1. ~~**"Maintenance / keeping results" sense of پاشەکەوت**~~ — ✅ **RESOLVED 2026-12-13**
    (round 2): Dr. Harman's approved phrasing is
-   **«ئەنجامەکانی پاش نەشتەرگەری، لای خۆت هەلبگرە»** — applied to both IG script lines.
-   Note: two spellings of the keep-verb were given by Dr. Harman in different messages —
-   «هەلیگرە» (round 1, save-post CTA) and «هەلبگرە» (round 2, keep-results sentence).
-   Both kept verbatim in their own contexts; if one spelling should be unified, say the word.
+   **«ئەنجامەکانی پاش نەشتەرگەری، لای خۆت هەلیگرە»** — applied to both IG script lines.
+   ✅ **SPELLING RESOLVED 2026-12-13 (round 7): «هەلیگرە» is THE correct one** —
+   the «هەلبگرە» variant is superseded; unified everywhere (site docs, IG scripts, glossary).
 2. ~~Full AR + KU review of all remaining strings~~ — **KU: ✅ CONFIRMED 2026-12-13 (round 3)**:
    Dr. Harman reviewed and wrote «the rest is okay, and correct» — only the professional
    intro (title + credential line) was corrected (rows 5–6 above, applied everywhere).

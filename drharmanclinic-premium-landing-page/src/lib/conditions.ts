@@ -1178,7 +1178,7 @@ const HERNIA: Record<Lang, ConditionCopy> = {
       },
       {
         title: "2. Open mesh repair (e.g. Lichtenstein)",
-        body: "The most common operation for a groin hernia: the gap is reinforced with mesh under local, regional or general anaesthesia as a tension-free repair with a long evidence base. What mesh means for you — including the small risk of chronic discomfort or a repair you can feel — is discussed openly before consent.",
+        body: "The most common operation for a groin hernia: the gap is reinforced with mesh under local, regional or general anaesthesia as a tension-free repair with a long evidence base. What mesh means for you — including the small risk of chronic discomfort or a repair you can feel — is discussed openly before consent. We usually perform hernia repair — both open and laparoscopic — using the best available quality mesh, according to international standards.",
       },
       {
         title: "3. Laparoscopic (keyhole) repair — TEP/TAPP",
@@ -1209,7 +1209,7 @@ const HERNIA: Record<Lang, ConditionCopy> = {
       },
       {
         q: "Is mesh safe? Will I feel it?",
-        a: "Mesh reinforcement is the global standard and most patients have no long-term problem with it. A minority feel the mesh or develop chronic discomfort — a real but small risk that is discussed openly before consent, and non-mesh options exist for selected cases.",
+        a: "Mesh reinforcement is the global standard and most patients have no long-term problem with it. A minority feel the mesh or develop chronic discomfort — a real but small risk that is discussed openly before consent, and non-mesh options exist for selected cases. We usually perform hernia repair — both open and laparoscopic — using the best available quality mesh, according to international standards.",
       },
       {
         q: "How is recovery? When can I work and exercise again?",
@@ -1230,7 +1230,7 @@ const HERNIA: Record<Lang, ConditionCopy> = {
     whatsappPrefill:
       "Hello Dr. Harman's clinic, I would like to request a hernia consultation appointment (via the hernia guide).",
     schemaConditionName: "Hernia",
-    schemaConditionAlt: ["Inguinal hernia", "Umbilical hernia", "Femoral hernia", "Incisional hernia", "فتق", "فتقی ژێر ڕان", "فتقی ناوک"],
+    schemaConditionAlt: ["Inguinal hernia", "Umbilical hernia", "Femoral hernia", "Incisional hernia", "فتق", "فتقی سەرمیزەلان", "فتقی ناوک"],
     schemaProcedureName: "Hernia repair surgery",
     schemaProcedureDescription:
       "Open mesh, laparoscopic (TEP/TAPP) and tissue suture repair of groin and abdominal wall hernias, selected individually after clinical examination, with wound-care, activity and follow-up instructions.",
@@ -1239,13 +1239,13 @@ const HERNIA: Record<Lang, ConditionCopy> = {
   ku: {
     metaTitle: "چارەسەری فتق، بە شێوازی ئاسایی و بە نازوور (لاپرۆسکۆپ) | د. هەرمان صابر نانەکەلی",
     metaDescription:
-      "فتقی ژێر ڕان، فتقی ناوک، فتقی نەشتەرگەری — چارەسەری بە مێش و بە نازوور (لاپرۆسکۆپ) لە نەخۆشخانەی تایبەتی CMC، شەقامی کۆیە، هەولێر لەگەڵ د. هەرمان صابر نانەکەلی (FICMS-GS، FICS). سەرەتا هەڵسەنگاندن؛ شێوازی چارەسەر بەپێی فتقەکەت دیار دەکرێت.",
+      "فتقی سەرمیزەلان، فتقی ناوک، فتقی نەشتەرگەری — چارەسەری بە مێش (شەبەکە) و بە نازوور (لاپرۆسکۆپ) لە نەخۆشخانەی تایبەتی CMC، شەقامی کۆیە، هەولێر لەگەڵ د. هەرمان صابر نانەکەلی (FICMS-GS، FICS). سەرەتا هەڵسەنگاندن؛ شێوازی چارەسەر بەپێی فتقەکەت دیار دەکرێت.",
     keywords: [
       "چارەسەری فتق هەولێر",
-      "فتقی ژێر ڕان هەولێر",
+      "فتقی سەرمیزەلان هەولێر",
       "نەشتەرگەری فتق بە نازوور هەولێر",
       "فتقی ناوک هەولێر",
-      "مێشی فتق هەولێر",
+      "مێش و شەبەکەی فتق هەولێر",
     ],
     eyebrow: "نەشتەرگەری فتق · ڕێنمایی نەخۆش",
     h1: "چارەسەری فتق — بە شێوازی ئاسایی و بە نازوور (لاپرۆسکۆپ)",
@@ -1255,7 +1255,7 @@ const HERNIA: Record<Lang, ConditionCopy> = {
     overviewTitle: "فتق چییە؟",
     overview: [
       "فتق بۆشاییەکی ڕاستەقینە یان لاکێشەیەکیە لە دیواری ماسولکەی شیکم یان ژێر ڕاندا. چەوری، یان گۆڵێک لە ئەستەر، بەهۆی ئەو بۆشایییەوە دەردەپەڕێت و گرێیەکی نەرم لە ژێر پەستدا دروست دەکات کە زۆرجار کاتی وەستان، کۆکە یان زەبر گەورەتر دەبێت و کاتی نوستن دەچێتەوە.",
-      "جۆرە باوەکان: فتقی ژێر ڕان (ناوچەی نێوان شیکم و ڕان) کە باوترین جۆرەیە، بەتایبەت لە پیاوان؛ فتقی ناوک لە دەوروبەری ناوک؛ فتقێکی تر نزیک ڕان کە لە ئافرەتاندا زیاترە؛ فتقی نەشتەرگەری پاش نەشتەرگەری پێشتر لە ناوچەی سک؛ و فتقی سک. فتقی گەدە جیاوازە و لە ناو سنگدا ڕوودەدات و ڕێگای چارەسەری جیاوازی هەیە.",
+      "جۆرە باوەکان: فتقی سەرمیزەلان (ناوچەی نێوان شیکم و ڕان) کە باوترین جۆرەیە، بەتایبەت لە پیاوان؛ فتقی ناوک لە دەوروبەری ناوک؛ فتقێکی تر نزیک ڕان کە لە ئافرەتاندا زیاترە؛ فتقی نەشتەرگەری پاش نەشتەرگەری پێشتر لە ناوچەی سک؛ و فتقی سک. فتقی گەدە جیاوازە و لە ناو سنگدا ڕوودەدات و ڕێگای چارەسەری جیاوازی هەیە.",
       "بەبێ چارەسەر، فتق زۆرجار هەمان دەمێنێتەوە یان بە هێواشی گەورەتر دەبێت؛ ئەو لاکێشانەی دیوارەکە بەخۆی داخڵ نابێتەوە. هۆکاری چارەسەرکردن تەنها نیشانەکان نین، مەترسیش هەیە: فتق دەتوانێت بەناگەانی بەشێک لە ئەستەر بگرێت (لێکەوت یان خەستن)، کە ئەوە فریاکەوتنی نەشتەرگەرییە.",
     ],
     symptomsTitle: "کەی سەردانی نۆرینگە بەسوودە؟",
@@ -1268,7 +1268,7 @@ const HERNIA: Record<Lang, ConditionCopy> = {
       "سووزان یان فشار لەسەر سینگ دوای خواردن لەگەڵ گەڕانەوەی ژەم (لەوانەیە فتقی گەدە بێت — بە ڕێگایەکی جیاواز هەڵسەنگاندن دەکرێت)، یان دڵنیانەبوون لە هەر گرێیەک.",
     ],
     redFlagsTitle: "نیشانە فریاکەوتنییەکان — یەکسەر بڕۆ بۆ فریاکەوتنی",
-    redFlagsLead: "فتقی ژێر ڕان و فتقی دیواری شیکم بەزۆری بە پلان چارەسەر دەکرێن — بەڵام ئەمانە وەک فریاکەوتنی وەربگریت:",
+    redFlagsLead: "فتقی سەرمیزەلان و فتقی دیواری شیکم بەزۆری بە پلان چارەسەر دەکرێن — بەڵام ئەمانە وەک فریاکەوتنی وەربگریت:",
     redFlags: [
       "گرێیەک کە بەناگەانی توند و ئازاردار دەبێت و ناتوانرێت بخرێتەوە.",
       "ئازاری توند لە شوێنی گرێکە لەگەڵ دڵتێکچوون یان ڕشانەوە، وشکبوونی شیکم، یان نەتوانینی جوڵە یان باد.",
@@ -1287,8 +1287,8 @@ const HERNIA: Record<Lang, ConditionCopy> = {
         body: "پیشانەکە بەزۆری جۆری فتقەکە دیار دەکات. سۆنار کاتێک یارمەتیدەرە کە گرێکە بچووک یان نادیار بێت، یان لەوانەیە فتقێکی نزیک ڕان بێت، یان بۆ بەراوردکردنی لاکەی تر. مێژووی کۆکە، قەبووکردن، کێشەی بەڵگەکردن یان جگەرەکێشان — هۆکارەکانی دووبارەبوونەوە — لەگەڵدا هەڵسەنگاندن دەکرێن.",
       },
       {
-        title: "٢. چارەسەری کراوە بە مێش (Lichtenstein)",
-        body: "باوترین نەشتەرگەری بۆ فتقی ژێر ڕان: بۆشایییەکە بە مێش بە بێ دەستنیشانی زەبر (Tension-free) بەهۆی بێهوشی لوکاڵ، نائۆسی یان گشتی بەرز دەکرێتەوە، بە بنەمایەکی زۆر باڵا. ئەوەی مێش بۆت بەدەڵت — لەوانەیە ئازاری درێژخایەنی کەم یان هەستکردن بە مێشەکە — پێش دادەنرێتەوە بە ڕوونی باس دەکرێت.",
+        title: "٢. چارەسەری کراوە بە مێش/شەبەکە (Lichtenstein)",
+        body: "باوترین نەشتەرگەری بۆ فتقی سەرمیزەلان: بۆشایییەکە بە مێش بە بێ دەستنیشانی زەبر (Tension-free) بەهۆی بێهوشی لوکاڵ، نائۆسی یان گشتی بەرز دەکرێتەوە، بە بنەمایەکی زۆر باڵا. ئەوەی مێش بۆت بەدەڵت — لەوانەیە ئازاری درێژخایەنی کەم یان هەستکردن بە مێشەکە — پێش دادەنرێتەوە بە ڕوونی باس دەکرێت. ئێمە چارەسەری فتق زۆرجار بە باوترین مێش (شەبەکە)ی بەکوالیتی ئەنجام دەدەین، بەپێی پێوەنەکانی نێودەوڵەتی — هەم بۆ نەشتەرگەری کراوە و هەم بۆ چارەسەری نازوور.",
       },
       {
         title: "٣. چارەسەری بە نازوور (لاپرۆسکۆپ) — TEP/TAPP",
@@ -1319,7 +1319,7 @@ const HERNIA: Record<Lang, ConditionCopy> = {
       },
       {
         q: "ئایا مێش ئاساییە؟ ئەی هەست بەو دەکەم؟",
-        a: "بەرزکردنەوە بە مێش ئاساییی نێودەوڵەتییە و زۆربەی نەخۆشان هیچ کێشەیەکی درێژمەودەتیان لەگەڵ نییە. کەمێک لە نەخۆشان هەست بە مێشەکە دەکەن یان ئازاری درێژخایەنیان دروست دەبێت — مەترسییەکی ڕاستەقینەی بچووک کە پێش دادەنرێتەوە بە ڕوونی باس دەکرێت، و بۆ هەندێک دۆخ هەڵبژاردنی بەبێ مێش هەیە.",
+        a: "بەرزکردنەوە بە مێش ئاساییی نێودەوڵەتییە و زۆربەی نەخۆشان هیچ کێشەیەکی درێژمەودەتیان لەگەڵ نییە. کەمێک لە نەخۆشان هەست بە مێشەکە دەکەن یان ئازاری درێژخایەنیان دروست دەبێت — مەترسییەکی ڕاستەقینەی بچووک کە پێش دادەنرێتەوە بە ڕوونی باس دەکرێت، و بۆ هەندێک دۆخ هەڵبژاردنی بەبێ مێش هەیە. چارەسەری فتق زۆرجار بە باوترین مێش (شەبەکە)ی بەکوالیتی بەپێی پێوەنەکانی نێودەوڵەتی ئەنجام دەدرێت — هەم بۆ کراوە و هەم بۆ نازوور.",
       },
       {
         q: "چاکبوونەوە چۆنە؟ کەی دەتوانم بگەڕێمەوە بۆ کار و وەرزش؟",
@@ -1339,7 +1339,7 @@ const HERNIA: Record<Lang, ConditionCopy> = {
       "داواکردنی نۆرەی فتق لە نەخۆشخانەی تایبەتی CMC، شەقامی کۆیە، هەولێر. فۆڕمی نۆرە بە هەڵبژاردنی ئەم خزمەتگوزارییە دەکرێتەوە.",
     whatsappPrefill: "سڵاو نۆرینگەی د. هەرمان، دەمەوێت نۆرەیەکی هەڵسەنگاندنی فتق داوا بکەم (بە هۆی ڕێنمایی فتق).",
     schemaConditionName: "Hernia",
-    schemaConditionAlt: ["Inguinal hernia", "Umbilical hernia", "Femoral hernia", "Incisional hernia", "فتق", "فتقی ژێر ڕان", "فتقی ناوک"],
+    schemaConditionAlt: ["Inguinal hernia", "Umbilical hernia", "Femoral hernia", "Incisional hernia", "فتق", "فتقی سەرمیزەلان", "فتقی ناوک"],
     schemaProcedureName: "Hernia repair surgery",
     schemaProcedureDescription:
       "Open mesh, laparoscopic (TEP/TAPP) and tissue suture repair of groin and abdominal wall hernias, selected individually after clinical examination, with wound-care, activity and follow-up instructions.",
@@ -1397,7 +1397,7 @@ const HERNIA: Record<Lang, ConditionCopy> = {
       },
       {
         title: "٢. الإصلاح المفتوح بالشبك (مثل Lichtenstein)",
-        body: "العملية الأكثر شيوعاً لفتق الفخذ: تُعزَّز الفجوة بالشبك تحت تخدير موضعي أو إقليمي أو عام، بإصلاح بلا شدّ (Tension-free) وسجلّ أدلة طويل. ما يعنيه الشبك لك — بما في ذلك خطر الألم المزمن الصغير أو الشعور بالإصلاح — يُناقش بوضوح قبل الموافقة.",
+        body: "العملية الأكثر شيوعاً لفتق الفخذ: تُعزَّز الفجوة بالشبك تحت تخدير موضعي أو إقليمي أو عام، بإصلاح بلا شدّ (Tension-free) وسجلّ أدلة طويل. ما يعنيه الشبك لك — بما في ذلك خطر الألم المزمن الصغير أو الشعور بالإصلاح — يُناقش بوضوح قبل الموافقة. نقوم عادةً بإصلاح الفتق — المفتوح وبالمنظار — باستخدام أفضل شبك متاح الجودة، وفقاً للمعايير الدولية.",
       },
       {
         title: "٣. الإصلاح بالمنظار — TEP/TAPP",
@@ -1428,7 +1428,7 @@ const HERNIA: Record<Lang, ConditionCopy> = {
       },
       {
         q: "هل الشبك آمن؟ وهل سأشعر به؟",
-        a: "تعزيز الشبك هو المعيار العالمي ومعظم المرضى لا يعانون منه مشكلة طويلة الأمد. أقلية تشعر بالشبك أو تصاب بألم مزمن — خطر حقيقي صغير يُناقش بوضوح قبل الموافقة، وخيارات بدون شبك متاحة لحالات مختارة.",
+        a: "تعزيز الشبك هو المعيار العالمي ومعظم المرضى لا يعانون منه مشكلة طويلة الأمد. أقلية تشعر بالشبك أو تصاب بألم مزمن — خطر حقيقي صغير يُناقش بوضوح قبل الموافقة، وخيارات بدون شبك متاحة لحالات مختارة. نقوم عادةً بإصلاح الفتق — المفتوح وبالمنظار — باستخدام أفضل شبك متاح الجودة، وفقاً للمعايير الدولية.",
       },
       {
         q: "كيف يكون التعافي؟ متى أعود للعمل والرياضة؟",
