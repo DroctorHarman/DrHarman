@@ -102,7 +102,7 @@ export const FELLOWSHIPS: CredentialItem[] = [
     abbr: "Transplant",
     title: {
       en: "Fellowship in Intra-Abdominal Solid Organ Transplant",
-      ku: "هاوبەشی پیچاندنی ئەندامە ڕێکخراوەکانی ناو سک",
+      ku: "هاوەل - چاندنی ئەندامەکانی ناو سک",
       ar: "زمالة زراعة الأعضاء الصلبة داخل البطن",
     },
     org: {
@@ -315,7 +315,7 @@ export const APPOINTMENTS: AppointmentItem[] = [
   {
     role: {
       en: "Fellow · Intra-Abdominal Solid Organ Transplant",
-      ku: "هاوەڵ · پیچاندنی ئەندامە ڕێکخراوەکانی ناو سک",
+      ku: "هاوەل - چاندنی ئەندامەکانی ناو سک",
       ar: "زميل · زراعة الأعضاء الصلبة داخل البطن",
     },
     org: {

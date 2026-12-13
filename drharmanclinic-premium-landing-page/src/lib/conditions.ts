@@ -448,6 +448,7 @@ const BARIATRIC: Record<Lang, ConditionCopy> = {
       "weight loss surgery Erbil",
       "sleeve gastrectomy Erbil",
       "gastric bypass Erbil",
+      "gastric band removal Erbil",
       "mini gastric bypass Iraq",
       "bariatric surgeon Erbil",
       "بچووککردنەوەی گەدە هەولێر",
@@ -504,7 +505,7 @@ const BARIATRIC: Record<Lang, ConditionCopy> = {
       },
       {
         title: "4. Gastric bypass & metabolic procedures",
-        body: "The program covers the full metabolic and bariatric spectrum: Roux-en-Y gastric bypass, mini (one-anastomosis) gastric bypass, biliopancreatic diversion with duodenal switch including combined/variant approaches, and less common procedures such as SASI (single-anastomosis sleeve ileal) bypass. Procedure selection is tailored to your anatomy, comorbidities and goals; benefits, alternatives and complications are compared openly during consent.",
+        body: "The program covers the full metabolic and bariatric spectrum: Roux-en-Y gastric bypass, mini (one-anastomosis) gastric bypass, biliopancreatic diversion with duodenal switch including combined/variant approaches, and less common procedures such as SASI (single-anastomosis sleeve ileal) bypass. Procedure selection is tailored to your anatomy, comorbidities and goals; benefits, alternatives and complications are compared openly during consent. Also offered: removal of gastric bands placed elsewhere when they cause complications or fail to work.",
       },
     ],
     prepareTitle: "What to bring & how to prepare",
@@ -536,6 +537,10 @@ const BARIATRIC: Record<Lang, ConditionCopy> = {
       {
         q: "Which weight-loss procedure is right for me?",
         a: "There is no single best operation for everyone. Sleeve gastrectomy, Roux-en-Y or mini (one-anastomosis) gastric bypass, biliopancreatic diversion with duodenal switch (including combined/variant approaches) and less common procedures such as SASI differ in how they affect weight, diabetes, reflux, nutrition and follow-up needs. Selection is tailored to your anatomy, comorbidities and goals after full assessment — you compare the options with the surgeon before deciding.",
+      },
+      {
+        q: "I had a gastric band placed elsewhere — can it be removed?",
+        a: "Yes. When a band causes complications or fails to work, removal is offered after assessment. Band removal is a real operation with its own preparation and follow-up — timing and details are discussed openly in clinic.",
       },
       {
         q: "Will I need vitamins and follow-up long term?",
@@ -616,7 +621,7 @@ const BARIATRIC: Record<Lang, ConditionCopy> = {
       },
       {
         title: "٤. گۆڕینی ڕێڕەوی گەدە (بای‌پاس) و نەشتەرگەری میتابۆلیکی",
-        body: "پرۆگرامەکە تەواوی مەیدانی میتابۆلیزم و قەڵەوی دەگرێتەوە: گۆڕینی ڕێڕەوی گەدەی Roux-en-Y، بچووککردنەوەی گەدەی بچووک (one-anastomosis)، biliopancreatic diversion لەگەڵ duodenal switch لەوانەش شێوازە تێکەڵە/جۆراوەرەکان، و نەشتەرگەرییەکی کەمتر باوەش وەک SASI (single-anastomosis sleeve ileal). هەڵبژاردنی نەشتەرگەری بەپێی کەلیپی لەشت، نەخۆشییەکانی هاوشێوە و ئامانجەکانت دیار دەکرێت؛ سوود، هەڵبژاردەکان و ئاڵۆزییەکان بە ڕوونی لە کاتی ڕازیمەندیدا گفتوگۆیان دەکرێت.",
+        body: "پرۆگرامەکە تەواوی مەیدانی میتابۆلیزم و قەڵەوی دەگرێتەوە: گۆڕینی ڕێڕەوی گەدەی Roux-en-Y، بچووککردنەوەی گەدەی بچووک (one-anastomosis)، biliopancreatic diversion لەگەڵ duodenal switch لەوانەش شێوازە تێکەڵە/جۆراوەرەکان، و نەشتەرگەرییەکی کەمتر باوەش وەک SASI (single-anastomosis sleeve ileal). هەڵبژاردنی نەشتەرگەری بەپێی کەلیپی لەشت، نەخۆشییەکانی هاوشێوە و ئامانجەکانت دیار دەکرێت؛ سوود، هەڵبژاردەکان و ئاڵۆزییەکان بە ڕوونی لە کاتی ڕازیمەندیدا گفتوگۆیان دەکرێت. هەروەها لابردنی بەستنی گەدە دەکرێت کاتێک بەستنیەکی لە شوێنێکی تر داناوە کێشە دروست بکات یان کاری نەکردووە.",
       },
     ],
     prepareTitle: "چی بهێنیت و چۆن ئامادە بیت",
@@ -648,6 +653,10 @@ const BARIATRIC: Record<Lang, ConditionCopy> = {
       {
         q: "کام نەشتەرگەری کێش بۆ من گونجاوە؟",
         a: "هیچ نەشتەرگەرییەکی باشترین نییە بۆ هەموو کەس. بچووککردنەوەی گەدە (سلیڤ)، گۆڕینی ڕێڕەوی گەدەی Roux-en-Y یان بچووک (one-anastomosis)، biliopancreatic diversion لەگەڵ duodenal switch (لەوانەش شێوازە تێکەڵە/جۆراوەر) و نەشتەرگەرییەکی کەمتر باوەش وەک SASI لە کاریگەریان سەر کێش، شەکرە، ترشە، خۆراک و پێویستی چاودێریدا جیاوازن. هەڵبژاردن بەپێی کەلیپی لەشت، نەخۆشییەکانت و ئامانجەکانت دوای هەڵسەنگاندنی تەواو دیار دەکرێت — هەڵبژاردەکانت لەگەڵ نەشتەرگەر گفتوگۆ دەکەیت پێش بڕیار.",
+      },
+      {
+        q: "بەستنی گەدەم لە شوێنێکی تر داناوە — دەتوانرێت لابدرێت؟",
+        a: "بەڵێ. کاتێک بەستنی گەدە کێشە دروست دەکات یان کاری نەکردووە، لابردنی دوای هەڵسەنگاندن پێشنیار دەکرێت. لابردنی بەستنی گەدە نەشتەرگەرییەکی ڕاستەقینەیە بە ئامادەکاری و چاودێری خۆی — کات و وردەکارییەکان لە نۆرینگەدا بە ڕوونی دەخرێنە ڕوو.",
       },
       {
         q: "بۆ درێژخایەن پێویستم بە ڤیتامین و چاودێری دەبێت؟",
@@ -727,7 +736,7 @@ const BARIATRIC: Record<Lang, ConditionCopy> = {
       },
       {
         title: "4. تحويل مسار المعدة والعمليات الاستقلابية",
-        body: "يغطي البرنامج الطيف الكامل لجراحات الاستقلاب والسمنة: تحويل مسار المعدة Roux-en-Y، التحويل المصغر (one-anastomosis)، تحويل البنكرياس والصفراء مع التحويل الثنائي للعفج بما في ذلك الأساليب المدمجة/المتعددة، وعمليات أقل شيوعًا مثل تحويل SASI (single-anastomosis sleeve ileal). يتم اختيار العملية وفق تشريحك وأمراضك المصاحبة وأهدافك؛ وتُناقش الفوائد والبدائل والمضاعفات بصراحة أثناء الموافقة المستنيرة.",
+        body: "يغطي البرنامج الطيف الكامل لجراحات الاستقلاب والسمنة: تحويل مسار المعدة Roux-en-Y، التحويل المصغر (one-anastomosis)، تحويل البنكرياس والصفراء مع التحويل الثنائي للعفج بما في ذلك الأساليب المدمجة/المتعددة، وعمليات أقل شيوعًا مثل تحويل SASI (single-anastomosis sleeve ileal). يتم اختيار العملية وفق تشريحك وأمراضك المصاحبة وأهدافك؛ وتُناقش الفوائد والبدائل والمضاعفات بصراحة أثناء الموافقة المستنيرة. كما تُزال حلقات المعدة المُركَّبة في مكان آخر عند حدوث مضاعفات أو فشلها في العمل.",
       },
     ],
     prepareTitle: "ماذا تحضر وكيف تستعد؟",
@@ -761,6 +770,10 @@ const BARIATRIC: Record<Lang, ConditionCopy> = {
         a: "لا توجد عملية واحدة مثالية للجميع. تكميم المعدة، تحويل مسار المعدة Roux-en-Y أو المصغر (one-anastomosis)، تحويل البنكرياس والصفراء مع التحويل الثنائي للعفج (بما في ذلك الأساليب المدمجة/المتعددة) وعمليات أقل شيوعًا مثل تحويل SASI تختلف في تأثيرها على الوزن والسكري والارتجاع والتغذية واحتياجات المتابعة. يُختار ما يناسبك وفق تشريحك وأمراضك المصاحبة وأهدافك بعد تقييم كامل — وتقارن الخيارات مع الجراح قبل اتخاذ القرار.",
       },
       {
+        q: "أُركِّبت لي حلقة معدة في مكان آخر — هل يمكن إزالتها؟",
+        a: "نعم. عندما تسبب الحلقة مضاعفات أو تفشل في العمل، يُقترح إزالتها بعد التقييم. إزالة الحلقة عملية حقيقية لها استعدادها ومتابعتها — يُناقش التوقيت والتفاصيل بوضوح في العيادة.",
+      },
+      {
         q: "هل سأحتاج إلى فيتامينات ومتابعة مدى الحياة؟",
         a: "نعم. الجراحة بداية رعاية طويلة الأمد تشمل تدرج القوام الغذائي، هدف البروتين اليومي، مكملات الفيتامينات والمعادن الموصوفة، وتحاليل دورية للحديد وB12 والفولات وفيتامين D وغيرها.",
       },
@@ -783,7 +796,7 @@ const COLORECTAL: Record<Lang, ConditionCopy> = {
   en: {
     metaTitle: "Rectum & Anal Problems: Laser & Standard Surgery in Erbil | Dr. Harman",
     metaDescription:
-      "Piles, fissure, fistula, anal stenosis & pilonidal disease — conventional surgery and laser at CMC Hospital, Koya St, Erbil with Dr. Harman Saber Nanekeli (FICMS-GS, FICS). Assessment first; treatment tailored to your condition.",
+      "Piles, fissure, fistula & pilonidal disease — conventional surgery and laser at CMC Hospital, Koya St, Erbil with Dr. Harman Saber Nanekeli (FICMS-GS, FICS). Assessment first; treatment tailored to your condition.",
     keywords: [
       "piles laser Erbil",
       "hemorrhoids surgery Erbil",
@@ -794,7 +807,7 @@ const COLORECTAL: Record<Lang, ConditionCopy> = {
     eyebrow: "Colorectal & Anal Surgery · Patient Guide",
     h1: "Rectum & Anal Problems — Standard Surgery & Laser in Erbil",
     lead:
-      "Piles (haemorrhoids), anal fissure, fistula, anal stenosis and pilonidal disease (sinus) are treated with conventional surgery or laser — the right choice depends on the exact condition, examination findings and how long the symptoms have been present. Many problems settle without an operation; assessment comes first.",
+      "Piles (haemorrhoids), anal fissure, fistula and pilonidal disease (sinus) are treated with conventional surgery or laser — the right choice depends on the exact condition, examination findings and how long the symptoms have been present. Many problems settle without an operation; assessment comes first.",
     credentialNote: "Iraqi Board (FICMS-GS) · FICS · Senior Specialist in General & Laparoscopic Surgery",
     overviewTitle: "What are rectum & anal problems?",
     overview: [
@@ -884,10 +897,10 @@ const COLORECTAL: Record<Lang, ConditionCopy> = {
     whatsappPrefill:
       "Hello Dr. Harman's clinic, I would like to request a colorectal & anal consultation appointment (via the rectum/anal guide).",
     schemaConditionName: "Hemorrhoids",
-    schemaConditionAlt: ["Anal fissure", "Anal fistula", "Anal stenosis", "Pilonidal disease", "مایەسیری", "ناسور"],
+    schemaConditionAlt: ["Anal fissure", "Anal fistula", "Pilonidal disease", "مایەسیری", "ناسور"],
     schemaProcedureName: "Hemorrhoid and anal surgery",
     schemaProcedureDescription:
-      "Conventional and laser treatment of hemorrhoids, anal fissure, anal fistula, anal stenosis and pilonidal disease, selected individually after clinical examination, with wound-care and follow-up instructions.",
+      "Conventional and laser treatment of hemorrhoids, anal fissure, anal fistula and pilonidal disease, selected individually after clinical examination, with wound-care and follow-up instructions.",
     schemaBodyLocation: "Rectum and anus",
   },
   ku: {
@@ -994,16 +1007,16 @@ const COLORECTAL: Record<Lang, ConditionCopy> = {
     whatsappPrefill:
       "سڵاو نۆرینگەی د. هەرمان، دەمەوێت نۆرەی چارەسەری کۆم و رێکە بکەم (لە ڕێنمایی کۆم و رێکەوە).",
     schemaConditionName: "Hemorrhoids",
-    schemaConditionAlt: ["Anal fissure", "Anal fistula", "Anal stenosis", "Pilonidal disease", "مایەسیری", "ناسور"],
+    schemaConditionAlt: ["Anal fissure", "Anal fistula", "Pilonidal disease", "مایەسیری", "ناسور"],
     schemaProcedureName: "Hemorrhoid and anal surgery",
     schemaProcedureDescription:
-      "Conventional and laser treatment of hemorrhoids, anal fissure, anal fistula, anal stenosis and pilonidal disease, selected individually after clinical examination, with wound-care and follow-up instructions.",
+      "Conventional and laser treatment of hemorrhoids, anal fissure, anal fistula and pilonidal disease, selected individually after clinical examination, with wound-care and follow-up instructions.",
     schemaBodyLocation: "Rectum and anus",
   },
   ar: {
     metaTitle: "علاج مشاكل المستقيم والشرج — بالجراحة التقليدية وبالليزر | د. هەرمان صابر",
     metaDescription:
-      "البواسير، الشرخ، الناسور، تضيق الشرج والكيس الشعراني (الناسور) — بالجراحة التقليدية وبالليزر في مستشفى CMC شارع كويه، أربيل مع د. هەرمان صابر نانەکەلی (FICMS-GS، FICS). التقييم أولاً.",
+      "البواسير، الشرخ، الناسور والكيس الشعراني (الناسور) — بالجراحة التقليدية وبالليزر في مستشفى CMC شارع كويه، أربيل مع د. هەرمان صابر نانەکەلی (FICMS-GS، FICS). التقييم أولاً.",
     keywords: [
       "علاج البواسير بالليزر أربيل",
       "جراحة البواسير أربيل",
@@ -1014,7 +1027,7 @@ const COLORECTAL: Record<Lang, ConditionCopy> = {
     eyebrow: "جراحة المستقيم والشرج · دليل المريض",
     h1: "علاج مشاكل المستقيم والشرج — بالجراحة التقليدية وبالليزر في أربيل",
     lead:
-      "البواسير، الشرخ، الناسور، تضيق الشرج والكيس الشعراني (الناسور) تُعالج بالجراحة التقليدية أو بالليزر — والخيار الصحيح يعتمد على الحالة الدقيقة ونتائج الفحص ومدة الأعراض. كثير من المشاكل تُحل بدون جراحة؛ التقييم أولاً.",
+      "البواسير، الشرخ، الناسور والكيس الشعراني (الناسور) تُعالج بالجراحة التقليدية أو بالليزر — والخيار الصحيح يعتمد على الحالة الدقيقة ونتائج الفحص ومدة الأعراض. كثير من المشاكل تُحل بدون جراحة؛ التقييم أولاً.",
     credentialNote: "البورد العراقي (FICMS-GS) · FICS · أخصائي الجراحة العامة والتنظيرية",
     overviewTitle: "ما هي مشاكل المستقيم والشرج؟",
     overview: [
@@ -1104,10 +1117,10 @@ const COLORECTAL: Record<Lang, ConditionCopy> = {
     whatsappPrefill:
       "مرحباً عيادة د. هەرمان، أود طلب موعد استشارة لمشاكل المستقيم والشرج (عبر الدليل).",
     schemaConditionName: "Hemorrhoids",
-    schemaConditionAlt: ["Anal fissure", "Anal fistula", "Anal stenosis", "Pilonidal disease", "مایەسیری", "ناسور"],
+    schemaConditionAlt: ["Anal fissure", "Anal fistula", "Pilonidal disease", "مایەسیری", "ناسور"],
     schemaProcedureName: "Hemorrhoid and anal surgery",
     schemaProcedureDescription:
-      "Conventional and laser treatment of hemorrhoids, anal fissure, anal fistula, anal stenosis and pilonidal disease, selected individually after clinical examination, with wound-care and follow-up instructions.",
+      "Conventional and laser treatment of hemorrhoids, anal fissure, anal fistula and pilonidal disease, selected individually after clinical examination, with wound-care and follow-up instructions.",
     schemaBodyLocation: "Rectum and anus",
   },
 };

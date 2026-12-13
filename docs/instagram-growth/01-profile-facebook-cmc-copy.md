@@ -18,7 +18,7 @@ Time required: **~17 minutes total**. Everything below is copy-paste.
    شەممە–چوارشەممە ٤:٠٠–٧:٣٠ ئێوارە
    📲 نۆرە و واتساپ / حجز موعد 👇
    ```
-> **Credential check before pasting (`docs/brand-qa/README.md` §5):** CMC's collab poster uses `استشاري` (`ڕاوێژکاری`), while the website + ORCID verify **Senior Specialist / أخصائي أقدم**, and **`MRCS` is not listed on ORCID** (verified: `MBChB · FICMS-GS · FICS · FMAS · DMAS · FGIE · FLBS`). `MRCS` still needs a yes/no — or paste this bio (Dr. Harman's approved wording, 2026-12-13) instead:
+> **Credential check before pasting (`docs/brand-qa/README.md` §5):** CMC's collab poster uses `استشاري` (`ڕاوێژکاری`), while the website + ORCID verify **Senior Specialist / أخصائي أقدم**, and **`MRCS` is not listed on ORCID** (verified: `MBChB · FICMS-GS · FICS · FMAS · DMAS · FGIE · FLBS`). ✅ **RESOLVED 2026-12-13: Dr. Harman confirms he does NOT hold MRCS — never list it; the ORCID list is complete.** Paste this bio (Dr. Harman's approved wording, 2026-12-13) instead:
 > ```
 > پسپۆری نەشتەرگەری گشتی و نەشتەرگەری بە نازوور (لاپرۆسکۆپ) لە هەولێر
 > پزیشکی پسپۆری نەشتەرگەری — خاوەن بۆردی عێراقی (FICMS-GS)، و هاوەڵی کۆلێژی نێودەوڵەتی نەشتەرگەران (FICS)

@@ -27,7 +27,22 @@
 > description/jobTitle, copy deck, IG bio): the professional **title + credential line** now
 > use his verbatim wording (glossary rows 5–6). **→ All remaining KU strings APPROVED as-is,
 > including the round-2 bariatric program wording above.** Round-2 KU/AR flags: KU half closed.
-> Still open: **Arabic review**, gastric banding confirm, MRCS yes/no, هەلیگرە/هەلبگرە unify.
+> **Round 5 (2026-12-13) — ✅ FOUR RESOLUTIONS + one spelling correction:**
+> 1. **Gastric banding = NOT offered anymore** — only **band removal** for bands causing
+>    complications or failing («we do remove for them»). Removal FAQ + option-4 line added
+>    to the bariatric guide ×3; banding removed from all "we do" lists. ✅ CLOSED
+> 2. **MRCS = does NOT hold it** — never list; ORCID list is complete. ✅ CLOSED
+> 3. **Webinar program = DECLINED** («No webinar»). ✅ CLOSED — remove from all plans.
+> 4. **«شەقبووونی کۆم» = anal fissure** (NOT anal stenosis — my gloss was wrong and is
+>    removed from the guide). **«تەسکبوونی کۆم» = anal stenosis** (recorded for future use).
+> 5. **Spelling:** «هاوەل - چاندنی ئەندامەکانی ناو سک» = correct transplant line (applied
+>    to qualifications + about body). Note: he spells "fellow" هاوەل here vs هاوەڵی in the
+>    FICS line — both kept verbatim, one tap to unify.
+> 6. **Telegram:** bot name = **`DrHarmanClinicBot`** (not the suggested name), on his
+>    account (07503577951). Setup guide updated. He still runs the 2 BotFather steps.
+>
+> Still open: **Arabic review**, هەلیگرە/هەلبگرە unify, هاوەل/هاوەڵی unify, EN distinction
+> between درزی کۆم / شەقبووونی کۆم (both currently "anal fissure").
 >
 > **Round 4 (2026-12-13) — ✅ colorectal/anal service card corrected:**
 > Dr. Harman fixed the card title + condition list (screenshot review of the live card):
