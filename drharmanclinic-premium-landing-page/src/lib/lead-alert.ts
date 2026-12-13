@@ -4,6 +4,8 @@
  * Two independent channels, both fire-and-forget, both optional:
  *   1. Telegram (Dr. Harman's choice, 2026-12-13): TELEGRAM_BOT_TOKEN + TELEGRAM_CHAT_ID
  *      → https://api.telegram.org/bot<token>/sendMessage (plain-text, safe for all clients).
+ *      TELEGRAM_CHAT_ID may be comma-separated ("id1, id2") to fan out to several
+ *      of the operator's own chats/devices; each id is delivered independently.
  *   2. Generic JSON webhook: LEAD_WEBHOOK_URL (Make.com / n8n / GHL relay).
  *
  * Runs via `after()` so the patient's response is never delayed or failed by alerts.
@@ -78,12 +80,14 @@ export async function notifyNewAppointment(payload: LeadAlertPayload): Promise<v
 
   const jobs: Promise<void>[] = [];
   if (token && chatId) {
-    jobs.push(
-      postJson(`https://api.telegram.org/bot${token}/sendMessage`, {
-        chat_id: chatId,
-        text: telegramText(payload),
-      }),
-    );
+    for (const id of chatId.split(",").map((s) => s.trim()).filter(Boolean)) {
+      jobs.push(
+        postJson(`https://api.telegram.org/bot${token}/sendMessage`, {
+          chat_id: id,
+          text: telegramText(payload),
+        }),
+      );
+    }
   }
   if (webhook) {
     jobs.push(postJson(webhook, payload));
