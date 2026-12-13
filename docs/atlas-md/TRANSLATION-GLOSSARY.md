@@ -4,6 +4,10 @@
 always wins over agent drafts. Every entry below is **approved usage** — all content
 generators (site copy, brand kit, scripts, ads, decks) MUST use these terms.
 
+**Communication language (2026-12-13):** reply to Dr. Harman in **English** (his explicit
+request). Content languages are unaffected — Kurdish/Arabic content still follows the terms
+below and the review process.
+
 ## Kurdish (Sorani) — approved terms
 
 | Concept | ✅ USE (approved) | ❌ NEVER USE | Approved | Notes |
