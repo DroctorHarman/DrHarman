@@ -1,23 +1,23 @@
 # TELEGRAM LEAD-ALERT SETUP — 4 minutes, one time
 
-Dr. Harman chose **Telegram** as the instant booking-alert channel (2026-12-13).
+Dr. Harman chose **Telegram** as the instant booking-alert channel (2026-12-13),
+bot name **`DrHarmanClinicBot`**, running from his account (07503577951).
 The code is already live: the moment the two environment variables below exist,
 every appointment request arrives in Telegram within seconds. Patient symptom
 notes are **never** sent (PHI-minimized: name, phone, service, preferred slot only).
 
 ## 1) Create the bot (Telegram app, 2 minutes)
 
-1. Open Telegram → search **@BotFather** → start a chat.
-2. Send `/newbot` → choose a display name (e.g., `Dr Harman Clinic Alerts`).
-3. Choose a username ending in `bot` (e.g., `DrHarmanClinicAlertsBot`).
+1. Open Telegram **on your phone (the account on 07503577951)** → search **@BotFather** → start a chat.
+2. Send `/newbot` → display name: `Dr Harman Clinic`.
+3. Username: **`DrHarmanClinicBot`** (his exact choice — if taken, BotFather will ask for another; report back).
 4. BotFather replies with the **bot token** — looks like `7912345678:AAF...xyz`.
    This token is a password: keep it only in Vercel, never in chats/screenshots.
 
 ## 2) Get your chat ID (2 minutes)
 
-1. **Add the bot** to the chat where alerts should arrive — best: a private chat
-   with the bot (just search its username and press Start), or a clinic group
-   where you add the bot as a member.
+1. In **your own Telegram (07503577951)**, search **@DrHarmanClinicBot** → press **Start**.
+   (You can later add the same bot to a clinic group; the private chat is the default.)
 2. Send any message to the bot (e.g., `hello`).
 3. Open this URL in any browser (replace `<TOKEN>`):
    `https://api.telegram.org/bot<TOKEN>/getUpdates`
