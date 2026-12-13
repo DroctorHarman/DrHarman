@@ -26,6 +26,8 @@ agent-produced, human-reviewable, and version-controlled.
 | Phase 0 audit + engine blueprints (this folder) | ✅ DONE | `docs/atlas-md/phase-0/` |
 | **DECISION (2026-12-13): GO · GoHighLevel + Make · budget $0** | ✅ RECORDED | `phase-1/WHAT-CHANGED.md` |
 | **AR/KU native review round 1 (Dr. Harman): سۆنار · هەلیگرە لای خۆت** | ✅ APPLIED | `TRANSLATION-GLOSSARY.md` — site copy live, brand assets regenerated |
+| **Round 2: هەلبگرە maintenance phrasing + full bariatric spectrum (RYGB, MGB, BPD/DS, SASI)** | ✅ APPLIED | guides/cards/schema EN from Dr. Harman's program statement; KU/AR flagged for review |
+| **Telegram lead alerts (Dr. Harman's channel choice)** | ✅ CODE LIVE | 2 env vars away — `phase-1/TELEGRAM-ALERT-SETUP.md` (4-min setup) |
 | 60-minute Phase-1 growth sprint | ✅ PART 1 SHIPPED | `phase-1/WHAT-CHANGED.md` (lead alerts, emergency banner, IndexNow, homepage FAQ+FAQPage) |
 | Condition guides batch 2–3 (hernia, colorectal, thyroid, breast, GI-onc) | ⏳ QUEUED | next window |
 | Journey / publications / privacy pages + opt-in strip | ⏳ QUEUED | next window |

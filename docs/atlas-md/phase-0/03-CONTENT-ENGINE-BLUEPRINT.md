@@ -8,7 +8,7 @@
 | 2. Laparoscopic Surgery | keyhole vs open, recovery, when keyhole isn't possible | Consideration |
 | 3. Oncosurgery | staging, MDT care, what surgery can and cannot do | Consideration (empathy-first) |
 | 4. Colorectal & Laser Proctology | piles, fissure, fistula, screening after 45, IBD surgery | Awareness → Decision |
-| 5. Bariatric Surgery | sleeve/band candidacy, nutrition, long-term follow-up | Decision (quiz funnel) |
+| 5. Bariatric & Metabolic Surgery | full spectrum (sleeve, RYGB, mini/OAGB bypass, BPD/DS ± variants, SASI), candidacy, nutrition, long-term follow-up | Decision (quiz funnel) |
 | 6. HPB Surgery | gallstones→bile duct, liver resections, pancreatic masses, ERCP coordination | Referral + Consideration |
 | 7. Transplant | living-donor kidney workup, donor safety, recipient journey, **fellow-in-training framing** | Authority + Referral |
 

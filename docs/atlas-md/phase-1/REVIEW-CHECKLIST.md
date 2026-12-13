@@ -6,6 +6,20 @@
 > - "Save this post" = **هەلیگرە لای خۆت** (banned: پاشەکەوت بکە) — fixed in both carousel
 >   CTAs + IG scripts; brand assets regenerated (149 QA PASS · 0 FAIL).
 > - Locked into `docs/atlas-md/TRANSLATION-GLOSSARY.md`. Two open questions listed there.
+>
+> **Round 2 (2026-12-13) — ✅ APPLIED:**
+> - "Keep results after surgery" = **ئەنجامەکانی پاش نەشتەرگەری، لای خۆت هەلبگرە** — both
+>   flagged IG script lines rewritten with his exact phrasing (glossary open-Q1 closed).
+> - Bariatric program scope confirmed: **full metabolic & bariatric spectrum** — sleeve,
+>   Roux-en-Y + mini (one-anastomosis) gastric bypass, BPD/DS incl. combined/variant
+>   approaches, SASI. Site guides + cards + schema updated (EN master from Dr. Harman's
+>   own program statement; 🟡 KU/AR program wording below awaits native review).
+>
+> 🟡 **NEW STRINGS AWAITING REVIEW (round-2):** bariatric `lead`, `options[3]`, the new
+> "which procedure is right for me" FAQ, metaDescription + service-card copy in
+> **Kurdish and Arabic** (`src/lib/conditions.ts`, `src/lib/i18n.ts`). English source =
+> Dr. Harman's own words. Also confirm: **gastric banding** is no longer in the program
+> statement — should it be removed everywhere or kept as "selected cases"?
 
 Per repo policy and the ATLAS-MD compliance gates, these agent-drafted Arabic and Kurdish
 strings ship flagged **NEEDS DOCTOR/NATIVE REVIEW**. English sources are recombinations of

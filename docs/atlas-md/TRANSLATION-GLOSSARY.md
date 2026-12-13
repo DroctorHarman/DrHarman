@@ -22,12 +22,12 @@ generators (site copy, brand kit, scripts, ads, decks) MUST use these terms.
 
 ## 🟡 OPEN QUESTIONS for Dr. Harman's full review (flagged, NOT changed)
 
-1. **"Maintenance / keeping results" sense of پاشەکەوت** — two IG script lines use
-   «پاشەکەوت» to mean *maintaining results after surgery* (not "save post"):
-   - `docs/instagram-growth/02-30-day-content-calendar-scripts.md` line ~70:
-     «پابەندبوون بە خواردن و پاشەکەوت دوای نەشتەرگەری…»
-   - same file line ~126: «ڤیتامین و پاشەکەوتەکانی دوای نەشتەرگەری هەڵوەشاندنەوە نییە…»
-   Question: keep «پاشەکەوت» for "maintenance", or switch to «پاراستن / بەردەوامبوون»?
+1. ~~**"Maintenance / keeping results" sense of پاشەکەوت**~~ — ✅ **RESOLVED 2026-12-13**
+   (round 2): Dr. Harman's approved phrasing is
+   **«ئەنجامەکانی پاش نەشتەرگەری، لای خۆت هەلبگرە»** — applied to both IG script lines.
+   Note: two spellings of the keep-verb were given by Dr. Harman in different messages —
+   «هەلیگرە» (round 1, save-post CTA) and «هەلبگرە» (round 2, keep-results sentence).
+   Both kept verbatim in their own contexts; if one spelling should be unified, say the word.
 2. Full AR + KU review of all remaining strings — `docs/atlas-md/phase-1/REVIEW-CHECKLIST.md`.
 
 ## RULE (COMPLIANCE-SENTINEL / TRANSLATION-BRIDGE)

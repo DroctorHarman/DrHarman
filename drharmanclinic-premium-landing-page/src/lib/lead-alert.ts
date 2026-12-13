@@ -1,9 +1,12 @@
 /**
  * Instant lead alerts — speed-to-lead (< 5 min WhatsApp / < 30 min human callback).
  *
- * Fires a JSON POST to LEAD_WEBHOOK_URL (Make.com / n8n / GHL / Telegram bot relay)
- * after a successful appointment insert. Runs via `after()` so the patient's
- * response is never delayed or failed by the alert channel.
+ * Two independent channels, both fire-and-forget, both optional:
+ *   1. Telegram (Dr. Harman's choice, 2026-12-13): TELEGRAM_BOT_TOKEN + TELEGRAM_CHAT_ID
+ *      → https://api.telegram.org/bot<token>/sendMessage (plain-text, safe for all clients).
+ *   2. Generic JSON webhook: LEAD_WEBHOOK_URL (Make.com / n8n / GHL relay).
+ *
+ * Runs via `after()` so the patient's response is never delayed or failed by alerts.
  *
  * PHI minimization (non-negotiable): the payload carries appointment logistics
  * ONLY — never the patient's symptom notes. Symptom notes stay in the medical
@@ -25,17 +28,14 @@ export type LeadAlertPayload = {
 
 const TIMEOUT_MS = 4_000;
 
-export async function notifyNewAppointment(payload: LeadAlertPayload): Promise<void> {
-  const url = process.env.LEAD_WEBHOOK_URL;
-  if (!url) return; // Not configured yet — booking still succeeds silently.
-
+async function postJson(url: string, body: unknown, headers?: Record<string, string>): Promise<void> {
   const controller = new AbortController();
   const timer = setTimeout(() => controller.abort(), TIMEOUT_MS);
   try {
     await fetch(url, {
       method: "POST",
-      headers: { "Content-Type": "application/json" },
-      body: JSON.stringify(payload),
+      headers: { "Content-Type": "application/json", ...headers },
+      body: JSON.stringify(body),
       signal: controller.signal,
       cache: "no-store",
     });
@@ -45,4 +45,48 @@ export async function notifyNewAppointment(payload: LeadAlertPayload): Promise<v
   } finally {
     clearTimeout(timer);
   }
+}
+
+export function alertChannelsConfigured(): { telegram: boolean; webhook: boolean } {
+  return {
+    telegram: Boolean(process.env.TELEGRAM_BOT_TOKEN && process.env.TELEGRAM_CHAT_ID),
+    webhook: Boolean(process.env.LEAD_WEBHOOK_URL),
+  };
+}
+
+function telegramText(p: LeadAlertPayload): string {
+  const slot = p.preferredDate
+    ? `${p.preferredDate}${p.preferredTime ? ` ${p.preferredTime}` : ""}`
+    : "any clinic time";
+  // Plain text (no parse_mode) — robust across Telegram clients. Logistics only.
+  return [
+    "New appointment request — dr-harman.vercel.app",
+    `Ref: ${p.reference}`,
+    `Name: ${p.fullName}`,
+    `Phone: ${p.phone}`,
+    `Service: ${p.service}`,
+    `Preferred: ${slot}`,
+    `Language: ${p.language}`,
+    "Open /admin to manage.",
+  ].join("\n");
+}
+
+export async function notifyNewAppointment(payload: LeadAlertPayload): Promise<void> {
+  const token = process.env.TELEGRAM_BOT_TOKEN;
+  const chatId = process.env.TELEGRAM_CHAT_ID;
+  const webhook = process.env.LEAD_WEBHOOK_URL;
+
+  const jobs: Promise<void>[] = [];
+  if (token && chatId) {
+    jobs.push(
+      postJson(`https://api.telegram.org/bot${token}/sendMessage`, {
+        chat_id: chatId,
+        text: telegramText(payload),
+      }),
+    );
+  }
+  if (webhook) {
+    jobs.push(postJson(webhook, payload));
+  }
+  await Promise.all(jobs);
 }
