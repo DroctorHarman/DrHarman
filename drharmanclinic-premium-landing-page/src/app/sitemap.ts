@@ -31,5 +31,22 @@ export default function sitemap(): MetadataRoute.Sitemap {
     }));
   });
 
-  return [...homeEntries, ...conditionEntries];
+  const INFO_KEYS = ["publications", "privacy", "consent"] as const;
+  const infoEntries: MetadataRoute.Sitemap = INFO_KEYS.flatMap((key) => {
+    const languages: Record<string, string> = {
+      en: `${localeUrl("en")}/${key}`,
+      ku: `${localeUrl("ku")}/${key}`,
+      ar: `${localeUrl("ar")}/${key}`,
+      "x-default": `${localeUrl("en")}/${key}`,
+    };
+    return LANGS.map(({ code }) => ({
+      url: `${localeUrl(code)}/${key}`,
+      lastModified: LAST_MODIFIED,
+      changeFrequency: "monthly" as const,
+      priority: code === "ku" ? 0.5 : 0.4,
+      alternates: { languages },
+    }));
+  });
+
+  return [...homeEntries, ...conditionEntries, ...infoEntries];
 }
