@@ -20,6 +20,7 @@ export type CtaLocation =
   | "booking_success"
   | "contact_card"
   | "qualifications"
+  | "condition_page"
   | "footer"
   | "sticky_bar";
 

@@ -1,0 +1,772 @@
+import type { Lang } from "./i18n";
+
+/**
+ * Phase-2 condition guides (/gallbladder and /bariatric).
+ *
+ * MEDICAL REVIEW STATUS: Drafted for Dr. Harman Saber Nanekeli's clinical sign-off
+ * (see docs/brand-qa/README.md). Copy follows standard surgical guidance:
+ * - No guaranteed outcomes, weight-loss figures, or "cure" claims.
+ * - Asymptomatic gallstones are not presented as an automatic indication for surgery.
+ * - Bariatric eligibility is individualized after medical/nutritional/anaesthesia review.
+ * - Emergency red flags direct patients to urgent in-person care rather than waiting
+ *   for Sat–Wed 16:00–19:30 clinic hours.
+ * Titles and credentials use only ORCID-verified entries in lib/qualifications.ts.
+ */
+
+export const CONDITION_SLUGS = ["gallbladder", "bariatric"] as const;
+export type ConditionSlug = (typeof CONDITION_SLUGS)[number];
+
+export function isConditionSlug(value: string | undefined | null): value is ConditionSlug {
+  return value === "gallbladder" || value === "bariatric";
+}
+
+export type CareOption = { title: string; body: string };
+export type FaqItem = { q: string; a: string };
+
+export type ConditionCopy = {
+  metaTitle: string;
+  metaDescription: string;
+  keywords: string[];
+  eyebrow: string;
+  h1: string;
+  lead: string;
+  credentialNote: string;
+  overviewTitle: string;
+  overview: string[];
+  symptomsTitle: string;
+  symptomsLead: string;
+  symptoms: string[];
+  redFlagsTitle: string;
+  redFlagsLead: string;
+  redFlags: string[];
+  redFlagsAction: string;
+  optionsTitle: string;
+  optionsLead: string;
+  options: CareOption[];
+  prepareTitle: string;
+  prepareLead: string;
+  prepare: string[];
+  faqTitle: string;
+  faqs: FaqItem[];
+  ctaTitle: string;
+  ctaBody: string;
+  whatsappPrefill: string;
+  /** Canonical English names for Schema.org MedicalCondition / MedicalProcedure. */
+  schemaConditionName: string;
+  schemaConditionAlt: string[];
+  schemaProcedureName: string;
+  schemaProcedureDescription: string;
+  schemaBodyLocation: string;
+};
+
+export type ConditionUi = {
+  backHome: string;
+  backServices: string;
+  guides: string;
+  readGuide: string;
+  bookCta: string;
+  bookPreselected: string;
+  callCta: string;
+  whatsappCta: string;
+  emergencyLabel: string;
+  otherGuideTitle: string;
+  otherGuideCta: string;
+  disclaimerExtra: string;
+  bmiNote?: string;
+};
+
+export const CONDITION_UI: Record<Lang, ConditionUi> = {
+  en: {
+    backHome: "Clinic home",
+    backServices: "All conditions & surgery",
+    guides: "Patient guides",
+    readGuide: "Read patient guide",
+    bookCta: "Request an appointment",
+    bookPreselected: "Booking form opens with this service preselected",
+    callCta: "Call clinic",
+    whatsappCta: "WhatsApp",
+    emergencyLabel: "Urgent warning signs",
+    otherGuideTitle: "Also read",
+    otherGuideCta: "Open guide",
+    disclaimerExtra:
+      "Educational information only — not a diagnosis or a personal treatment plan. Whether observation, medication, endoscopy or surgery is right for you is decided after examination and test review.",
+  },
+  ku: {
+    backHome: "سەرەکیی نۆرینگە",
+    backServices: "هەموو نەخۆشی و نەشتەرگەرییەکان",
+    guides: "ڕێنمایی نەخۆش",
+    readGuide: "ڕێنمایی نەخۆش بخوێنەرەوە",
+    bookCta: "داواکردنی نۆرە",
+    bookPreselected: "فۆڕمی نۆرە بە هەڵبژاردنی ئەم خزمەتگوزارییە دەکرێتەوە",
+    callCta: "تەلەفۆن بۆ نۆرینگە",
+    whatsappCta: "واتساپ",
+    emergencyLabel: "نیشانە فریاکەوتنییەکان",
+    otherGuideTitle: "هەروەها بخوێنەرەوە",
+    otherGuideCta: "کردنەوەی ڕێنماییش",
+    disclaimerExtra:
+      "ئەم ناودێرە تەنها بۆ زانیاری گشتییە، نە دیاریکردنی نەخۆشییە و نە پلانی چارەسەری تایبەت بە تۆ. بڕیاری چاودێری، دەرمان، ئەندۆسکۆپی یان نەشتەرگەری دوای پشکنین و بینینی پشکنینەکان دادەنرێت.",
+  },
+  ar: {
+    backHome: "الرئيسية",
+    backServices: "جميع الحالات والعمليات",
+    guides: "أدلة المرضى",
+    readGuide: "اقرأ دليل المريض",
+    bookCta: "اطلب موعداً",
+    bookPreselected: "يفتح نموذج الحجز مع تحديد هذه الخدمة مسبقاً",
+    callCta: "اتصال بالعيادة",
+    whatsappCta: "واتساب",
+    emergencyLabel: "علامات تستدعي الطوارئ",
+    otherGuideTitle: "اقرأ أيضاً",
+    otherGuideCta: "فتح الدليل",
+    disclaimerExtra:
+      "هذا المحتوى للتوعية العامة فقط وليس تشخيصاً أو خطة علاج شخصية. يُتخذ قرار المراقبة أو الدواء أو التنظير أو الجراحة بعد الفحص ومراجعة التحاليل والصور.",
+  },
+};
+
+const GALLBLADDER: Record<Lang, ConditionCopy> = {
+  en: {
+    metaTitle: "Gallstones & Laparoscopic Gallbladder Surgery in Erbil | Dr. Harman",
+    metaDescription:
+      "Gallstone pain & keyhole gallbladder removal at CMC Hospital, Koya St, Erbil — Dr. Harman Saber Nanekeli (FICMS-GS, FICS). Red flags, checklist & Sat–Wed visits.",
+    keywords: [
+      "gallbladder surgery Erbil",
+      "gallstones Erbil",
+      "laparoscopic cholecystectomy Erbil",
+      "بەردی زەرداو هەولێر",
+      "حصوات المرارة أربيل",
+      "CMC gallbladder surgeon",
+    ],
+    eyebrow: "Gallbladder & Bile Duct · Patient Guide",
+    h1: "Gallstones & Gallbladder Surgery in Erbil",
+    lead:
+      "Not every gallstone needs an operation. The right plan depends on your symptoms, ultrasound and blood tests — reviewed in person with an Iraqi Board–certified general & laparoscopic surgeon at CMC Private Hospital.",
+    credentialNote: "Iraqi Board (FICMS-GS) · FICS · FMAS & DMAS in Minimal Access Surgery",
+    overviewTitle: "When does a gallstone need a surgeon's opinion?",
+    overview: [
+      "Gallstones are often found incidentally on an ultrasound done for another reason. If they cause no symptoms and have no specific risk features, careful observation is often appropriate.",
+      "Repeated pain attacks, gallbladder inflammation (cholecystitis), gallstone pancreatitis, or stones moving into the bile duct are different: they usually need timely surgical assessment to reduce the risk of another attack or complication.",
+      "Your visit typically covers the pattern of pain, examination, a right-upper-abdomen ultrasound and blood tests (such as liver tests and blood count). Extra duct imaging or ERCP is requested only when a bile-duct stone or blockage is suspected.",
+    ],
+    symptomsTitle: "Common symptoms to discuss",
+    symptomsLead: "Book a non-urgent consultation if you recognise a recurring pattern such as:",
+    symptoms: [
+      "Pain in the right upper or upper-middle abdomen, often after rich or fatty meals.",
+      "Pain spreading to the right shoulder blade or back, usually lasting from 30 minutes to several hours.",
+      "Nausea, queasiness or bloating that comes with the pain episodes.",
+      "An ultrasound report mentioning gallstones, sludge, polyps or gallbladder-wall thickening and you are unsure what it means.",
+    ],
+    redFlagsTitle: "Do not wait for a routine clinic slot if you have:",
+    redFlagsLead: "These can suggest acute cholecystitis, a blocked bile duct, cholangitis or pancreatitis:",
+    redFlags: [
+      "Severe or persistent upper-abdominal pain lasting more than 4–6 hours, or pain with marked tenderness.",
+      "Fever, shivering or chills together with abdominal pain.",
+      "Yellowing of the eyes or skin, dark tea-coloured urine or unusually pale stools.",
+      "Repeated vomiting or inability to keep fluids down.",
+      "Fainting, confusion, severe weakness, or severe pain going straight through to the back.",
+    ],
+    redFlagsAction:
+      "Seek urgent in-person emergency care (hospital emergency department) immediately rather than waiting for Sat–Wed clinic hours.",
+    optionsTitle: "How gallstone problems are managed",
+    optionsLead: "Treatment is matched to symptoms, test results and anaesthetic fitness:",
+    options: [
+      {
+        title: "1. Confirm the cause of pain",
+        body: "Ultrasound and targeted blood tests help distinguish uncomplicated gallstones from inflammation, bile-duct blockage, or non-gallbladder causes of indigestion.",
+      },
+      {
+        title: "2. Observation when appropriate",
+        body: "Stones found by chance without symptoms often do not need immediate surgery. You receive clear advice on triggers, follow-up and which warning signs should change the plan.",
+      },
+      {
+        title: "3. Laparoscopic cholecystectomy (keyhole removal)",
+        body: "For symptomatic gallstones or complications, keyhole gallbladder removal through small incisions is the standard definitive treatment. Many uncomplicated patients go home the same or next day; hospital stay and recovery depend on inflammation and general health.",
+      },
+      {
+        title: "4. Bile-duct clearance or open surgery when needed",
+        body: "If tests suggest a stone in the bile duct, duct clearance (for example ERCP) may be planned around surgery. Conversion to an open approach is done only when it is safer for you.",
+      },
+    ],
+    prepareTitle: "What to bring to your CMC appointment",
+    prepareLead: "Bringing these four items makes the first visit faster and more useful:",
+    prepare: [
+      "Your latest ultrasound report (and CT/MRCP images or reports if done elsewhere).",
+      "Recent blood tests, especially liver function tests, bilirubin and complete blood count.",
+      "A written list of all medicines and supplements — especially blood thinners and diabetes medicines.",
+      "Previous discharge or operation reports, allergies, and your top 2–3 questions.",
+    ],
+    faqTitle: "Gallbladder questions patients ask",
+    faqs: [
+      {
+        q: "Do all gallstones require surgery?",
+        a: "No. Gallstones found incidentally without symptoms often only need observation and safety-net advice. Surgery is mainly recommended when stones cause repeated pain attacks or complications, or in selected higher-risk findings after review.",
+      },
+      {
+        q: "Can gallbladder stones be cleared without removing the gallbladder?",
+        a: "Pain relief and avoiding heavy fatty meals may reduce attacks temporarily, but the stones remain and attacks commonly recur. Stone-dissolving tablets suit only a small selected group and work slowly. ERCP can remove stones from the bile duct, not from inside the gallbladder.",
+      },
+      {
+        q: "Can I eat normally without a gallbladder?",
+        a: "Most people return to a normal diet. The liver still makes bile, which flows directly into the intestine. Early after surgery, smaller lower-fat meals are usually more comfortable, and temporary loose stools after rich meals can occur.",
+      },
+      {
+        q: "How long is recovery after keyhole gallbladder surgery?",
+        a: "Many patients with uncomplicated keyhole surgery walk the same day, go home the same or next day, and return to light daily activity within several days to 1–2 weeks. Heavy lifting, return to work and driving depend on your recovery and the surgeon's instructions; inflamed or complicated cases take longer.",
+      },
+      {
+        q: "Should I stop blood thinners before my visit or surgery?",
+        a: "Do not stop prescribed blood thinners, aspirin or diabetes medicines on your own. Bring the exact names and doses so the surgical and anaesthesia teams can give a safe, coordinated plan.",
+      },
+    ],
+    ctaTitle: "Bring your ultrasound — leave with a clear next step",
+    ctaBody:
+      "Request a consultation at CMC Private Hospital, Koya Street, Erbil. The booking form opens with Gallbladder & Bile Duct preselected.",
+    whatsappPrefill:
+      "Hello Dr. Harman's clinic, I would like to request a surgical consultation appointment (via the gallbladder guide).",
+    schemaConditionName: "Cholelithiasis (Gallstones)",
+    schemaConditionAlt: ["Gallbladder stones", "Cholecystitis", "بەردی زەرداو", "حصوات المرارة"],
+    schemaProcedureName: "Laparoscopic cholecystectomy",
+    schemaProcedureDescription:
+      "Minimally invasive (keyhole) surgical removal of the gallbladder after clinical, ultrasound and laboratory assessment.",
+    schemaBodyLocation: "Gallbladder and biliary tract",
+  },
+  ku: {
+    metaTitle: "بەردی زەرداو و نەشتەرگەری بە نازوور لە هەولێر | د. هەرمان صابر",
+    metaDescription:
+      "بەردی زەرداو و هەڵگرتنی تورەگە بە نازوور لە CMC شەقامی کۆیە، هەولێر لای د. هەرمان صابر نانەکەلی (FICMS-GS، FICS). نیشانە فریاکەوتنییەکان و نۆرەی شەممە–چوارشەممە.",
+    keywords: [
+      "بەردی زەرداو لە هەولێر",
+      "هەڵگرتنی تورەگەی زەرداو بە نازوور",
+      "نەشتەرگەری زەرداو CMC",
+      "ژانی لای ڕاستی سک",
+      "دکتۆر هەرمان صابر زەرداو",
+    ],
+    eyebrow: "تورەگە و بۆری زەرداو · ڕێنمایی نەخۆش",
+    h1: "بەردی زەرداو و نەشتەرگەری بە نازوور لە هەولێر",
+    lead:
+      "هەموو بەردێکی زەرداو پێویستی بە نەشتەرگەری نییە. بڕیاری ڕاست لەسەر نیشانەکانت، ئەڵتڕاساوند و پشکنینی خوێن وەستاوە — لە نەخۆشخانەی تایبەتی CMC لەگەڵ پسپۆڕی باڵای بۆردی عێراقی.",
+    credentialNote: "بۆردی عێراقی (FICMS-GS) · FICS · FMAS و DMAS لە نەشتەرگەری کەم ئازار",
+    overviewTitle: "کەی بەردی زەرداو پێویستی بە هەڵسەنگاندنی نەشتەرگەر هەیە؟",
+    overview: [
+      "هەندێک جار بەرد بە هەڕەمەکی لە ئەڵتڕاساوندێکدا دەدۆزرێتەوە. ئەگەر هیچ نیشانەیەکت نەبوو و مەترسی تایبەت نەبوو، زۆرجار چاودێری و ئاگادارکردنەوە بەس دەبێت.",
+      "بەڵام دووبارەبوونەوەی هێرشی ژان، هەوکردنی تورەگە، هەوکردنی پانکریاس بەهۆی بەرد، یان چوونی بەردە بۆ ناو بۆری زەرداو پێویستیان بە پشکنینی نەشتەرگەری لە کاتی خۆیدا هەیە.",
+      "لە سەرداندا شێوازی ژان، پشکنینی لەش، ئەڵتڕاساوندی سەرەوەی سک و پشکنینی خوێن (وەک ئەنزایمەکانی جگەر و ژمارەی خوێن) دەبینرێن. وێنەی بۆری زەرداو یان ERCP تەنها کاتێک داوا دەکرێت گومانی بەرد یان گیرانی بۆری زەرداو هەبێت.",
+    ],
+    symptomsTitle: "نیشانە باوەکان بۆ گفتوگۆکردن",
+    symptomsLead: "ئەگەر ئەم شێوازە دووبارەبووانەت هەیە، نۆرەی نائارگژاو وەربگرە:",
+    symptoms: [
+      "ژان لە لای ڕاست یان ناوەڕاستی سەرەوەی سک، زۆرجار دوای خواردنی چەور.",
+      "ژان بچێتە تایەنی ڕاست یان پشت و لە ٣٠ خولەک تا چەند کاتژمێرێک بهێنێت.",
+      "بەزەیان یان پەریزاوی لەگەڵ هێرشەکانی ژان.",
+      "لە ئەڵتڕاساونددا بەرد، لێژە بەرد، پۆلیپ یان ئەستووربوونی دیواری تورەگە نووسرابێت و نەزانیت واتای چییە.",
+    ],
+    redFlagsTitle: "لەم دۆخانەدا چاوەڕێی نۆرەی ئاسایی مەکە:",
+    redFlagsLead: "لەوانەیە نیشانەی هەوکردنی توند، گیرانی بۆری زەرداو یان هەوکردنی پانکریاس بن:",
+    redFlags: [
+      "ژانی توند یان بەردەوامی سەرەوەی سک زیاتر لە ٤–٦ کاتژمێر بخایەنێت، یان دەستخستنەسەر سک زۆر ناڕەحەت بێت.",
+      "تا یان بۆڕینەوە لەگەڵ ژانی سک.",
+      "زەردبوونی چاو یان پێست، میزی ڕەنگتۆخ یان کاکڵی زۆر کاڵ ڕەنگ.",
+      "بەهۆڕینەوەی دووبارەبوونەوە یان نەتوانین لە شلە هەڵگرتندا.",
+      "بێهۆشبوون، تێکچوونی هۆش، لاوازیی توند یان ژانی توند بێتە ڕاستەوخۆی پشت.",
+    ],
+    redFlagsAction:
+      "یەکسەر سەردانی فریاکەوتنی نەخۆشخانە بکە؛ چاوەڕێی کاتەکانی نۆرینگەی شەممە–چوارشەممە مەکە.",
+    optionsTitle: "چۆن بەردی زەرداو چارەسەر دەکرێت",
+    optionsLead: "پلانەکە بەپێی نیشانەکان، ئەنجامی پشکنین و ئامادەیی تەندروستیت دیاری دەکرێت:",
+    options: [
+      {
+        title: "١. دڵنیابوونەوە لە هۆکاری ژان",
+        body: "ئەڵتڕاساوند و پشکنینی خوێنی ئاراستەکراو جیا دەکاتەوە ئایا بەردی سادەیە، هەوکردن هەیە، بۆری زەرداو گیراوە یان هۆکارێکی تری گەدە و ڕیخۆڵەیە.",
+      },
+      {
+        title: "٢. چاودێری کاتێک گونجاو بێت",
+        body: "بەردی بێ نیشانە زۆرجار پێویستی بە نەشتەرگەری خێرا نابێت؛ ڕێنمایی دەربارەی خواردن، چاودێری و ئەو نیشانانە دەدەیت کە پلانەکە دەگۆڕن.",
+      },
+      {
+        title: "٣. هەڵگرتنی تورەگە بە نازوور",
+        body: "بۆ بەردی نیشانەدار یان ئاڵۆزبوو، هەڵگرتن بە کونی بچووک چارەسەری سەرەکییە. زۆر نەخۆش لە دۆخی سادەدا هەمان ڕۆژ یان ڕۆژی دواتر دەچێتەوە ماڵەوە؛ ماوەی مانەوە و چاکبوونەوە بەپێی هەوکردن و تەندروستیت دەگۆڕێت.",
+      },
+      {
+        title: "٤. پاککردنەوەی بۆری زەرداو یان نەشتەرگەری کراوە پێویست بوو",
+        body: "ئەگەر گومانی بەرد لە بۆری زەرداو هەبوو، ڕەنگە پاککردنەوە بە ERCP پێش یان دوای نەشتەرگەری پلان بۆ دابڕژێت. گۆڕین بۆ نەشتەرگەری کراوە تەنها ئەنجام دەدەیت ئەگەر بۆ سەلامەتیت پێویست بێت.",
+      },
+    ],
+    prepareTitle: "پێش سەردانی CMC ئەم ٤ شتە بهێنە",
+    prepareLead: "هێنانی ئەمانە سەردانی یەکەم خێراتر و بەسوودتر دەکات:",
+    prepare: [
+      "نوێترین ڕاپۆرتی ئەڵتڕاساوند (و سیتي سکان یان MRCP ئەگەر لە شوێنێکی تر کردووبێت).",
+      "پشکنینی خوێنی نوێ، بەتایبەت ئەنزایمەکانی جگەر، بیلیروبین و ژمارەی خوێن.",
+      "لیستی هەموو دەرمان و ڤیتامینەکان — بەتایبەت تەنککەرەوەی خوێن و دەرمانی شەکرە.",
+      "ڕاپۆرتی نەشتەرگەری یان مانی پێشوو، هەستیاری بە دەرمان و ٢–٣ پرسیاری سەرەکیت.",
+    ],
+    faqTitle: "پرسیارە باوەکان دەربارەی زەرداو",
+    faqs: [
+      {
+        q: "ئایا هەموو بەردێکی زەرداو نەشتەرگەری دەەوێت؟",
+        a: "نەخێر. بەردێک بە هەڕەمەکی دۆزرابێتەوە و نیشانەی نەدابێت، زۆرجار چاودێری و ڕێنمایی بەس دەبێت. نەشتەرگەری بەتایبەت کاتێک دەخرێتە بەرچاو ژان دووبارە ببێتەوە، ئاڵۆزی ڕوو بدات یان لە پشکنیندا مەترسی تایبەت دیار بکرێت.",
+      },
+      {
+        q: "دەتوانرێت بەبێ هەڵگرتنی تورەگە بەردەکان چارەسەر بکرێن؟",
+        a: "ژانشێن و کەمکردنەوەی خواردنی چەور لەوانەیە هێرشەکان کەم بکاتەوە، بەڵام بەردەکان دەمێننەوە و زۆرجار ژان دەگەڕێتەوە. حەبی تووندکردنەوەی بەرد تەنها بۆ هەڵبژاردەیەکی کەم و هێواش کاردەکات. ERCP بەردی ناو بۆری زەرداو دەرهێنێت، نەک ناو تورەگە.",
+      },
+      {
+        q: "دوای هەڵگرتنی تورەگە خواردنم ئاسایی دەهەرس دەبێت؟",
+        a: "زۆربەی خەڵک دەگەڕێنەوە سەر خواردنی ئاسایی، چونکە جگەر هەر زەرداوی دەردەکات و ڕاستەوخۆ دەڕواتە ڕیخۆڵە. لە سەرەتادا ژەمی بچووک و کەم چەور ئارامترە و هەندێک کەس کاتی ڕشانەوە دوای چەورنییان هەدەبێت.",
+      },
+      {
+        q: "چاکبوونەوە دوای نەشتەرگەری بە نازوور چەند دەخایەنێت؟",
+        a: "لە دۆخی سادەدا زۆر نەخۆش هەمان ڕۆژ هەدەستێت، هەمان ڕۆژ یان ڕۆژی دواتر دەڕواتەوە ماڵەوە و لە ماوەی چەند ڕۆژ تا ١–٢ هەفتەدا دەگەڕێتەوە چالاکی سووک. هەڵگرتنی کێش، گەڕانەوە بۆ کار و لێخوڕین بەپێی چاکبوونەوەت و ڕێنمایی نەشتەرگەرە؛ دۆخی هەوکراو زیاتر کات دەخایەنێت.",
+      },
+      {
+        q: "پێش سەردان یان نەشتەرگەری تەنککەرەوەی خوێن ڕاگرم؟",
+        a: "بە خۆت تەنککەرەوەی خوێن، ئاسپرین یان دەرمانی شەکرە ڕامەگرە. ناو و بڕی وردیان بهێنە بۆ ئەوەی تیمی نەشتەرگەری و بێهۆشکەر پلانی سەلامەتت بۆ دابنێن.",
+      },
+    ],
+    ctaTitle: "ئەڵتڕاساوندەکەت بهێنە — بە هەنگاوێکی ڕوون بڕۆرەوە",
+    ctaBody:
+      "داوای سەردان بکە لە نەخۆشخانەی تایبەتی CMC، شەقامی کۆیە، هەولێر. فۆڕمی نۆرە بە هەڵبژاردنی تورەگە و بۆری زەرداو دەکرێتەوە.",
+    whatsappPrefill:
+      "سڵاو نۆرینگەی د. هەرمان، دەمەوێت نۆرەی ڕاوێژی نەشتەرگەری وەربگرەم (لە ڕێنمایی زەرداوەوە).",
+    schemaConditionName: "Cholelithiasis (Gallstones)",
+    schemaConditionAlt: ["Gallbladder stones", "Cholecystitis", "بەردی زەرداو", "حصوات المرارة"],
+    schemaProcedureName: "Laparoscopic cholecystectomy",
+    schemaProcedureDescription:
+      "Minimally invasive (keyhole) surgical removal of the gallbladder after clinical, ultrasound and laboratory assessment.",
+    schemaBodyLocation: "Gallbladder and biliary tract",
+  },
+  ar: {
+    metaTitle: "حصوات المرارة واستئصالها بالمنظار في أربيل | د. هەرمان صابر",
+    metaDescription:
+      "حصوات المرارة واستئصالها بالمنظار في مستشفى CMC شارع كويه، أربيل مع د. هەرمان صابر نانەکەلی (FICMS-GS، FICS). علامات الطوارئ والحجز السبت–الأربعاء 16:00–19:30.",
+    keywords: [
+      "حصوات المرارة أربيل",
+      "استئصال المرارة بالمنظار أربيل",
+      "التهاب المرارة أربيل",
+      "ألم أعلى البطن يمين",
+      "دكتور هەرمان صابر المرارة",
+    ],
+    eyebrow: "المرارة والقناة الصفراوية · دليل المريض",
+    h1: "حصوات المرارة وجراحتها بالمنظار في أربيل",
+    lead:
+      "ليست كل حصوة مرارية بحاجة إلى عملية. القرار الصحيح يعتمد على أعراضك والسونار والتحاليل — ويُراجع شخصياً مع أخصائي أقدم حائز على البورد العراقي في مستشفى CMC الأهلي.",
+    credentialNote: "البورد العراقي (FICMS-GS) · FICS · زمالة ودبلوم الجراحة قليلة التدخل (FMAS، DMAS)",
+    overviewTitle: "متى تحتاج حصوات المرارة إلى رأي الجرّاح؟",
+    overview: [
+      "كثيراً ما تُكتشف الحصوات صدفة أثناء تصوير بالسونار لسبب آخر. إذا لم تسبب أعراضاً ولا توجد عوامل خطورة محددة، فالمراقبة مع إرشادات واضحة تكون مناسبة غالباً.",
+      "أما تكرار نوبات الألم، أو التهاب المرارة، أو التهاب البنكرياس بسبب الحصوات، أو انتقال الحصوة إلى القناة الصفراوية فيحتاج عادةً إلى تقييم جراحي في الوقت المناسب لتقليل خطر تكرار النوبة أو المضاعفات.",
+      "تشمل الزيارة معرفة نمط الألم والفحص السريري وسونار أعلى البطن الأيمن وتحاليل الدم (مثل وظائف الكبد وعدّ الدم). لا تُطلب صور إضافية للقناة أو التنظير ERCP إلا عند الاشتباه بحصوة أو انسداد في القناة.",
+    ],
+    symptomsTitle: "أعراض شائعة تستحق المناقشة",
+    symptomsLead: "احجز موعداً غير طارئ إذا تكرر لديك نمط مثل:",
+    symptoms: [
+      "ألم في أعلى البطن جهة اليمين أو في منتصف أعلى البطن، غالباً بعد وجبة دسمة.",
+      "امتداد الألم إلى لوح الكتف الأيمن أو الظهر لمدة تتراوح من 30 دقيقة إلى عدة ساعات.",
+      "غثيان أو امتلاء يترافق مع نوبات الألم.",
+      "تقرير سونار يذكر حصوات أو وحل مراري أو سلائل أو سماكة جدار المرارة ولا تعرف معناه.",
+    ],
+    redFlagsTitle: "لا تنتظر موعد العيادة الاعتيادي إذا ظهر لديك:",
+    redFlagsLead: "قد تشير هذه العلامات إلى التهاب حاد أو انسداد القناة الصفراوية أو التهاب الأقنية أو البنكرياس:",
+    redFlags: [
+      "ألم شديد أو مستمر في أعلى البطن يدوم أكثر من 4–6 ساعات أو مع ألم واضح عند الضغط.",
+      "حمى أو قشعريرة ورعشة مع ألم البطن.",
+      "اصفرار العينين أو الجلد، أو بول داكن كلون الشاي، أو براز شاحب جداً.",
+      "قيء متكرر أو عدم القدرة على الاحتفاظ بالسوائل.",
+      "إغماء أو تشوش أو ضعف شديد، أو ألم شديد ينفذ مباشرة إلى الظهر.",
+    ],
+    redFlagsAction:
+      "راجع قسم الطوارئ في المستشفى فوراً ولا تنتظر ساعات عيادة السبت–الأربعاء.",
+    optionsTitle: "كيف تُعالج مشاكل حصوات المرارة",
+    optionsLead: "يُختار العلاج بحسب الأعراض ونتائج الفحوصات واللياقة للتخدير:",
+    options: [
+      {
+        title: "1. تأكيد سبب الألم",
+        body: "يساعد السونار والتحاليل الموجهة على التمييز بين الحصوات غير المعقدة والالتهاب أو انسداد القناة أو أسباب هضمية أخرى غير مرارية.",
+      },
+      {
+        title: "2. المراقبة عندما تكون مناسبة",
+        body: "الحصوات المكتشفة صدفة دون أعراض لا تحتاج غالباً إلى جراحة فورية؛ وتحصل على إرشادات حول المهيجات والمتابعة والعلامات التي تغيّر الخطة.",
+      },
+      {
+        title: "3. استئصال المرارة بالمنظار",
+        body: "للحصوات العَرَضية أو المسببة للمضاعفات، يُعد الاستئصال عبر جروح صغيرة العلاج الجراحي الأساسي. يخرج كثير من المرضى في الحالات غير المعقدة في اليوم نفسه أو التالي؛ وتختلف مدة البقاء والتعافي بحسب الالتهاب والصحة العامة.",
+      },
+      {
+        title: "4. تنظيف القناة الصفراوية أو الجراحة المفتوحة عند الحاجة",
+        body: "إذا أشارت الفحوصات إلى حصوة في القناة الصفراوية فقد يُخطط لسحبها بالتنظير ERCP قبل الجراحة أو بعدها. ويُلجأ إلى التحويل للجراحة المفتوحة فقط عندما يكون أكثر أماناً لك.",
+      },
+    ],
+    prepareTitle: "ما الذي تحضره معك إلى موعد CMC؟",
+    prepareLead: "إحضار هذه العناصر الأربعة يجعل الزيارة الأولى أسرع وأكثر فائدة:",
+    prepare: [
+      "أحدث تقرير سونار (وصور أو تقارير CT أو MRCP إن أُجريت في مركز آخر).",
+      "تحاليل دم حديثة، خصوصاً وظائف الكبد والبيليروبين وصورة الدم الكاملة.",
+      "قائمة مكتوبة بجميع الأدوية والمكملات — خاصة مسيّلات الدم وأدوية السكري.",
+      "تقارير العمليات أو الدخول السابق للمستشفى، وأي حساسية دوائية، وأهم 2–3 أسئلة لديك.",
+    ],
+    faqTitle: "أسئلة شائعة عن المرارة",
+    faqs: [
+      {
+        q: "هل كل حصوات المرارة تحتاج إلى عملية؟",
+        a: "لا. الحصوات المكتشفة صدفة من دون أعراض تحتاج غالباً إلى المراقبة ومعرفة علامات الخطر فقط. تُنصح الجراحة أساساً عند تكرار نوبات الألم أو حدوث مضاعفات أو وجود نتائج محددة أعلى خطورة بعد التقييم.",
+      },
+      {
+        q: "هل يمكن إزالة الحصوات دون استئصال المرارة؟",
+        a: "قد تخفف المسكنات وتقليل الدهون النوبات مؤقتاً، لكن الحصوات تبقى وغالباً يعود الألم. حبوب إذابة الحصوات تناسب فئة مختارة قليلة وبطيئة المفعول. أما ERCP فيزيل حصوات القناة الصفراوية وليس حصوات داخل المرارة.",
+      },
+      {
+        q: "هل سأهضم الطعام طبيعياً بدون مرارة؟",
+        a: "يعود معظم الناس إلى نظام غذائي طبيعي؛ فالكبد يستمر بإنتاج الصفراء التي تسري مباشرة إلى الأمعاء. في الأسابيع الأولى تكون الوجبات الصغيرة الأقل دهناً أكثر راحة، وقد يحدث لين براز مؤقت بعد الوجبات الدسمة.",
+      },
+      {
+        q: "كم يستغرق التعافي بعد استئصال المرارة بالمنظار؟",
+        a: "في الحالات غير المعقدة يمشي كثير من المرضى في اليوم نفسه، ويخرجون في اليوم نفسه أو التالي، ويعودون للأنشطة اليومية الخفيفة خلال عدة أيام إلى أسبوع أو أسبوعين. حمل الأوزان والعودة للعمل والقيادة يتبع تعافيك وتعليمات الجرّاح؛ والحالات الملتهبة أو المعقدة تحتاج وقتاً أطول.",
+      },
+      {
+        q: "هل أوقف مسيّلات الدم قبل الزيارة أو العملية؟",
+        a: "لا توقف مسيّلات الدم أو الأسبرين أو أدوية السكري الموصوفة من تلقاء نفسك. أحضر الأسماء والجرعات الدقيقة ليضع الفريق الجراحي والتخدير خطة آمنة ومنسقة.",
+      },
+    ],
+    ctaTitle: "أحضر السونار — واخرج بخطوة تالية واضحة",
+    ctaBody:
+      "اطلب موعداً في مستشفى CMC الأهلي، شارع كويه، أربيل. يفتح نموذج الحجز مع تحديد المرارة والقناة الصفراوية مسبقاً.",
+    whatsappPrefill:
+      "مرحباً عيادة د. هەرمان، أود طلب موعد استشارة جراحية (عبر دليل المرارة).",
+    schemaConditionName: "Cholelithiasis (Gallstones)",
+    schemaConditionAlt: ["Gallbladder stones", "Cholecystitis", "بەردی زەرداو", "حصوات المرارة"],
+    schemaProcedureName: "Laparoscopic cholecystectomy",
+    schemaProcedureDescription:
+      "Minimally invasive (keyhole) surgical removal of the gallbladder after clinical, ultrasound and laboratory assessment.",
+    schemaBodyLocation: "Gallbladder and biliary tract",
+  },
+};
+
+const BARIATRIC: Record<Lang, ConditionCopy> = {
+  en: {
+    metaTitle: "Weight-Loss & Sleeve Gastrectomy Surgery in Erbil | Dr. Harman",
+    metaDescription:
+      "Bariatric assessment & laparoscopic sleeve gastrectomy at CMC Hospital, Koya St, Erbil — Dr. Harman Saber Nanekeli (FICMS-GS, FICS, FLBS). BMI guide & Sat–Wed visits.",
+    keywords: [
+      "weight loss surgery Erbil",
+      "sleeve gastrectomy Erbil",
+      "bariatric surgeon Erbil",
+      "بچووککردنەوەی گەدە هەولێر",
+      "تكميم المعدة أربيل",
+      "FLBS bariatric fellowship",
+    ],
+    eyebrow: "Bariatric & Metabolic Surgery · Patient Guide",
+    h1: "Weight-Loss & Sleeve Gastrectomy Surgery in Erbil",
+    lead:
+      "Bariatric surgery is a medical treatment combined with nutrition, movement and long-term follow-up — not a quick cosmetic fix. Your assessment starts with health risks, previous weight-loss efforts and realistic, individual goals.",
+    credentialNote: "Iraqi Board (FICMS-GS) · FICS · FLBS Fellowship in Laparoscopic Bariatric Surgery",
+    overviewTitle: "Who may be considered for bariatric or metabolic surgery?",
+    overview: [
+      "International guidance commonly considers surgery for adults with BMI ≥ 40 kg/m², or BMI ≥ 35 kg/m² with an obesity-related condition such as type 2 diabetes, high blood pressure or obstructive sleep apnoea.",
+      "Updated metabolic-surgery guidance also supports evaluating selected patients at BMI 30–34.9 kg/m² when metabolic disease (such as type 2 diabetes) is not adequately controlled despite optimal non-surgical treatment.",
+      "BMI alone never decides an operation. Age, previous attempts, eating pattern, medicines, anaesthetic risk, nutritional readiness and commitment to follow-up are all reviewed before recommending surgery.",
+    ],
+    symptomsTitle: "When a bariatric consultation is worth booking",
+    symptomsLead: "Consider an assessment if one or more of these apply:",
+    symptoms: [
+      "Repeated structured diet and activity programmes have not produced durable weight loss or weight has returned.",
+      "Weight-related conditions: type 2 diabetes or prediabetes, hypertension, fatty liver, high cholesterol or PCOS.",
+      "Loud snoring, witnessed pauses in breathing or marked daytime sleepiness suggesting sleep apnoea.",
+      "Knee, hip or back pain and breathlessness that limit walking and daily activity.",
+      "Uncertainty about BMI (weight in kg ÷ height in metres squared) or whether medicines, endoscopy or surgery fit your situation.",
+    ],
+    redFlagsTitle: "Urgent symptoms — before or after bariatric surgery",
+    redFlagsLead:
+      "If you have had bariatric surgery (here or elsewhere), treat these as potential emergencies such as leak, bleeding, dehydration or blood clots:",
+    redFlags: [
+      "Severe, worsening or persistent abdominal pain, especially with a racing heartbeat or shoulder-tip pain.",
+      "Fever (38°C or above), chills, dizziness or fainting.",
+      "Persistent vomiting or inability to keep sips of water down.",
+      "Chest pain, sudden shortness of breath, coughing blood, or one-sided calf pain/swelling.",
+      "Black tarry stools, vomiting blood, or heavy bleeding.",
+    ],
+    redFlagsAction:
+      "Go to the hospital emergency department immediately and inform your bariatric surgeon / surgical team; do not wait for clinic hours or WhatsApp replies.",
+    optionsTitle: "Care pathway: assessment first, procedure second",
+    optionsLead: "The safest plan may be non-surgical, surgical, or staged:",
+    options: [
+      {
+        title: "1. Medical, nutritional & anaesthesia assessment",
+        body: "Review of weight history, comorbidities, medicines, blood tests, nutritional habits and readiness. Upper-GI endoscopy, sleep or cardiac assessment, and gallbladder ultrasound are arranged when indicated.",
+      },
+      {
+        title: "2. Structured non-surgical & medical weight care",
+        body: "Dietetic guidance, physical activity adapted to joint or heart limits, treatment of sleep apnoea/diabetes and doctor-supervised weight-management medication when appropriate — either as primary care or around surgery.",
+      },
+      {
+        title: "3. Laparoscopic sleeve gastrectomy",
+        body: "Keyhole surgery that reduces stomach volume into a narrow tube and alters gut-hormone signals involved in hunger. It is not reversible and requires staged post-op textures, adequate protein and long-term vitamin/mineral supplementation and blood monitoring.",
+      },
+      {
+        title: "4. Comparing other options & individual risk",
+        body: "Other bariatric procedures (including banding or bypass/metabolic options where appropriate) differ in reflux risk, diabetes effect, vitamin needs and reversibility. Benefits, alternatives and complications are compared openly during consent.",
+      },
+    ],
+    prepareTitle: "What to bring & how to prepare",
+    prepareLead: "For your first CMC bariatric visit:",
+    prepare: [
+      "Recent blood tests (CBC, liver/kidney function, HbA1c/glucose, lipids, thyroid and vitamin levels if available).",
+      "Previous endoscopy, sleep-study, ultrasound or operation reports.",
+      "Full medicine and supplement list — including diabetes, blood-pressure and blood-thinning medicines.",
+      "A brief weight history: previous programmes tried, current height/weight, and your top questions about recovery and follow-up.",
+    ],
+    faqTitle: "Weight-loss surgery questions patients ask",
+    faqs: [
+      {
+        q: "What BMI qualifies for weight-loss surgery?",
+        a: "Common thresholds are BMI ≥ 40 kg/m², or ≥ 35 kg/m² with an obesity-related condition such as type 2 diabetes, hypertension or sleep apnoea. Selected patients with BMI 30–34.9 kg/m² and inadequately controlled metabolic disease may also be evaluated. Final eligibility depends on full medical, nutritional and anaesthesia assessment.",
+      },
+      {
+        q: "How much weight will I lose after a sleeve?",
+        a: "No responsible surgeon can promise a fixed number before assessment. Results vary with starting weight, procedure type, biology, protein and diet adherence, activity and follow-up. During consultation you discuss an expected range, possible weight regain and how progress is measured beyond the scale.",
+      },
+      {
+        q: "Does bariatric surgery cure type 2 diabetes or sleep apnoea?",
+        a: "Many patients see major improvement and some achieve remission, but neither is guaranteed. Diabetes and blood-pressure medicines often need adjustment under medical supervision, and CPAP should not be stopped until your sleep team reassesses you.",
+      },
+      {
+        q: "What are the main risks of sleeve gastrectomy?",
+        a: "Important risks discussed in consent include staple-line leak, bleeding, infection, venous blood clots, dehydration, reflux, stricture and vitamin/mineral or protein deficiency, as well as anaesthetic risks. Careful preparation, early mobilisation, hydration and scheduled follow-up help reduce and detect problems early.",
+      },
+      {
+        q: "Will I need vitamins and follow-up long term?",
+        a: "Yes. Bariatric surgery is the start of long-term care: staged diet progression, daily protein targets, prescribed multivitamin/mineral supplements and periodic blood tests to check iron, B12, folate, vitamin D and other nutrients.",
+      },
+    ],
+    ctaTitle: "Start with an honest eligibility & risk review",
+    ctaBody:
+      "Request a bariatric consultation at CMC Private Hospital, Koya Street, Erbil. The booking form opens with Weight-Loss Surgery preselected.",
+    whatsappPrefill:
+      "Hello Dr. Harman's clinic, I would like to request a bariatric consultation appointment (via the weight-loss guide).",
+    schemaConditionName: "Obesity",
+    schemaConditionAlt: ["Severe obesity", "Metabolic syndrome", "قەڵەوی", "السمنة"],
+    schemaProcedureName: "Laparoscopic sleeve gastrectomy",
+    schemaProcedureDescription:
+      "Minimally invasive bariatric procedure performed after individualized medical, nutritional and anaesthesia evaluation with long-term follow-up.",
+    schemaBodyLocation: "Stomach",
+  },
+  ku: {
+    metaTitle: "چارەسەری قەڵەوی و بچووککردنەوەی گەدە لە هەولێر | د. هەرمان صابر",
+    metaDescription:
+      "چارەسەری قەڵەوی و بچووککردنەوەی گەدە بە نازوور لە CMC کۆیە، هەولێر لای د. هەرمان صابر نانەکەلی (FICMS-GS، FICS، FLBS). پلەی BMI، ئامادەکاری و نۆرەی شەممە–چوارشەممە.",
+    keywords: [
+      "بچووککردنەوەی گەدە هەولێر",
+      "نەشتەرگەری قەڵەوی هەولێر",
+      "چارەسەری قەڵەوی CMC",
+      "هاوبەشی نەشتەرگەری قەڵەوی FLBS",
+      "دکتۆر هەرمان صابر قەڵەوی",
+    ],
+    eyebrow: "نەشتەرگەری قەڵەوی و میتابۆلیزم · ڕێنمایی نەخۆش",
+    h1: "چارەسەری قەڵەوی و بچووککردنەوەی گەدە لە هەولێر",
+    lead:
+      "نەشتەرگەری قەڵەوی چارەسەرێکی پزیشکییە لەگەڵ ڕێژیمی خۆراک، جوڵە و چاودێری درێژخایەن — نەک ڕێگەیەکی خێرای جوانکاری. سەرەتای هەڵسەنگاندن مەترسی تەندروستی، هەوڵە پێشووکانت و ئامانجی ڕاستەقینەی تایبەت بە تۆیە.",
+    credentialNote: "بۆردی عێراقی (FICMS-GS) · FICS · FLBS هاوبەشی نەشتەرگەری قەڵەوی بە نازوور",
+    overviewTitle: "کێ دەتوانێت بۆ نەشتەرگەری قەڵەوی یان میتابۆلیزم هەڵبژێردرێت؟",
+    overview: [
+      "بەپێی ڕێنماییە نێودەوڵەتییەکان، بەزۆری بۆ ئەو بەسالاوانە دێتە بەرچاو کە BMI ≥ 40 kg/m² بێت، یان BMI ≥ 35 kg/m² لەگەڵ نەخۆشی پەیوەست بە قەڵەوی وەک شەکرەی جۆری دووەم، فشاری خوێن یان پچڕانی هەناسە لە خەودا.",
+      "ڕێنماییە نوێکانی نەشتەرگەری میتابۆلیزم هەروەها هەڵسەنگاندن پێشنیار دەکەن بۆ هەڵبژاردەیەک کە BMI 30–34.9 kg/m² بێت و نەخۆشی میتابۆلیکییان (وەک شەکرەی جۆری دووەم) بە چارەسەری نانەشتەرگەری کۆنترۆڵ نەبێت.",
+      "تەنها ژمارەی BMI بڕیاری نەشتەرگەری نادات. تەمەن، هەوڵە پێشووکان، شێوازی خواردن، دەرمانەکان، مەترسی بێهۆشکەر، ئامادەیی خۆراکی و بەردەوامبوون لە چاودێری هەموو دەبینرێن پێش پێشنیاری نەشتەرگەری.",
+    ],
+    symptomsTitle: "کەی سەردانی نۆرینگەی قەڵەوی بەسوودە؟",
+    symptomsLead: "ئەگەر یەکێک یان زیاتر لەم دۆخانەت هەیە، هەڵسەنگاندن بکە:",
+    symptoms: [
+      "چەند بەرنامەیەکی ڕێکخراوی خۆراک و وەرزشت تاقی کردۆتەوە بەڵام کەمبوونەوەی کێش بەردەوام نەبووە یان کێشەکەت گەڕاوەتەوە.",
+      "نەخۆشی پەیوەست بە کێش: شەکرە یان پێش شەکرە، فشاری خوێن، چەوری جگەر، چەوری خوێن یان کیسانی هێلکەدان (PCOS).",
+      "خۆڕەخۆڕێکی توند، وەستانی هەناسە لە خەو یان خەواڵووبوونی بەرچاو لە ڕۆژدا کە گومانی پچڕانی هەناسەی خەو لێ بکرێت.",
+      "ژانی جومگە و پشت و پەتی و تەنک نەفەسی کە ڕۆیشتن و کارە ڕۆژانەکانت سنووردار بکات.",
+      "دڵنیانەبوون لە BMI (کێش بە کیلۆگرام ÷ دووجای باڵا بە مەتر) یان ئەوەی دەرمان، ئەندۆسکۆپی یان نەشتەرگەری بۆ دۆخی تۆ گونجاوە.",
+    ],
+    redFlagsTitle: "نیشانە فریاکەوتنییەکان — پێش یان دوای نەشتەرگەری قەڵەوی",
+    redFlagsLead:
+      "ئەگەر پێشتر نەشتەرگەری قەڵەویت کردووە (لێرە یان شوێنێکی تر)، ئەمانە وەک مەترسی لێکەوتنەوە، خوێنبەربوون، ووشکبوونەوە یان پشتەوەی خوێن با جدی وەربگریت:",
+    redFlags: [
+      "ژانی توند، زیادبوو یان بەردەوامی سک، بەتایبەت لەگەڵ خێرایی لێدانی دڵ یان ژانی لووتکەی شان.",
+      "تا (٣٨°C یان زیاتر)، بۆڕینەوە، سەرگێژی یان بێهۆشبوون.",
+      "بەهۆڕینەوەی بەردەوام یان نەتوانین تەنانەت چەمکی ئاویش هەڵبگریت.",
+      "ژانی سنگ، تەنک نەفەسی لەناکاو، بەهۆڕینی خوێن یان ژان و ئاوسانی یەک لای قوتە بەر.",
+      "کاکڵی ڕەشی زەیتوونی، بەهۆڕینی خوێن یان خوێنبەربوونی زۆر.",
+    ],
+    redFlagsAction:
+      "یەکسەر بڕۆ فریاکەوتنی نەخۆشخانە و تیمی نەشتەرگەری قەڵەوی ئاگادار بکەرەوە؛ چاوەڕێی کاتی نۆرینگە یان وەڵامی واتساپ مەکە.",
+    optionsTitle: "ڕێڕەوی چارەسەر: سەرەتا هەڵسەنگاندن، پاشان نەشتەرگەری",
+    optionsLead: "سەلامەتترین پلان لەوانەیە نانەشتەرگەری بێت، نەشتەرگەری بێت یان قۆناغ بە قۆناغ:",
+    options: [
+      {
+        title: "١. هەڵسەنگاندنی پزیشکی، خۆراکی و بێهۆشکەر",
+        body: "پێداچوونەوە بە مێژووی کێش، نەخۆشی هاوشێوە، دەرمان، پشکنینی خوێن و خووەکانی خواردن و ئامادەییت. ئەندۆسکۆپی گەدە، هەڵسەنگاندنی خەو یان دڵ و ئەڵتڕاساوندی زەرداو تەنها بەپێی پێویستی داوا دەکرێن.",
+      },
+      {
+        title: "٢. چارەسەری ڕێکخراوی نانەشتەرگەری و دەرمانی",
+        body: "ڕێنمایی پسپۆڕی خۆراک، جوڵەی گونجاو لەگەڵ جومگە و دڵ، چارەسەری شەکرە و پچڕانی هەناسەی خەو و دەرمانی کێش بە سەرپەرشتی پزیشک کاتێک گونجاو بێت — وەک چارەسەری سەرەکی یان پاڵپشتی پێش و دوای نەشتەرگەری.",
+      },
+      {
+        title: "٣. بچووککردنەوەی گەدە بە نازوور (سلیڤ)",
+        body: "بە کونی بچووک قەبارەی گەدە دەبێتە بۆرییەکی تەسک و هۆرمۆنەکانی برسێتی دەگۆڕێت. ناگەڕێتەوە سەر خۆی و پێویستی بە قۆناغی جۆری خواردن، پڕۆتینی بەس و ڤیتامین و کانزای ڕۆژانە و پشکنینی خوێنی درێژخایەن هەیە.",
+      },
+      {
+        title: "٤. بەراوردکردنی هەڵبژاردەکانی تر و مەترسی تایبەت",
+        body: "جۆرە نەشتەرگەرییەکانی تر (وەک بەستنی گەدە یان گۆڕینی ڕێڕەوی میتابۆلیکی کاتێک گونجاو بێت) لە مەترسی گەڕانەوەی ترشە، کاریگەری سەر شەکرە، پێویستی ڤیتامین و گەڕانەوە سەر خۆیدا جیاوازن. سوود، هەڵبژاردەکان و ئاڵۆزییەکان بە ڕوونی لە کاتی ڕازیمەندیدا گفتوگۆیان دەکرێت.",
+      },
+    ],
+    prepareTitle: "چی بهێنیت و چۆن ئامادە بیت",
+    prepareLead: "بۆ سەردانی یەکەمی قەڵەوی لە CMC:",
+    prepare: [
+      "پشکنینی خوێنی نوێ (ژمارەی خوێن، کارکردنی جگەر و گورچیلە، HbA1c/شەکر، چەوری خوێن، دەرەقی و ڤیتامین ئەگەر بەردەست بن).",
+      "ڕاپۆرتی ئەندۆسکۆپی، پشکنینی خەو، ئەڵتڕاساوند یان نەشتەرگەری پێشوو.",
+      "لیستی تەواوی دەرمان و ڤیتامینەکان — لەوانە دەرمانی شەکرە، فشاری خوێن و تەنککەرەوەی خوێن.",
+      "کورتەی مێژووی کێش: بەرنامەی تاقیکراوەکان، باڵا و کێشی ئێستا و گرنگترین پرسیارەکانت دەربارەی چاکبوونەوە و چاودێری.",
+    ],
+    faqTitle: "پرسیارە باوەکان دەربارەی نەشتەرگەری قەڵەوی",
+    faqs: [
+      {
+        q: "چەند BMI بۆ نەشتەرگەری قەڵەوی گونجاوە؟",
+        a: "بەزۆری BMI ≥ 40 kg/m² یان ≥ 35 kg/m² لەگەڵ نەخۆشی پەیوەست بە قەڵەوی وەک شەکرە، فشاری خوێن یان پچڕانی هەناسەی خەو دێتە بەرچاو. هەندێک نەخۆش بە BMI 30–34.9 kg/m² و نەخۆشی میتابۆلیکی کۆنترۆڵنەکراویش دەتوانرێت هەڵسەنگێندرێت. گونجاوی کۆتایی دوای هەڵسەنگاندنی پزیشکی، خۆراکی و بێهۆشکەر دیار دەبێت.",
+      },
+      {
+        q: "دوای بچووککردنەوەی گەدە چەند کەم دەکەمەوە؟",
+        a: "هیچ نەشتەرگەرێکی بەرپرس پێش هەڵسەنگاندن ژمارەیەکی دیاریکراو بەڵێن نادات. ئەنجام بەپێی کێشی سەرەتا، جۆری نەشتەرگەری، لەش، پابەندبوون بە پڕۆتین و خواردن، جوڵە و چاودێری دەگۆڕێت. لە سەرداندا مەودای چاوەڕوانکراو، ئەگەری گەڕانەوەی کێش و شێوازی پێوانەکردنی پێشکەوتن دەخرێتە ڕوو.",
+      },
+      {
+        q: "ئایا نەشتەرگەری قەڵەوی شەکرە یان پچڕانی هەناسەی خەو چارەسەر دەکات؟",
+        a: "لای زۆر نەخۆش زۆر باشتر دەبێت و هەندێک جار چاکبوونەوەی تەواو (ڕیمیشەن) ڕوو دەدات، بەڵام بەڵێن نییە. دەرمانی شەکرە و فشار زۆرجار بە سەرپەرشتی پزیشک پێویستیان بە دەستکاریکردن هەیە، و ئامێری CPAP نابێت ڕابگریت تا تیمی خەو دووبارە هەڵتسەنگێنێت.",
+      },
+      {
+        q: "سەرەکیترین مەترسییەکانی بچووککردنەوەی گەدە چین؟",
+        a: "لە کاتی ڕازیمەندیدا مەترسی لێکەوتنەوەی هێڵی تەلبەند، خوێنبەربوون، هەوکردن، پشتەوەی خوێن لە بۆنەڕەت، ووشکبوونەوە، گەڕانەوەی ترشە، تەسکبوونەوە و کەمی ڤیتامین و کانزا و پڕۆتین و مەترسی بێهۆشکەر دەخرێنە ڕوو. ئامادەکاری باش، زوو جوڵان، شلەخواردنەوە و چاودێری خێرا بۆ کەمکردنەوە و زوو دۆزینەوەی کێشە یارمەتی دەدەن.",
+      },
+      {
+        q: "بۆ درێژخایەن پێویستم بە ڤیتامین و چاودێری دەبێت؟",
+        a: "بەڵێ. نەشتەرگەری سەرەتای چاودێری درێژخایەنە: قۆناغ بە قۆناغ گۆڕینی خواردن، بڕی پڕۆتینی ڕۆژانە، ڤیتامین و کانزای نووسراو و پشکنینی خوێنی خولی بۆ ئاسن، B12، فۆلەی کەسید، ڤیتامینی D و ماددە خۆراکییەکانی تر.",
+      },
+    ],
+    ctaTitle: "بە هەڵسەنگاندنێکی ڕۆشن و ڕاستگۆیانەی گونجاوی و مەترسی دەست پێ بکە",
+    ctaBody:
+      "داوای سەردانی قەڵەوی بکە لە نەخۆشخانەی تایبەتی CMC، شەقامی کۆیە، هەولێر. فۆڕمی نۆرە بە هەڵبژاردنی چارەسەری قەڵەوی دەکرێتەوە.",
+    whatsappPrefill:
+      "سڵاو نۆرینگەی د. هەرمان، دەمەوێت نۆرەی ڕاوێژی قەڵەوی وەربگرەم (لە ڕێنمایی قەڵەوییەوە).",
+    schemaConditionName: "Obesity",
+    schemaConditionAlt: ["Severe obesity", "Metabolic syndrome", "قەڵەوی", "السمنة"],
+    schemaProcedureName: "Laparoscopic sleeve gastrectomy",
+    schemaProcedureDescription:
+      "Minimally invasive bariatric procedure performed after individualized medical, nutritional and anaesthesia evaluation with long-term follow-up.",
+    schemaBodyLocation: "Stomach",
+  },
+  ar: {
+    metaTitle: "جراحة السمنة وتكميم المعدة بالمنظار في أربيل | د. هەرمان صابر",
+    metaDescription:
+      "تقييم السمنة وتكميم المعدة بالمنظار في مستشفى CMC شارع كويه، أربيل مع د. هەرمان صابر نانەکەلی (FICMS-GS، FICS، FLBS). معايير BMI والحجز السبت–الأربعاء 16:00–19:30.",
+    keywords: [
+      "تكميم المعدة أربيل",
+      "جراحة السمنة أربيل",
+      "علاج السمنة CMC",
+      "زمالة جراحة السمنة بالمنظار FLBS",
+      "دكتور هەرمان صابر السمنة",
+    ],
+    eyebrow: "جراحة السمنة والاستقلاب · دليل المريض",
+    h1: "جراحة السمنة وتكميم المعدة بالمنظار في أربيل",
+    lead:
+      "جراحة السمنة علاج طبي يترافق مع التغذية والحركة والمتابعة طويلة الأمد — وليست حلاً تجميلياً سريعاً. يبدأ التقييم بمخاطر صحتك ومحاولاتك السابقة وأهداف واقعية خاصة بك.",
+    credentialNote: "البورد العراقي (FICMS-GS) · FICS · FLBS زمالة جراحة السمنة بالمنظار",
+    overviewTitle: "من قد يُرشَّح لجراحة السمنة أو الاستقلاب؟",
+    overview: [
+      "تشير الإرشادات الدولية عادةً إلى النظر في الجراحة للبالغين عندما يكون مؤشر كتلة الجسم BMI ≥ 40 كغ/م²، أو BMI ≥ 35 كغ/م² مع مرض مرتبط بالسمنة مثل السكري من النوع الثاني أو ارتفاع ضغط الدم أو انقطاع النفس الانسدادي أثناء النوم.",
+      "كما تدعم الإرشادات المحدثة لجراحة الاستقلاب تقييم فئات مختارة عند BMI بين 30 و34.9 كغ/م² إذا لم يُضبط المرض الاستقلابي (مثل السكري من النوع الثاني) رغم العلاج غير الجراحي الأمثل.",
+      "رقم BMI وحده لا يقرر العملية؛ فالعمر والمحاولات السابقة ونمط الأكل والأدوية وخطر التخدير والاستعداد الغذائي والالتزام بالمتابعة كلها تُراجع قبل التوصية بالجراحة.",
+    ],
+    symptomsTitle: "متى تستحق استشارة السمنة الحجز؟",
+    symptomsLead: "فكّر في التقييم إذا انطبق عليك واحد أو أكثر مما يلي:",
+    symptoms: [
+      "تكرار برامج منظمة للحمية والنشاط دون نزول وزن مستدام أو مع عودة الوزن مجدداً.",
+      "حالات مرتبطة بالوزن: سكري من النوع الثاني أو مقدمات السكري، ضغط الدم، تشحم الكبد، ارتفاع الدهون أو تكيس المبايض.",
+      "شخير عالٍ أو توقف تنفس ملحوظ أثناء النوم أو نعاس نهاري واضح يوحي بانقطاع النفس النومي.",
+      "ألم الركبتين أو الوركين أو الظهر وضيق النفس مما يحد من المشي والأنشطة اليومية.",
+      "عدم اليقين حول حساب BMI (الوزن بالكغ ÷ مربع الطول بالمتر) أو أيّ العلاج الدوائي أو التنظيري أو الجراحي يناسب حالتك.",
+    ],
+    redFlagsTitle: "أعراض طارئة — قبل أو بعد جراحة السمنة",
+    redFlagsLead:
+      "إذا أجريت جراحة سمنة سابقاً (هنا أو في مكان آخر)، تعامل مع هذه العلامات كطوارئ محتملة مثل التسريب أو النزف أو الجفاف أو الجلطات:",
+    redFlags: [
+      "ألم بطن شديد أو متفاقم أو مستمر، خاصة مع تسارع النبض أو ألم طرف الكتف.",
+      "حمى (38°م أو أعلى) أو قشعريرة أو دوخة أو إغماء.",
+      "قيء مستمر أو عدم القدرة على الاحتفاظ حتى برشفات الماء.",
+      "ألم صدري، ضيق نفس مفاجئ، سعال دموي، أو ألم وتورم في ربلة ساق واحدة.",
+      "براز أسود قطراني أو قيء دموي أو نزف غزير.",
+    ],
+    redFlagsAction:
+      "توجّه فوراً إلى طوارئ المستشفى وأبلغ فريق جراحة السمنة؛ لا تنتظر ساعات العيادة أو ردّ واتساب.",
+    optionsTitle: "مسار الرعاية: التقييم أولاً ثم الإجراء",
+    optionsLead: "قد تكون الخطة الأسلم غير جراحية أو جراحية أو على مراحل:",
+    options: [
+      {
+        title: "1. تقييم طبي وتغذوي وتخديري",
+        body: "مراجعة تاريخ الوزن والأمراض المصاحبة والأدوية والتحاليل وعادات الأكل والاستعداد. يُطلب تنظير المعدة العلوي أو تقييم النوم أو القلب أو سونار المرارة عند وجود استطباب.",
+      },
+      {
+        title: "2. علاج منظم غير جراحي ودوائي",
+        body: "إرشاد تغذوي ونشاط بدني ملائم للمفاصل والقلب وعلاج السكري وانقطاع النفس النومي وأدوية إنقاص الوزن بإشراف طبي عند الملاءمة — كعلاج أساسي أو داعم قبل الجراحة وبعدها.",
+      },
+      {
+        title: "3. تكميم المعدة بالمنظار",
+        body: "جراحة بجروح صغيرة تحوّل المعدة إلى أنبوب ضيق وتؤثر في إشارات هرمونات الجوع. لا يمكن عكسها، وتتطلب مراحل غذائية متدرجة وبروتيناً كافياً ومكملات فيتامينات ومعادن وتحاليل دورية طويلة الأمد.",
+      },
+      {
+        title: "4. مقارنة الخيارات الأخرى والمخاطر الفردية",
+        body: "تختلف الإجراءات الأخرى (بما فيها ربط المعدة أو خيارات المجازة/الاستقلاب عند الملاءمة) في خطر الارتجاع وتأثير السكري واحتياج الفيتامينات وقابلية العكس. تُشرح الفوائد والبدائل والمضاعفات بصراحة أثناء الموافقة المستنيرة.",
+      },
+    ],
+    prepareTitle: "ماذا تحضر وكيف تستعد؟",
+    prepareLead: "لزيارتك الأولى لعيادة السمنة في CMC:",
+    prepare: [
+      "تحاليل دم حديثة (صورة الدم، وظائف الكبد والكلى، HbA1c/السكر، الدهون، الدرقية والفيتامينات إن توفرت).",
+      "تقارير التنظير أو دراسة النوم أو السونار أو العمليات السابقة.",
+      "قائمة كاملة بالأدوية والمكملات — بما فيها أدوية السكري والضغط ومسيّلات الدم.",
+      "ملخص تاريخ الوزن: البرامج التي جرّبتها، طولك ووزنك الحاليان، وأهم أسئلتك عن التعافي والمتابعة.",
+    ],
+    faqTitle: "أسئلة شائعة عن جراحة السمنة",
+    faqs: [
+      {
+        q: "ما مؤشر كتلة الجسم BMI المؤهل لجراحة السمنة؟",
+        a: "العتبات الشائعة هي BMI ≥ 40 كغ/م²، أو ≥ 35 كغ/م² مع مرض مرتبط بالسمنة مثل السكري أو الضغط أو انقطاع النفس النومي. وقد تُقيَّم فئات مختارة عند BMI 30–34.9 كغ/م² مع مرض استقلابي غير مضبوط جيداً. الأهلية النهائية تتحدد بعد التقييم الطبي والتغذوي والتخديري الكامل.",
+      },
+      {
+        q: "كم كيلوغراماً سأخسر بعد التكميم؟",
+        a: "لا يمكن لجرّاح مسؤول أن يَعِد برقم ثابت قبل التقييم. تختلف النتائج بحسب الوزن الابتدائي ونوع العملية والاستجابة الحيوية والالتزام بالبروتين والغذاء والنشاط والمتابعة. تُناقش في الاستشارة نطاقاً متوقعاً واحتمال استرجاع جزء من الوزن وكيفية قياس التحسن الصحي لا الميزان فقط.",
+      },
+      {
+        q: "هل تشفي جراحة السمنة السكري من النوع الثاني أو انقطاع النفس النومي؟",
+        a: "يتحسن كثير من المرضى بدرجة كبيرة ويصل بعضهم إلى الهدوء (Remission)، لكن الشفاء غير مضمون. غالباً تحتاج أدوية السكري والضغط إلى تعديل بإشراف طبي، ولا يُوقف جهاز CPAP قبل إعادة تقييمك من فريق النوم.",
+      },
+      {
+        q: "ما أهم مخاطر تكميم المعدة؟",
+        a: "تشمل المخاطر المهمة التي تُناقش في الموافقة: تسريب خط التدبيس، النزف، الالتهاب، الجلطات الوريدية، الجفاف، الارتجاع، التضيق ونقص الفيتامينات والمعادن أو البروتين إضافة إلى مخاطر التخدير. يساعد التحضير الجيد والحركة المبكرة وشرب السوائل والمتابعة المنتظمة على تقليل المشاكل وكشفها مبكراً.",
+      },
+      {
+        q: "هل سأحتاج إلى فيتامينات ومتابعة مدى الحياة؟",
+        a: "نعم. الجراحة بداية رعاية طويلة الأمد تشمل تدرج القوام الغذائي، هدف البروتين اليومي، مكملات الفيتامينات والمعادن الموصوفة، وتحاليل دورية للحديد وB12 والفولات وفيتامين D وغيرها.",
+      },
+    ],
+    ctaTitle: "ابدأ بتقييم صريح للأهلية والمخاطر",
+    ctaBody:
+      "اطلب موعد استشارة سمنة في مستشفى CMC الأهلي، شارع كويه، أربيل. يفتح نموذج الحجز مع تحديد علاج السمنة مسبقاً.",
+    whatsappPrefill:
+      "مرحباً عيادة د. هەرمان، أود طلب موعد استشارة لجراحة السمنة (عبر دليل السمنة).",
+    schemaConditionName: "Obesity",
+    schemaConditionAlt: ["Severe obesity", "Metabolic syndrome", "قەڵەوی", "السمنة"],
+    schemaProcedureName: "Laparoscopic sleeve gastrectomy",
+    schemaProcedureDescription:
+      "Minimally invasive bariatric procedure performed after individualized medical, nutritional and anaesthesia evaluation with long-term follow-up.",
+    schemaBodyLocation: "Stomach",
+  },
+};
+
+export const CONDITIONS: Record<ConditionSlug, Record<Lang, ConditionCopy>> = {
+  gallbladder: GALLBLADDER,
+  bariatric: BARIATRIC,
+};
+
+export const OTHER_CONDITION: Record<ConditionSlug, ConditionSlug> = {
+  gallbladder: "bariatric",
+  bariatric: "gallbladder",
+};

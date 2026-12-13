@@ -5,6 +5,8 @@ import Link from "next/link";
 import { useEffect, useMemo, useRef, useState } from "react";
 import { initAttribution, trackEvent } from "@/lib/analytics";
 import { clinic, isClinicOpenOn, whatsappUrl } from "@/lib/clinic";
+import { CONDITION_UI, isConditionSlug } from "@/lib/conditions";
+import { HOME_FAQ } from "@/lib/home-faq";
 import {
   dayNames,
   dict,
@@ -25,6 +27,7 @@ import {
 import {
   ANY_TIME,
   getClinicStatus,
+  isBookingServiceKey,
   isPastDate,
   normalizePhone,
   SERVICE_ORDER,
@@ -73,6 +76,22 @@ export default function SiteClient({ lang }: { lang: Lang }) {
     initAttribution(lang);
   }, [lang]);
 
+  // Deep-link preselection from condition guides: /{lang}?service=gallbladder#book.
+  // Read after hydration (rAF) so SSR HTML stays locale-only and no sync setState runs in an effect.
+  useEffect(() => {
+    const frame = window.requestAnimationFrame(() => {
+      const raw = new URLSearchParams(window.location.search).get("service");
+      if (raw && isBookingServiceKey(raw)) {
+        setSelectedService(raw);
+        if (window.location.hash === "#book") {
+          // Privacy-safe: never send the selected service key to analytics.
+          trackEvent("condition_select", { locale: lang });
+        }
+      }
+    });
+    return () => window.cancelAnimationFrame(frame);
+  }, [lang]);
+
   useEffect(() => {
     if (!menuOpen) return;
     function onKeyDown(e: KeyboardEvent) {
@@ -107,6 +126,18 @@ export default function SiteClient({ lang }: { lang: Lang }) {
       >
         {t.a11y.skip}
       </a>
+
+      {/* Emergency disclaimer — top of every page (compliance: not an emergency channel) */}
+      <aside
+        role="note"
+        aria-label={t.book.emergency}
+        className="border-b border-amber-200 bg-amber-50 text-amber-950"
+      >
+        <p className="mx-auto flex max-w-6xl items-start gap-2 px-5 py-2 text-xs leading-relaxed sm:px-8 sm:text-[13px]">
+          <span aria-hidden="true" className="mt-0.5 shrink-0">⚠</span>
+          <span>{t.book.emergency}</span>
+        </p>
+      </aside>
 
       {/* Header */}
       <header className="sticky top-0 z-50 border-b border-line bg-white/95 backdrop-blur">
@@ -389,6 +420,11 @@ export default function SiteClient({ lang }: { lang: Lang }) {
           </div>
         </Section>
 
+        {/* FAQ (educational, symptom-level — mirrors FAQPage JSON-LD) */}
+        <div className="border-t border-line bg-subtle">
+          <FaqSection lang={lang} />
+        </div>
+
         {/* Full ORCID CV retained below the conversion path */}
         <div className="border-t border-line bg-white">
           <QualificationsSection lang={lang} />
@@ -424,6 +460,16 @@ export default function SiteClient({ lang }: { lang: Lang }) {
                     </a>
                   </li>
                 ))}
+                <li>
+                  <Link href={`/${lang}/gallbladder`} className="inline-flex min-h-11 items-center underline-offset-4 hover:text-on-dark hover:underline">
+                    {t.services.items.gallbladder.title}
+                  </Link>
+                </li>
+                <li>
+                  <Link href={`/${lang}/bariatric`} className="inline-flex min-h-11 items-center underline-offset-4 hover:text-on-dark hover:underline">
+                    {t.services.items.bariatric.title}
+                  </Link>
+                </li>
               </ul>
             </div>
             <div>
@@ -582,23 +628,36 @@ function ServicesSection({
         <div className="mt-8 grid gap-4 sm:grid-cols-2 lg:grid-cols-3">
           {serviceList.map((s, idx) => {
             const isSelected = selected === s.key;
+            const guideSlug = isConditionSlug(s.key) ? s.key : null;
             return (
-              <a
+              <article
                 key={s.key}
-                href="#book"
-                onClick={() => onSelect(s.key)}
-                aria-label={`${s.title} — ${t.services.cardCta}`}
                 className={`group flex h-full flex-col rounded-2xl border bg-white p-6 transition-colors hover:border-pine-500 hover:bg-pine-50/50 ${
                   isSelected ? "border-pine-700 ring-2 ring-pine-100" : "border-line"
                 } ${!showAll && idx >= 6 ? "hidden sm:flex" : "flex"}`}
               >
                 <h3 className="text-lg font-semibold text-ink group-hover:text-pine-800">{s.title}</h3>
                 <p className="mt-2 flex-1 text-[15px] leading-relaxed text-ink-2">{s.desc}</p>
-                <span className="mt-4 inline-flex items-center gap-2 text-sm font-semibold text-pine-700">
-                  {t.services.cardCta}
-                  <Arrow />
-                </span>
-              </a>
+                <div className="mt-4 flex flex-wrap items-center gap-x-4 gap-y-1">
+                  <a
+                    href="#book"
+                    onClick={() => onSelect(s.key)}
+                    aria-label={`${s.title} — ${t.services.cardCta}`}
+                    className="inline-flex min-h-11 items-center gap-2 text-sm font-semibold text-pine-700 underline-offset-4 hover:text-pine-900 hover:underline"
+                  >
+                    {t.services.cardCta}
+                    <Arrow />
+                  </a>
+                  {guideSlug && (
+                    <Link
+                      href={`/${lang}/${guideSlug}`}
+                      className="inline-flex min-h-11 items-center text-sm font-semibold text-pine-800 underline decoration-pine-100 underline-offset-4 hover:text-pine-950"
+                    >
+                      {CONDITION_UI[lang].readGuide}
+                    </Link>
+                  )}
+                </div>
+              </article>
             );
           })}
         </div>
@@ -635,6 +694,26 @@ function ServicesSection({
         </div>
       </Section>
     </div>
+  );
+}
+
+function FaqSection({ lang }: { lang: Lang }) {
+  const copy = HOME_FAQ[lang];
+  return (
+    <Section id="faq">
+      <p className="eyebrow text-sm font-semibold uppercase tracking-widest text-pine-700">
+        {copy.eyebrow}
+      </p>
+      <h2 className="mt-3 max-w-2xl text-3xl font-bold text-ink">{copy.heading}</h2>
+      <dl className="mt-8 grid gap-4 sm:grid-cols-2">
+        {copy.items.map((item) => (
+          <div key={item.q} className="rounded-2xl border border-line bg-white p-5 sm:p-6">
+            <dt className="text-base font-semibold text-ink">{item.q}</dt>
+            <dd className="mt-2 text-sm leading-relaxed text-ink-2">{item.a}</dd>
+          </div>
+        ))}
+      </dl>
+    </Section>
   );
 }
 

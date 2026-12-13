@@ -1,0 +1,35 @@
+{
+  "qr_target": "https://dr-harman.vercel.app/ku?utm_source=clinic_qr&utm_medium=print",
+  "a6_px_300dpi": [
+    1240,
+    1748
+  ],
+  "groups": {
+    "instagram/carousel-1-gallbladder-red-flags": [
+      "slide-01-cover",
+      "slide-02-flag-1",
+      "slide-03-flag-2",
+      "slide-04-flag-3",
+      "slide-05-flag-4",
+      "slide-05-cta-save"
+    ],
+    "instagram/carousel-2-appointment-checklist": [
+      "slide-01-cover",
+      "slide-02-item-1",
+      "slide-03-item-2",
+      "slide-04-item-3",
+      "slide-05-item-4",
+      "slide-05-book-whatsapp"
+    ],
+    "instagram/reel-kit": [
+      "reel-cover-gallbladder-9x16",
+      "reel-end-card-cta-9x16"
+    ],
+    "instagram/highlights": [
+      "highlight-1-booking",
+      "highlight-2-gallbladder-hernia",
+      "highlight-3-bariatric",
+      "highlight-4-credentials"
+    ]
+  }
+}

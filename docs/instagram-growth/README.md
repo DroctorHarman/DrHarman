@@ -25,6 +25,7 @@ Goal: turn **333,276 existing followers** into tracked **Call / WhatsApp / Booki
 - [x] 30-day calendar: **12 word-for-word Reel teleprompter scripts + 2 saveable carousels**, shot lists, hooks, CTAs, clean hashtags → **`02-30-day-content-calendar-scripts.md`**.
 - [x] ManyChat DM automation flows (`زەرداو`, `قەڵەوی`, `نۆرە`) + safety guardrails + Meta Pixel handoff → **`03-dm-automation-meta-pixel-setup.md`**.
 - [x] 13-week KPI tracker with working spreadsheet formulas → **`04-weekly-kpi-tracker.csv`**.
+- [x] **Phase-2 (condition-pages & brand-kit PR):** trilingual `/{lang}/gallbladder` & `/{lang}/bariatric` guides (SEO + JSON-LD + sitemap + `?service=` booking preselect) → `drharmanclinic-premium-landing-page/src/lib/conditions.ts`; **19 ready-to-post PNG + Figma-outline SVG designs** (2 carousels, Reel cover/end card, 4 Highlight covers) → **`docs/brand-kit/README.md`**; **A6 reception QR** (PDF + 300-DPI PNG + SVG) → `docs/brand-kit/print/`; **152-check brand/medical/contrast/Sorani/print/privacy QA + 110-check HTTP suite** → **`docs/brand-qa/README.md`**.
 
 ### B. You / your secretary (no writing needed — just copy, paste, tap)
 - [ ] **Day 1 (10 min, Instagram app):** Paste Name + Bio + Bio link; unpin Eid greeting (`DH3AiRXsY89`); pin CTA comments on top Reels. → `01-profile-facebook-cmc-copy.md` §1–§2
@@ -46,11 +47,12 @@ Keep slugs lowercase with underscores so Vercel Analytics groups them cleanly.
 |---|---|---|
 | **Instagram bio (primary)** | `https://dr-harman.vercel.app/ku?utm_source=instagram&utm_medium=bio&utm_campaign=clinic_launch` | `instagram` / `bio` / `clinic_launch` |
 | **Instagram bio (optional 2nd link — Arabic)** | `https://dr-harman.vercel.app/ar?utm_source=instagram&utm_medium=bio_ar&utm_campaign=clinic_launch` | `instagram` / `bio_ar` / `clinic_launch` |
-| **ManyChat / manual DM — gallbladder** | `https://dr-harman.vercel.app/ku?utm_source=instagram&utm_medium=dm&utm_campaign=gallbladder` | `instagram` / `dm` / `gallbladder` |
-| **ManyChat / manual DM — bariatric** | `https://dr-harman.vercel.app/ku?utm_source=instagram&utm_medium=dm&utm_campaign=bariatric` | `instagram` / `dm` / `bariatric` |
+| **ManyChat / manual DM — gallbladder** | `https://dr-harman.vercel.app/ku/gallbladder?utm_source=instagram&utm_medium=dm&utm_campaign=gallbladder` *(guide lands + preselects booking after Phase-2 merge; `/ku?…` home variant also works)* | `instagram` / `dm` / `gallbladder` |
+| **ManyChat / manual DM — bariatric** | `https://dr-harman.vercel.app/ku/bariatric?utm_source=instagram&utm_medium=dm&utm_campaign=bariatric` *(after Phase-2 merge; `/ku?…` home variant also works)* | `instagram` / `dm` / `bariatric` |
 | **ManyChat / manual DM — general booking** | `https://dr-harman.vercel.app/ku?utm_source=instagram&utm_medium=dm&utm_campaign=booking` | `instagram` / `dm` / `booking` |
 | **Facebook page website button** | `https://dr-harman.vercel.app/ku?utm_source=facebook&utm_medium=page&utm_campaign=clinic_launch` | `facebook` / `page` / `clinic_launch` |
 | **CMC Collab caption / link sticker** | `https://dr-harman.vercel.app/ku?utm_source=instagram&utm_medium=cmc_collab&utm_campaign=doctor_reels` | `instagram` / `cmc_collab` / `doctor_reels` |
+| **CMC reception A6 QR card** | `https://dr-harman.vercel.app/ku?utm_source=clinic_qr&utm_medium=print` | `clinic_qr` / `print` / *(none)* |
 
 *Why `/ku` instead of `/`?* `/` redirects based on browser language; many Kurdish patients run their phone browser in Arabic or English. Linking straight to `/ku` (200 OK, no redirect) lands them in Sorani immediately, with the **کوردی | العربية | English** switcher at the top if they prefer Arabic.
 
@@ -61,6 +63,7 @@ Keep slugs lowercase with underscores so Vercel Analytics groups them cleanly.
 1. Open **Vercel → `dr-harman` → Analytics → Events**.
 2. Select **`campaign_landing`** → filter/break down by **`source = instagram`** → split by **`medium`** (`bio` vs `dm` vs `cmc_collab`). This is **Instagram landing sessions**.
 3. Select **`whatsapp_tap`**, **`call_tap`**, **`booking_submit`**, and **`booking_success`** → filter **`source = instagram`**.
+   - For **walk-in reception scans**, run the same breakdown with **`source = clinic_qr`** (`medium = print`) — separates QR-driven WhatsApp/calls/bookings from Instagram.
 4. Compute:
    - **CTA activation rate** = (`whatsapp_tap` + `call_tap` + `booking_submit` from IG) ÷ IG `campaign_landing`
    - **Booking completion rate** = IG `booking_success` ÷ IG `campaign_landing`

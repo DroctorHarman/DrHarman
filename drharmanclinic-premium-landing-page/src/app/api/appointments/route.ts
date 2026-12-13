@@ -1,9 +1,10 @@
-import { NextResponse } from "next/server";
+import { NextResponse, after } from "next/server";
 import { and, desc, eq, gte, or } from "drizzle-orm";
 import { getDb } from "@/db";
 import { appointments } from "@/db/schema";
 import { getClinicDayForDate, isClinicOpenOn } from "@/lib/clinic";
 import { isAdminAuthenticated } from "@/lib/admin-auth";
+import { notifyNewAppointment } from "@/lib/lead-alert";
 import { checkBodySize, getClientIp, isIpRateLimited } from "@/lib/request-guard";
 import {
   ANY_TIME,
@@ -138,10 +139,30 @@ export async function POST(request: Request) {
       })
       .returning({ id: appointments.id });
 
+    const reference = `APT-${1000 + row.id}`;
+
+    // Speed-to-lead: alert the clinic instantly (LEAD_WEBHOOK_URL → Make/n8n/GHL
+    // → WhatsApp/SMS/callback task). Runs after the response is flushed; never
+    // blocks or fails the booking. Logistics only — symptom notes stay out.
+    after(() =>
+      notifyNewAppointment({
+        type: "appointment",
+        reference,
+        fullName: fullName.slice(0, 160),
+        phone: phone.slice(0, 40),
+        service: canonicalServiceLabel(serviceKey).slice(0, 120),
+        preferredDate: preferredDate || null,
+        preferredTime: preferredTime === ANY_TIME ? null : preferredTime,
+        language,
+        createdAt: new Date().toISOString(),
+        source: "dr-harman.vercel.app",
+      }),
+    );
+
     return json(
       {
         ok: true,
-        reference: `APT-${1000 + row.id}`,
+        reference,
         summary: {
           serviceKey,
           phone,

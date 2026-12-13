@@ -18,6 +18,13 @@ Time required: **~17 minutes total**. Everything below is copy-paste.
    شەممە–چوارشەممە ٤:٠٠–٧:٣٠ ئێوارە
    📲 نۆرە و واتساپ / حجز موعد 👇
    ```
+   > **Credential check before pasting (`docs/brand-qa/README.md` §5):** CMC's collab poster uses `استشاري` (`ڕاوێژکاری`), while the website + ORCID verify **پسپۆڕی باڵا / Senior Specialist / أخصائي أقدم**, and **`MRCS` is not listed on ORCID** (verified: `MBChB · FICMS-GS · FICS · FMAS · DMAS · FGIE · FLBS`). Confirm `MRCS` + preferred public title with Dr. Harman first — or paste this **141-char ORCID-verified bio** instead:
+   > ```
+   > پسپۆڕی باڵای نەشتەرگەری گشتی، نازوور و قەڵەوی
+   > FICMS-GS · FICS · FLBS | CMC کۆیە
+   > شەممە–چوارشەممە ٤:٠٠–٧:٣٠ ئێوارە
+   > 📲 نۆرە و واتساپ / حجز موعد 👇
+   > ```
    > **Confirm before saving:** `07707501414` was in your old bio but is not on your website or Google Business Profile. If it is still an active booking line and you want it shown, swap line 3 for `شەممە–چوارشەممە ٤–٧:٣٠ | 07503577951`. Otherwise omit it so every channel shows one consistent number (`+964 750 357 7951`).
 
    **Alternative Arabic-first bio** (149 chars — use only if Arabic patients are >50% of bookings — otherwise keep Sorani-primary)*:
@@ -38,10 +45,11 @@ Time required: **~17 minutes total**. Everything below is copy-paste.
      `https://dr-harman.vercel.app/ar?utm_source=instagram&utm_medium=bio_ar&utm_campaign=clinic_launch` — title: `حجز موعد بالعربية / Book in Arabic`
 5. **Profile photo:** Use the same real portrait as the website (`drharmanclinic-premium-landing-page/public/images/dr-harman-portrait.jpg`), cropped tight on face/shoulders in white coat — recognizable at 32px in a Reel feed. No poster text inside the circle.
 6. **Story Highlights (create/rename 4 max, pine `#0F4C48` covers):**
+   - Ready-made 1080×1080 circle-safe covers (PNG + Figma SVG): **`docs/brand-kit/instagram/highlights/`**.
    - `نۆرە | حجز` → screenshot of hours/location + **Link sticker** to bio UTM URL + WhatsApp number `0750 357 7951`.
-   - `زەرداو و فتق` → best gallbladder/hernia Reels & FAQs.
-   - `قەڵەوی | السمنة` → bariatric FAQs & recovery timeline.
-   - `بروانامەکان` → FICMS-GS / FICS / MRCS / ORCID credentials & CMC location.
+   - `زەرداو و فتق` → best gallbladder/hernia Reels & FAQs + link to `https://dr-harman.vercel.app/ku/gallbladder` (once condition-pages PR is merged).
+   - `قەڵەوی | السمنة` → bariatric FAQs & recovery timeline + `https://dr-harman.vercel.app/ku/bariatric`.
+   - `بروانامەکان` → FICMS-GS / FICS / FLBS / ORCID credentials & CMC location (add MRCS only after certificate confirmation).
 
 ---
 

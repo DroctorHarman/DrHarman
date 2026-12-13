@@ -1,21 +1,35 @@
 import type { MetadataRoute } from "next";
+import { CONDITION_SLUGS } from "@/lib/conditions";
 import { LANGS } from "@/lib/i18n";
-import { hreflangLanguages, localeUrl } from "@/lib/seo";
+import { conditionUrl, hreflangLanguages, localeUrl } from "@/lib/seo";
 
 export const dynamic = "force-static";
 
 // Fixed last-modified: using `new Date()` on every build falsely signals
 // fresh content to Google on every deploy. Bump this when page content changes.
-const LAST_MODIFIED = new Date("2026-12-12T00:00:00.000Z");
+const LAST_MODIFIED = new Date("2026-12-13T00:00:00.000Z");
 
 export default function sitemap(): MetadataRoute.Sitemap {
-  const languages = hreflangLanguages();
+  const homeLanguages = hreflangLanguages();
 
-  return LANGS.map(({ code }) => ({
+  const homeEntries: MetadataRoute.Sitemap = LANGS.map(({ code }) => ({
     url: localeUrl(code),
     lastModified: LAST_MODIFIED,
     changeFrequency: "weekly",
     priority: code === "ku" ? 1.0 : 0.9,
-    alternates: { languages },
+    alternates: { languages: homeLanguages },
   }));
+
+  const conditionEntries: MetadataRoute.Sitemap = CONDITION_SLUGS.flatMap((slug) => {
+    const languages = hreflangLanguages(slug);
+    return LANGS.map(({ code }) => ({
+      url: conditionUrl(code, slug),
+      lastModified: LAST_MODIFIED,
+      changeFrequency: "monthly" as const,
+      priority: code === "ku" ? 0.8 : 0.7,
+      alternates: { languages },
+    }));
+  });
+
+  return [...homeEntries, ...conditionEntries];
 }
