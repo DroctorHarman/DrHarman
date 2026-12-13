@@ -91,11 +91,12 @@
 > `/laparoscopy` (نەشتەرگەری بە نازوور — technique guide; honest open-vs-keyhole +
 > conversion-is-a-safety-decision framing), `/wounds` (چاودێری برین — cause-first;
 > diabetic foot = urgent; no quick-cure promises), `/skin` (**merged nails section** —
-> پێست/شانەی نەرم/ناوک: lumps + lesions + **ingrown toenail special surgery**
+> پێست/شانەی نەرم/نینۆک: lumps + lesions + **ingrown toenail special surgery**
 > (partial nail avulsion ± matricectomy — the regrowth-prevention step) + nail removal).
-> Skin service card renamed/expanded ×3 («پێست، شانەی نەرم و ناوک») — 🟡 one-tap.
-> 🟡 NEEDS REVIEW: all new KU + AR strings; nail coinages (ناوک، ناوکی گیراو، بەری ناوک)
-> flagged for verification in the Guides-#10–12 table.
+> Skin service card renamed/expanded ×3 («پێست، شانەی نەرم و نینۆک») — 🟡 one-tap.
+> ✅ nail terms CORRECTED by Dr. Harman (2026-12-13):
+> نینۆک · نینۆک-چەقیوی ناو گۆشت · رەگی نینۆک — applied verbatim everywhere; ORCID page keeps BOTH
+> names (Maaroof + Nanekeli). 🟡 NEEDS REVIEW: remaining new KU + AR strings.
 
 Per repo policy and the ATLAS-MD compliance gates, these agent-drafted Arabic and Kurdish
 strings ship flagged **NEEDS DOCTOR/NATIVE REVIEW**. English sources are recombinations of
