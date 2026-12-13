@@ -28,6 +28,12 @@
 > use his verbatim wording (glossary rows 5–6). **→ All remaining KU strings APPROVED as-is,
 > including the round-2 bariatric program wording above.** Round-2 KU/AR flags: KU half closed.
 > Still open: **Arabic review**, gastric banding confirm, MRCS yes/no, هەلیگرە/هەلبگرە unify.
+>
+> **Round 4 (2026-12-13) — ✅ colorectal/anal service card corrected:**
+> Dr. Harman fixed the card title + condition list (screenshot review of the live card):
+> «چارەسەری کێشەکانی کۆم و رێکە، بە شێوازی ئاسایی و بە لەیزەر» / «مایەسیری، ناسور، درزی کۆم،
+> شەقبووونی کۆم، کیسەی مووینە (ناسور)، بە شێوازی نەشتەرگەری ئاسایه و بە لەیزەر» — applied to
+> the KU service card (all surfaces) + copy deck; new clinical terms locked in the glossary.
 
 Per repo policy and the ATLAS-MD compliance gates, these agent-drafted Arabic and Kurdish
 strings ship flagged **NEEDS DOCTOR/NATIVE REVIEW**. English sources are recombinations of
