@@ -53,7 +53,9 @@ export default function ConditionPageClient({ lang, slug }: { lang: Lang; slug: 
   const c = CONDITIONS[slug][lang];
   const ui = CONDITION_UI[lang];
   const rtl = isRtl(lang);
-  const bookHref = `/${lang}?service=${slug}#book`;
+  // Guide slug → booking service key (hiatal-hernia books under the hernia service).
+  const bookService = slug === "hiatal-hernia" ? "hernia" : slug;
+  const bookHref = `/${lang}?service=${bookService}#book`;
   const otherSlug = OTHER_CONDITION[slug];
   const otherCopy = CONDITIONS[otherSlug][lang];
   const location: CtaLocation = "condition_page";
