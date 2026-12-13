@@ -6,6 +6,7 @@ import { useEffect, useMemo, useRef, useState } from "react";
 import { initAttribution, trackEvent } from "@/lib/analytics";
 import { clinic, isClinicOpenOn, whatsappUrl } from "@/lib/clinic";
 import { CONDITION_UI, isConditionSlug } from "@/lib/conditions";
+import { HOME_FAQ } from "@/lib/home-faq";
 import {
   dayNames,
   dict,
@@ -125,6 +126,18 @@ export default function SiteClient({ lang }: { lang: Lang }) {
       >
         {t.a11y.skip}
       </a>
+
+      {/* Emergency disclaimer — top of every page (compliance: not an emergency channel) */}
+      <aside
+        role="note"
+        aria-label={t.book.emergency}
+        className="border-b border-amber-200 bg-amber-50 text-amber-950"
+      >
+        <p className="mx-auto flex max-w-6xl items-start gap-2 px-5 py-2 text-xs leading-relaxed sm:px-8 sm:text-[13px]">
+          <span aria-hidden="true" className="mt-0.5 shrink-0">⚠</span>
+          <span>{t.book.emergency}</span>
+        </p>
+      </aside>
 
       {/* Header */}
       <header className="sticky top-0 z-50 border-b border-line bg-white/95 backdrop-blur">
@@ -407,6 +420,11 @@ export default function SiteClient({ lang }: { lang: Lang }) {
           </div>
         </Section>
 
+        {/* FAQ (educational, symptom-level — mirrors FAQPage JSON-LD) */}
+        <div className="border-t border-line bg-subtle">
+          <FaqSection lang={lang} />
+        </div>
+
         {/* Full ORCID CV retained below the conversion path */}
         <div className="border-t border-line bg-white">
           <QualificationsSection lang={lang} />
@@ -676,6 +694,26 @@ function ServicesSection({
         </div>
       </Section>
     </div>
+  );
+}
+
+function FaqSection({ lang }: { lang: Lang }) {
+  const copy = HOME_FAQ[lang];
+  return (
+    <Section id="faq">
+      <p className="eyebrow text-sm font-semibold uppercase tracking-widest text-pine-700">
+        {copy.eyebrow}
+      </p>
+      <h2 className="mt-3 max-w-2xl text-3xl font-bold text-ink">{copy.heading}</h2>
+      <dl className="mt-8 grid gap-4 sm:grid-cols-2">
+        {copy.items.map((item) => (
+          <div key={item.q} className="rounded-2xl border border-line bg-white p-5 sm:p-6">
+            <dt className="text-base font-semibold text-ink">{item.q}</dt>
+            <dd className="mt-2 text-sm leading-relaxed text-ink-2">{item.a}</dd>
+          </div>
+        ))}
+      </dl>
+    </Section>
   );
 }
 

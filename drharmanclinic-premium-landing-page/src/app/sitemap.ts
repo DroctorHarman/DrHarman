@@ -7,7 +7,7 @@ export const dynamic = "force-static";
 
 // Fixed last-modified: using `new Date()` on every build falsely signals
 // fresh content to Google on every deploy. Bump this when page content changes.
-const LAST_MODIFIED = new Date("2026-12-12T00:00:00.000Z");
+const LAST_MODIFIED = new Date("2026-12-13T00:00:00.000Z");
 
 export default function sitemap(): MetadataRoute.Sitemap {
   const homeLanguages = hreflangLanguages();

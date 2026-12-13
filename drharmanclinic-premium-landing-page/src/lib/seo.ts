@@ -1,6 +1,7 @@
 import type { Metadata } from "next";
 import { clinic } from "./clinic";
 import { CONDITION_UI, CONDITIONS, OTHER_CONDITION, type ConditionSlug } from "./conditions";
+import { HOME_FAQ } from "./home-faq";
 import { dict, LANGS, type Lang } from "./i18n";
 import { APPOINTMENTS, DEGREES, FELLOWSHIPS, MEMBERSHIPS, POST_NOMINALS, PUBLICATION } from "./qualifications";
 import { SERVICE_ORDER, canonicalServiceLabel } from "./validation";
@@ -278,6 +279,17 @@ export function buildJsonLd(lang: Lang) {
           width: 1200,
           height: 630,
         },
+      },
+      {
+        "@type": "FAQPage",
+        "@id": `${pageUrl}#faq`,
+        url: `${pageUrl}#faq`,
+        about: { "@id": physicianId },
+        mainEntity: HOME_FAQ[lang].items.map((f) => ({
+          "@type": "Question",
+          name: f.q,
+          acceptedAnswer: { "@type": "Answer", text: f.a },
+        })),
       },
     ],
   };
