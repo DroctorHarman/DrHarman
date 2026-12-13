@@ -34,7 +34,8 @@ agent-produced, human-reviewable, and version-controlled.
 | **Telegram lead alerts — bot DrHarmanClinicBot** | ✅ LIVE | token + chat ids in Vercel vault only; multi-chat fan-out; test alert verified |
 | 60-minute Phase-1 growth sprint | ✅ PART 1 SHIPPED | `phase-1/WHAT-CHANGED.md` (lead alerts, emergency banner, IndexNow, homepage FAQ+FAQPage) |
 | **Guides #5–7: HPB · Hiatal Hernia (فتقی گەدە) · GIT cancers (شێرپەنجە)** | ✅ SHIPPED | `/hpb` `/hiatal-hernia` `/gi`; new hpb service card; glossary table |
-| Condition guides remaining (thyroid, breast) | ⏳ QUEUED | next window (7 guides live) |
+| **Guides #8–9: Thyroid (ڕژێنی دەرەقی) · Breast (مەمک)** | ✅ SHIPPED | `/thyroid` `/breast`; card auto-wire; glossary table |
+| Condition guides remaining | ⏳ QUEUED | none — all 9 sections live |
 | Journey / publications / privacy pages + opt-in strip | ⏳ QUEUED | next window |
 | Consent-gated analytics (GA4 + Meta Pixel) | ⏳ QUEUED | required before ads |
 | Ads / webinar / YouTube / CRM automation | ⏳ BLUEPRINTED | GHL+Make wiring waits on the account; spend gate = $0 |

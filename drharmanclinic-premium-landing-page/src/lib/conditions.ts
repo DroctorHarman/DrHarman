@@ -13,7 +13,7 @@ import type { Lang } from "./i18n";
  * Titles and credentials use only ORCID-verified entries in lib/qualifications.ts.
  */
 
-export const CONDITION_SLUGS = ["gallbladder", "bariatric", "colorectal", "hernia", "hpb", "hiatal-hernia", "gi"] as const;
+export const CONDITION_SLUGS = ["gallbladder", "bariatric", "colorectal", "hernia", "hpb", "hiatal-hernia", "gi", "thyroid", "breast"] as const;
 export type ConditionSlug = (typeof CONDITION_SLUGS)[number];
 
 export function isConditionSlug(value: string | undefined | null): value is ConditionSlug {
@@ -24,7 +24,9 @@ export function isConditionSlug(value: string | undefined | null): value is Cond
     value === "hernia" ||
     value === "hpb" ||
     value === "hiatal-hernia" ||
-    value === "gi"
+    value === "gi" ||
+    value === "thyroid" ||
+    value === "breast"
   );
 }
 
@@ -2476,6 +2478,689 @@ const GI: Record<Lang, ConditionCopy> = {
   },
 };
 
+const THYROID: Record<Lang, ConditionCopy> = {
+  en: {
+    metaTitle: "Thyroid & Parathyroid Surgery in Erbil | Dr. Harman Saber Nanekeli",
+    metaDescription:
+      "Thyroid nodules, goitre and thyroid disorders assessed in Erbil — ultrasound, guided biopsy when needed, and thyroid/parathyroid surgery with honest, guideline-based care.",
+    keywords: [
+      "thyroid surgery Erbil",
+      "goitre Erbil",
+      "thyroid nodule",
+      "total thyroidectomy",
+      "parathyroid surgery",
+      "thyroid specialist Erbil",
+    ],
+    eyebrow: "Thyroid & Parathyroid · Patient Guide",
+    h1: "Thyroid & Parathyroid Surgery in Erbil",
+    lead:
+      "The thyroid gland sits at the front of the neck and sets much of the body's pace through its hormones. Most thyroid problems — a nodule, a goitre, an overactive gland — are treatable; the first step is finding out precisely what is happening, because a lump in the neck spans everything from harmless to important.",
+    credentialNote: "Iraqi Board (FICMS-GS) · FICS · Senior Specialist in General & Laparoscopic Surgery",
+    overviewTitle: "What is thyroid surgery about?",
+    overview: [
+      "The thyroid makes hormones that regulate energy, temperature and metabolism. It can misbehave in three main ways: growing lumps (nodules) or an overall enlargement (goitre), producing too much hormone (hyperthyroidism) or too little (hypothyroidism), or — in a minority — harbouring cancer.",
+      "The reassuring majority: most thyroid nodules are benign, and most thyroid conditions are managed without an operation — with medicines, monitoring, or radioactive iodine arranged with the endocrine team. Surgery is recommended when there is a suspicious or confirmed cancer, a large or compressing goitre, an overactive gland that has not settled with other treatment, or a nodule that keeps growing.",
+      "An honest note: a scan or a report describes a finding — it does not decide. The call on biopsy, medicines or surgery is made with your results in front of us, and when surgery is planned the real trade-offs are discussed openly: the chance of lifelong hormone tablets after total removal, and the small but real risks to the voice nerve and to calcium balance.",
+    ],
+    symptomsTitle: "When to book a thyroid assessment",
+    symptomsLead: "Consider an assessment if one or more of these apply:",
+    symptoms: [
+      "A visible or felt lump at the front of the neck, or the neck looking thicker.",
+      "Pressure symptoms: tightness, trouble swallowing, or discomfort when lying flat.",
+      "Overactive-gland symptoms: palpitations, tremor, weight loss despite eating, heat intolerance, anxiety or disturbed sleep.",
+      "Underactive-gland symptoms: tiredness, weight gain, cold intolerance, dry skin or low mood.",
+      "A new persistent hoarseness or voice change.",
+      "Abnormal thyroid hormones on blood tests, or a nodule found incidentally on a scan done for something else.",
+    ],
+    redFlagsTitle: "Urgent symptoms — seek emergency care",
+    redFlagsLead: "Thyroid problems are usually slow — but treat these as emergencies:",
+    redFlags: [
+      "A hard neck mass that is growing quickly over days to weeks.",
+      "Noisy breathing, stridor, or difficulty breathing or swallowing — possible compression of the windpipe or oesophagus. Seek emergency care now.",
+      "A new hoarseness that does not settle — needs prompt review (possible nerve involvement).",
+      "Fever with a painful, tender thyroid — possible acute thyroiditis.",
+      "Palpitations with dizziness, fainting, or a very fast irregular pulse — especially with a known overactive gland.",
+    ],
+    redFlagsAction:
+      "Breathing difficulty with a neck swelling is a same-day hospital emergency. Go to the emergency department now; do not wait for clinic hours or WhatsApp replies.",
+    optionsTitle: "Care pathway: confirm what it is, then choose the treatment",
+    optionsLead: "Thyroid care is diagnosis-led — the plan follows the findings, not the other way round:",
+    options: [
+      {
+        title: "Assessment, blood tests & ultrasound",
+        body:
+          "A careful neck examination, thyroid hormone tests (TSH, free T4 ± T3), and a dedicated neck ultrasound that describes any nodule by its features. Blood tests tell us how the gland is working; the ultrasound tells us what it looks like — neither alone decides.",
+      },
+      {
+        title: "Guided needle biopsy (FNA) when indicated",
+        body:
+          "Not every nodule needs a biopsy — the ultrasound decides which ones do. When it is indicated, a fine-needle biopsy (FNA) takes a small cell sample in clinic, and the report classifies the result (Bethesda) to say whether it is benign, uncertain or suspicious. Uncertain results may need a repeat or a different test — we explain exactly where you stand.",
+      },
+      {
+        title: "Thyroid & parathyroid surgery",
+        body:
+          "Removal of half the gland (hemi-thyroidectomy) or the whole gland (total thyroidectomy), and exploration for parathyroid disease when indicated. Protecting the voice nerve and checking the calcium-regulating glands are standard parts of the operation; the incision follows a natural skin line. Benefits, alternatives and risks — hormone tablets, voice, calcium, bleeding — are compared openly at consent.",
+      },
+      {
+        title: "Medical treatment & follow-up",
+        body:
+          "Many overactive glands are treated with medicines or radioactive iodine first — surgery is for selected cases. After total removal, one hormone tablet a day (levothyroxine) replaces what the gland did; most people feel completely normal on it. Follow-up checks hormones and calcium and adjusts the dose — a plan written down and reviewed with you.",
+      },
+    ],
+    prepareTitle: "What to bring & how to prepare",
+    prepareLead: "For your first CMC thyroid visit:",
+    prepare: [
+      "All reports: thyroid blood tests, ultrasound or scan images/discs, and any biopsy result.",
+      "Your medicines — especially antithyroid drugs, hormone tablets, blood thinners and supplements (calcium, iodine).",
+      "A short timeline: when the swelling or symptoms started, how they changed, and any family history of thyroid disease or thyroid cancer.",
+      "Your top questions: whether a biopsy is needed, whether this could be cancer, whether you would need tablets for life, and what happens to your voice and calcium.",
+    ],
+    faqTitle: "Thyroid questions patients ask",
+    faqs: [
+      {
+        q: "Does a thyroid nodule mean cancer?",
+        a: "Usually not. Most nodules — the clear majority — are benign cysts or growths. But 'usually' is not 'always', which is why the ultrasound and, when indicated, the biopsy exist. Nobody should be told 'it is nothing' from a report alone, and nobody should assume the worst from a nodule.",
+      },
+      {
+        q: "Will I need hormone tablets for life?",
+        a: "If the whole gland is removed — yes, one tablet a day replaces the hormone, with simple blood tests to adjust the dose. If half is removed, the remaining half often keeps working and tablets are not always needed. We tell you which situation applies to you before the operation, not after.",
+      },
+      {
+        q: "What about my voice?",
+        a: "The nerve that moves the vocal cord runs close to the gland. Protecting it is a standard, deliberate part of the operation, and temporary voice tiredness is common after surgery and usually recovers. Permanent voice change is uncommon but real — it is part of the consent discussion, not a surprise.",
+      },
+      {
+        q: "Is the scar obvious?",
+        a: "The incision follows a natural skin line at the front of the neck and heals well for most people, though scar healing varies by individual. We talk through placement and scar care before surgery.",
+      },
+      {
+        q: "Can an overactive thyroid be treated without surgery?",
+        a: "Often yes — antithyroid drugs or radioactive iodine are first-line for many patients. Surgery is considered when the gland is large or compressing, when other treatments fail or are not tolerated, or when there is a suspicious nodule inside.",
+      },
+      {
+        q: "What is parathyroid surgery for?",
+        a: "The parathyroid glands — four small glands behind the thyroid — control calcium. When one becomes overactive, calcium rises and can cause kidney stones, bone thinning, tiredness or abdominal trouble. Surgery removes the overactive gland; the plan is built on the blood tests and scans.",
+      },
+    ],
+    ctaTitle: "A thyroid problem that needs answers?",
+    ctaBody:
+      "Bring your reports — we will review them with you, decide what is actually needed (often it is less than feared), and plan treatment around the whole picture: at CMC Private Hospital, Erbil.",
+    whatsappPrefill:
+      "Hello Dr. Harman's clinic, I would like to request a thyroid consultation appointment (via the thyroid guide).",
+    schemaConditionName: "Thyroid disease",
+    schemaConditionAlt: ["Thyroid nodule", "Goitre", "Hyperthyroidism"],
+    schemaProcedureName: "Thyroidectomy",
+    schemaProcedureDescription: "Surgical removal of part or all of the thyroid gland.",
+    schemaBodyLocation: "Neck",
+  },
+  ku: {
+    metaTitle: "نەشتەرگەری ڕژێنی دەرەقی و ڕژێنەکانی بچووک لە هەولێر | د. هەرمان صابر نانەکەلی",
+    metaDescription:
+      "گرێ، تەمبەڵی و کێشەکانی ڕژێنی دەرەقی لە هەولێر هەڵسەنگاندن دەکرێن — سۆنار، بایۆپسی بە دووربین کاتێک پێویست بوو، و نەشتەرگەری ڕژێنی دەرەقی/ڕژێنەکانی بچووک بە چارەسەری ڕاستەقینە و بە پێی ڕێنمایییە نێودەوڵەتییەکان.",
+    keywords: [
+      "نەشتەرگەری ڕژێنی دەرەقی هەولێر",
+      "تەمبەڵی",
+      "گرێی ڕژێنی دەرەقی",
+      "هەڵگرتنی تەواوی ڕژێنی دەرەقی",
+      "نەشتەرگەری ڕژێنەکانی بچووک",
+    ],
+    eyebrow: "ڕژێنی دەرەقی · ڕێنمایی نەخۆش",
+    h1: "نەشتەرگەری ڕژێنی دەرەقی و ڕژێنەکانی بچووک لە هەولێر",
+    lead:
+      "ڕژێنی دەرەقی لە پێشەوەی مەغەزدا دانراوە و بە هۆرمۆنەکانی خۆی ڕێنمایی زۆربەی کارەکانی لەش دەکات. زۆربەی کێشەکانی ڕژێنی دەرەقی — گرێیەک، تەمبەڵی، ژەهراویبوون — چارەسەرکراون؛ یەکەم هەنگاو ئەوەیە کە بە وردی دیار بکرێتەوە چی ڕوودەدات، چونکە گرێیەک لە مەغەزدا دەگونجێتە هەموو شتێک لە زیان نەگونجاوەوە تا گرنگ.",
+    credentialNote: "بۆردی عێراقی (FICMS-GS) · FICS · پسپۆری نەشتەرگەری گشتی و نەشتەرگەری بە نازوور (لاپرۆسکۆپ)",
+    overviewTitle: "نەشتەرگەری ڕژێنی دەرەقی دەربارەی چییە؟",
+    overview: [
+      "ڕژێنی دەرەقی هۆرمۆنێک دروست دەکات کە وزە، پلەی گەرمی و میتابۆلیزمی لەش ڕێکدەخات. سێ شێوەی سەرەکی هەیە بۆ هەڵەکردنی: گرێ (کۆڵەکی) یان گەورەبوونی گشتی (تەمبەڵی)، زیاتبوونی هۆرمۆن (ژەهراویبوون) یان کەمبوونەوەی (کەمکاری)، و — لە کەمدا — شێرپەنجە.",
+      "ئەو ڕاستییەی دلۆڤانە: زۆربەی گرێکانی ڕژێنی دەرەقی گونجاون، و زۆربەی کێشەکان بەبێ نەشتەرگەری ڕێکدەکرێن — بە دەرمان، چاودێری، یان یۆدی ڕادیۆئەکتیڤ (بە هاوکاری تیمی ئەندۆکرین). نەشتەرگەری کاتێک پێشنیار دەکرێت کە گرێیەک گومان لێبکرێتەوە یان پشتگیری کراوە بێت بە شێرپەنجە، تەمبەڵیەکی گەورە یان فشاردەر بێت، ژەهراویبوون بە دەرمان نەچاک بووبێت، یان گرێیەک بەردەوام گەورە ببێتەوە.",
+      "تێبینی ڕاستەقینە: راپۆرت و وێنە دۆزەوەیەک دەنووسێتەوە — بڕیار ناداتە. بڕیاری بایۆپسی، دەرمان یان نەشتەرگەری لە پێش ئەنجامەکانەکەت دەکرێت، و کاتێک نەشتەرگەری ڕێکدەکرێت، مامەڵەی ڕاستەقینە دەکرێت: ئەگەری حەبی هۆرمۆن بۆ هەمیشە دوای دەرکردنی تەواو، و مەترسییەکانی بچووکە بەڵام ڕاستەقینەکانی دەنگ و کالسیۆم.",
+    ],
+    symptomsTitle: "کەی سەردانی هەڵسەنگاندنی ڕژێنی دەرەقی بەسوودە؟",
+    symptomsLead: "ئەگەر یەکێک یان زیاتر لەم دۆخانەت هەیە، هەڵسەنگاندن بکە:",
+    symptoms: [
+      "گرێیەک لە پێشەوەی مەغەزدا کە بینراوە یان هەست پێ دەکرێت، یان مەغەز قورستر دیار بکرێتەوە.",
+      "نیشانەی فشار: تەنگی، ئاستەنگی لە دەرەکردن، یان نارەحەتی کاتێک بە درێژی دەنووکەیتەوە.",
+      "نیشانەی زیاتکاری: لێدانی دڵ، دەستلێدان، کەمبوونەوەی وزن لەبەرچی خواردن، نەگونجان بە گەرمی، ترس یان بێخەوی.",
+      "نیشانەی کەمکاری: ماندووبون، زیادبوونی وزن، نەگونجان بە سەر، وەشانی پێست، یان دۆخی دڵ تەنگ.",
+      "خراپبوونی دەنگ یان گۆڕینی دەنگی بەردەوامی نوێ.",
+      "هۆرمۆنی ڕژێنی دەرەقی نائاسایی لە تاقیکردنەوەی خوێندا، یان گرێیەک کە بە هۆکارێکی تر لە سۆناردا دۆزرایەوە.",
+    ],
+    redFlagsTitle: "نیشانە فریاکەوتنییەکان — یەکسەر بڕۆ بۆ فریاکەوتنی",
+    redFlagsLead: "کێشەکانی ڕژێنی دەرەقی بەهێواشی دەبن — بەڵام ئەمانە وەک فریاکەوتنی وەربگریت:",
+    redFlags: [
+      "تومەرێکی توندی مەغەز کە بە خێرایی لە چەند ڕۆژەوە تا چەند هەفتەیەکدا گەورە دەبێتەوە.",
+      "دەنگی هاورووک، تینی، یان ئاستەنگی هەناسەدان یان دەرەکردن — لەوانەیە فشار لەسەر ڕێگای هەناسە یان دەرگای خواردن. یەکسەر بڕۆ بۆ فریاکەوتنی.",
+      "خراپبوونی دەنگی نوێ کە ناچاک دەبێتەوە — پێویستی بە پێداچوونەوەی خێرا (لەوانەیە کاری دەنگ بەرگری بکرێت).",
+      "تێکردن لەگەڵ ڕژێنی دەرەقیەکی ئازاردار و هەستیار — لەوانەیە هەوکردنی توندی ڕژێنی دەرەقی.",
+      "لێدانی دڵ لەگەڵ سەرگیجان، ئەشکەوتین، یان دەنگێکی خێرای نائاسایی — بەتایبەت لەگەڵ ژەهراویبوونی ناسراو.",
+    ],
+    redFlagsAction:
+      "ئاستەنگی هەناسەدان لەگەڵ وەرمکردنی مەغەز فریاکەوتنییەکی یەک ڕۆژەی نەخۆشخانەیە. یەکسەر بڕۆ بۆ بەشی فریاکەوتنی؛ چاوەڕێی کاتی کلینیک یان وەڵامی واتساپ مەکە.",
+    optionsTitle: "ڕێڕەوی چارەسەر: سەرەتا دیاری بکەرەوە چییە، پاشان چارەسەر هەڵبژێرە",
+    optionsLead: "چارەسەری ڕژێنی دەرەقی بە دیاریکردنەوە دەستپێدەکات — پلانەکە شوێنی دۆزەوەکان دەکەوێت، نەک بەرەڤەری:",
+    options: [
+      {
+        title: "هەڵسەنگاندن، تاقیکردنەوەی خوێن و سۆنار",
+        body:
+          "پشکنینەکی وردی مەغەز، تاقیکردنەوەی هۆرمۆنی ڕژێنی دەرەقی (TSH، free T4 ± T3)، و سۆناری تایبەتی مەغەز کە هەر گرێیەک بە تایبەتمەندییەکانی دەنووسێتەوە. تاقیکردنەوەکان دەڵێن غەیەکە چۆن کاردەکات؛ سۆنار دەڵێت چۆن دیارە — هیچیان بە تەنیا بڕیار نادات.",
+      },
+      {
+        title: "بایۆپسی بە دووربین (FNA) کاتێک پێویست بوو",
+        body:
+          "نەهەموو گرێیەک پێویستی بە بایۆپسییە — سۆنار دەیکات کە کامیان پێویستی هەیە. کاتێک پێویست بوو، بایۆپسییەکی دووربینی نەرم (FNA) نموونەیەکی بچووکی خانە لە کلینیکدا دەگرێت، و راپۆرتەکە ئەنجامەکە دەخاتە ژێر (Bethesda) کە بڵێت گونجایە، نادیارە یان گومان لێدەکرێتەوە. ئەنجامی نادیار لەوانەیە پێویستی بە دووبارەکردنەوە یان تاقیکردنەوەیەکی تر بێت — بە ڕوونی دەڵێین لە کوودا وەستاوەیت.",
+      },
+      {
+        title: "نەشتەرگەری ڕژێنی دەرەقی و ڕژێنەکانی بچووک",
+        body:
+          "دەرکردنی نیوەیەکی غەیەکە (hemi-thyroidectomy) یان تەواوی (هەڵگرتنی تەواوی ڕژێنی دەرەقی)، و گەڕان بەدوای ڕژێنەکانی بچووک کاتێک پێویست بوو. پاراستنی دەنگ و پشکنینی ڕژێنەکانی ڕێکخەری کالسیۆم بەشی ئاسایی نەشتەرگەرییەکەن؛ کەوتەکە شوێنی هێڵی سروشتی پێست دەکەوێت. سوود، هەڵبژاردن و مەترسییەکان — حەبی هۆرمۆن، دەنگ، کالسیۆم، خوێن — لە کاتی ڕێژەدانەوەدا بە ڕوونی بەراورد دەکرێن.",
+      },
+      {
+        title: "چارەسەری دەرمانی و بەدواداچوون",
+        body:
+          "زۆر ژەهراویبوون سەرەتا بە دەرمان یان یۆدی ڕادیۆئەکتیڤ چارەسەر دەکرێن — نەشتەرگەری بۆ دۆخی هەڵبژێردراوە. دوای دەرکردنی تەواو، حەبێکی ڕۆژانە (levothyroxine) ئەو هۆرمۆنە دەگۆڕێتەوە؛ زۆربەی خەڵک بەسەری تەواو ئاسایی هەست دەکەن بەسەردا. بەدواداچوون هۆرمۆن و کالسیۆم دەپشکنێت و دەستی دەگۆڕێت — پلانێکی نووسراو کە لەگەڵت پێداچوونەوەی دەکرێت.",
+      },
+    ],
+    prepareTitle: "چی بەگەڵ ببهێنیت و چۆن ئامادە بیت",
+    prepareLead: "بۆ یەکەم سەردانی ڕژێنی دەرەقی لە CMC:",
+    prepare: [
+      "هەموو راپۆرتەکان: تاقیکردنەوەی هۆرمۆنی ڕژێنی دەرەقی، وێنە/سی دیی سۆنار یان سکان، و ئەنجامی هەر بایۆپسییەک.",
+      "لیستی دەرمانەکانت — بەتایبەت دەرمانی ژەهراویبوون، حەبی هۆرمۆن، دەرمانی کێکردنەوەی خوێن و ژەمەکان (کالسیۆم، یۆد).",
+      "کورتەیەکی ڕۆژنامە: کەی وەرمکردن یان نیشانەکان دەستیان پێکرد، چۆن گۆڕیون، و هەر مێژوویەکی خێزانی لە کێشەکانی ڕژێنی دەرەقی یان شێرپەنجەی ڕژێنی دەرەقی.",
+      "سەرەکییەکانت: ئایا بایۆپسی پێویستە؟ ئایا دەکرێت شێرپەنجە بێت؟ ئایا حەبی بۆ هەمیشەم پێویست دەبێت؟ دەنگ و کالسیۆمەکەم چی دەبن؟",
+    ],
+    faqTitle: "پرسیارەکانی نەخۆش دەربارەی ڕژێنی دەرەقی",
+    faqs: [
+      {
+        q: "ئایا گرێی ڕژێنی دەرەقی یعنی شێرپەنجە؟",
+        a: "بە ئاسایی نەخێر. زۆربەی گرێکان — زۆربەی گشتی — کیسە یان گەشەی گونجاون. بەڵام «بە ئاسایی» یعنی «هەمیشە» نا، بۆیە سۆنار و، کاتێک پێویست بوو، بایۆپسی هەن. هیچ کەس نابێت لە ڕاپۆرتێکەوە بڵێت «هیچ نییە»، و هیچ کەس نابێت لە گرێیەکەوە خراپترین بیر بکاتەوە.",
+      },
+      {
+        q: "ئایا حەبی هۆرمۆن بۆ هەمیشەم پێویست دەبێت؟",
+        a: "ئەگەر تەواوی غەیەکە دەکرێتەوە — بەڵێ، حەبێکی ڕۆژانە هۆرمۆنەکە دەگۆڕێتەوە، لەگەڵ تاقیکردنەوەیەکی سادەی خوێن بۆ ڕێکخستنی دەستی. ئەگەر نیوەیەک دەکرێتەوە، نیوەی ماوە زۆرجار بەردەوام دەبێتە کاردان و پێویستی بە حەب نابێت. پێش نەشتەرگەری دەڵێین کام دۆخت پەیوەندیدارە، نەک دواییدا.",
+      },
+      {
+        q: "دەنگەکەم چی دەبێت؟",
+        a: "ئەو ئەنجامەی دەنگ هێد دەکات لە نزیکی غەیەکەدا دەڕێت. پاراستنی بەشی ڕێکراو و ئاسایی نەشتەرگەرییەکەیە، و ماندووبونی کاتی دەنگ دوای نەشتەرگەری ئاساییە و زۆرجار چاک دەبێتەوە. گۆڕینی بەردەوامی دەنگ کەمە بەڵام ڕاستەقینەیە — بەشێکی ڕێژەدانەوەیە، نەک سوپرایزێک.",
+      },
+      {
+        q: "ئایا چەکنەکە دیارە؟",
+        a: "کەوتەکە شوێنی هێڵی سروشتی پێستی پێشەوەی مەغەز دەکەوێت و بۆ زۆربەی خەڵک باش دەچاکێت، گەرچی چاکبوونەوەی چەکن بە کەس جیاوازە. پێش نەشتەرگەری لەسەر شوێن و چاودێری چەکن قسە دەکەین.",
+      },
+      {
+        q: "ئایا ژەهراویبوون دەکرێت بەبێ نەشتەرگەری چارەسەر بکرێت؟",
+        a: "زۆرجار بەڵێ — دەرمانی دژی ژەهراویبوون یان یۆدی ڕادیۆئەکتیڤ یەکەم هەڵبژاردنی زۆر نەخۆشن. نەشتەرگەری کاتێک بیر دەکرێتەوە کە غەیەکە گەورە یان فشاردەر بێت، چارەسەرەکانی تر سەرکەوتوو نەبن یان نەگونجێن، یان گرێیەکی گومان لێکراو لەناودا بێت.",
+      },
+      {
+        q: "نەشتەرگەری ڕژێنەکانی بچووک بۆ چییە؟",
+        a: "ڕژێنەکانی بچووک — چوار ڕژێنەی بچووک لە پشتی ڕژێنی دەرەقیدا — کالسیۆم ڕێکدەخەن. کاتێک یەکێک زیاد چالاک دەبێت، کالسیۆم بەرز دەبێتەوە و دەکرێت بەردی جەگەر، باریکبوونی ئێسک، ماندووبون یان کێشی سک دروست بکات. نەشتەرگەری ئەو ڕژێنەی زیاد چالاک دەدات؛ پلانەکە لەسەر تاقیکردنەوەی خوێن و سکانەوە دادەنرێت.",
+      },
+    ],
+    ctaTitle: "کێشەیەکی ڕژێنی دەرەقیت هەیە کە پێویستی بە وەڵامە؟",
+    ctaBody:
+      "ڕاپۆرتەکانەکانت بەگەڵ ببهێنە — لەگەڵت پێداچوونەوەیان دەکەین، دیاری دەکەین چی ڕاستەقینە پێویستە (زۆرجار کەمترە لەوەی بیر دەکەیتەوە)، و چارەسەر بەسەر تەواوی وێنەکە ڕێکدەخەین: لە نەخۆشخانەی تایبەتی CMC، هەولێر.",
+    whatsappPrefill: "سڵاو کلینیک د. هەرمان، دەمەوێت نۆرەیەکی ڕاوێژی ڕژێنی دەرەقی داوا بکەم (بە ڕێنمایی ڕژێنی دەرەقی).",
+    schemaConditionName: "Thyroid disease",
+    schemaConditionAlt: ["Thyroid nodule", "Goitre", "Hyperthyroidism"],
+    schemaProcedureName: "Thyroidectomy",
+    schemaProcedureDescription: "Surgical removal of part or all of the thyroid gland.",
+    schemaBodyLocation: "Neck",
+  },
+  ar: {
+    metaTitle: "جراحة الغدة الدرقية والجارات الدرقية في أربيل | د. هرمان صابر نانەکەلی",
+    metaDescription:
+      "تقييم عقيدات الدرقية والغُؤور واضطرابات الدرقية في أربيل — الموجات فوق الصوتية والخزعة الموجهة عند الحاجة، وجراحة الدرقية والجارات الدرقية بعناية صادقة ووفق الإرشادات العالمية.",
+    keywords: [
+      "جراحة الدرقية أربيل",
+      "الغُؤور",
+      "عقيدة الدرقية",
+      "استئصال الغدة الدرقية كاملة",
+      "جراحة الجارات الدرقية",
+    ],
+    eyebrow: "الغدة الدرقية والجارات الدرقية · دليل المريض",
+    h1: "جراحة الغدة الدرقية والجارات الدرقية في أربيل",
+    lead:
+      "تقع الغدة الدرقية في مقدمة الرقبة وتضبط كثيراً من إيقاعات الجسم عبر هرموناتها. معظم مشاكل الدرقية — عقدة، تضخم (الغُؤور)، فرط نشاط — قابلة للعلاج؛ والخطوة الأولى هي معرفة ما يحدث بدقة، لأن كتلة في الرقبة قد تعني كل شيء من البريء إلى المهم.",
+    credentialNote: "البورد العراقي (FICMS-GS) · FICS · أخصائي أول في الجراحة العامة والجراحة بالمنظار",
+    overviewTitle: "ما هي جراحة الدرقية؟",
+    overview: [
+      "تنتج الدرقية هرموناً ينظم الطاقة ودرجة الحرارة والاستقلاب. قد تعطل بثلاث طرق رئيسية: عقد (عقيدات) أو تضخم عام (الغُؤور)، إنتاج هرمون زائد (فرط النشاط) أو ناقص (خمول)، أو — في الأقلية — سرطان.",
+      "الأغلبية مطمئنة: معظم عقيدات الدرقية حميدة، ومعظم حالات الدرقية تُدار دون جراحة — بالأدوية أو المراقبة أو اليود المشع بتنسيق مع فريق الغدد. تُنصح الجراحة عند شبهة أو إصابة سرطان، أو غُؤور كبير أو ضاغط، أو فرط نشاط لم يستجب للعلاج، أو عقدة تنمو باستمرار.",
+      "ملاحظة صادقة: التقرير أو الصورة يصف وجوداً — لا يقرر. قرار الخزعة أو الدواء أو الجراحة يُتخذ أمام نتائجك، وعند التخطيط للجراحة تُناقش المبادلات بصدق: احتمال أقراص الهرمون مدى الحياة بعد الإزالة الكاملة، والمخاطر الصغيرة لكن الحقيقية على الصوت والتوازن الكالسيومي.",
+    ],
+    symptomsTitle: "متى تزور تقييم الدرقية؟",
+    symptomsLead: "فكّر في التقييم إذا كان واحداً أو أكثر من هذه ينطبق عليك:",
+    symptoms: [
+      "كتلة مرئية أو محسوسة في مقدمة الرقبة، أو امتلاء الرقبة.",
+      "أعراض الضغط: ضيق، صعوبة البلع، أو انزعاج عند الاستلقاء.",
+      "أعراض فرط النشاط: خفقان، رعشة، فقدان وزن رغم الأكل، عدم تحمّل الحرارة، قلق أو اضطراب النوم.",
+      "أعراض الخمول: تعب، زيادة وزن، برودة، جفاف الجلد، أو معنويات منخفضة.",
+      "بحة جديدة مستمرة أو تغير في الصوت.",
+      "هرمونات غير طبيعية في تحاليل الدم، أو عقدة عُثر عليها بالصدفة في صورة لأمر آخر.",
+    ],
+    redFlagsTitle: "علامات تستدعي الطوارئ",
+    redFlagsLead: "مشاكل الدرقية غالباً بطيئة — لكن عامل هذه على أنها طوارئ:",
+    redFlags: [
+      "كتلة رقبة صلبة تنمو بسرعة خلال أيام إلى أسابيع.",
+      "صوت مصحوب بصفير، أو ضيق تنفس أو صعوبة بلع — احتمال انضغاط القصبة الهوائية أو المريء. اطلب الطوارئ الآن.",
+      "بحة جديدة لا تزول — تحتاج مراجعة سريعة (احتمال إصابة العصب).",
+      "حمى مع درقية مؤلمة وحساسة — التهاب درقية حاد.",
+      "خفقان مع دوخة أو إغماء أو نبض سريع غير منتظم — خاصة مع فرط نشاط معروف.",
+    ],
+    redFlagsAction:
+      "ضيق التنفس مع تورم الرقبة حالة طارئة في المستشفى اليوم نفسه. اذهب إلى قسم الطوارئ الآن؛ لا تنتظر موعد العيادة أو ردّ واتساب.",
+    optionsTitle: "مسار الرعاية: أكّد ما هو أولاً، ثم اختر العلاج",
+    optionsLead: "رعاية الدرقية يقودها التشخيص — الخطة تتبع النتائج لا العكس:",
+    options: [
+      {
+        title: "التقييم والتحاليل والموجات فوق الصوتية",
+        body:
+          "فحص رقبة دقيق، تحاليل هرمونات الدرقية (TSH، free T4 ± T3)، وموجات فوق صوتية مخصصة للرقبة تصف أي عقدة بخصائصها. التحاليل تخبرنا كيف تعمل الغدة؛ والموجات تخبرنا كيف تبدو — ولا يقرر أيٌّ منها وحده.",
+      },
+      {
+        title: "الخزعة بالإبرة الموجهة (FNA) عند الحاجة",
+        body:
+          "ليست كل عقدة تحتاج خزعة — الموجات فوق الصوتية تحدد أيها يحتاج. وعند الحاجة، تأخذ خزعة الإبرة الدقيقة (FNA) عينة خلايا صغيرة في العيادة، ويصنّف التقرير النتيجة (Bethesda) لتوضيح ما إذا كانت حميدة أو غير مؤكدة أو مشبوهة. النتائج غير المؤكدة قد تحتاج إعادة أو اختباراً آخر — نوضح لك موقعك بالضبط.",
+      },
+      {
+        title: "جراحة الدرقية والجارات الدرقية",
+        body:
+          "إزالة نصف الغدة (استئصال نصفي) أو الغدة كاملة (استئصال كامل)، واستكشاف الجارات الدرقية عند الحاجة. حماية عصب الصوت والتحقق من الغدد المنظمة للكالسيوم جزء أساسي من العملية؛ والشق يتبع خطاً طبيعياً في الجلد. الفوائد والبدائل والمخاطر — أقراص الهرمون، الصوت، الكالسيوم، النزيف — تُقارن بوضوح عند الموافقة.",
+      },
+      {
+        title: "العلاج الدوائي والمتابعة",
+        body:
+          "كثير من حالات فرط النشاط تُعالج بالأدوية أو اليود المشع أولاً — الجراحة للحالات المختارة. بعد الإزالة الكاملة، قرص هرمون واحد يومياً (Levothyroxine) يعوّض وظيفة الغدة؛ ومعظمنا يشعر بحياة طبيعية تماماً عليه. المتابعة تفحص الهرمونات والكالسيوم وتعدّل الجرعة — خطة مكتوبة تُراجع معك.",
+      },
+    ],
+    prepareTitle: "ماذا تحضر وكيف تستعد؟",
+    prepareLead: "لزيارتك الأولى للدرقية في CMC:",
+    prepare: [
+      "كل التقارير: تحاليل هرمونات الدرقية، صور/أقراص الموجات فوق الصوتية أو الأشعة، وأي نتيجة خزعة.",
+      "أدويةك — خاصة أدوية فرط النشاط، أقراص الهرمون، المميعات والمكمّلات (كالسيوم، يود).",
+      "خط زمني موجز: متى بدأ التورم أو الأعراض، كيف تغيّرت، وأي تاريخ عائلي لأمراض أو سرطان الدرقية.",
+      "أسئلتك: هل أحتاج خزعة؟ هل قد يكون هذا سرطاناً؟ هل سأحتاج أقراصاً مدى الحياة؟ ماذا يحدث لصوتي وكالسيومي؟",
+    ],
+    faqTitle: "أسئلة المرضى عن الدرقية",
+    faqs: [
+      {
+        q: "هل عقدة الدرقية تعني سرطاناً؟",
+        a: "عادةً لا. معظم العقد — الأغلبية الواضحة — كيسات أو نموات حميدة. لكن «عادةً» ليست «دائماً»، ولهذا exist الموجات فوق الصوتية وعند الحاجة الخزعة. لا ينبغي لأحد أن يُقال له «لا شيء» من تقرير وحده، ولا لأحد أن يفترض الأسوأ من عقدة.",
+      },
+      {
+        q: "هل سأحتاج أقراص الهرمون مدى الحياة؟",
+        a: "إذا أُزيلت الغدة كاملة — نعم، قرص واحد يومياً يعوّض الهرمون، مع تحاليل بسيطة لضبط الجرعة. إذا أُزيل النصف، غالباً يستمر النصف الباقي بالعمل ولا تلزم الأقراص دائماً. نخبرك بأي حالة تنطبق عليك قبل العملية لا بعدها.",
+      },
+      {
+        q: "ماذا عن صوتي؟",
+        a: "العصب الذي يحرّك الحبل الصوتي يمر قرب الغدة. حمايته جزء أساسي ومتعمّد من العملية، وإعياء الصوت المؤقت شائع بعد الجراحة ويتعافى عادةً. التغير الدائم للصوت غير شائع لكنه حقيقي — هو جزء من مناقشة الموافقة، لا مفاجأة.",
+      },
+      {
+        q: "هل الندبة واضحة؟",
+        a: "الشق يتبع خطاً طبيعياً في جلد مقدمة الرقبة ويلتحم جيداً لدى معظم الناس، وإن كانت التئام الندبة تختلف بين الأفراد. نتحدث عن الموضع ورعاية الندبة قبل الجراحة.",
+      },
+      {
+        q: "هل يمكن علاج فرط نشاط الدرقية دون جراحة؟",
+        a: "غالباً نعم — أدوية فرط النشاط أو اليود المشع هي الخط الأول لكثير من المرضى. تُفكر الجراحة عندما تكون الغدة كبيرة أو ضاغطة، أو فشلت العلاجات الأخرى أو لم تُتحمَّل، أو وُجدت عقدة مشبوهة داخل الغدة.",
+      },
+      {
+        q: "لماذا جراحة الجارات الدرقية؟",
+        a: "الجارات الدرقية — أربع غدد صغيرة خلف الدرقية — تتحكم بالكالسيوم. عندما تصبح إحداها فائقة النشاط، يرتفع الكالسيوم وقد يسبب حصوات الكلى، وهزال العظام، التعب أو مشاكل بطنية. الجراحة تزيل الغدة الفائقة النشاط؛ والخطة تُبنى على التحاليل والصور.",
+      },
+    ],
+    ctaTitle: "مشكلة درقية تحتاج إجابات؟",
+    ctaBody:
+      "أحضر تقاريرك — نراجعها معك، ونقرر ما هو مطلوب فعلاً (غالباً أقل مما تخاف)، ونخطط للعلاج على الصورة الكاملة: في مستشفى CMC الأهلي، أربيل.",
+    whatsappPrefill:
+      "مرحباً عيادة د. هرمان، أودّ طلب موعد استشارة الغدة الدرقية (عبر دليل الدرقية).",
+    schemaConditionName: "Thyroid disease",
+    schemaConditionAlt: ["Thyroid nodule", "Goitre", "Hyperthyroidism"],
+    schemaProcedureName: "Thyroidectomy",
+    schemaProcedureDescription: "Surgical removal of part or all of the thyroid gland.",
+    schemaBodyLocation: "Neck",
+  },
+};
+
+const BREAST: Record<Lang, ConditionCopy> = {
+  en: {
+    metaTitle: "Breast Surgery & Breast Care in Erbil | Dr. Harman Saber Nanekeli",
+    metaDescription:
+      "Breast lumps and early breast-cancer detection in Erbil — triple assessment, needle biopsy, breast-conserving surgery, mastectomy and axillary care, planned with a team and explained honestly.",
+    keywords: [
+      "breast surgery Erbil",
+      "breast lump Erbil",
+      "breast cancer Erbil",
+      "mastectomy",
+      "axillary clearance",
+      "breast specialist Erbil",
+    ],
+    eyebrow: "Breast Surgery · Patient Guide",
+    h1: "Breast Surgery & Breast Care in Erbil",
+    lead:
+      "Most breast changes — a lump, a pain, a discharge — turn out to be harmless. But the only way to know is a proper assessment, and early detection genuinely changes outcomes. This guide explains what breast assessment involves, when surgery helps, and how breast cancer is treated as team care — honestly, without guarantees and without fear.",
+    credentialNote: "Iraqi Board (FICMS-GS) · FICS · Senior Specialist in General & Laparoscopic Surgery",
+    overviewTitle: "What is breast care about?",
+    overview: [
+      "Breast lumps are common and mostly benign: cysts, fibroadenomas and hormone-related changes account for the clear majority — at every age. The point of assessment is not to alarm; it is to sort the 'nothing to worry about' from the 'needs action', quickly and kindly.",
+      "When it is cancer: the answer comes from tissue — a needle biopsy — never from a photo or a chat. Then come staging scans to map the disease, and a plan built by the team: surgery (breast-conserving or mastectomy), ± oncology and radiotherapy, ± hormone therapy. The oncological standard does not change; how it is delivered is tailored to you.",
+      "What we promise and do not promise: we never promise cure — no one honestly can. We promise fast assessment where it matters, honest staging, a clear plan, and team coordination. No step is ever a surprise: margins, nodes, reconstruction and arm-swelling risk are discussed before surgery, not after.",
+    ],
+    symptomsTitle: "When to book a breast assessment",
+    symptomsLead: "Consider an assessment if one or more of these apply:",
+    symptoms: [
+      "A new lump or thickening in the breast or armpit.",
+      "Skin changes: dimpling, puckering, or an orange-peel texture.",
+      "Nipple changes: new inversion, or any bloody or clear discharge.",
+      "Persistent localised breast pain (usually hormonal and harmless — but persistent pain deserves review).",
+      "A lump or swelling in the armpit.",
+      "Any new change in shape or size that persists beyond one cycle.",
+    ],
+    redFlagsTitle: "Urgent symptoms — seek prompt care",
+    redFlagsLead: "Most breast changes are not emergencies — but treat these as urgent:",
+    redFlags: [
+      "A hard, irregular, fixed lump in the breast or armpit.",
+      "A red, hot, swollen breast that does not settle — especially if antibiotics did not help (possible inflammatory cancer).",
+      "Skin ulceration or a wound on the breast that will not heal.",
+      "Bloody nipple discharge.",
+      "A new lump with a strong family history (mother, sister) or previous breast cancer.",
+    ],
+    redFlagsAction:
+      "An inflamed or ulcerated breast, or a hard fixed lump, needs same-week hospital review. Go to the emergency department for severe symptoms; book urgently at CMC otherwise — do not wait a month.",
+    optionsTitle: "Care pathway: assess, confirm, then treat as a team",
+    optionsLead: "Breast care is assessment-led — the plan follows the tissue and the stage:",
+    options: [
+      {
+        title: "Triple assessment",
+        body:
+          "Clinical examination by the surgeon, age-appropriate imaging (ultrasound and/or mammography), and a needle sample when indicated. All three together give the answer; one alone rarely does.",
+      },
+      {
+        title: "Needle biopsy (core or FNA)",
+        body:
+          "A small tissue sample under local anaesthetic decides what a lump is — benign, or something that needs treatment. Tissue is the answer; no treatment for cancer is ever started on an assumption.",
+      },
+      {
+        title: "Breast surgery",
+        body:
+          "Breast-conserving surgery (lumpectomy) when it is oncologically safe, mastectomy when it is not, sentinel-node sampling to plan the axilla, and axillary clearance when nodes are involved. Reconstruction options — immediate or delayed — are discussed before any decision. Benefits and trade-offs (scar, sensation, arm-swelling risk) are compared openly at consent.",
+      },
+      {
+        title: "Team care & follow-up",
+        body:
+          "Cancer care is a team: surgery, oncology, radiotherapy and hormone therapy where indicated, with nutrition and psychological support. After treatment there is a written surveillance plan and breast-awareness guidance — you know what to watch for.",
+      },
+    ],
+    prepareTitle: "What to bring & how to prepare",
+    prepareLead: "For your first CMC breast visit:",
+    prepare: [
+      "All imaging: ultrasound/mammography discs and reports, plus any previous biopsy.",
+      "A clear note of when the change appeared and whether it follows your menstrual cycle.",
+      "Family history: which relatives, what cancer, at what age.",
+      "Your questions: whether this is cancer, whether the breast can be conserved, about nodes, reconstruction and arm swelling — write them down.",
+    ],
+    faqTitle: "Breast questions patients ask",
+    faqs: [
+      {
+        q: "Does a breast lump mean cancer?",
+        a: "Most lumps are benign — cysts, fibroadenomas, hormonal changes. But 'most' is not 'all', and assessment is quick. The only way to know is the assessment pathway; if it is cancer, finding it early is the strongest thing in your favour.",
+      },
+      {
+        q: "Will I need the whole breast removed?",
+        a: "Not always. Many early cancers are treated with breast-conserving surgery plus radiotherapy. Mastectomy is chosen when the disease or the breast makes conservation unsafe. The decision is made with you, by the team — not for you.",
+      },
+      {
+        q: "What is a sentinel node biopsy?",
+        a: "The first nodes the cancer would reach are tested; this plans whether more treatment to the armpit is needed, and spares unnecessary clearance for many women.",
+      },
+      {
+        q: "Will I need chemotherapy?",
+        a: "It depends on the type and stage of the cancer — decided by the team with oncology. We explain why, not just that. Nothing is promised before staging.",
+      },
+      {
+        q: "Can breast cancer be cured?",
+        a: "Many breast cancers are treated with excellent long-term outcomes, especially when found early. We never promise cure — we promise a fast, honest, complete plan and coordination with the oncology team. Hope without guarantees, a plan at every step.",
+      },
+      {
+        q: "What about reconstruction?",
+        a: "Options exist for most women — immediate or delayed, implant or own tissue. It is discussed before surgery, and choosing not to reconstruct is equally valid. The choice is yours, made with full information.",
+      },
+    ],
+    ctaTitle: "A breast change that needs answers?",
+    ctaBody:
+      "Bring your reports — we will review them with you, arrange what is actually needed, and plan treatment around the whole picture: at CMC Private Hospital, Erbil.",
+    whatsappPrefill:
+      "Hello Dr. Harman's clinic, I would like to request a breast consultation appointment (via the breast guide).",
+    schemaConditionName: "Breast cancer",
+    schemaConditionAlt: ["Breast lump", "Fibroadenoma"],
+    schemaProcedureName: "Breast surgery",
+    schemaProcedureDescription: "Surgical treatment of breast conditions, including breast-conserving surgery and mastectomy.",
+    schemaBodyLocation: "Breast",
+  },
+  ku: {
+    metaTitle: "نەشتەرگەری مەمک و چاودێری مەمک لە هەولێر | د. هەرمان صابر نانەکەلی",
+    metaDescription:
+      "گرێ و دەستنیشانکردنی زووی شێرپەنجەی مەمک لە هەولێر — هەڵسەنگاندنی سێ لایەنە، بایۆپسی بە دووربین، نەشتەرگەری پاراستنی مەمک، دەرکردنی مەمک و چاودێری بن کەوش، بە کاری تیمی و باسی ڕاستەقینە.",
+    keywords: [
+      "نەشتەرگەری مەمک هەولێر",
+      "گرێی مەمک",
+      "شێرپەنجەی مەمک هەولێر",
+      "دەرکردنی مەمک",
+      "خاوێنکردنەوەی بن کەوش",
+    ],
+    eyebrow: "نەشتەرگەری مەمک · ڕێنمایی نەخۆش",
+    h1: "نەشتەرگەری مەمک و چاودێری مەمک لە هەولێر",
+    lead:
+      "زۆربەی گۆڕانکارییەکانی مەمک — گرێ، ئازار، زەوی — بێ زیان دەبن. بەڵام یەکەم ڕێگای ناسینەوەیان هەڵسەنگاندنێکی ڕاستەقینەیە، و دەستنیشانکردنی زوو ڕاستی کاریگەری گەورەی هەیە لە ئەنجامەکان. ئەم ڕێنمایییە دەیچێنێتەوە هەڵسەنگاندنی مەمک چی تێدەگونجێت، کەی نەشتەرگەری سوود دەبەخشێت، و چۆن شێرپەنجەی مەمک وەک کاری تیمی چارەسەر دەکرێت — بە ڕاستەقینە، بەبێ بەڵێنی سوورکەوتن و بەبێ ترس.",
+    credentialNote: "بۆردی عێراقی (FICMS-GS) · FICS · پسپۆری نەشتەرگەری گشتی و نەشتەرگەری بە نازوور (لاپرۆسکۆپ)",
+    overviewTitle: "چاودێری مەمک دەربارەی چییە؟",
+    overview: [
+      "گرێی مەمک ئاساییە و زۆربەی گونجاون: کیسە، فایبرۆادێنۆما و گۆڕانکارییەکانی پەیوەندیدار بە هۆرمۆن زۆربەی گشتی دەگونجێنەوە — لە هەموو تەمەنێکدا. مەبەستی هەڵسەنگاندن نە ترساندنە؛ سواڵی «هیچ نییە» لە «پێویستی بە هەنگاوە» بە خێرایی و بە میهرەبانی دەبێتەوە.",
+      "کاتێک شێرپەنجە بێت: وەڵامەکە لە بافتەوە دێت — بایۆپسی بە دووربین — هەرگیز لە وێنە یان قسەکردنەوە. پاشان سکانی پلەبەندی دێت بۆ نەخشەکردنی نەخۆشییەکە، و پلانێک لەلایەن تیمەکەوە دادەنرێت: نەشتەرگەری (پاراستنی مەمک یان دەرکردنی مەمک)، ± ئۆنکۆلۆجی و ڕادیۆتێراپی، ± هۆرمۆنتێراپی. پەیوەندی ئۆنکۆلۆجی ڕاستەقینە ناگۆڕێت؛ چۆنیەتی جێبەجێکردنی بۆ تۆ دیار دەکرێت.",
+      "ئەوەی بەڵێمان دەڵێین و ناڵێین: هەرگیز بەڵێنی سوورکەوتن ناداتەوە — هیچ کەس بە ڕاستی ناتوانێت. بەڵێمان دەڵێین بە هەڵسەنگاندنی خێرا کاتێک گرنگە، پلەبەندی ڕاستەقینە، پلانێکی ڕوون، و هاوکاری تیمی. هیچ هەنگاوێک هەرگیز سوپرایز نابێت: لێواری، گرێکان، دووبارەدروستکردنەوە و مەترسی وەرمکردنی دەست پێش نەشتەرگەری دەکرێتەوە، نەک دواییدا.",
+    ],
+    symptomsTitle: "کەی سەردانی هەڵسەنگاندنی مەمک بەسوودە؟",
+    symptomsLead: "ئەگەر یەکێک یان زیاتر لەم دۆخانەت هەیە، هەڵسەنگاندن بکە:",
+    symptoms: [
+      "گرێ یان قورسبوونی نوێ لە مەمک یان بن کەوشدا.",
+      "گۆڕانکاری پێست: کەوتنەوە، کێشان، یان شێوەی پێستی ئاپەڵسەنج.",
+      "گۆڕانکاری سەری مەمک: کەوتنەوەی نوێ، یان هەر زەویەکی خوێنین یان ڕوون.",
+      "ئازاری بەردەوامی مەمک لە شوێنێکی دیار — بە ئاسایی هۆرمۆنیە و بێ زیانە — بەڵام ئازاری بەردەوام شایستەی پێداچوونەوەیە.",
+      "گرێ یان وەرمکردنێک لە بن کەوشدا.",
+      "هەر گۆڕانکاریەکی نوێ لە شێوە یان قەبارەدا کە لە یەک سایکڵەوە زیات بەردەوام بێت.",
+    ],
+    redFlagsTitle: "نیشانە فریاکەوتنییەکان — بە خێرایی پێداچوونەوە بکە",
+    redFlagsLead: "زۆربەی گۆڕانکارییەکانی مەمک فریاکەوتنی نییە — بەڵام ئەمانە بە خێرایی وەربگریت:",
+    redFlags: [
+      "گرێیەکی توند، نائاسایی و جێگیر لە مەمک یان بن کەوشدا.",
+      "مەمکێکی سوور، گەرم و وەرمکراو کە ناچاک دەبێتەوە — بەتایبەت ئەگەر دەرمانی میکرۆبی یارمەتی نەدابوو (لەوانەیە شێرپەنجەی هەوکردنی).",
+      "شکستنەبوونی پێست یان برینێک لەسەر مەمک کە ناچاک دەبێتەوە.",
+      "زەوی خوێنین لە سەری مەمکەوە.",
+      "گرێیەکی نوێ لەگەڵ مێژووی گەورەی خێزانی (دایک، خوشک) یان شێرپەنجەی مەمکی پێشتر.",
+    ],
+    redFlagsAction:
+      "مەمکێکی هەوکراو یان بریندار، یان گرێیەکی توندی جێگیر، پێویستی بە پێداچوونەوەی نەخۆشخانەی هەفتەی ئێستایە. بۆ نیشانەی توند بڕۆ بۆ فریاکەوتنی؛ جیاتی ئەوە بە خێرایی نۆرە لە CMC بکە — چاوەڕێی مانگ مەکە.",
+    optionsTitle: "ڕێڕەوی چارەسەر: هەڵسەنگاندن، پشتگیری، پاشان چارەسەر بە تیم",
+    optionsLead: "چاودێری مەمک بە هەڵسەنگاندن دەستپێدەکات — پلانەکە شوێنی بافتە و پلەکە دەکەوێت:",
+    options: [
+      {
+        title: "هەڵسەنگاندنی سێ لایەنە",
+        body:
+          "پشکنینی کلینیکی لەلایەن نەشتەرگەرەکەوە، وێنەگرتنی گونجاو بە تەمەن (سۆنار و/یان مامۆگرافی)، و نموونەیەکی دووربین کاتێک پێویست بوو. هەر سێیان لەگەڵ یەکتر وەڵامەکە دەدەن؛ یەکیان بە تەنیا کەم جار وەڵام دەدات.",
+      },
+      {
+        title: "بایۆپسی بە دووربین (core یان FNA)",
+        body:
+          "نموونەیەکی بچووکی بافتە بە بێهێستانی ناوەڕاست دیاری دەکات گرێیەک چییە — گونجایە، یان شتێکەی پێویستی بە چارەسەری. بافتە وەڵامەکەیە؛ هەرگیز چارەسەری شێرپەنجە لەسەر بیرۆکە دەستپێ ناکرێت.",
+      },
+      {
+        title: "نەشتەرگەری مەمک",
+        body:
+          "نەشتەرگەری پاراستنی مەمک (lumpectomy) کاتێک بە ئاسایی ئۆنکۆلۆجی گونجاو بێت، دەرکردنی مەمک (mastectomy) کاتێک نەگونجێت، نموونەگرتنی یەکەم گرێکان بۆ پلانکردنی بن کەوش، و خاوێنکردنەوەی بن کەوش کاتێک گرێکان بەرگریان تێدابێت. هەڵبژاردنی دووبارەدروستکردنەوە — ڕەنگە ڕاستەوخۆ یان دواتر — پێش هەر بڕیارێک دەکرێتەوە. سوود و مامەڵەی ڕاستەقینە (چەکن، هەست، مەترسی وەرمکردنی دەست) لە کاتی ڕێژەدانەوەدا بە ڕوونی بەراورد دەکرێن.",
+      },
+      {
+        title: "کاری تیمی و بەدواداچوون",
+        body:
+          "چارەسەری شێرپەنجە تیمێکە: نەشتەرگەری، ئۆنکۆلۆجی، ڕادیۆتێراپی و هۆرمۆنتێراپی کاتێک پێویست بوو، لەگەڵ پشتگیری خۆراک و دەروونی. دوای چارەسەر پلانێکی نووسراوی چاودێری هەیە، و ڕێنمایی ئاگاداری مەمک — تۆ دەزانیت بۆ چی چاوەڕێ بکەیت.",
+      },
+    ],
+    prepareTitle: "چی بەگەڵ ببهێنیت و چۆن ئامادە بیت",
+    prepareLead: "بۆ یەکەم سەردانی مەمک لە CMC:",
+    prepare: [
+      "هەموو وێنەکان: سی دی و راپۆرتی سۆنار/مامۆگرافی، لەگەڵ هەر بایۆپسییەکی پێشتر.",
+      "تێبینی ڕوون لەوەی کەی گۆڕانکارییەکە دەردەکەوێت و ئایا شوێنی سایکڵی مانگانەت دەکەوێت.",
+      "مێژووی خێزانی: کام خزم، چ شێرپەنجەیەک، لە چ تەمەنێکدا.",
+      "پرسیارەکانت: ئایا ئەمە شێرپەنجەیە؟ ئایا مەمک دەکرێت پاراستبێت؟ دەربارەی گرێکان، دووبارەدروستکردنەوە و وەرمکردنی دەست — بنووسەرێ.",
+    ],
+    faqTitle: "پرسیارەکانی نەخۆش دەربارەی مەمک",
+    faqs: [
+      {
+        q: "ئایا گرێی مەمک یعنی شێرپەنجە؟",
+        a: "زۆربەی گرێکان گونجاون — کیسە، فایبرۆادێنۆما، گۆڕانکاری هۆرمۆنی. بەڵام «زۆربە» یعنی «هەموو» نا، و هەڵسەنگاندن خێرایە. یەکەم ڕێگای ناسینەوە ئەوەیە؛ و ئەگەر شێرپەنجە بوو، دۆزینەوەی زوو تەرین شتێکەی لە سودت.",
+      },
+      {
+        q: "ئایا پێویستە تەواوی مەمکەکەم دەکرێتەوە؟",
+        a: "هەمیشە نا. زۆر شێرپەنجەی سەرەتایی بە نەشتەرگەری پاراستنی مەمک لەگەڵ ڕادیۆتێراپی چارەسەر دەکرێن. دەرکردنی مەمک کاتێک هەڵدەبژێرێت کە نەخۆشییەکە یان مەمکەکە پاراستن نەگونجێنێت. بڕیارەکە لەگەڵت، لەلایەن تیمەکەوە دەکرێت — نەک بۆت.",
+      },
+      {
+        q: "بایۆپسی یەکەم گرێکان چییە؟",
+        a: "ئەو گرێ سەرەتایانەی شێرپەنجە بۆان دەگات تاقی دەکرێنەوە؛ ئەوە پلان دەکات ئایا چارەسەری زیاتر بۆ بن کەوش پێویستە، و لە زۆر ژنان چاودێری نەپێویست دەپارێزێت.",
+      },
+      {
+        q: "ئایا کێمۆتێراپی پێویستم دەبێت؟",
+        a: "بە جۆر و پلەی شێرپەنجەکەوە دەکرێت — لەلایەن تیمەکەوە لەگەڵ ئۆنکۆلۆجی بڕیار دەکرێت. هۆکارەکەمان دەڵێین، نەک تەنها ئەوەی پێویستە. هیچ شتێک پێش پلەبەندی بەڵێن نادرێت.",
+      },
+      {
+        q: "ئایا شێرپەنجەی مەمک دەکرێت چاک بێتەوە؟",
+        a: "زۆر شێرپەنجەی مەمک ئەنجامێکی زۆر باشی درێژخۆیان هەیە، بەتایبەت کاتێک زوو دەبینرێتەوە. هەرگیز بەڵێنی سوورکەوتن ناداتەوە — بەڵێمان دەڵێین بە پلانێکی خێرا، ڕاستەقینە و تەواو و هاوکاری لەگەڵ تیمی ئۆنکۆلۆجی. هیواداری بەبێ بەڵێن، پلانێک لە هەر هەنگاوێکدا.",
+      },
+      {
+        q: "دووبارەدروستکردنەوە چی دەبێت؟",
+        a: "هەڵبژاردن هەیە بۆ زۆر ژنان — ڕاستەوخۆ یان دواتر، پڕۆتز یان بافتەی خۆت. پێش نەشتەرگەری دەکرێتەوە، و هەڵبژاردنی نەدووبارەدروستکردنەوەش بە تەواوی گونجاوە. هەڵبژاردنەکە هەیەی تۆیە، بە تەواوی زانیاری.",
+      },
+    ],
+    ctaTitle: "گۆڕانکاریەکی مەمکت هەیە کە پێویستی بە وەڵامە؟",
+    ctaBody:
+      "ڕاپۆرتەکانەکانت بەگەڵ ببهێنە — لەگەڵت پێداچوونەوەیان دەکەین، ئەوەی ڕاستەقینە پێویستە ڕێکدەخەین، و چارەسەر بەسەر تەواوی وێنەکە ڕێکدەخەین: لە نەخۆشخانەی تایبەتی CMC، هەولێر.",
+    whatsappPrefill: "سڵاو کلینیک د. هەرمان، دەمەوێت نۆرەیەکی ڕاوێژی مەمک داوا بکەم (بە ڕێنمایی مەمک).",
+    schemaConditionName: "Breast cancer",
+    schemaConditionAlt: ["Breast lump", "Fibroadenoma"],
+    schemaProcedureName: "Breast surgery",
+    schemaProcedureDescription: "Surgical treatment of breast conditions, including breast-conserving surgery and mastectomy.",
+    schemaBodyLocation: "Breast",
+  },
+  ar: {
+    metaTitle: "جراحة الثدي والرعاية الثديية في أربيل | د. هرمان صابر نانەکەلی",
+    metaDescription:
+      "كتل الثدي والكشف المبكر عن سرطان الثدي في أربيل — التقييم الثلاثي، الخزعة بالإبرة، الجراحة المحافظة على الثدي، الاستئصال الكامل وتنظيف الإبط، بخطة فريق وشرح صادق.",
+    keywords: [
+      "جراحة الثدي أربيل",
+      "كتلة الثدي",
+      "سرطان الثدي أربيل",
+      "استئصال الثدي",
+      "تنظيف الإبط",
+    ],
+    eyebrow: "جراحة الثدي · دليل المريض",
+    h1: "جراحة الثدي والرعاية الثديية في أربيل",
+    lead:
+      "معظم تغيرات الثدي — كتلة، ألم، إفراز — تنتهي بأنها غير مؤذية. لكن الطريقة الوحيدة للمعرفة هي تقييم صحيح، والكشف المبكر يغيّر النتائج فعلاً. يشرح هذا الدليل ما يشمله تقييم الثدي، ومتى تساعد الجراحة، وكيف يُعالج سرطان الثدي كرعاية فريق — بصدق، دون ضمانات ودون خوف.",
+    credentialNote: "البورد العراقي (FICMS-GS) · FICS · أخصائي أول في الجراحة العامة والجراحة بالمنظار",
+    overviewTitle: "ما هي رعاية الثدي؟",
+    overview: [
+      "كتل الثدي شائعة ومعظمها حميدة: الكيسات، الغدد الليفية والتغيرات الهرمونية تمثل الأغلبية الواضحة — في كل الأعمار. هدف التقييم ليس إثارة الخوف؛ بل الفرز السريع واللطيف بين «لا داعي للقلق» و«يحتاج إجراءً».",
+      "عندما يكون سرطاناً: الجواب يأتي من النسيج — خزعة بالإبرة — لا من صورة أو دردشة. ثم صور التدريج لرسم خريطة المرض، وخطة يبنيها الفريق: الجراحة (المحافظة على الثدي أو الاستئصال)، ± الأورام والعلاج الشعاعي، ± العلاج الهرموني. المعيار الأورامي لا يتغير؛ وطريقة تنفيذه تُفصَّل عليك.",
+      "ما نعد به وما لا نعد: لا نعد بالشفاء — لا يستطيع أحد بصدق. نعد بتقييم سريع حيث يهم، وتدريجاً صادقاً، وخطة واضحة، وتنسيقاً للفريق. لا شيء يكون مفاجأة: الحواف، العقد، إعادة البناء ومخاطر تورم الذراع تُناقش قبل الجراحة لا بعدها.",
+    ],
+    symptomsTitle: "متى تزور تقييم الثدي؟",
+    symptomsLead: "فكّر في التقييم إذا كان واحداً أو أكثر من هذه ينطبق عليك:",
+    symptoms: [
+      "كتلة أو تثخن جديد في الثدي أو الإبط.",
+      "تغيرات الجلد: تجعّد، سحب، أو ملمس قشر البرتقال.",
+      "تغيرات الحلمة: انقلاب جديد، أو أي إفراز دموي أو صافٍ.",
+      "ألم موضعي مستمر في الثدي (غالباً هرموني وغير مؤذي — لكن الألم المستمر يستحق مراجعة).",
+      "كتلة أو تورم في الإبط.",
+      "أي تغير جديد في الشكل أو الحجم يستمر أكثر من دورة شهرية.",
+    ],
+    redFlagsTitle: "علامات تستدعي عناية سريعة",
+    redFlagsLead: "معظم تغيرات الثدي ليست طوارئ — لكن عامل هذه على أنها عاجلة:",
+    redFlags: [
+      "كتلة صلبة غير منتظمة ومثبتة في الثدي أو الإبط.",
+      "ثدي أحمر ساخن ملتهب لا يهدأ — خاصة إذا لم تستجب المضادات الحيوية (احتمال سرطان التهابي).",
+      "تقرّح الجلد أو جرح على الثدي لا يلتئم.",
+      "إفراز دموي من الحلمة.",
+      "كتلة جديدة مع تاريخ عائلي قوي (الأم، الأخت) أو سرطان ثدي سابق.",
+    ],
+    redFlagsAction:
+      "الثدي الملتهب أو المقرّح، أو الكتلة الصلبة المثبتة، تحتاج مراجعة مستشفى في نفس الأسبوع. اذهب إلى الطوارئ عند الأعراض الشديدة؛ واحجز بسرعة في CMC خلاف ذلك — لا تنتظر شهراً.",
+    optionsTitle: "مسار الرعاية: قيّم، أكّد، ثم عالج كفريق",
+    optionsLead: "رعاية الثدي يقودها التقييم — الخطة تتبع النسيج والمرحلة:",
+    options: [
+      {
+        title: "التقييم الثلاثي",
+        body:
+          "فحص سريري من الجرّاح، تصوير مناسب للعمر (الموجات فوق الصوتية و/أو الماموغرافيا)، وعينة بالإبرة عند الحاجة. الثلاثة معاً تعطي الجواب؛ وواحد منها نادراً ما يكفي.",
+      },
+      {
+        title: "الخزعة بالإبرة (core أو FNA)",
+        body:
+          "عينة نسيج صغيرة تحت تخدير موضعي تحدد ما هي الكتلة — حميدة، أو شيء يحتاج علاجاً. النسيج هو الجواب؛ ولا يبدأ علاج سرطان على افتراض أبداً.",
+      },
+      {
+        title: "جراحة الثدي",
+        body:
+          "الجراحة المحافظة على الثدي (استئصال موضعي) عندما يكون آمناً أورامياً، والاستئصال الكامل عندما لا يكون، وفحص العقدة الأولى لتخطيط الإبط، وتنظيف الإبط عند إصابة العقد. خيارات إعادة البناء — فورية أو مؤجلة — تُناقش قبل أي قرار. الفوائد والمبادلات (الندبة، الإحساس، خطر تورم الذراع) تُقارن بوضوح عند الموافقة.",
+      },
+      {
+        title: "رعاية الفريق والمتابعة",
+        body:
+          "علاج السرطان عمل فريق: الجراحة، الأورام، العلاج الشعاعي والعلاج الهرموني حيث يلزم، مع دعم التغذية والنفسي. بعد العلاج خطة مراقبة مكتوبة وإرشاد الوعي بالثدي — تعرف ماذا تراقب.",
+      },
+    ],
+    prepareTitle: "ماذا تحضر وكيف تستعد؟",
+    prepareLead: "لزيارتك الأولى للثدي في CMC:",
+    prepare: [
+      "كل الصور: أقراص وتقارير الموجات فوق الصوتية/الماموغرافيا، وأي خزعة سابقة.",
+      "ملاحظة واضحة متى ظهر التغير وهل يتبع الدورة الشهرية.",
+      "التاريخ العائلي: أي الأقارب، أي سرطان، في أي عمر.",
+      "أسئلتك: هل هذا سرطاناً؟ هل يمكن المحافظة على الثدي؟ عن العقد، إعادة البناء وتورم الذراع — اكتبها.",
+    ],
+    faqTitle: "أسئلة المرضى عن الثدي",
+    faqs: [
+      {
+        q: "هل كتلة الثدي تعني سرطاناً؟",
+        a: "معظم الكتل حميدة — كيسات، غدد ليفية، تغيرات هرمونية. لكن «معظم» ليست «كل»، والتقييم سريع. الطريقة الوحيدة للمعرفة هي مسار التقييم؛ وإن كان سرطاناً، فالكشف المبكر هو أقوى شيء لصالحك.",
+      },
+      {
+        q: "هل سأحتاج إزالة الثدي كاملاً؟",
+        a: "ليس دائماً. كثير من السرطانات المبكرة تُعالج بالجراحة المحافظة على الثدي مع العلاج الشعاعي. يُختار الاستئصال الكامل عندما يجعل المرض أو الثدي المحافظة غير آمنة. القرار يُتخذ معك، من الفريق — لا بدلاً عنك.",
+      },
+      {
+        q: "ما هي خزعة العقدة الأولى؟",
+        a: "تُفحص أولى العقد التي قد يصلها السرطان؛ وهذا يخطط هل يلزم علاج إضافي للإبط، ويوفّر تنظيفاً غير ضروري لكثير من النساء.",
+      },
+      {
+        q: "هل سأحتاج علاجاً كيميائياً؟",
+        a: "يعتمد على نوع السرطان ومرحلته — يقرره الفريق مع الأورام. نشرح لماذا، لا فقط أنه مطلوب. لا يعد بشيء قبل التدريج.",
+      },
+      {
+        q: "هل يمكن شفاء سرطان الثدي؟",
+        a: "كثير من سرطانات الثدي تُعالج بنتائج بعيدة ممتازة، خاصة عند الكشف المبكر. لا نعد بالشفاء أبداً — نعد بخطة سريعة صادقة كاملة وتنسيقاً مع فريق الأورام. أمل بدون ضمانات، وخطة في كل خطوة.",
+      },
+      {
+        q: "ماذا عن إعادة البناء؟",
+        a: "خيارات موجودة لمعظم النساء — فورية أو مؤجلة، زرع أو نسيج ذاتي. تُناقش قبل الجراحة، واختيار عدم إعادة البناء صحيح بالقدر نفسه. الخيار لك، بمعلومات كاملة.",
+      },
+    ],
+    ctaTitle: "تغير في الثدي يحتاج إجابات؟",
+    ctaBody:
+      "أحضر تقاريرك — نراجعها معك، ونرتب ما هو مطلوب فعلاً، ونخطط للعلاج على الصورة الكاملة: في مستشفى CMC الأهلي، أربيل.",
+    whatsappPrefill: "مرحباً عيادة د. هرمان، أودّ طلب موعد استشارة الثدي (عبر دليل الثدي).",
+    schemaConditionName: "Breast cancer",
+    schemaConditionAlt: ["Breast lump", "Fibroadenoma"],
+    schemaProcedureName: "Breast surgery",
+    schemaProcedureDescription: "Surgical treatment of breast conditions, including breast-conserving surgery and mastectomy.",
+    schemaBodyLocation: "Breast",
+  },
+};
+
 export const CONDITIONS: Record<ConditionSlug, Record<Lang, ConditionCopy>> = {
   gallbladder: GALLBLADDER,
   bariatric: BARIATRIC,
@@ -2484,6 +3169,8 @@ export const CONDITIONS: Record<ConditionSlug, Record<Lang, ConditionCopy>> = {
   hpb: HPB,
   "hiatal-hernia": HIATAL,
   gi: GI,
+  thyroid: THYROID,
+  breast: BREAST,
 };
 
 export const OTHER_CONDITION: Record<ConditionSlug, ConditionSlug> = {
@@ -2494,4 +3181,6 @@ export const OTHER_CONDITION: Record<ConditionSlug, ConditionSlug> = {
   hpb: "gallbladder",
   "hiatal-hernia": "hernia",
   gi: "colorectal",
+  thyroid: "breast",
+  breast: "thyroid",
 };
