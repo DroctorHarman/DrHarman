@@ -120,6 +120,10 @@ expanded ×3 — 🟡 one-tap to approve the renamed card).
 | 3 | **Nail root = «رەگی نینۆک»** | verbatim (matricectomy pairing kept) |
 | 4 | **ORCID name: keep BOTH "Maaroof and Nanekeli"** | publications page shows both name forms ×3 locales |
 
+**⚠️ DISAMBIGUATION LAW:** «ناوک» = **navel** (umbilical context — «فتقی ناوک» = umbilical hernia,
+«دەوروبەری ناوک» = around the navel) is a DIFFERENT word from nail «نینۆک». Never swap one for
+the other in either direction.
+
 ## ✅ ROUND 7 resolutions (2026-12-13, Dr. Harman verbatim — authoritative)
 
 | Concept | Ruling | Applied |
