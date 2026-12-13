@@ -358,7 +358,7 @@ def main() -> int:
     # ------------------------------------------------------------------ #
     svgs = sorted(KIT.rglob("*.svg"))
     pngs = sorted(KIT.rglob("*.png"))
-    record(len(svgs) == 25 and len(pngs) == 25, "files", f"25 SVGs + 25 PNGs present (found {len(svgs)} / {len(pngs)})")
+    record(len(svgs) == 51 and len(pngs) == 51, "files", f"51 SVGs + 51 PNGs present (found {len(svgs)} / {len(pngs)})")
     text_tag_count = 0
     for sp in svgs:
         raw = sp.read_text(encoding="utf-8")
