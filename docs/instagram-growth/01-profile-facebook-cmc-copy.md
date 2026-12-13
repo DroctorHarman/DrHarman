@@ -18,13 +18,14 @@ Time required: **~17 minutes total**. Everything below is copy-paste.
    شەممە–چوارشەممە ٤:٠٠–٧:٣٠ ئێوارە
    📲 نۆرە و واتساپ / حجز موعد 👇
    ```
-   > **Credential check before pasting (`docs/brand-qa/README.md` §5):** CMC's collab poster uses `استشاري` (`ڕاوێژکاری`), while the website + ORCID verify **پسپۆڕی باڵا / Senior Specialist / أخصائي أقدم**, and **`MRCS` is not listed on ORCID** (verified: `MBChB · FICMS-GS · FICS · FMAS · DMAS · FGIE · FLBS`). Confirm `MRCS` + preferred public title with Dr. Harman first — or paste this **141-char ORCID-verified bio** instead:
-   > ```
-   > پسپۆڕی باڵای نەشتەرگەری گشتی، نازوور و قەڵەوی
-   > FICMS-GS · FICS · FLBS | CMC کۆیە
-   > شەممە–چوارشەممە ٤:٠٠–٧:٣٠ ئێوارە
-   > 📲 نۆرە و واتساپ / حجز موعد 👇
-   > ```
+> **Credential check before pasting (`docs/brand-qa/README.md` §5):** CMC's collab poster uses `استشاري` (`ڕاوێژکاری`), while the website + ORCID verify **Senior Specialist / أخصائي أقدم**, and **`MRCS` is not listed on ORCID** (verified: `MBChB · FICMS-GS · FICS · FMAS · DMAS · FGIE · FLBS`). `MRCS` still needs a yes/no — or paste this bio (Dr. Harman's approved wording, 2026-12-13) instead:
+> ```
+> پسپۆری نەشتەرگەری گشتی و نەشتەرگەری بە نازوور (لاپرۆسکۆپ) لە هەولێر
+> پزیشکی پسپۆری نەشتەرگەری — خاوەن بۆردی عێراقی (FICMS-GS)، و هاوەڵی کۆلێژی نێودەوڵەتی نەشتەرگەران (FICS)
+> شەممە–چوارشەممە ٤:٠٠–٧:٣٠ ئێوارە
+> 📲 نۆرە و واتساپ / حجز موعد 👇
+> ```
+> *(Full block ≈ 230 chars — over Instagram's 150. Trim order if needed: shorten line 2 to `FICMS-GS · FICS | CMC کۆیە`, then drop «لە هەولێر». The title + credential lines are Dr. Harman's verbatim wording — don't rephrase them.)*
    > **Confirm before saving:** `07707501414` was in your old bio but is not on your website or Google Business Profile. If it is still an active booking line and you want it shown, swap line 3 for `شەممە–چوارشەممە ٤–٧:٣٠ | 07503577951`. Otherwise omit it so every channel shows one consistent number (`+964 750 357 7951`).
 
    **Alternative Arabic-first bio** (149 chars — use only if Arabic patients are >50% of bookings — otherwise keep Sorani-primary)*:

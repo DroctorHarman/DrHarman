@@ -20,6 +20,14 @@
 > **Kurdish and Arabic** (`src/lib/conditions.ts`, `src/lib/i18n.ts`). English source =
 > Dr. Harman's own words. Also confirm: **gastric banding** is no longer in the program
 > statement — should it be removed everywhere or kept as "selected cases"?
+>
+> **Round 3 (2026-12-13) — ✅ KURDISH REVIEW COMPLETE:**
+> Dr. Harman reviewed the Kurdish content and confirmed **«the rest is okay, and correct»**.
+> One correction applied everywhere (hero title/subtitle/portraitAlt, about, KU SEO title/
+> description/jobTitle, copy deck, IG bio): the professional **title + credential line** now
+> use his verbatim wording (glossary rows 5–6). **→ All remaining KU strings APPROVED as-is,
+> including the round-2 bariatric program wording above.** Round-2 KU/AR flags: KU half closed.
+> Still open: **Arabic review**, gastric banding confirm, MRCS yes/no, هەلیگرە/هەلبگرە unify.
 
 Per repo policy and the ATLAS-MD compliance gates, these agent-drafted Arabic and Kurdish
 strings ship flagged **NEEDS DOCTOR/NATIVE REVIEW**. English sources are recombinations of
