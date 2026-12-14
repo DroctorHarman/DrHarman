@@ -31,6 +31,17 @@ export const PAPER = {
   authors: ["Harman Saber Maaroof", "Abdullah Saeed Abdullah", "Shakir Saleem Jabali"],
 } as const;
 
+/** Second peer-reviewed publication (ORCID Works + DOI 10.67440/ahj.vi.3786, verified 2026-12-13). */
+export const PAPER2 = {
+  title: "Incidence of Post-operative Hypocalcemia following Total Thyroidectomy",
+  journal: "Adolescência e Saúde",
+  dateIso: "2026-11-23",
+  doi: "10.67440/ahj.vi.3786",
+  doiUrl: "https://doi.org/10.67440/ahj.vi.3786",
+  issn: ["2177-5281", "1679-9941"],
+  authors: ["Harman Saber Maaroof", "Ali Abdulrazaq Al-Dabbagh"],
+} as const;
+
 export const ORCID_ID = "0009-0005-2460-2297";
 export const ORCID_URL = "https://orcid.org/0009-0005-2460-2297";
 
@@ -43,11 +54,16 @@ export const INFO_PAGES: Record<InfoPageKey, Record<Lang, InfoPage>> = {
       eyebrow: "Research & Publications",
       h1: "Research, Publications & Academic Background",
       lead:
-        "Surgical care is built on training and evidence — and on research that asks real questions. This page lists Dr. Harman's peer-reviewed publication, his ORCID academic record, and his verified qualifications and memberships.",
+        "Surgical care is built on training and evidence — and on research that asks real questions. This page lists Dr. Harman's peer-reviewed publications, his ORCID academic record, and his verified qualifications and memberships.",
       sections: [
         {
-          title: "Peer-reviewed publication",
+          title: "Peer-reviewed publications",
           body: [
+            PAPER2.title,
+            `${PAPER2.journal} · Journal article · 23 November 2026`,
+            `Authors: ${PAPER2.authors[0]} (Dr. Harman Saber Nanekeli); ${PAPER2.authors.slice(1).join("; ")}`,
+            `DOI: ${PAPER2.doi} (ISSN ${PAPER2.issn.join(" / ")})`,
+            "A prospective study of how often blood calcium drops after total thyroidectomy, and how 24-hour postoperative calcium measurement detects it early.",
             PAPER.title,
             `${PAPER.journal} · Journal article · 4 October 2026`,
             `Authors: ${PAPER.authors[0]} (Dr. Harman Saber Nanekeli); ${PAPER.authors.slice(1).join("; ")}`,
@@ -96,11 +112,16 @@ export const INFO_PAGES: Record<InfoPageKey, Record<Lang, InfoPage>> = {
       eyebrow: "توێژینەوە و بڵاوکردنەوەکان",
       h1: "توێژینەوە، بڵاوکردنەوەکان و پاشینەوەی ئەکادیمی",
       lead:
-        "چاودێری نەشتەرگەری لەسەر خوێندن و بەڵگەنامە دادەنرێت — و لەسەر توێژینەوەیەک کە پرسیاری ڕاستەقینە دەکات. ئەم پەڕەیە بڵاوکردنەوەی هاوکاری پێداچوونکراوی د. هەرمان، تۆماری ئەکادیمی ORCID، و بڕوانامە و ئەندامییە پشتڕاستکراوەکانی دەنووسێتەوە.",
+        "چاودێری نەشتەرگەری لەسەر خوێندن و بەڵگەنامە دادەنرێت — و لەسەر توێژینەوەیەک کە پرسیاری ڕاستەقینە دەکات. ئەم پەڕەیە بڵاوکردنەوەکانی هاوکاری پێداچوونکراوی د. هەرمان، تۆماری ئەکادیمی ORCID، و بڕوانامە و ئەندامییە پشتڕاستکراوەکانی دەنووسێتەوە.",
       sections: [
         {
-          title: "بڵاوکردنەوەی هاوکاری پێداچوونکراو",
+          title: "بڵاوکردنەوەکانی هاوکاری پێداچوونکراو",
           body: [
+            PAPER2.title,
+            `${PAPER2.journal} · بڵاوکردنەوەی گۆڤار · ٢٣ی تشرینی یەکەمی ٢٠٢٦`,
+            `نووسەران: ${PAPER2.authors[0]} (د. هەرمان صابر نانەکەلی)؛ ${PAPER2.authors.slice(1).join("؛ ")}`,
+            `DOI: ${PAPER2.doi} (ISSN ${PAPER2.issn.join(" / ")})`,
+            "توێژینەوەیەکی ڕەوادار دەربارەی ئەوەی چەند جار کەمبوونەوەی کالسیۆمی خوێن لە دوای لابردنی تەواوی ڕژێنی دەرەقی ڕوودەدات، و چۆن پێوانەی کالسیۆمی ٢٤ کاتژمێری دوای نەشتەرگەری زوو دەیگرێتەوە.",
             PAPER.title,
             `${PAPER.journal} · بڵاوکردنەوەی گۆڤار · ٤ی تشرینی دووەمی ٢٠٢٦`,
             `نووسەران: ${PAPER.authors[0]} (د. هەرمان صابر نانەکەلی)؛ ${PAPER.authors.slice(1).join("؛ ")}`,
@@ -149,11 +170,16 @@ export const INFO_PAGES: Record<InfoPageKey, Record<Lang, InfoPage>> = {
       eyebrow: "الأبحاث والمنشورات",
       h1: "الأبحاث والمنشورات والخلفية الأكاديمية",
       lead:
-        "الرعاية الجراحية تُبنى على التدريب والأدلة — وعلى أبحاث تسأل أسئلة حقيقية. تعرض هذه الصفحة منشور الدكتور هرمان المحكّم، وسجله الأكاديمي على ORCID، ومؤهلاته وعضوياته الموثقة.",
+        "الرعاية الجراحية تُبنى على التدريب والأدلة — وعلى أبحاث تسأل أسئلة حقيقية. تعرض هذه الصفحة منشورات الدكتور هرمان المحكّمة، وسجله الأكاديمي على ORCID، ومؤهلاته وعضوياته الموثقة.",
       sections: [
         {
-          title: "منشور محكّم",
+          title: "منشورات محكّمة",
           body: [
+            PAPER2.title,
+            `${PAPER2.journal} · مقالة مجلة · 23 تشرين الثاني 2026`,
+            `المؤلفون: ${PAPER2.authors[0]} (د. هرمان صابر نانەکەلی)؛ ${PAPER2.authors.slice(1).join("؛ ")}`,
+            `DOI: ${PAPER2.doi} (ISSN ${PAPER2.issn.join(" / ")})`,
+            "دراسة استباقية عن مدى شيوع انخفاض كالسيوم الدم بعد استئصال الغدة الدرقية الكلي، وكيف يكشف قياس الكالسيوم بعد 24 ساعة الأمر مبكراً.",
             PAPER.title,
             `${PAPER.journal} · مقالة مجلة · 4 أكتوبر 2026`,
             `المؤلفون: ${PAPER.authors[0]} (د. هرمان صابر نانەکەلی)؛ ${PAPER.authors.slice(1).join("؛ ")}`,
