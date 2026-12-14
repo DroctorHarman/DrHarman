@@ -2,7 +2,7 @@ import type { Lang } from "./i18n";
 
 /**
  * Public ORCID record: https://orcid.org/0009-0005-2460-2297
- * All degrees, fellowships, memberships, appointments and the publication below
+ * All degrees, fellowships, memberships, appointments and the publications below
  * mirror the entries and dates listed on the doctor's public ORCID profile.
  */
 
@@ -371,12 +371,23 @@ export const APPOINTMENTS: AppointmentItem[] = [
   },
 ];
 
-export const PUBLICATION = {
-  title:
-    "Donor Anatomical Variations and Surgical Complexity in Living-Donor Renal Transplantation: A Multi-Center Experience in The Iraqi Kurdistan Region",
-  authors: "Harman Saber Maaroof, Abdullah Saeed Abdullah, Shakir Saleem Jabali",
-  journal: "Adolescência e Saúde",
-  year: "2026",
-  doi: "10.67440/ahj.vi.2664",
-  url: "https://doi.org/10.67440/ahj.vi.2664",
-};
+/** All peer-reviewed publications (ORCID Works = 2), newest first. */
+export const PUBLICATIONS = [
+  {
+    title: "Incidence of Post-operative Hypocalcemia following Total Thyroidectomy",
+    authors: "Harman Saber Maaroof, Ali Abdulrazaq Al-Dabbagh",
+    journal: "Adolescência e Saúde",
+    year: "2026",
+    doi: "10.67440/ahj.vi.3786",
+    url: "https://doi.org/10.67440/ahj.vi.3786",
+  },
+  {
+    title:
+      "Donor Anatomical Variations and Surgical Complexity in Living-Donor Renal Transplantation: A Multi-Center Experience in The Iraqi Kurdistan Region",
+    authors: "Harman Saber Maaroof, Abdullah Saeed Abdullah, Shakir Saleem Jabali",
+    journal: "Adolescência e Saúde",
+    year: "2026",
+    doi: "10.67440/ahj.vi.2664",
+    url: "https://doi.org/10.67440/ahj.vi.2664",
+  },
+] as const;

@@ -21,7 +21,7 @@ import {
   FELLOWSHIPS,
   MEMBERSHIPS,
   POST_NOMINALS,
-  PUBLICATION,
+  PUBLICATIONS,
   type CredentialItem,
 } from "@/lib/qualifications";
 import {
@@ -956,23 +956,27 @@ function QualificationsSection({ lang }: { lang: Lang }) {
 
       <div className="mt-10 rounded-2xl border border-pine-100 bg-pine-50 p-6 sm:p-7">
         <p className="eyebrow text-sm font-semibold uppercase tracking-widest text-pine-700">{t.qual.publication}</p>
-        <div dir="ltr" className="mt-3 flex flex-col gap-5 text-left lg:flex-row lg:items-center lg:justify-between">
-          <div>
-            <h4 className="max-w-3xl text-base font-semibold leading-relaxed text-ink">{PUBLICATION.title}</h4>
-            <p className="mt-2 text-sm text-ink-2">{PUBLICATION.authors}</p>
-            <p className="mt-1 text-sm font-medium text-ink">
-              {PUBLICATION.journal} · {PUBLICATION.year} · DOI: {PUBLICATION.doi}
-            </p>
-          </div>
-          <a
-            href={PUBLICATION.url}
-            target="_blank"
-            rel="noreferrer"
-            className="inline-flex min-h-[52px] w-fit shrink-0 items-center gap-2 rounded-xl bg-pine-800 px-5 py-3 text-sm font-semibold text-white hover:bg-pine-900"
-          >
-            {t.qual.readArticle}
-            <span aria-hidden="true">↗</span>
-          </a>
+        <div className="mt-3 flex flex-col gap-6">
+          {PUBLICATIONS.map((p) => (
+            <div key={p.doi} dir="ltr" className="flex flex-col gap-5 text-left lg:flex-row lg:items-center lg:justify-between">
+              <div>
+                <h4 className="max-w-3xl text-base font-semibold leading-relaxed text-ink">{p.title}</h4>
+                <p className="mt-2 text-sm text-ink-2">{p.authors}</p>
+                <p className="mt-1 text-sm font-medium text-ink">
+                  {p.journal} · {p.year} · DOI: {p.doi}
+                </p>
+              </div>
+              <a
+                href={p.url}
+                target="_blank"
+                rel="noreferrer"
+                className="inline-flex min-h-[52px] w-fit shrink-0 items-center gap-2 rounded-xl bg-pine-800 px-5 py-3 text-sm font-semibold text-white hover:bg-pine-900"
+              >
+                {t.qual.readArticle}
+                <span aria-hidden="true">↗</span>
+              </a>
+            </div>
+          ))}
         </div>
       </div>
     </Section>
