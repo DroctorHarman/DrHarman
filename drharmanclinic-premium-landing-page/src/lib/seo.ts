@@ -3,7 +3,7 @@ import { clinic } from "./clinic";
 import { CONDITION_UI, CONDITIONS, OTHER_CONDITION, type ConditionSlug } from "./conditions";
 import { HOME_FAQ } from "./home-faq";
 import { dict, LANGS, type Lang } from "./i18n";
-import { APPOINTMENTS, DEGREES, FELLOWSHIPS, MEMBERSHIPS, POST_NOMINALS, PUBLICATION } from "./qualifications";
+import { APPOINTMENTS, DEGREES, FELLOWSHIPS, MEMBERSHIPS, POST_NOMINALS, PUBLICATIONS } from "./qualifications";
 import { SERVICE_ORDER, canonicalServiceLabel } from "./validation";
 
 export const SITE_URL = (process.env.NEXT_PUBLIC_SITE_URL ?? "https://dr-harman.vercel.app").replace(/\/+$/, "");
@@ -253,15 +253,15 @@ export function buildJsonLd(lang: Lang) {
         })),
         sameAs: SAME_AS,
       },
-      {
+      ...PUBLICATIONS.map((p, i) => ({
         "@type": "ScholarlyArticle",
-        "@id": `${SITE_URL}/#publication`,
-        headline: PUBLICATION.title,
-        datePublished: PUBLICATION.year,
-        isPartOf: { "@type": "Periodical", name: PUBLICATION.journal },
+        "@id": `${SITE_URL}/#publication-${i + 1}`,
+        headline: p.title,
+        datePublished: p.year,
+        isPartOf: { "@type": "Periodical", name: p.journal },
         author: [{ "@id": physicianId }],
-        sameAs: PUBLICATION.url,
-      },
+        sameAs: p.url,
+      })),
       {
         "@type": "WebSite",
         "@id": websiteId,
