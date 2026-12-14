@@ -124,6 +124,10 @@ expanded ×3 — 🟡 one-tap to approve the renamed card).
 «دەوروبەری ناوک» = around the navel) is a DIFFERENT word from nail «نینۆک». Never swap one for
 the other in either direction.
 
+## ✅ Publications update 2026-12-13 — second paper added (verified against ORCID + DOI)
+
+New study (already on his ORCID, Works=2): **"Incidence of Post-operative Hypocalcemia following Total Thyroidectomy"** · Adolescência e Saúde · 2026-11-23 · DOI 10.67440/ahj.vi.3786 · ISSN 2177-5281/1679-9941 · authors **Harman Saber Maaroof; Ali Abdulrazaq Al-Dabbagh**. Publications page now lists both papers newest-first ×3 locales + 2 ScholarlyArticle JSON-LD. Name-forms note (Maaroof/Nanekeli) unchanged.
+
 ## ✅ Rulings 2026-12-13 (3) — EN→KU terminology table (his verbatim) — authoritative
 
 Dr. Harman's term pairs (2026-12-13). **Applied site-wide (KU) — his terms are law:**

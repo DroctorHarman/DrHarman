@@ -2,7 +2,7 @@ import type { Metadata } from "next";
 import { notFound } from "next/navigation";
 import InfoPageView from "@/components/InfoPageView";
 import { isLang, LANGS } from "@/lib/i18n";
-import { INFO_PAGES, ORCID_ID, ORCID_URL, PAPER } from "@/lib/info-pages";
+import { INFO_PAGES, ORCID_ID, ORCID_URL, PAPER, PAPER2 } from "@/lib/info-pages";
 import { localeUrl } from "@/lib/seo";
 
 const KEY = "publications" as const;
@@ -54,15 +54,15 @@ export default async function PublicationsPage({
         jobTitle: "Senior Specialist in General & Laparoscopic Surgery",
         affiliation: { "@type": "Hospital", name: "CMC Private Hospital, Erbil" },
       },
-      {
+      ...[PAPER2, PAPER].map((p) => ({
         "@type": "ScholarlyArticle",
-        headline: PAPER.title,
-        datePublished: PAPER.dateIso,
-        author: PAPER.authors.map((name) => ({ "@type": "Person", name })),
-        publisher: { "@type": "Organization", name: PAPER.journal },
-        identifier: `https://doi.org/${PAPER.doi}`,
-        url: PAPER.doiUrl,
-      },
+        headline: p.title,
+        datePublished: p.dateIso,
+        author: p.authors.map((name) => ({ "@type": "Person", name })),
+        publisher: { "@type": "Organization", name: p.journal },
+        identifier: `https://doi.org/${p.doi}`,
+        url: p.doiUrl,
+      })),
     ],
   };
 
