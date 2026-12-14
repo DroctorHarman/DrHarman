@@ -27,6 +27,7 @@ Goal: turn **333,276 existing followers** into tracked **Call / WhatsApp / Booki
 - [x] 13-week KPI tracker with working spreadsheet formulas → **`04-weekly-kpi-tracker.csv`**.
 - [x] **Batch-2 posting pack (weeks 3–4):** 6 hook covers for Reels 7–12 (`docs/brand-kit/instagram/reel-covers-batch-2/`) + copy-paste captions, story frames & collab checklist → **`05-batch-2-posting-pack.md`**.
 - [x] **Month-2 content (weeks 5–8):** 12 Reel teleprompter scripts (Reels 13–24) + Carousels 3–4 slide copy → **`06-month-2-content-calendar-scripts.md`**; graphics (2 carousels + 12 hook covers) → `docs/brand-kit/instagram/carousel-3-urgent-signs/`, `carousel-4-post-op-care/`, `reel-covers-month-2/`.
+- [x] **Month-2 posting pack (weeks 5–8):** copy-paste captions for Reels 13–24 + Carousels 3–4, schedule, story frames, Q&A-harvesting checklist & compliance reminders (all `NEEDS DOCTOR REVIEW`) → **`07-month-2-posting-pack.md`**.
 - [x] **Phase-2 (condition-pages & brand-kit PR):** trilingual `/{lang}/gallbladder` & `/{lang}/bariatric` guides (SEO + JSON-LD + sitemap + `?service=` booking preselect) → `drharmanclinic-premium-landing-page/src/lib/conditions.ts`; **19 ready-to-post PNG + Figma-outline SVG designs** (2 carousels, Reel cover/end card, 4 Highlight covers) → **`docs/brand-kit/README.md`**; **A6 reception QR** (PDF + 300-DPI PNG + SVG) → `docs/brand-kit/print/`; **152-check brand/medical/contrast/Sorani/print/privacy QA + 110-check HTTP suite** → **`docs/brand-qa/README.md`**.
 
 ### B. You / your secretary (no writing needed — just copy, paste, tap)
