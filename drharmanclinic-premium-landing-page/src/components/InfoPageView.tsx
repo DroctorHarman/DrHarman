@@ -1,18 +1,19 @@
 import Link from "next/link";
 import { clinic } from "@/lib/clinic";
-import { INFO_PAGES, ORCID_ID, ORCID_URL, PAPER, type InfoPageKey } from "@/lib/info-pages";
+import { INFO_PAGES, ORCID_ID, ORCID_URL, type InfoPageKey } from "@/lib/info-pages";
 import type { Lang } from "@/lib/i18n";
 
 /** Renders a trilingual info page (publications / privacy / consent). */
 function linkify(text: string) {
   if (text.startsWith("DOI: ")) {
+    const doi = text.match(/DOI: (\S+)/)?.[1] ?? "";
     return (
       <>
         DOI:{" "}
-        <a href={PAPER.doiUrl} target="_blank" rel="noopener noreferrer" className="underline underline-offset-4 hover:text-pine-700">
-          {PAPER.doi}
+        <a href={`https://doi.org/${doi}`} target="_blank" rel="noopener noreferrer" className="underline underline-offset-4 hover:text-pine-700">
+          {doi}
         </a>
-        {text.slice(`DOI: ${PAPER.doi}`.length)}
+        {text.slice(`DOI: ${doi}`.length)}
       </>
     );
   }
