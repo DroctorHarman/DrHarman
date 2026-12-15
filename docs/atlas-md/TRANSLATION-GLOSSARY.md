@@ -197,3 +197,10 @@ EN/AR mirrors updated for content parity (6 items) — AR = translation (**MT + 
 Before any Kurdish copy ships, run the banned-term check against this table.
 New approved terms get appended here the moment Dr. Harman corrects anything —
 his corrections are law, applied within one working day.
+
+
+## ROUND-8 — 2026-12-15 (his ruling, authoritative)
+
+| EN | KU (canonical) | Notes |
+|---|---|---|
+| breast lump / breast lesion / breast mass | **«گرێی مەمک»** | ONE term for all three EN terms (his 2026-12-15 ruling). «دانک» RETIRED — never use. Generic non-breast "lump" = «گرێ» (already in use site-wide). |

@@ -1308,17 +1308,17 @@ export const BLOG_POSTS: BlogPost[] = [
         "هذا المقال تعليمي ولا يحل محل استشارة شخصية ولا يُنشئ تشخيصاً. تُتخذ القرارات الفردية عند التقييم. في حال الطوارئ، توجّه إلى أقرب قسم طوارئ.",
     },
     ku: {
-      metaTitle: "دانک یان گۆڕانکاری لە مەمکدا: چی دەبێتەوە؟",
+      metaTitle: "گرێی مەمک یان گۆڕانکاری: چی دەبێتەوە؟",
       metaDescription:
-        "دانک یان گۆڕانکارییەکت لە مەمکدا دۆزیوەتەوە؟ ڕێگای هەڵسەنگاندنی سێ لایەنە تێبگە — پشکنینی کلینیکی، وێنەبرداری، بایۆپسی — بۆ زۆربەی دانکەکان شێرپەنجە نین، و پێداچوونەوەی خێرا بۆچی پێویستە. لە ڕەفتاری دکتۆر هەرمان لە هەولێر.",
-      title: "دانک یان گۆڕانکاری لە مەمکدا — بەڕاستی چی دەبێتەوە؟",
-      dek: "دۆزینەوەی گۆڕانکارییەک لە مەمکدا ترسناکە. زانیاری ڕێگای هەڵسەنگاندنەکە — و ئەوەی زۆربەی دانکەکان شێرپەنجە نین — ترس بە پلان دەگۆڕێت.",
+        "گرێی مەمک یان گۆڕانکارییەکت دۆزیوەتەوە؟ ڕێگای هەڵسەنگاندنی سێ لایەنە تێبگە — پشکنینی کلینیکی، وێنەبرداری، بایۆپسی — بۆ زۆربەی گرێەکانی مەمک شێرپەنجە نین، و پێداچوونەوەی خێرا بۆچی پێویستە. لە ڕەفتاری دکتۆر هەرمان لە هەولێر.",
+      title: "گرێی مەمک یان گۆڕانکاری — بەڕاستی چی دەبێتەوە؟",
+      dek: "دۆزینەوەی گرێیەک یان گۆڕانکارییەک لە مەمکدا ترسناکە. زانیاری ڕێگای هەڵسەنگاندنەکە — و ئەوەی زۆربەی گرێەکانی مەمک شێرپەنجە نین — ترس بە پلان دەگۆڕێت.",
       sections: [
         {
-          h2: "زۆربەی گۆڕانکارییەکانی مەمک شێرپەنجە نین",
+          h2: "زۆربەی گرێ و گۆڕانکارییەکانی مەمک شێرپەنجە نین",
           paras: [
-            "زۆربەی دانک و گۆڕانکارییەکانی مەمک بە حەز دەدەرێنەوە — کیسە، فایبرۆئادێنۆما، گۆڕانکاریی هۆرمۆنی، یان قورسبوونی بێ زیان. بەڵام کەمێک جدین، و تەنها ڕێگای جیاکردنەوە هەڵسەنگاندنی ڕاستە. بۆیە وەڵامی ڕاست بۆ دانکێکی نوێ نە ترسە و نە لەبەرچوون — پێداچوونەوەی خێرا و ڕێکخراوە.",
-            "نیشانە ئاگادارییەکانی شایانی پشکنینی خێرا: دانک یان قورسبوونی نوێ، دەردانی سووکی مەمک (تایبەت بە میزی رەنگ تۆخ)، گاڵتەجیاری پێست، ڕەنگی پرتەقاڵی، سووکی چوونە ناو، یان ناوچەیەکی سوور و گەرمی بەردەوام. هەر یەکێکیان شایانی هەڵسەنگاندنە — زۆربەیان بە حەز دەدەرێنەوە، و ئەو جدییانە زیاتر سوود لە چاودێریی زوودەوە وەردەگرن.",
+            "زۆربەی گرێ و گۆڕانکارییەکانی مەمک بە حەز دەدەرێنەوە — کیسە، فایبرۆئادێنۆما، گۆڕانکاریی هۆرمۆنی، یان قورسبوونی بێ زیان. بەڵام کەمێک جدین، و تەنها ڕێگای جیاکردنەوە هەڵسەنگاندنی ڕاستە. بۆیە وەڵامی ڕاست بۆ گرێیەکی نوێ نە ترسە و نە لەبەرچوون — پێداچوونەوەی خێرا و ڕێکخراوە.",
+            "نیشانە ئاگادارییەکانی شایانی پشکنینی خێرا: گرێ یان قورسبوونی نوێ، دەردانی سووکی مەمک (تایبەت بە میزی رەنگ تۆخ)، گاڵتەجیاری پێست، ڕەنگی پرتەقاڵی، سووکی چوونە ناو، یان ناوچەیەکی سوور و گەرمی بەردەوام. هەر یەکێکیان شایانی هەڵسەنگاندنە — زۆربەیان بە حەز دەدەرێنەوە، و ئەو جدییانە زیاتر سوود لە چاودێریی زوودەوە وەردەگرن.",
           ],
         },
         {
@@ -1339,7 +1339,7 @@ export const BLOG_POSTS: BlogPost[] = [
           h2: "بۆچی خێرایی گرنگە بەبێ ترس",
           paras: [
             "شێرپەنجەی مەمک کە زوو دەدۆزرێتەوە چاوەڕوانی چارەسەری زۆر باشی هەیە — بۆیە ڕێنمایی هەموو شوێنێک «هەڵسەنگاندنی خێرا»یە، نە «چاوەڕوانی و بینین». هەڵسەنگاندنەکەی خۆی زۆرجار لە یەک یان دوو سەرداندا تەواو دەبێت.",
-            "لەم کاتەدا، دانکەکە دووبارە دووبارە مەکەکە یان مەچکەیەوە، و چارەسەری سەرخودی سەلمەنراو مەدەستپێکە. لەبەرچوونی ئەوەی کەی تێیاریت، ئایا لەگەڵ سووکی مەمک دەگۆڕێت، و مێژووی خێزانی شێرپەنجەی مەمک یان مەکێ — ئەو زانیارییە بەڕاستی یارمەتی هەڵسەنگاندنەکە دەدات.",
+            "لەم کاتەدا، گرێیەکە دووبارە دووبارە مەکەکە یان مەچکەیەوە، و چارەسەری سەرخودی سەلمەنراو مەدەستپێکە. لەبەرچوونی ئەوەی کەی تێیاریت، ئایا لەگەڵ سووکی مەمک دەگۆڕێت، و مێژووی خێزانی شێرپەنجەی مەمک یان مەکێ — ئەو زانیارییە بەڕاستی یارمەتی هەڵسەنگاندنەکە دەدات.",
           ],
         },
         {
@@ -1352,20 +1352,20 @@ export const BLOG_POSTS: BlogPost[] = [
       ],
       faqs: [
         {
-          q: "ئایا دانک لە مەمکدا واتای شێرپەنجەیە؟",
-          a: "نەخێر. زۆربەی دانک و گۆڕانکارییەکانی مەمک بە حەزن. بەڵام تەنها هەڵسەنگاندنی ڕاست — پشکنین و وێنەبرداری و لە پێویستدا بایۆپسی — جیایان دەکاتەوە. پێداچوونەوەی خێرا جێگای نیگەرانی بە وەڵام دەگۆڕێت.",
+          q: "ئایا گرێی مەمک واتای شێرپەنجەیە؟",
+          a: "نەخێر. زۆربەی گرێ و گۆڕانکارییەکانی مەمک بە حەزن. بەڵام تەنها هەڵسەنگاندنی ڕاست — پشکنین و وێنەبرداری و لە پێویستدا بایۆپسی — جیایان دەکاتەوە. پێداچوونەوەی خێرا جێگای نیگەرانی بە وەڵام دەگۆڕێت.",
         },
         {
-          q: "ئایا بۆ هەموو دانکێک بایۆپسیم پێویستە؟",
-          a: "نەخێر. زۆربەی دانکەکان بە دڵنیایی لە پشکنین و وێنەبرداریدا وەک حەز دیاری دەکرێن. بایۆپسی کاتێک دەخرێت کە شتێک نادیار یان گومانبار بێت — تاقیکردنەوەیەکی ڕوونکردندایە، نە بڕیاری شێرپەنجە.",
+          q: "ئایا بۆ هەموو گرێیەک بایۆپسیم پێویستە؟",
+          a: "نەخێر. زۆربەی گرێەکان بە دڵنیایی لە پشکنین و وێنەبرداریدا وەک حەز دیاری دەکرێن. بایۆپسی کاتێک دەخرێت کە شتێک نادیار یان گومانبار بێت — تاقیکردنەوەیەکی ڕوونکردندایە، نە بڕیاری شێرپەنجە.",
         },
         {
-          q: "دانکی مەمک چەند خێرا دەبێت پشکنین بکرێت؟",
+          q: "گرێی مەمک چەند خێرا دەبێت پشکنین بکرێت؟",
           a: "بە خێرایی — هەفتە، نە مانگ. هەڵسەنگاندنی زوو ڕێنماییی پێوەنددارە لە هەموو شوێنێکدا، و زۆربەی ڕێگاکان لە یەک یان دوو سەرداندا بە وەڵامێکی ڕوون تەواو دەبن.",
         },
         {
-          q: "ئەگەر دانک نەبوو، تەنها دەردان یان گۆڕانکاری پێست؟",
-          a: "دەردانی نوێی سووکی مەمک (تایبەت بە میزی رەنگ تۆخ)، یان گاڵتەجیاری پێست، یان ڕەنگی پرتەقاڵی شایانی هەڵسەنگاندنی خێرای وەک دانکەکەن. زۆربەیان بە حەز دەدەرێنەوە — هەڵسەنگاندنەکەی ئەوەیە کە چۆن دەیزانیت.",
+          q: "ئەگەر گرێ نەبوو، تەنها دەردان یان گۆڕانکاری پێست؟",
+          a: "دەردانی نوێی سووکی مەمک (تایبەت بە میزی رەنگ تۆخ)، یان گاڵتەجیاری پێست، یان ڕەنگی پرتەقاڵی شایانی هەڵسەنگاندنی خێرای وەک گرێیەکەن. زۆربەیان بە حەز دەدەرێنەوە — هەڵسەنگاندنەکەی ئەوەیە کە چۆن دەیزانیت.",
         },
       ],
       guideLinks: ["breast"],
@@ -1583,6 +1583,849 @@ export const BLOG_POSTS: BlogPost[] = [
       ctaTitle: "برینێکی نیگەرانت هەیە شایانی وەڵامی هەمان ڕۆژە",
       ctaBody:
         "کلینیک شەممە تا چوارشەممە، ٤:٠٠–٧:٣٠ ئێوارە بە کاتی عێراق، لە نەخۆشخانەی تایبەتی CMC ڕێگای کۆیە، هەولێر نەخۆش وەردەگرێت. لیستی دەرمانەکانت و تۆماری شەکرەکانت بهێنە ئەگەر شەکرت هەیە.",
+      disclaimer:
+        "ئەم وتارە ڕێنمایییە و جێگای چاوپێکەوتنی کەسی ناکات و دیاریکەر ناساز ناکات. بڕیاری کەسی لە کاتی هەڵسەنگاندندا دەکرێت. لە دۆخی داروخانەییەوە، بڕۆ بۆ نزیکترین بەشی داروخانە.",
+    },
+  },
+
+  // ─────────────────────────── POST 9 ───────────────────────────
+  {
+    slug: "piles-treatment-options",
+    publishedOn: "2026-12-23",
+    service: "colorectal",
+    en: {
+      metaTitle: "Piles (Haemorrhoids): Treatment Options, Step by Step",
+      metaDescription:
+        "Piles treatment runs from diet and simple clinic procedures to surgery — the right step depends on the grade and the symptoms. An honest, step-by-step guide from Dr. Harman's practice in Erbil.",
+      title: "Piles (haemorrhoids) — the treatment ladder, step by step",
+      dek: "Most piles never need surgery. But the ones that do are predictable — and the step-by-step path is worth understanding before you suffer in silence.",
+      sections: [
+        {
+          h2: "What piles actually are",
+          paras: [
+            "Haemorrhoids are normal cushion-like blood vessels around the anal canal. When they swell, slide down or bleed, they become a problem: bright-red bleeding on the paper or in the bowl, mucus, itching, a lump at the anal opening, or discomfort after bowel movements.",
+            "Internal piles sit inside and mainly bleed or slide down; external ones sit at the rim and can clot painfully. Grading (I–IV) — how far they slide down and whether they go back on their own — is what decides the treatment step.",
+          ],
+        },
+        {
+          h2: "Step one: habits and simple measures",
+          paras: [
+            "Grade I and many grade II piles settle with fibre, fluids, avoiding straining and long sitting on the toilet, warm sitz baths, and short courses of ointments or tablets that protect the vessels. This is real treatment, not giving up — many patients never need anything more.",
+            "One rule is non-negotiable: rectal bleeding is assessed, not assumed to be piles. Blood can come from a fissure or from higher up — including cancers that are fully treatable when found early. A proper assessment usually includes an examination and often a look inside with a scope.",
+          ],
+        },
+        {
+          h2: "Step two: simple clinic procedures",
+          paras: [
+            "Piles that keep bleeding or sliding (grades II–III) are often fixed in a short clinic visit without anaesthesia: banding of the internal pile, or injection sclerotherapy. Recovery is quick — mild aching for a day or two — and success rates are high for the right grade.",
+            "These procedures treat the internal component. External skin tags or clots need different, minor surgical care — another reason the assessment first matters.",
+          ],
+        },
+        {
+          h2: "Step three: surgery",
+          paras: [
+            "Surgery is reserved for large grade III–IV piles, mixed piles, thrombosed external piles, or cases where simpler steps failed. Options include stapled and conventional haemorrhoidectomy, and laser techniques — each fits different anatomy and symptoms, and the choice should be explained to you.",
+            "Modern pile surgery is day-case in most hands, with pain that is real but manageable and planned for — good centres give you a written pain plan, not just reassurance.",
+          ],
+        },
+        {
+          h2: "Warning signs that need urgent care",
+          paras: [
+            "Heavy bleeding with dizziness, black tarry stools, fever with severe anal pain (possible abscess), or a hard painful lump that turns purple need urgent review — same day or emergency department.",
+            "And bleeding that keeps coming back — whatever the presumed cause — deserves a complete assessment, not repeat tubes of ointment.",
+          ],
+        },
+      ],
+      faqs: [
+        {
+          q: "Can piles be treated without surgery?",
+          a: "Yes — most are managed with fibre, habits and simple clinic procedures like banding. Surgery is for the larger, mixed or stubborn grades, and it is effective for those.",
+        },
+        {
+          q: "Does rectal bleeding always mean piles?",
+          a: "No. Bleeding is common from piles and fissures, but it can come from higher up too. Assessment — examination and often a quick look inside — is what tells the difference, and it is worth doing properly.",
+        },
+        {
+          q: "How painful is pile surgery?",
+          a: "There is real discomfort for several days after conventional surgery, and good centres plan it in advance: painkillers, laxatives, sitz baths and a written plan. Clinic procedures like banding are far milder.",
+        },
+        {
+          q: "Will the piles come back?",
+          a: "Recurrence depends on the grade and the procedure, and on habits — straining and constipation are the drivers. Treating the cause keeps results durable; your surgeon will tell you your own recurrence profile.",
+        },
+      ],
+      guideLinks: ["colorectal"],
+      ctaTitle: "Tired of managing it alone?",
+      ctaBody:
+        "The clinic sees patients Saturday to Wednesday, 16:00–19:30 (Iraq time), at CMC Private Hospital, Koya Street, Erbil. Bring any previous reports and your medication list.",
+      disclaimer:
+        "This article is educational and does not replace a personal consultation or establish a diagnosis. Individual decisions are made at assessment. In an emergency, go to the nearest emergency department.",
+    },
+    ar: {
+      metaTitle: "البواسير: خيارات العلاج، خطوة بخطوة",
+      metaDescription:
+        "علاج البواسير يمتد من الأنظمة الغذائية والإجراءات البسيطة في العيادة إلى الجراحة — الخطوة المناسبة تعتمد على الدرجة والأعراض. دليل صريح خطوة بخطوة من ممارسة د. هرمان في أربيل.",
+      title: "البواسير — سُلّم العلاج، خطوة بخطوة",
+      dek: "معظم البواسير لا تحتاج جراحة أبداً. لكن التي تحتاجها يمكن توقعها — ومسار الخطوات يستحق الفهم قبل أن تعاني بصمت.",
+      sections: [
+        {
+          h2: "ما هي البواسير فعلاً",
+          paras: [
+            "البواسير أوعية دموية طبيعية كالوسائد حول القناة الشرجية. عندما تنتفخ أو تنزلق أو تدمي تصبح مشكلة: نزف أحمر لامع على الورق أو في المرحاض، مخاط، حكة، كتلة عند فتحة الشرج، أو انزعاج بعد التبرز.",
+            "البواسير الداخلية تقع داخل القناة وغالباً تدمي أو تنزلق؛ والخارجية على الحافة وقد تتجلط بألم شديد. الدرجات (الأول–الرابع) — مدى نزولها وهل تعود من تلقاء نفسها — هي ما يقرر خطوة العلاج.",
+          ],
+        },
+        {
+          h2: "الخطوة الأولى: العادات والإجراءات البسيطة",
+          paras: [
+            "البواسير من الدرجة الأولى وكثير من الثانية تهدأ بالألياف والسوائل، وتجنب التبرز القسري والجلوس الطويل على المرحاض، وحمامات الماء الدافئ، ودورات قصيرة من المرهم أو الأقراص التي تحمي الأوعية. هذا علاج حقيقي، ليس استسلاماً — كثير من المرضى لا يحتاجون أكثر من ذلك.",
+            "قاعدة واحدة غير قابلة للتفاوض: النزف الشرجي يُقيَّم، لا يُفترض أنه بواسير. الدم قد يأتي من شق أو من أعلى — بما فيها أورام قابلة للعلاج بالكامل عند اكتشافها مبكراً. التقييم الصحيح يتضمن عادةً فحصاً وغالباً نظرة بالتنظير.",
+          ],
+        },
+        {
+          h2: "الخطوة الثانية: إجراءات العيادة البسيطة",
+          paras: [
+            "البواسير التي تستمر بالنزف أو النزول (الدرجتان الثانية–الثالثة) غالباً تُعالَج في زيارة قصيرة للعيادة دون تخدير: ربط العنقود الداخلي، أو حقن التصلب. التعافي سريع — ألم خفيف ليومين — ونسب النجاح عالية للدرجة المناسبة.",
+            "هذه الإجراءات تعالج المكوّن الداخلي. الزوائد الجلدية أو الجلطات الخارجية تحتاج عناية جراحية بسيطة مختلفة — سبب آخر لماذا التقييم أولاً يهم.",
+          ],
+        },
+        {
+          h2: "الخطوة الثالثة: الجراحة",
+          paras: [
+            "الجراحة تُحجز للبواسير الكبيرة من الدرجة الثالثة–الرابعة، أو المختلطة، أو الجلطات الخارجية، أو الحالات التي فشلت فيها الخطوات الأبسط. الخيارات تشمل الجراحة بالدبّاسة والتقليدية، وتقنيات الليزر — لكل منها تشريح وأعراض تناسبه، وينبغي شرح الاختيار لك.",
+            "جراحة البواسير الحديثة جراحة يوم واحد لدى معظم الأيدي المتمرسة، مع ألم حقيقي لكنه مُسيطَر عليه ومخطط له — المراكز الجيدة تعطيك خطة مكتوبة للألم، لا مجرد الطمأنة.",
+          ],
+        },
+        {
+          h2: "علامات إنذار تحتاج رعاية عاجلة",
+          paras: [
+            "نزف غزير مع دوخة، براز أسود قاريّ، حمى مع ألم شرجي شديد (خراج محتمل)، أو كتلة صلبة مؤلمة تتحول للبنفسجية تحتاج مراجعة عاجلة — اليوم نفسه أو قسم الطوارئ.",
+            "ونزف يعود مراراً — مهما كان السبب المفترض — يستحق تقييماً كاملاً، لا أنابيب مرهم متكررة.",
+          ],
+        },
+      ],
+      faqs: [
+        {
+          q: "هل يمكن علاج البواسير دون جراحة؟",
+          a: "نعم — معظمها يُدار بالألياف والعادات وإجراءات العيادة البسيطة كالربط. الجراحة للدرجات الأكبر أو المختلطة أو العنيدة، وهي فعالة لتلك.",
+        },
+        {
+          q: "هل النزف الشرجي يعني دائماً بواسير؟",
+          a: "لا. النزف شائع من البواسير والشقوق، لكنه قد يأتي من أعلى أيضاً. التقييم — الفحص وغالباً نظرة سريعة بالتنظير — هو ما يفرّق، ويستحق أن يُجرى بشكل صحيح.",
+        },
+        {
+          q: "كم مؤلمة جراحة البواسير؟",
+          a: "انزعاج حقيقي لعدة أيام بعد الجراحة التقليدية، والمراكز الجيدة تخطط له مسبقاً: مسكنات، ملينات، حمامات دافئة وخطة مكتوبة. إجراءات العيادة كالربط أخف بكثير.",
+        },
+        {
+          q: "هل تعود البواسير؟",
+          a: "الانتكاسة تعتمد على الدرجة والإجراء، وعلى العادات — التبرز القسري والإمساك هما المحرّكان. علاج السبب يبقي النتائج دائمة؛ وسيخبرك جراحك بملفك الخاص.",
+        },
+      ],
+      guideLinks: ["colorectal"],
+      ctaTitle: "سئمت الإدارة بمفردك؟",
+      ctaBody:
+        "العيادة تستقبل المرضى السبت إلى الأربعاء، 16:00–19:30 بتوقيت العراق، في مستشفى CMC الخاص، شارع كويه، أربيل. أحضر أي تقارير سابقة وقائمة أدويك.",
+      disclaimer:
+        "هذا المقال تعليمي ولا يحل محل استشارة شخصية ولا يُنشئ تشخيصاً. تُتخذ القرارات الفردية عند التقييم. في حال الطوارئ، توجّه إلى أقرب قسم طوارئ.",
+    },
+    ku: {
+      metaTitle: "مایەسیری: هەنگاوەکانی چارەسەر، هەنگاو بە هەنگاو",
+      metaDescription:
+        "چارەسەری مایەسیری لە ڕێژخواردن و ڕەفتارە سادەکانی کلینیکەوە تا نەشتەرگەری دەگاتەوە — هەنگاوی گونجاو بەپێی پلە و نیشانەکان دیاری دەکرێت. ڕێنماییی ڕوون لە ڕەفتاری دکتۆر هەرمان لە هەولێر.",
+      title: "مایەسیری — هەنگاوەکانی چارەسەر، هەنگاو بە هەنگاو",
+      dek: "زۆربەی مایەسیری هەرگیز پێویستیان بە نەشتەرگەری نییە. بەڵام ئەوەی پێویستن بەی دیاریکراون — و پێش ئەوەی بە ناڕەزاییەوە ژیان بهێنیت، تێگەیشتنی ڕێگاکە گرنگە.",
+      sections: [
+        {
+          h2: "مایەسیری بەڕاستی چییە",
+          paras: [
+            "مایەسیری خوێنڕەکانی ئاسایی وەک کلوو لە دەوری ڕێگای کۆمن. کاتێک گۆشک دەبنەوە، دادەکەنە خوارەوە یان خوێن دەدەن، کێشە دەبن: خوێنڕەکەنی سووری ڕەنگاوڕەنگ لەسەر کاغەز یان لە ناو ڕۆژوورەوە، میز، ئاوسووکی، گرێیەک لە کردنەوەی کۆم، یان ناڕەزایی لە دوای خواردنەوەی پێسایی.",
+            "مایەسیری ناوەوخۆی لە ناوەوەیە و زۆرجار خوێن دەدات یان دادەکاتە خوارەوە؛ ئەو دەرەوەیانە لەسەر ئەندازەن و دەتوانن بە گرفتی بەئاگر بن. پلەبەندی (I–IV) — چەند دادەکەنە خوارەوە و ئایا بە خۆیان دەگەڕێنەوە — ئەوەیە کە هەنگاوی چارەسەر دیاری دەکات.",
+          ],
+        },
+        {
+          h2: "هەنگاوی یەکەم: ئادەتەکان و چارەسەرە سادەکان",
+          paras: [
+            "مایەسیری پلەی I و زۆربەی II بە ڕیشا، شتە خواردنەوەکان، دوورکەوتنەوە لە پێستاندن و نیشتنی درێژ لەسەر ڕۆژوور، گاوەنی گەرمی ئاو، و ماوەی کورتی کرێم یان تابلێتی پاراستنی خوێنڕەکان ئارام دەبنەوە. ئەمە چارەسەری ڕاستە، نە دستکەشان — زۆربەی نەخۆشان هەرگیز زیاتریان پێویست نییە.",
+            "یاسایەکی نەگونجراو: خوێنڕەکەنی کۆم دەبێت هەڵبژێندرێتەوە، نە ئەوەی بکرێتە مایەسیری. خوێن دەتوانێت لە شەقبووونی کۆم یان لە سەرەوەوە بێت — لەوانەوە شێرپەنجەکانی تەواو چارەسەر دەکرێن کاتێک زوو دەدۆزرێنەوە. هەڵسەنگاندنی ڕاست زۆرجار پشکنین و زۆرجار سەیرکردنەوە بە ئەندۆسکۆپی لەخۆ دەگرێت.",
+          ],
+        },
+        {
+          h2: "هەنگاوی دووەم: ڕەفتارە سادەکانی کلینیک",
+          paras: [
+            "مایەسیرییەکانی بەردەوام لە خوێنڕەکەن یان دابەشتن (پلە II–III) زۆرجار لە سەردانێکی کورتی کلینیک بێ ئەنیستیزیا چارەسەر دەکرێن: بەستنی مایەسیری ناوەوخۆی، یان دەرمانخستنی sclerotherapy. چاکبوونەوە خێرا یە — ئاگری سووک بۆ ڕۆژێک یان دوو — و ئەنجامی سەرکەوتوو بۆ پلەی گونجاو بەرزە.",
+            "ئەم ڕەفتارانە بەشی ناوەوخۆ چارەسەر دەکەن. پێستی زیادەوەی دەرەوە یان گرفتەکان پێویستیان بە چارەسەری نەشتەرگەری سووکی جیاوازە — هۆکارێکی تر بۆ ئەوەی هەڵسەنگاندنەکەی سەرەتا گرنگە.",
+          ],
+        },
+        {
+          h2: "هەنگاوی سێیەم: نەشتەرگەری",
+          paras: [
+            "نەشتەرگەری بۆ مایەسیری گەورەی پلەی III–IV دەپارێزرێت، یان تێکەڵەکان، یان گرفتی دەرەوەیی، یان ئەو دۆخانەی هەنگاوە سادەکان سەرکەوتوو نەبوون. هەڵبژاردنەکان: نەشتەرگەری بە دابوس (stapled) و ئاسایی، و تەکنیکەکانی لەیزەر — هەر یەکێک گونجایی تایبەتی هەیە بۆ نەخۆشی و نیشانەی تایبەت، و دەبێت هەڵبژاردنەکەت پێت بڵێدرێتەوە.",
+            "نەشتەرگەری مایەسیری مۆدێرن لە زۆربەی دەستەکاندا ڕۆژانەیە، لەگەڵ ئاگرێکی ڕاستەقینە بەڵام ڕێکخراو و بۆی پلان هەیە — ناوەندە باشەکان پلانی ئاگری نووسراو پێت دەدەن، نە تەنها ئارامکردنەوە.",
+          ],
+        },
+        {
+          h2: "نیشانە ئاگادارییەکانی پێداچوونەوەی خێرا",
+          paras: [
+            "خوێنڕەکەنی زۆر لەگەڵ سەرگیژان، پیسایی ڕەنگ کال، تا لەگەڵ ژانی توندی کۆم (لەوانەیە خۆڵەمێشی)، یان گرێیەکی سەخت و ئاگردار کە ڕەنگی مۆر دەبێت پێویستیان بە پێداچوونەوەی خێراە — هەمان ڕۆژ یان بەشی داروخانە.",
+            "و خوێنڕەکەنی دووبارەبوونەوە — مەترسی هۆکار چی بێت — شایانی هەڵسەنگاندنی تەواویە، نە دووبارە کرێمی ناوخۆیی.",
+          ],
+        },
+      ],
+      faqs: [
+        {
+          q: "ئایا مایەسیری بێ نەشتەرگەری چارەسەر دەکرێت؟",
+          a: "بەڵێ — زۆربەی بە ڕیشا و ئادەتەکان و ڕەفتارە سادەکانی کلینیک وەک بەستن ڕێبەری دەکرێن. نەشتەرگەری بۆ پلە گەورەکان یان تێکەڵەکان یان ئەو سەرسەختانەیە، و بۆ ئەوان کاریگەرە.",
+        },
+        {
+          q: "ئایا خوێنڕەکەنی کۆم هەمیشە واتای مایەسیرییە؟",
+          a: "نەخێر. خوێنڕەکەن لە مایەسیری و شەقبووونی کۆمدا باوە، بەڵام دەتوانێت لە سەرەوەوە بێت. هەڵسەنگاندنەکە — پشکنین و زۆرجار سەیرکردنەوەی خێرا — ئەوەیە کە جیایان دەکاتەوە، و شایانی ئەوەیە کە بە دروستی ئەنجام بدرێت.",
+        },
+        {
+          q: "نەشتەرگەری مایەسیری چەند ئاگردارە؟",
+          a: "ناڕەزایییەکی ڕاستەقینە چەند ڕۆژێکە دوای نەشتەرگەری ئاسایی، و ناوەندە باشەکان پێشتر پلانی دەدەن: دەرمانی ئاگر، میلی، گاوەنی گەرم و پلانێکی نووسراو. ڕەفتارەکانی کلینیک وەک بەستن زۆر نەرمترن.",
+        },
+        {
+          q: "ئایا مایەسیری دووبارە دەبێتەوە؟",
+          a: "دووبارەبوونەوە بەپێی پلە و ڕەفتار و ئادەتەکانە — پێستاندنی پێسایی و قورسبوونی ناو ڕێگا هۆکارەکانن. چارەسەری هۆکارەکە ئەنجامەکان بەردەوام دەهێڵێتەوە؛ نەشتەرگەرەکەت پروفایلی تایبەتی خۆت پێت دەڵێت.",
+        },
+      ],
+      guideLinks: ["colorectal"],
+      ctaTitle: "لە یەکخودا ڕێبەرکردنت بەسەرچووە؟",
+      ctaBody:
+        "کلینیک شەممە تا چوارشەممە، ٤:٠٠–٧:٣٠ ئێوارە بە کاتی عێراق، لە نەخۆشخانەی تایبەتی CMC ڕێگای کۆیە، هەولێر نەخۆش وەردەگرێت. هەر ڕاپۆرتی پێشوو و لیستی دەرمانەکانت بهێنە.",
+      disclaimer:
+        "ئەم وتارە ڕێنمایییە و جێگای چاوپێکەوتنی کەسی ناکات و دیاریکەر ناساز ناکات. بڕیاری کەسی لە کاتی هەڵسەنگاندندا دەکرێت. لە دۆخی داروخانەییەوە، بڕۆ بۆ نزیکترین بەشی داروخانە.",
+    },
+  },
+
+  // ─────────────────────────── POST 10 ───────────────────────────
+  {
+    slug: "cancer-surgery-what-to-expect",
+    publishedOn: "2026-12-24",
+    en: {
+      metaTitle: "Cancer Surgery: What to Expect, Step by Step",
+      metaDescription:
+        "Cancer surgery is one step in a structured path — diagnosis, staging, team review, then treatment. Understand what each step means and the questions worth asking. From Dr. Harman's practice in Erbil.",
+      title: "Cancer surgery — what the path actually looks like",
+      dek: "Nobody should face cancer surgery as a blur. The path is structured — diagnosis, staging, team review, treatment — and knowing the map reduces the fear of the journey.",
+      sections: [
+        {
+          h2: "First: certainty, not guesswork",
+          paras: [
+            "Cancer treatment never starts on suspicion alone. It starts with a tissue diagnosis — a biopsy read by a pathologist — and with staging: imaging and tests that map how far the disease has gone. Skipping these steps is not speed; it is guessing with a scalpel.",
+            "This is why 'let us operate first and see' is rarely the right answer in modern cancer care. The operation that fits stage II disease can be wrong for stage IV — the map comes before the journey.",
+          ],
+        },
+        {
+          h2: "Then: the team, not a single opinion",
+          paras: [
+            "Good cancer care is decided at a multidisciplinary team review — surgeons, oncologists, radiologists, pathologists and sometimes radiotherapists looking at the same case together. Surgery is one tool among several: chemotherapy, radiotherapy, targeted and immune therapies, and combinations of these.",
+            "A surgical oncologist's job is to know precisely when surgery is the right tool — and when another treatment should come first, or instead. You are entitled to hear the reasoning, not just the verdict.",
+          ],
+        },
+        {
+          h2: "What the operation aims to do",
+          paras: [
+            "Cancer surgery aims to remove the tumour completely with a safe margin of healthy tissue, and to check the lymph nodes that matter for staging and control. In some cancers surgery comes first; in others, treatment shrinks the tumour before an operation — both are deliberate plans.",
+            "Minimally invasive (keyhole) techniques are used for many cancers where evidence supports them; open surgery where it is safer or more complete. The approach follows the evidence and your anatomy — not habit.",
+          ],
+        },
+        {
+          h2: "Questions worth asking before surgery",
+          paras: [
+            "What is my exact diagnosis and stage? What is the goal of this operation — cure, control, or relief? What are the alternatives, and why surgery first? Will I need treatment after surgery? What are the specific risks in my case?",
+            "Write the answers down. Bring someone with you. Second opinions in oncology are normal and respected — a good team welcomes them.",
+          ],
+        },
+        {
+          h2: "After surgery: the plan continues",
+          paras: [
+            "The pathology report of the removed tissue refines the stage and guides what comes next — sometimes nothing more, sometimes adjuvant treatment. Follow-up schedules exist to catch problems early; keeping them is part of the treatment.",
+            "Recovery is individual: nutrition, activity, wound care and honest reporting of symptoms. Tell your team about new pain, weight loss, lumps or bleeding — early reporting is never overreacting.",
+          ],
+        },
+      ],
+      faqs: [
+        {
+          q: "Does a cancer diagnosis always mean surgery?",
+          a: "No. Some cancers are treated first with chemotherapy, radiotherapy or other therapies, with surgery before or after. The sequence is decided by the diagnosis, the stage and the team review.",
+        },
+        {
+          q: "What does staging actually change?",
+          a: "Everything. The stage decides whether surgery is offered, how big it needs to be, and what other treatment is needed. It is why a biopsy and imaging come before any operation.",
+        },
+        {
+          q: "Is keyhole cancer surgery as complete as open surgery?",
+          a: "For many cancers where evidence supports it, yes — the same oncological principles are followed. Where open surgery is safer or more complete, your surgeon should say so and explain why.",
+        },
+        {
+          q: "Is asking for a second opinion offensive to my surgeon?",
+          a: "No — in oncology it is normal and respected. A good team welcomes the question and will share your reports so the opinion is meaningful.",
+        },
+      ],
+      guideLinks: ["gi"],
+      ctaTitle: "Facing a diagnosis and need a clear surgical opinion?",
+      ctaBody:
+        "The clinic sees patients Saturday to Wednesday, 16:00–19:30 (Iraq time), at CMC Private Hospital, Koya Street, Erbil. Bring your biopsy report and imaging — they are the first thing the review needs.",
+      disclaimer:
+        "This article is educational and does not replace a personal consultation or establish a diagnosis. Individual decisions are made at assessment. In an emergency, go to the nearest emergency department.",
+    },
+    ar: {
+      metaTitle: "جراحة الأورام: ماذا تتوقع، خطوة بخطوة",
+      metaDescription:
+        "جراحة السرطان خطوة في مسار منظم — التشخيص، تحديد المرحلة، مراجعة الفريق، ثم العلاج. افهم ما تعنيه كل خطوة والأسئلة التي تستحق السؤال. من ممارسة د. هرمان في أربيل.",
+      title: "جراحة الأورام — كيف يبدو المسار فعلاً؟",
+      dek: "لا ينبغي لأحد أن يواجه جراحة السرطان كضباب. المسار منظم — تشخيص، تحديد مرحلة، مراجعة فريق، علاج — ومعرفة الخريطة تقلل خوف الرحلة.",
+      sections: [
+        {
+          h2: "أولاً: اليقين لا التخمين",
+          paras: [
+            "علاج السرطان لا يبدأ أبداً على الشك وحده. يبدأ بتشخيص نسيجي — خزعة يقرأها أخصائي أمراض — وتحديد مرحلة: تصوير وفحوصات ترسم مدى انتشار المرض. تخطي هذه الخطوات ليس سرعة؛ إنه تخمين بمنشار جراحي.",
+            "لهذا فإن «لنعمل أولاً ونرى» نادراً ما يكون الجواب الصحيح في علاج السرطان الحديث. العملية المناسبة لمرحلة ثانية قد تكون خاطئة للمرحلة الرابعة — الخريطة قبل الرحلة.",
+          ],
+        },
+        {
+          h2: "ثم: الفريق لا رأي واحد",
+          paras: [
+            "الرعاية الجيدة للسرطان تُقرر في مراجعة فريق متعدد التخصصات — جراحون، أطباء أورام، أخصائيو أشعة، أخصائيو أمراض وأحياناً أطباء علاج طبيعي ينظرون إلى الحالة معاً. الجراحة أداة واحدة من عدة أدوات: كيماوي، علاج إشعاعي، علاجات موجهة ومناعية، وخلطات منها.",
+            "عمل جراح الأورام أن يعرف بدقة متى تكون الجراحة الأداة المناسبة — ومتى يجب أن يأتي علاج آخر أولاً، أو بدلاً منها. من حقك أن تسمع المنطق، لا الحكم فقط.",
+          ],
+        },
+        {
+          h2: "ما تهدف إليه العملية",
+          paras: [
+            "جراحة الأورام تهدف إلى إزالة الورم بالكامل بهامش آمن من النسيج السليم، وفحص العقد الليمفاوية المهمة للمرحلة والمتابعة. في بعض الأورام تأتي الجراحة أولاً؛ وفي أخرى يُصغَّر الورم بالعلاج قبل العملية — كلاهما خطة مدروسة.",
+            "تقنيات المنظار تُستخدم للعديد من الأورام حيث تدعمها الأدلة؛ والجراحة المفتوحة حيث تكون أتمّ أو أكمل. النهج يتبع الأدلة وتشريحك — لا العادة.",
+          ],
+        },
+        {
+          h2: "أسئلة تستحق السؤال قبل الجراحة",
+          paras: [
+            "ما تشخيصي ومرحلتي بالضبط؟ ما هدف هذه العملية — شفاء، إمداد، أو تخفيف؟ ما البدائل، ولماذا الجراحة أولاً؟ هل سأحتاج علاجاً بعد الجراحة؟ ما المخاطر المحددة في حالتي؟",
+            "دوّن الإجابات. أحضر أحداً معك. الآراء الثانية في الأورام طبيعية ومحترمة — الفريق الجيد يرحّب بها.",
+          ],
+        },
+        {
+          h2: "بعد الجراحة: الخطة تستمر",
+          paras: [
+            "تقرير الأمراض للنسيج المزال يحدد المرحلة بدقة ويوجه القادم — أحياناً لا شيء أكثر، وأحياناً علاج مساند. مواعيد المتابعة موجودة لرصد المشكلات مبكراً؛ الالتزام بها جزء من العلاج.",
+            "التعافي فردي: التغذية، النشاط، العناية بالجرح والإبلاغ الصريح عن الأعراض. أخبر فريقك عن ألم جديد، فقدان وزن، كتل أو نزف — الإبلاغ المبكر ليس مبالغة أبداً.",
+          ],
+        },
+      ],
+      faqs: [
+        {
+          q: "هل تشخيص السرطان يعني دائماً جراحة؟",
+          a: "لا. بعض الأورام تُعالج أولاً بالكيماوي أو الإشعاع أو علاجات أخرى، مع جراحة قبل أو بعد. التسلسل يقرره التشخيص والمرحلة ومراجعة الفريق.",
+        },
+        {
+          q: "ما الذي يغيره تحديد المرحلة فعلاً؟",
+          a: "كل شيء. المرحلة تقرر هل تُعرض الجراحة، وكم يجب أن تكون كبيرة، وما العلاج الإضافي المطلوب. لهذا يأتي الخزعة والتصوير قبل أي عملية.",
+        },
+        {
+          q: "هل جراحة الأورام بالمنظار بنفس اكتمال المفتوحة؟",
+          a: "للعديد من الأورام حيث تدعمها الأدلة، نعم — تُتبع المبادئ الأورام نفسها. وحيث تكون المفتوحة أتمّ أو أكمل، ينبغي لجراحك أن يقول ذلك ويشرح السبب.",
+        },
+        {
+          q: "هل طلب رأي ثانٍ يسيء لجراحي؟",
+          a: "لا — في الأورام إنه طبيعي ومحترم. الفريق الجيد يرحّب بالسؤال ويتشارك تقاريرك ليكون الرأي ذا معنى.",
+        },
+      ],
+      guideLinks: ["gi"],
+      ctaTitle: "أمام تشخيص وتحتاج رأياً جراحياً واضحاً؟",
+      ctaBody:
+        "العيادة تستقبل المرضى السبت إلى الأربعاء، 16:00–19:30 بتوقيت العراق، في مستشفى CMC الخاص، شارع كويه، أربيل. أحضر تقرير الخزعة والتصوير — أول ما تحتاجه المراجعة.",
+      disclaimer:
+        "هذا المقال تعليمي ولا يحل محل استشارة شخصية ولا يُنشئ تشخيصاً. تُتخذ القرارات الفردية عند التقييم. في حال الطوارئ، توجّه إلى أقرب قسم طوارئ.",
+    },
+    ku: {
+      metaTitle: "نەشتەرگەری شێرپەنجە: چی چاوەڕێ بکەیت، هەنگاو بە هەنگاو",
+      metaDescription:
+        "نەشتەرگەری شێرپەنجە هەنگاوێکە لە ڕێگایەکی ڕێکخراودا — دیاریکردنەوە، هەڵسەنگاندنی قورسی، پێداچوونەوەی تیم، پاشان چارەسەر. تێگەیشتنی هەر هەنگاوێک و ئەو پرسیارانەی شایانی پرسیارن. لە ڕەفتاری دکتۆر هەرمان لە هەولێر.",
+      title: "نەشتەرگەری شێرپەنجە — ڕێگاکە بەڕاستی چۆنە؟",
+      dek: "هیچ کەس نابێت نەشتەرگەری شێرپەنجە وەک تەمەنێکی تاریک ببینێت. ڕێگاکە ڕێکخراوە — دیاریکردنەوە، هەڵسەنگاندنی قورسی، پێداچوونەوەی تیم، چارەسەر — و ناسینەوەی نەخشەکە ترسی گەشتەکە کەم دەکاتەوە.",
+      sections: [
+        {
+          h2: "یەکەم: دڵنیایی، نە گومانکردن",
+          paras: [
+            "چارەسەری شێرپەنجە هەرگیز لەسەر گومانی تاکە دەست ناکات. بە دیاریکردنەوەی بافت — بایۆپسی کە لە لایەن پسپۆری نەخۆشییەوە دەخوێندرێتەوە — و بە هەڵسەنگاندنی قورسی (staging) دەست پێدەکات: وێنەبرداری و تاقیکردنەوەکانی نەخشی چەندی قورسی نەخۆشییەکە دەکەن. بازنەکردنەوەی ئەم هەنگاوانە خێرایی نییە؛ گومانکردنە بە تیشکی نەشتەرگەرییە.",
+            "بۆیە «باشتر یەکەم نەشتەرگەری بکەین و بینین» بە نایابی وەڵامی ڕاستە لە پاراستنی مۆدێرنی شێرپەنجەدا. ئەو نەشتەرگەرییەی بۆ پلەی دووەم گونجاوە بۆ پلەی چوارەم هەڵە دەبێت — نەخشەکە پێش گەشتەکە.",
+          ],
+        },
+        {
+          h2: "دووەم: تیمەکە، نە بۆچۆنێکی تاکە",
+          paras: [
+            "پاراستنی باشی شێرپەنجە لە پێداچوونەوەی تیمێکی فرە-پسپۆریدا دیاری دەکرێت — نەشتەرگەر، پسپۆری ئۆنکۆلۆژی، پسپۆری تەکنەرۆن، پسپۆری نەخۆشی و هەندێک جار پسپۆری ڕادیۆتێراپی هەموویان سەیری هەمان دۆخ دەکەن. نەشتەرگەری یەک ئامرازە لە چەند ئامرازێکدا: کێمیاتێراپی، ڕادیۆتێراپی، چارەسەری ئامرازی و پاراستنی بەرگری، و تێکەڵەکانی ئەمانە.",
+            "کاری پسپۆری نەشتەرگەری شێرپەنجە ئەوەیە کە بە وردی بزانێت کەی نەشتەرگەری ئامرازی گونجاوە — و کەی چارەسەرێکی تر دەبێت یەکەم بێت، یان لە جیاتی. شایانی ئەوەیت کە هۆکارەکە ببیستیت، نە تەنها بڕیارەکە.",
+          ],
+        },
+        {
+          h2: "ئەوەی نەشتەرگەرییەکە ئامانجی دەکات",
+          paras: [
+            "نەشتەرگەری شێرپەنجە ئامانجی لەسەر لابردنی تەواوی شێرپەنجەکەیە لەگەڵ لێواری پاراستووی بافتی تەندروست، و پشکنینی ئەو گەڵە جوانانەی گرنگن بۆ پلەبەندی و ڕێکخستن. لە هەندێک شێرپەنجەدا نەشتەرگەری یەکەمە؛ لە تردا چارەسەر شێرپەنجەکە بچووک دەکاتەوە پێش نەشتەرگەری — هەردووک پلانی بیرکراون.",
+            "تەکنیکەکانی لاپرۆسکۆپ (کلیلچی) بۆ زۆربەی شێرپەنجەکان بەکاردێن کە بەڵگە پشتگیریان دەکات؛ نەشتەرگەری کراوە کاتێک پاراستنتر یان تەواترتر بێت. شێوازەکە شوێنی بەڵگە و نەخۆشی تۆ دەکەوێت — نە ئادەت.",
+          ],
+        },
+        {
+          h2: "پرسیارە شایانی پرسیار پێش نەشتەرگەری",
+          paras: [
+            "دیاریکردنەوە و پلەی ڕاستەقینەی من چییە؟ ئامانجی ئەم نەشتەرگەرییە چییە — چاکبوونەوە، ڕێکخستن، یان سووککردنەوەی نیشانەکان؟ هەڵبژاردنە تر چین، و بۆ نەشتەرگەری یەکەم؟ ئایا دوای نەشتەرگەری چارەسەری تر پێویستم پێیەتی؟ ئەو هەڕەشە تایبەتانەی لە دۆخی مندا چین؟",
+            "وەڵامەکان تۆمار بکە. کەسێک لەگەڵت ببهێنە. بۆچۆنی دووەم لە ئۆنکۆلۆژیدا ئاسایی و پێشغەمە — تیمێکی باش پێشوازی لێ دەکات.",
+          ],
+        },
+        {
+          h2: "دوای نەشتەرگەری: پلانەکە بەردەوامە",
+          paras: [
+            "ڕاپۆرتی نەخۆشیی بافتی لابراو پلەکە ڕوونتر دەکاتەوە و ئەوەی داهاتوو ڕێنمایی دەکات — هەندێک جار هیچ زیاتر، هەندێک جار چارەسەری یاریدەدەر. ڕێکخستنی شوێنکەوتن بۆ ئەوەیە کێشەکان زوو ببینرێنەوە؛ پابەندبوونیان بەشێکە لە چارەسەرەکە.",
+            "چاکبوونەوە تایبەتییە: خواردن، چالاکی، پاراستنی برین و ڕاپۆرتکردنی ڕاستەقینەی نیشانەکان. تیمەکەت لە ئاگری نوێ، کەمبوونی وزن، گرێ یان خوێنڕەکەن ئاگادار بکە — ڕاپۆرتی زوو هەرگیز زۆرکردن نییە.",
+          ],
+        },
+      ],
+      faqs: [
+        {
+          q: "ئایا دیاریکردنەوەی شێرپەنجە هەمیشە واتای نەشتەرگەرییە؟",
+          a: "نەخێر. هەندێک شێرپەنجە یەکەم بە کێمیاتێراپی یان ڕادیۆتێراپی یان چارەسەری تر چارەسەر دەکرێن، لەگەڵ نەشتەرگەری پێش یان دوای. زنجیرەکە دیاریکردنەوە و پلە و پێداچوونەوەی تیم دیاری دەکەن.",
+        },
+        {
+          q: "هەڵسەنگاندنی قورسی (staging) بەڕاستی چی دەگۆڕێت؟",
+          a: "هەموو شتێک. پلەکە دیاری دەکات ئایا نەشتەرگەری پێشکەش دەکرێت، چەند گەورە دەبێت، و چی چارەسەری زیاتر پێویستە. بۆیە بایۆپسی و وێنەبرداری پێش هەر نەشتەرگەرییەک دێن.",
+        },
+        {
+          q: "ئایا نەشتەرگەری شێرپەنجەی کلیلچی هەمان تەواتری کراوەی هەیە؟",
+          a: "بۆ زۆربەی شێرپەنجەکانی بەڵگە پشتگیریان دەکات، بەڵێ — هەمان بنەمای ئۆنکۆلۆژی شوێن دەکرێن. لەوانەیە کراوە پاراستنتر یان تەواترتر بێت، نەشتەرگەرەکەت دەبێت ئەوە بڵێت و هۆکار بگێڕێتەوە.",
+        },
+        {
+          q: "ئایا داواکردنی بۆچۆنی دووەم ناڕەزایی نەشتەرگەرەکەم دروست دەکات؟",
+          a: "نەخێر — لە ئۆنکۆلۆژیدا ئاسایی و پێشغەمە. تیمێکی باش پێشوازی لە پرسیارەکە دەکات و ڕاپۆرتەکانت هاوبەش دەکات بۆ ئەوەی بۆچۆنەکە بەتەواوی بێت.",
+        },
+      ],
+      guideLinks: ["gi"],
+      ctaTitle: "لە بەرامبەری دیاریکردنەوەیەکیت و پێویستت بە بۆچۆنێکی ڕوونی نەشتەرگەرییە؟",
+      ctaBody:
+        "کلینیک شەممە تا چوارشەممە، ٤:٠٠–٧:٣٠ ئێوارە بە کاتی عێراق، لە نەخۆشخانەی تایبەتی CMC ڕێگای کۆیە، هەولێر نەخۆش وەردەگرێت. ڕاپۆرتی بایۆپسی و وێنەبرداریت بهێنە — یەکەم شتێکی پێداچوونەوەکە پێویستی پێیەتی.",
+      disclaimer:
+        "ئەم وتارە ڕێنمایییە و جێگای چاوپێکەوتنی کەسی ناکات و دیاریکەر ناساز ناکات. بڕیاری کەسی لە کاتی هەڵسەنگاندندا دەکرێت. لە دۆخی داروخانەییەوە، بڕۆ بۆ نزیکترین بەشی داروخانە.",
+    },
+  },
+
+  // ─────────────────────────── POST 11 ───────────────────────────
+  {
+    slug: "acid-reflux-when-to-consider-surgery",
+    publishedOn: "2026-12-25",
+    service: "gi",
+    en: {
+      metaTitle: "Acid Reflux: When to Consider Surgery",
+      metaDescription:
+        "Reflux surgery is not for every heartburn — it is for a specific, well-assessed group. Understand who qualifies, what fundoplication does, and the warning signs that need a scope first. From Dr. Harman's practice in Erbil.",
+      title: "Acid reflux — when is surgery actually on the table?",
+      dek: "Most reflux is managed with habits and medication. Surgery solves a mechanical problem — and knowing who has one is the whole question.",
+      sections: [
+        {
+          h2: "What reflux really is",
+          paras: [
+            "In reflux (GERD), stomach acid and contents flow back into the oesophagus because the barrier at the junction — the lower oesophageal sphincter, sometimes with a hiatal hernia — is not doing its job. The result is heartburn, regurgitation, cough, throat symptoms or disturbed sleep.",
+            "A hiatal hernia — part of the stomach sliding upward through the diaphragm — is a common partner of reflux. It is anatomy, not a lifestyle failure, and it explains why some patients need more than tablets.",
+          ],
+        },
+        {
+          h2: "Chest pain first: the heart must be excluded",
+          paras: [
+            "Any new or changing chest pain is assessed for heart causes first — reflux is a diagnosis of exclusion for chest pain, not the default. Only when cardiac causes are reasonably excluded does reflux-focused assessment begin.",
+            "This order is not cautious bureaucracy; heart attacks can mimic reflux perfectly. Get the dangerous diagnosis excluded before treating the annoying one.",
+          ],
+        },
+        {
+          h2: "The stepwise treatment path",
+          paras: [
+            "Step one: meal timing and size, weight, smoking, alcohol, late-night eating, raising the head of the bed, and trigger foods. Step two: medication — proton-pump inhibitors, often for a defined course with a planned review, not an open-ended subscription.",
+            "A gastroscopy (endoscopy) is advised for warning signs, for long-standing symptoms, or before any surgical talk — it grades the damage and rules out other disease.",
+          ],
+        },
+        {
+          h2: "Who genuinely qualifies for surgery",
+          paras: [
+            "Surgery is considered when well-documented reflux needs long-term medication you would rather not take for life, when a large hiatal hernia drives the symptoms, when regurgitation dominates despite treatment, or when complications of reflux are present. It is a repair of the mechanical barrier — usually a fundoplication, increasingly done keyhole.",
+            "It is not a cure-all for every sour stomach, and it is not cosmetic: the decision follows objective testing — endoscopy, pH monitoring or equivalent, and motility studies when needed.",
+          ],
+        },
+        {
+          h2: "Warning signs that need a scope first",
+          paras: [
+            "Difficulty or pain swallowing, unintentional weight loss, anaemia, vomiting blood, black stools, or new symptoms after the age of fifty with risk factors — any of these means endoscopy before any other plan.",
+            "After anti-reflux surgery, persistent vomiting, severe pain, inability to swallow liquids, or fever need urgent review — rare, but time-critical.",
+          ],
+        },
+      ],
+      faqs: [
+        {
+          q: "Can reflux be cured without surgery?",
+          a: "Many patients are fully controlled with habits and medication, and some can step down treatment under supervision. Surgery exists for the mechanical group — documented reflux with a reason the barrier needs repair.",
+        },
+        {
+          q: "What is fundoplication?",
+          a: "An operation that reinforces the anti-reflux barrier, usually using the upper stomach, often alongside hiatal hernia repair. It is commonly done keyhole, and it addresses anatomy rather than acid itself.",
+        },
+        {
+          q: "Do I need an endoscopy before surgery?",
+          a: "Yes — surgery is never planned before the oesophagus and stomach have been examined. Endoscopy grades the damage and excludes other disease; it is the map for the decision.",
+        },
+        {
+          q: "Will I stop all medication after surgery?",
+          a: "Most patients no longer need daily acid medication afterwards, but the goal is controlling reflux with the least treatment — your surgeon sets expectations honestly for your specific case.",
+        },
+      ],
+      guideLinks: ["hiatal-hernia", "gi"],
+      ctaTitle: "Reflux that rules your day deserves a real assessment",
+      ctaBody:
+        "The clinic sees patients Saturday to Wednesday, 16:00–19:30 (Iraq time), at CMC Private Hospital, Koya Street, Erbil. Bring any previous endoscopy reports and your medication list.",
+      disclaimer:
+        "This article is educational and does not replace a personal consultation or establish a diagnosis. Individual decisions are made at assessment. In an emergency, go to the nearest emergency department.",
+    },
+    ar: {
+      metaTitle: "الارتجاع المعدي المريئي: متى تفكر في الجراحة؟",
+      metaDescription:
+        "جراحة الارتجاع ليست لكل حموضة — بل لمجموعة محددة جيداً التقييم. تعرّف على المؤهلين، وما تفعله عملية الفندوبيكشن، وعلامات الإنذار التي تحتاج تنظيراً أولاً. من ممارسة د. هرمان في أربيل.",
+      title: "الارتجاع — متى تكون الجراحة على الطاولة فعلاً؟",
+      dek: "معظم الارتجاع يُدار بالعادات والدواء. الجراحة تصلح مشكلة ميكانيكية — ومعرفة من لديه مشكلة كهذه هو السؤال كله.",
+      sections: [
+        {
+          h2: "ما هو الارتجاع فعلاً",
+          paras: [
+            "في الارتجاع (GERD)، يرتد حمض المعدة ومحتوياتها إلى المريء لأن الحاجز عند الوصلة — العضلة العاصرة السفلية للمريء، وأحياناً مع فتق حجابي — يؤدي عمله. النتيجة حموضة، ارتجاع، سعال، أعراض حلقية أو نوم مضطرب.",
+            "الفتق الحجابي — انزلاق جزء من المعدة لأعلى عبر الحجاب الحاجز — شريك شائع للارتجاع. إنه تشريح، لا فشل أسلوب حياة، ويشرح لماذا يحتاج بعض المرضى أكثر من أقراص.",
+          ],
+        },
+        {
+          h2: "ألم الصدر أولاً: يجب استبعاد القلب",
+          paras: [
+            "كل ألم صدر جديد أو متغير يُقيَّم لأسباب القلب أولاً — الارتجاع تشخيص استبعادي لألم الصدر، ليس الافتراضي. وفقط بعد استبعاد أسباب القلب بشكل معقول يبدأ التقييم الموجّه للارتجاع.",
+            "هذا الترتيب ليس بيروقراطية حذرة؛ النوبات القلبية قد تحاكي الارتجاع تماماً. استبعد التشخيص الخطير قبل علاج المزعج.",
+          ],
+        },
+        {
+          h2: "مسار العلاج التدريجي",
+          paras: [
+            "الخطوة الأولى: توقيت وحجم الوجبات، الوزن، التدخين، الكحول، الأكل المتأخر، رفع رأس السرير، والأطعمة المحفزة. الخطوة الثانية: الدواء — مثبطات مضخة البروتون، غالباً لدورة محددة مع مراجعة مخططة، لا وصفة مفتوحة.",
+            "يُنصح بالتنظير قبل أي حديث جراحي، للأعراض الإنذارية، أو للأعراض طويلة الأمد — يُقيّم الضرر ويستبعد أمراضاً أخرى.",
+          ],
+        },
+        {
+          h2: "من يتأهل فعلاً للجراحة",
+          paras: [
+            "تُفكَّر الجراحة عندما يحتاج ارتجاع موثّق جيداً دواءً طويلاً تفضل عدم تناوله مدى الحياة، أو عندما يحرك فتق حجابي كبير الأعراض، أو عندما يهيمن الارتجاع الظاهري رغم العلاج، أو عند وجود مضاعفات. إنها إصلاح الحاجز الميكانيكي — عادةً فندوبيكشن، وأكثر فأكثر بالمنظار.",
+            "ليست علاجاً سحرياً لكل معدة حامضة، وليست تجميلية: القرار يتبع فحوصات موضوعية — تنظير، مراقبة الحموضة أو ما يعادلها، ودراسات الحركة عند الحاجة.",
+          ],
+        },
+        {
+          h2: "علامات إنذار تحتاج تنظيراً أولاً",
+          paras: [
+            "صعوبة أو ألم في البلع، فقدان وزن غير مقصود، فقر دم، قيء بدمي، براز أسود، أو أعراض جديدة بعد الخمسين مع عوامل خطر — أي منها يعني التنظير قبل أي خطة أخرى.",
+            "بعد جراحة مضاد الارتجاع، القيء المستمر، ألم شديد، عدم القدرة على بلع السوائل، أو الحمى تحتاج مراجعة عاجلة — نادرة، لكنها حرجة زمنياً.",
+          ],
+        },
+      ],
+      faqs: [
+        {
+          q: "هل يمكن شفاء الارتجاع دون جراحة؟",
+          a: "كثير من المرضى يُسيطَر عليهم بالكامل بالعادات والدواء، وبعضهم يمكنه تقليل العلاج تحت الإشراف. الجراحة موجودة للمجموعة الميكانيكية — ارتجاع موثّق بسبب الحاجز يحتاج إصلاحاً.",
+        },
+        {
+          q: "ما هي عملية الفندوبيكشن؟",
+          a: "عملية تقوي الحاجز المضاد للارتجاع، عادةً باستخدام أعلى المعدة، غالباً مع إصلاح الفتق الحجابي. تُجرى عادةً بالمنظار، وتعالج التشريح وليس الحمض نفسه.",
+        },
+        {
+          q: "هل أحتاج تنظيراً قبل الجراحة؟",
+          a: "نعم — لا تُخطَّط جراحة أبداً قبل فحص المريء والمعدة. التنظير يُقيّم الضرر ويستبعد أمراضاً أخرى؛ إنه خريطة القرار.",
+        },
+        {
+          q: "هل أتوقف عن كل الدواء بعد الجراحة؟",
+          a: "معظم المرضى لم يعودوا يحتاجون دواء الحمض اليومي بعدها، لكن الهدف هو السيطرة على الارتجاع بأقل علاج — جراحك يضع التوقعات بصدق لحالتك.",
+        },
+      ],
+      guideLinks: ["hiatal-hernia", "gi"],
+      ctaTitle: "ارتجاع يحكم يومك يستحق تقييماً حقيقياً",
+      ctaBody:
+        "العيادة تستقبل المرضى السبت إلى الأربعاء، 16:00–19:30 بتوقيت العراق، في مستشفى CMC الخاص، شارع كويه، أربيل. أحضر أي تقارير تنظير سابقة وقائمة أدويك.",
+      disclaimer:
+        "هذا المقال تعليمي ولا يحل محل استشارة شخصية ولا يُنشئ تشخيصاً. تُتخذ القرارات الفردية عند التقييم. في حال الطوارئ، توجّه إلى أقرب قسم طوارئ.",
+    },
+    ku: {
+      metaTitle: "گەڕانەوەی ژەم: کەی نەشتەرگەری بیر بکەیتەوە",
+      metaDescription:
+        "نەشتەرگەری گەڕانەوەی ژەم بۆ هەموو ترشێتی لە دەمدا نییە — بۆ کۆمەڵێکی دیاریکراوی چاک هەڵسەنێندراوە. تێبگە کە گونجاون، فندۆپلیکەیشن چی دەکات، و ئەو نیشانە ئاگادارییانەی یەکەم ئەندۆسکۆپی دەوێن. لە ڕەفتاری دکتۆر هەرمان لە هەولێر.",
+      title: "گەڕانەوەی ژەم — کەی نەشتەرگەری لەسەر مێزەیە؟",
+      dek: "زۆربەی گەڕانەوەی ژەم بە ئادەتەکان و دەرمان ڕێبەری دەکرێت. نەشتەرگەری کێشەیەکی مەکانیکی چارەسەر دەکات — و زانیاری کەسی کێشەیەکی وەک ئەوی هەیە هەمووی پرسیارەکەیە.",
+      sections: [
+        {
+          h2: "گەڕانەوەی ژەم بەڕاستی چییە",
+          paras: [
+            "لە گەڕانەوەی ژەمدا (GERD)، ترشەی گەدە و ناوەڕۆکەکانی بۆ دەرگای خواردنەوە دەگەڕێنەوە چونکە ئەو پاراستنەی لە پەیواندیدایە — عضەلی داخکەرە خوارەوەی دەرگای خواردن، هەندێک جار لەگەڵ فتقی گەدە — کارەکەی ناکات. ئەنجامەکە ترشێتی لە دەمدا، گەڕانەوەی ژەم، کۆکردنەوە، نیشانەکانی حەنجەرە یان خەوی پریشانە.",
+            "فتقی گەدە — بەشێک لە گەدە کە بەهۆی ناوپەنچکەکەوە بەرز دەچێتە سەرەوە — هاوبەشی باوی گەڕانەوەی ژەمە. نەخۆشییەکی نەخۆشی لای نییە، و واتای ئەوەیە بۆچی هەندێک نەخۆش زیاتر لە تابلێت دەوێن.",
+          ],
+        },
+        {
+          h2: "ژانی سنگ یەکەم: دڵ دەبێت لادەبرێت",
+          paras: [
+            "هەر ژانی سنگێکی نوێ یان بەدەستگۆڕ یەکەم بۆ هۆکاری دڵی هەڵسەنگاندن دەکرێت — گەڕانەوەی ژەم دیاریکردنەوەی لادانە بۆ ژانی سنگە، نە ئەوی دیاریکراوە. تەنها دوای ئەوەی هۆکاری دڵ بە شێوەیەکی گونجاو لادەخرێت، هەڵسەنگاندنی تایبەت بە گەڕانەوەی ژەم دەست پێدەکات.",
+            "ئەم ڕیزە نە فۆرمالیستییەتی وردە؛ هەڕارەی دڵ دەتوانن بە تەواوی وەک گەڕانەوەی ژەم دیاریکردنەوە بکەن. یەکەم دیاریکردنەوەی مەترسیدار لادەبە، پاشان ئەو بی ازارەکە.",
+          ],
+        },
+        {
+          h2: "ڕێگای چارەسەری هەنگاو-بە-هەنگاو",
+          paras: [
+            "هەنگاوی یەکەم: کات و قەبارەی خواردنەوە، وزن، چەکان، کحول، خواردنەوەی شەوانەی دوایە، بەرزکردنەوەی سەری جەخت، و خواردنە محرکەکان. هەنگاوی دووەم: دەرمان — دەرمانی پمپی ترشە (proton-pump inhibitors)، زۆرجار بۆ ماوەیەکی دیاریکراو لەگەڵ پێداچوونەوەیەکی پلانکراو، نە بەردەوامی بێ کۆتایی.",
+            "ئەندۆسکۆپی بۆ نیشانە ئاگادارییەکان پێشنیار دەکرێت، بۆ نیشانەی ماوەی درێژ، یان پێش هەر قسەی نەشتەرگەرییەک — زیانەکە پلە دەکات و نەخۆشی تر لادەبات.",
+          ],
+        },
+        {
+          h2: "کە بەڕاستی گونجای نەشتەرگەرییە",
+          paras: [
+            "نەشتەرگەری کاتێک بیر دەکرێتەوە کە گەڕانەوەی ژەمی چاک تۆمارکراو پێویستی بە دەرمانی درێژخایەن هەبێت کە ناتەوێت بۆ ژیان بخۆیت، یان کاتێک فتقی گەدەی گەورە نیشانەکان دەکات، یان کاتێک گەڕانەوەی ژەم لە سەرەوەی ترشەکە دەدەمێنێت، یان کاتێک کێشەی لەناوچوونی گەڕانەوەی ژەم هەبێت. چاککردنەوەی پاراستنی مەکانیکییە — زۆرجار فندۆپلیکەیشن، زیاتر بە کلیلچی ئەنجام دەدرێت.",
+            "نە چارەسەری هەموو شتی بۆ هەموو گەدەی ترش نییە، و نە ئاسایییە: بڕیارەکە شوێنی تاقیکردنەوەی ئوبژێکتیڤ دەکەوێت — ئەندۆسکۆپی، چاودێری pH یان هاوتا، و لێکۆڵینەوەی جوڵانی گەدە کاتێک پێویست بێت.",
+          ],
+        },
+        {
+          h2: "نیشانە ئاگادارییەکانی یەکەم ئەندۆسکۆپی دەوێن",
+          paras: [
+            "ئاستنگی یان ژانی لە خواردنەوەدا، کەمبوونی وزنی بێ ویست، کەمی خوێن، رشانەوە لەگەڵ خوێن، پیسایی ڕەنگ کال، یان نیشانەی نوێ دوای تەمەنی پەنجاه ساڵ لەگەڵ ئامرازەکانی مەترسی — هەر یەکێکیان واتای ئەندۆسکۆپی پێش هەر پلانێکی ترە.",
+            "دوای نەشتەرگەری دژی گەڕانەوەی ژەم، رشانەوەی بەردەوام، ژانی توند، نەتوانین لە شتە خواردنەوە، یان تا پێویستیان بە پێداچوونەوەی خێرا هەیە — نایابن، بەڵام کات-گرنگن.",
+          ],
+        },
+      ],
+      faqs: [
+        {
+          q: "ئایا گەڕانەوەی ژەم بێ نەشتەرگەری چاک دەبێتەوە؟",
+          a: "زۆربەی نەخۆشان بە تەواوی بە ئادەتەکان و دەرمان ڕێکخراون، و هەندێک دەتوانن لە ژێر چاودێریدا دەرمان کەم بکەنەوە. نەشتەرگەری هەیە بۆ کۆمەڵی مەکانیکی — گەڕانەوەی ژەمی تۆمارکراو لەگەڵ هۆکارێکی بۆ ئەوەی پاراستنەکە پێویستی بە چاککردنەوە.",
+        },
+        {
+          q: "فندۆپلیکەیشن چییە؟",
+          a: "نەشتەرگەرییەکی بەهێزکردنەوەی پاراستنی دژی گەڕانەوەی ژەمە، زۆرجار بە بەکارهێنانی سەرەوەی گەدە، زۆرجار لەگەڵ چاککردنەوەی فتقی گەدە. زۆرجار بە کلیلچی ئەنجام دەدرێت، و نەخۆشی لای نەک ترشەکە چارەسەر دەکات.",
+        },
+        {
+          q: "ئایا پێش نەشتەرگەری ئەندۆسکۆپیم پێویستە؟",
+          a: "بەڵێ — هەرگیز نەشتەرگەری پلان ناکرێت پێش ئەوەی دەرگای خواردن و گەدە پشکنین بکرێنەوە. ئەندۆسکۆپی زیانەکە هەڵسەنگاندن دەکات و نەخۆشی تر لادەبات — نەخشەی بڕیارەکەیە.",
+        },
+        {
+          q: "ئایا دوای نەشتەرگەری هەموو دەرمانەکان دەوەستانم؟",
+          a: "زۆربەی نەخۆشان دوای ئەوە دەرمانی ترشەی ڕۆژانەیان پێویست نییە، بەڵام ئامانج ڕێکخستنی گەڕانەوەی ژەمە بە کەمترین چارەسەر — نەشتەرگەرەکەت چاوەڕوانییەکان بە ڕاستی بۆ دۆخی تایبەتی تۆ دادەنێت.",
+        },
+      ],
+      guideLinks: ["hiatal-hernia", "gi"],
+      ctaTitle: "گەڕانەوەی ژەمێکی فەرماندەی ڕۆژەکەت شایانی هەڵسەنگاندنی ڕاستەقینەیە",
+      ctaBody:
+        "کلینیک شەممە تا چوارشەممە، ٤:٠٠–٧:٣٠ ئێوارە بە کاتی عێراق، لە نەخۆشخانەی تایبەتی CMC ڕێگای کۆیە، هەولێر نەخۆش وەردەگرێت. هەر ڕاپۆرتی ئەندۆسکۆپی پێشوو و لیستی دەرمانەکانت بهێنە.",
+      disclaimer:
+        "ئەم وتارە ڕێنمایییە و جێگای چاوپێکەوتنی کەسی ناکات و دیاریکەر ناساز ناکات. بڕیاری کەسی لە کاتی هەڵسەنگاندندا دەکرێت. لە دۆخی داروخانەییەوە، بڕۆ بۆ نزیکترین بەشی داروخانە.",
+    },
+  },
+
+  // ─────────────────────────── POST 12 ───────────────────────────
+  {
+    slug: "stomach-pain-when-to-worry",
+    publishedOn: "2026-12-26",
+    service: "gi",
+    en: {
+      metaTitle: "Stomach Pain: When to Worry (and When Not To)",
+      metaDescription:
+        "Most stomach pain is minor — but a specific list of signs points to ulcers, blockage or cancer and needs prompt assessment. Know the difference. Clear guidance from Dr. Harman's practice in Erbil.",
+      title: "Stomach pain — when is it a warning sign?",
+      dek: "Stomach pain is one of the most common complaints — and one of the most varied. The skill is knowing which pattern belongs to which plan.",
+      sections: [
+        {
+          h2: "The common, self-settling kind",
+          paras: [
+            "Most episodes of upper abdominal pain are functional or dietary: overeating, late meals, gas, spicy or fatty food, stress, or the irritation of painkillers like ibuprofen and aspirin. These settle within days with simple measures and do not need a workup every time.",
+            "But 'common' is a statistical statement, not a personal guarantee. The pattern, duration and the warning signs below are what tell your case apart from the average one.",
+          ],
+        },
+        {
+          h2: "The warning pattern: assessment, not waiting",
+          paras: [
+            "Prompt assessment is warranted when pain keeps returning for more than a few weeks, wakes you at night, is steadily worsening, or is joined by any of: unintentional weight loss, loss of appetite that persists, vomiting that will not settle, difficulty swallowing, a palpable lump, or anaemia on blood tests.",
+            "These do not mean cancer — most turn out to be ulcers, inflammation or other treatable conditions — but they do mean the answer should come from an assessment, usually including a gastroscopy, not from another bottle of antacids.",
+          ],
+        },
+        {
+          h2: "Ulcers and the role of endoscopy",
+          paras: [
+            "Peptic ulcers — breaks in the stomach or duodenal lining — are the most common serious cause of recurring pain, driven mostly by H. pylori infection and painkiller use. They are diagnosed by endoscopy and treated by medication plus eradicating the infection; surgery is reserved for complications.",
+            "A gastroscopy is a short day-case test under sedation that looks directly at the lining, takes small samples, and gives a definitive answer — it is the single most useful step when the pattern is worrying.",
+          ],
+        },
+        {
+          h2: "When it is an emergency",
+          paras: [
+            "Go to the emergency department now for: severe pain with a rigid, board-like abdomen; vomiting blood; black tarry stools; pain with fainting or confusion; a sudden tearing pain through to the back; or pain with fever and jaundice.",
+            "These can signal perforation, bleeding ulcer, pancreatitis or blocked bile duct — all time-critical. Do not wait for a clinic appointment.",
+          ],
+        },
+        {
+          h2: "What to bring to the assessment",
+          paras: [
+            "A two-week pain diary (when it comes, relation to meals and night), your medication list — painkillers and blood thinners especially — previous endoscopy or ultrasound reports, and family history of ulcers or stomach cancer.",
+            "The assessment should end with a clear statement: a likely cause with a treatment plan, one specific test that will decide, or an emergency referral. Anything vague deserves a second question.",
+          ],
+        },
+      ],
+      faqs: [
+        {
+          q: "How do I know my stomach pain is not serious?",
+          a: "Pain that settles with simple measures, comes with meals or hunger, and carries no warning signs is usually minor. Returning pain over weeks, night pain, weight loss, swallowing difficulty or vomiting blood need assessment.",
+        },
+        {
+          q: "Do I need a gastroscopy for stomach pain?",
+          a: "Not for every episode — but for pain that keeps returning, carries warning signs, or persists after proper treatment, a gastroscopy is the test that gives the definitive answer.",
+        },
+        {
+          q: "Are stomach ulcers dangerous?",
+          a: "They are treatable and usually curable — but untreated they can bleed, perforate or block. That is why recurring pain gets assessed instead of repeatedly self-treated.",
+        },
+        {
+          q: "Can stress alone cause this much pain?",
+          a: "Stress genuinely worsens gut sensitivity and acid, but it is a diagnosis of exclusion — physical causes, including ulcers, should be assessed before everything is attributed to stress.",
+        },
+      ],
+      guideLinks: ["gi", "hiatal-hernia"],
+      ctaTitle: "Pain that keeps coming back deserves an answer",
+      ctaBody:
+        "The clinic sees patients Saturday to Wednesday, 16:00–19:30 (Iraq time), at CMC Private Hospital, Koya Street, Erbil. Bring your medication list and any previous reports.",
+      disclaimer:
+        "This article is educational and does not replace a personal consultation or establish a diagnosis. Individual decisions are made at assessment. In an emergency, go to the nearest emergency department.",
+    },
+    ar: {
+      metaTitle: "ألم المعدة: متى تقلق (ومتى لا)",
+      metaDescription:
+        "معظم ألم المعدة بسيط — لكن قائمة محددة من العلامات تشير إلى تقرحات أو انسداد أو سرطان وتحتاج تقييماً عاجلاً. اعرف الفرق. إرشادات واضحة من ممارسة د. هرمان في أربيل.",
+      title: "ألم المعدة — متى يكون علامة إنذار؟",
+      dek: "ألم المعدة من أكثر الشكاوى شيوعاً — وأكثرها تنوعاً. المهارة هي معرفة أي نمط ينتمي لأي خطة.",
+      sections: [
+        {
+          h2: "النوع الشائع الذي يهدأ من تلقاء نفسه",
+          paras: [
+            "معظم نوبات الألم أعلى البطن وظيفية أو غذائية: الإفراط في الأكل، وجبات متأخرة، غازات، طعام حار أو دهني، إجهاد، أو تهيج من مسكنات مثل الإيبوبروفين والأسبرين. تهدأ خلال أيام بتدابير بسيطة ولا تحتاج فحوصات في كل مرة.",
+            "لكن «الشائع» بيان إحصائي، لا ضمان شخصي. النمط والمدة وعلامات الإنذار أدناه هي ما يميّز حالتك عن المتوسطة.",
+          ],
+        },
+        {
+          h2: "نمط الإنذار: تقييم لا انتظار",
+          paras: [
+            "التقييم العاجل مستحق عندما يستمر الألم بالعودة أكثر من بضعة أسابيع، أو يوقظك ليلاً، أو يزداد ثباتاً، أو يرافقه أي من: فقدان وزن غير مقصود، فقدان شهية مستمر، قيء لا يهدأ، صعوبة بلع، كتلة ملموسة، أو فقر دم في التحاليل.",
+            "هذه لا تعني سرطاناً — معظمها يظهر تقرحات أو التهابات أو حالات قابلة للعلاج الأخرى — لكنها تعني أن الإجابة يجب أن تأتي من تقييم، عادةً يتضمن تنظيراً، لا من زجاجة أخرى من مضادات الحموضة.",
+          ],
+        },
+        {
+          h2: "التقرحات ودور التنظير",
+          paras: [
+            "قرحة المعدة والاثني عشر — انكسارات في بطانة المعدة أو الاثني عشر — هي السبب الجدي الأكثر شيوعاً للألم المتكرر، مدفوعة غالباً بعدوى جرثومة المعدة واستخدام المسكنات. تُشخَّص بالتنظير وتُعالج بالدواء مع القضاء على العدوى؛ والجراحة محجوزة للمضاعفات.",
+            "تنظير المعدة فحص قصير في اليوم ذاته تحت التخدير ينظر مباشرة إلى البطانة، ويأخذ عينات صغيرة، ويعطي إجابة حاسمة — إنه الخطوة الأكثر فائدة عندما يكون النمط مقلقاً.",
+          ],
+        },
+        {
+          h2: "متى يكون طوارئ",
+          paras: [
+            "توجّه إلى قسم الطوارئ الآن عند: ألم شديد مع بطن مشدود صلب كاللوح؛ قيء بدمي؛ براز أسود قاريّ؛ ألم مع إغماء أو تخليط؛ ألم مفاجئ تمدّد للخلف؛ أو ألم مع حمى ويرقان.",
+            "قد تشير إلى انثقاب، نزف تقرح، التهاب بنكرياس أو قناة صفراوية مسدودة — جميعها حرجة زمنياً. لا تنتظر موعد العيادة.",
+          ],
+        },
+        {
+          h2: "ماذا تحضر إلى التقييم",
+          paras: [
+            "يوميات ألم لأسبوعين (متى يأتي، صلته بالوجبات والليل)، قائمة أدويك — المسكنات ومميعات الدم خصوصاً — تقارير تنظير أو موجات فوق صوتية سابقة، وتاريخ عائلي للتقرحات أو سرطان المعدة.",
+            "ينبغي أن ينتهي التقييم ببيان واضح: سبب محتمل مع خطة علاج، فحص محدد واحد يقرر، أو إحالة طوارئ. أي شيء غامض يستحق سؤالاً ثانياً.",
+          ],
+        },
+      ],
+      faqs: [
+        {
+          q: "كيف أعرف أن ألم معدتي ليس جدياً؟",
+          a: "الألم الذي يهدأ بتدابير بسيطة، يأتي مع الوجبات أو الجوع، ولا يحمل علامات إنذار عادةً بسيط. الألم العائد لأسابيع، ألم الليل، فقدان الوزن، صعوبة البلع أو القيء الدموي تحتاج تقييماً.",
+        },
+        {
+          q: "هل أحتاج تنظير معدة لألم المعدة؟",
+          a: "ليس لكل نوبة — لكن للألم الذي يستمر بالعودة، أو يحمل علامات إنذار، أو يستمر بعد علاج صحيح، التنظير هو الفحص الذي يعطي الإجابة الحاسمة.",
+        },
+        {
+          q: "هل قرحة المعدة خطيرة؟",
+          a: "قابلة للعلاج وعادةً قابلة للشفاء — لكنها دون علاج قد تدمي أو تنثقب أو تسد. لهذا الألم المتكرر يُقيَّم بدلاً من معالجة الذات المتكررة.",
+        },
+        {
+          q: "هل التوتر وحده يمكن أن يسبب كل هذا الألم؟",
+          a: "التوتر فعلاً يزيد حساسية الأمعاء والحموضة، لكنه تشخيص استبعادي — ينبغي تقييم الأسباب الجسدية، بما فيها التقرحات، قبل إسناد كل شيء للتوتر.",
+        },
+      ],
+      guideLinks: ["gi", "hiatal-hernia"],
+      ctaTitle: "ألم يعود مراراً يستحق إجابة",
+      ctaBody:
+        "العيادة تستقبل المرضى السبت إلى الأربعاء، 16:00–19:30 بتوقيت العراق، في مستشفى CMC الخاص، شارع كويه، أربيل. أحضر قائمة أدويك وأي تقارير سابقة.",
+      disclaimer:
+        "هذا المقال تعليمي ولا يحل محل استشارة شخصية ولا يُنشئ تشخيصاً. تُتخذ القرارات الفردية عند التقييم. في حال الطوارئ، توجّه إلى أقرب قسم طوارئ.",
+    },
+    ku: {
+      metaTitle: "ژانی گەدە: کەی نیگەرانبێت (و کەی نە)",
+      metaDescription:
+        "زۆربەی ژانی گەدە سووکە — بەڵام لیستیەکی دیاریکراوی نیشانەکان خولکەی گەدە، ئاستنگی یان شێرپەنجە نیشان دەدەن و پێویستیان بە هەڵسەنگاندنی خێرا هەیە. جیاوازییەکە تێبگە. ڕێنماییی ڕوون لە ڕەفتاری دکتۆر هەرمان لە هەولێر.",
+      title: "ژانی گەدە — کەی نیشانەی ئاگادارییە؟",
+      dek: "ژانی گەدە یەکێکە لە باوەکان شکایتەکانە — و یەکێک لە جۆراوژماترینەکان. توانا ئەوەیە کە کام شێواز هاوتای کام پلانە.",
+      sections: [
+        {
+          h2: "ئەو جۆرە باوە خۆی ئارام دەبێتەوە",
+          paras: [
+            "زۆربەی هەنگاوەکانی ژانی سەرەوەی ناو سک فەنکشنال یان خواردنەوەین: زۆرخواردن، خواردنەوەی دوایە، گاز، خواردنی تیژ یان چەور، تێکەڵبوون، یان ئازاری لە دەرمانە ئاگر داواکانی وەک ibuprofen و aspirin. ئەمانە لە ماوەی چەند ڕۆژێکدا بە چارەسەرە سادەکان ئارام دەبنەوە و پێویستیان بە تاقیکردنەوەی هەر جارێک نییە.",
+            "بەڵام «بەربوون» هەڵسەنگاندنی ئامارییە، نە دڵنیایی کەسی. شێواز، ماوە و ئەو نیشانە ئاگادارییانەی خوارەوە ئەوەیە کە دۆخی تۆ لە ناوەند جیا دەکەنەوە.",
+          ],
+        },
+        {
+          h2: "شێوازی ئاگاداری: هەڵسەنگاندن، نە چاوەڕوانی",
+          paras: [
+            "هەڵسەنگاندنی خێرا گونجاوە کاتێک ژانەکە زیاتر لە چەند هەفتەیەک دووبارە دەبێتەوە، لە شەوانەت لە خەو دەهێنێت، بەردەوام گەرمتر دەبێت، یان لەگەڵ هەر یەکێک لەمانە بێت: کەمبوونی وزنی بێ ویست، بێبرسیی بەردەوام، رشانەوەی نەچێتەوە، ئاستنگی لە خواردنەوەدا، گرێیەکی دەستکرد، یان کەمی خوێن لە تاقیکردنەوەکاندا.",
+            "ئەمانە واتای شێرپەنجە ناکەن — زۆربەیان خولکەی گەدە، التهاب یان دۆخە چارەسەرکراوەکانی ترن — بەڵام واتای ئەوەیە کە وەڵامەکە دەبێت لە هەڵسەنگاندنەکەوە بێت، زۆرجار لەخۆگرتنی ئەندۆسکۆپی، نە لە شوشەیەکی تری دەرمانی ترشە.",
+          ],
+        },
+        {
+          h2: "خولکەی گەدە و ئەرکی ئەندۆسکۆپی",
+          paras: [
+            "خولکەی گەدە (peptic ulcer) — شکانی لە پەردەی گەدە یان دواڕێک — باوترین هۆکاری گرنگی ژانی دووبارەبوونەوەیە، زۆربە بە کوژانەوەی H. pylori و بەکارهێنانی دەرمانی ئاگر. بە ئەندۆسکۆپی دیاری دەکرێن و بە دەرمان و سڕینەوەی کوژانەوەکە چارەسەر دەکرێن؛ نەشتەرگەری بۆ کێشەکانی لەناوچوون پارێزراوە.",
+            "ئەندۆسکۆپی گەدە تاقیکردنەوەیەکی کورتی هەمان ڕۆژ لە ژێر ئارامکردنەوەدا کە ڕاستەوخۆ سەیری پەردەکە دەکات، نموونەی بچووک دەگرێت، و وەڵامێکی ڕوون دەدات — تاکە هەنگاوی زۆرترین سوودە کاتێک شێوازەکە نیگەرکەرە.",
+          ],
+        },
+        {
+          h2: "کەی داروخانەییە",
+          paras: [
+            "ئێستا بڕۆ بۆ بەشی داروخانە بۆ: ژانی توند لەگەڵ ناو سکی سەخت و وەک تەخت؛ رشانەوە لەگەڵ خوێن؛ پیسایی ڕەنگ کال؛ ژانی لەگەڵ لەخۆچوون یان گێژبوون؛ ژانی کەتایی لێدراوی ناکاو تا پشتەوە؛ یان ژانی لەگەڵ تا و زەردبوونی چاو یان پێست.",
+            "ئەمانە دەتوانن نیشانەی تێکەڵبوون، خوێنڕەکەنی خولکە، التهابی مێدەپێ یان بۆری زەرداوی ئاستنگیکراو بن — هەموویان کات-گرنگن. چاوەڕێی چاوپێکەوتنی کلینیک مەکە.",
+          ],
+        },
+        {
+          h2: "چی بهێنیت بۆ هەڵسەنگاندنەکە",
+          paras: [
+            "تۆماری ژانی دوو هەفتە (کەی دێت، پەیوەندی لەگەڵ خواردنەوە و شەو)، لیستی دەرمانەکانت — تایبەت بە دەرمانی ئاگر و خوێنڕەکەنکەن — ڕاپۆرتی ئەندۆسکۆپی یان سۆناری پێشوو، و مێژووی خێزانی خولکەی گەدە یان شێرپەنجەی گەدە.",
+            "هەڵسەنگاندنەکە دەبێت بە ڕاپۆرتێکی ڕوون بکەوێتەوە: هۆکارێکی گونجاو لەگەڵ پلانی چارەسەر، تاقیکردنەوەیەکی تاکەی دیاریکراو کە بڕیار دەدات، یان ناردنی داروخانەیی. هەر شتێکی ناڕوون شایانی پرسیاری دووەمە.",
+          ],
+        },
+      ],
+      faqs: [
+        {
+          q: "چۆن دەزانم ژانی گەدەم گرنگ نییە؟",
+          a: "ژانییەک کە بە چارەسەری سادە ئارام دەبێتەوە، لەگەڵ خواردنەوە یان برسی دێت، و هیچ نیشانە ئاگادارییەکی ناگرێت زۆرجار سووکە. ژانی دووبارەبوونەوەی هەفتەکان، ژانی شەو، کەمبوونی وزن، ئاستنگی لە خواردنەوە یان رشانەوەی خوێن پێویستیان بە هەڵسەنگاندنە.",
+        },
+        {
+          q: "ئایا بۆ ژانی گەدە ئەندۆسکۆپی گەدەم پێویستە؟",
+          a: "نە بۆ هەر هەنگاوێک — بەڵام بۆ ژانییەکی دووبارەبوونەوە، یان نیشانە ئاگاداری هەبێت، یان دوای چارەسەری ڕاست وەربنێت، ئەندۆسکۆپی ئەو تاقیکردنەوەیەی وەڵامی ڕوون دەدات.",
+        },
+        {
+          q: "ئایا خولکەی گەدە مەترسیدارە؟",
+          a: "چارەسەر دەکرێت و زۆرجار چاک دەبێتەوە — بەڵام بێ چارەسەر دەتوانێت خوێن بڕێت، تێکەڵ بێت یان ئاستنگی بکات. بۆیە ژانی دووبارەبوونەوە هەڵسەنگاندن دەکرێت لە جیاتی چارەسەری خۆ-دووبارە.",
+        },
+        {
+          q: "ئایا تەنها تێکەڵبوون دەتوانێت ئەندازە ژانی دروست بکات؟",
+          a: "تێکەڵبوون بەڕاستی هەستی ڕێگای هەڵمەسین و ترشە زیاد دەکات، بەڵام دیاریکردنەوەی لادانە — هۆکارە لەشییەکان، لەوانەوە خولکەی گەدە، دەبێت پێش ئەوەی هەموو شت بکرێتە تێکەڵبوون هەڵسەنگاندن بکرێن.",
+        },
+      ],
+      guideLinks: ["gi", "hiatal-hernia"],
+      ctaTitle: "ژانییەکی دووبارەبوونەوە شایانی وەڵامە",
+      ctaBody:
+        "کلینیک شەممە تا چوارشەممە، ٤:٠٠–٧:٣٠ ئێوارە بە کاتی عێراق، لە نەخۆشخانەی تایبەتی CMC ڕێگای کۆیە، هەولێر نەخۆش وەردەگرێت. لیستی دەرمانەکانت و هەر ڕاپۆرتی پێشوو بهێنە.",
       disclaimer:
         "ئەم وتارە ڕێنمایییە و جێگای چاوپێکەوتنی کەسی ناکات و دیاریکەر ناساز ناکات. بڕیاری کەسی لە کاتی هەڵسەنگاندندا دەکرێت. لە دۆخی داروخانەییەوە، بڕۆ بۆ نزیکترین بەشی داروخانە.",
     },
