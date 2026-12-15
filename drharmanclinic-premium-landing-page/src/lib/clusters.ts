@@ -600,7 +600,7 @@ export const CLUSTERS: BlogPost[] = [
         {
           h2: "بۆچی کالسیۆم پشکنین دەکرێت",
           paras: [
-            "رژێنەکانی ڕێکخەری کالسیۆمی بچووکەکان لەسەر رژێنی دەرەقیدان و بەشێک لە خوێنیان لەگەڵ ئەو هاوبەشن. دوای نەشتەرگەری، کالسیۆم دەتوانێت دابکەوێت: سووزە لە دەوروبەری دەم یان ئەنگۆتان ئەوە نیشانەیە کە دەبێت ڕاپۆرت بکرێت. زۆربەی دابکەوتنەکان کاتین و بە تابلێتی کالسیۆم و vitamin D ڕێبەری دەکرێن.",
+            "رژێنەکانی رێکخەری کالسیۆمی بچووکەکان لەسەر رژێنی دەرەقیدان و بەشێک لە خوێنیان لەگەڵ ئەو هاوبەشن. دوای نەشتەرگەری، کالسیۆم دەتوانێت دابکەوێت: سووزە لە دەوروبەری دەم یان ئەنگۆتان ئەوە نیشانەیە کە دەبێت ڕاپۆرت بکرێت. زۆربەی دابکەوتنەکان کاتین و بە تابلێتی کالسیۆم و vitamin D ڕێبەری دەکرێن.",
             "پلانی دەرچوونەکەت دەبێت لەخۆ بگرێت کام تابلێتی کالسیۆم بخۆیت، چەند ماوە، و کام نیشانە واتای تاقیکردنەوەی خوێنە. ئەو پلانی نووسراوە زیاتر لە هەر ئارامکردنەوەی گشتییەک گرنگە.",
           ],
         },
@@ -619,7 +619,7 @@ export const CLUSTERS: BlogPost[] = [
         },
         {
           q: "بۆچی تابلێتی کالسیۆم پێویستم پێیەتی؟",
-          a: "چونکە رژێنەکانی ڕێکخەری کالسیۆمی لە تێکەڵی رژێنی دەرەقیدا دەتوانن لە نەشتەرگەریدا سەرگیژ بن. تابلێتەکان ئەو ماوەیە دەپێکەن؛ سووزە ئەو نیشانەیە کە دەبێت ڕاپۆرت بکرێت، و پلانەکە لە کاتی دەرچووندا دەنووسرێت.",
+          a: "چونکە رژێنەکانی رێکخەری کالسیۆمی لە تێکەڵی رژێنی دەرەقیدا دەتوانن لە نەشتەرگەریدا سەرگیژ بن. تابلێتەکان ئەو ماوەیە دەپێکەن؛ سووزە ئەو نیشانەیە کە دەبێت ڕاپۆرت بکرێت، و پلانەکە لە کاتی دەرچووندا دەنووسرێت.",
         },
         {
           q: "کەی دەگەڕێمەوە بۆ ئاسایی؟",
@@ -944,6 +944,476 @@ export const CLUSTERS: BlogPost[] = [
       ctaTitle: "دەتەوێت بزانیت کام ڕێگا گونجای دۆخی تۆیە؟",
       ctaBody:
         "کلینیک شەممە تا چوارشەممە، ٤:٠٠–٧:٣٠ ئێوارە بە کاتی عێراق، لە نەخۆشخانەی تایبەتی CMC ڕێگای کۆیە، هەولێر نەخۆش وەردەگرێت.",
+      disclaimer:
+        "ئەم وتارە ڕێنمایییە و جێگای چاوپێکەوتنی کەسی ناکات و دیاریکەر ناساز ناکات. بڕیاری کەسی لە کاتی هەڵسەنگاندندا دەکرێت. لە دۆخی داروخانەییەوە، بڕۆ بۆ نزیکترین بەشی داروخانە.",
+    },
+  },
+
+  // ── C7 · parathyroid ──
+  {
+    slug: "parathyroid-surgery-and-calcium",
+    publishedOn: "2026-12-15",
+    service: "thyroid",
+    en: {
+      metaTitle: "Parathyroid Glands and Calcium: When Surgery Is the Answer",
+      metaDescription:
+        "The parathyroid glands — beside the thyroid — regulate calcium. When one goes overactive, surgery is a small, targeted procedure with a high cure rate. From Dr. Harman's practice in Erbil.",
+      title: "Parathyroid glands — the calcium regulators, explained",
+      dek: "Four tiny glands beside the thyroid control your calcium. When one misbehaves, the fix is surprisingly small — and the assessment is very specific.",
+      sections: [
+        {
+          h2: "What the parathyroid glands do",
+          paras: [
+            "The parathyroid glands — the calcium-regulating glands — sit behind the thyroid, usually four of them. They read your blood calcium minute by minute and adjust it with a single hormone. When one becomes overactive, calcium rises — quietly, over years.",
+            "The classic pattern is found by accident: high calcium on a routine blood test, repeated and confirmed. Symptoms — if any — are subtle: tiredness, kidney stones, bone aches, poor concentration, constipation.",
+          ],
+        },
+        {
+          h2: "The assessment is very specific",
+          paras: [
+            "The diagnosis chain: repeated high calcium with an inappropriately high parathyroid hormone, kidney and vitamin-D checks, bone assessment, and localisation imaging to find the overactive gland before surgery.",
+            "This is one of the few endocrine problems where surgery cures — when the imaging and biochemistry agree and a single gland is the culprit, targeted removal is the standard answer.",
+          ],
+        },
+        {
+          h2: "The operation and after",
+          paras: [
+            "The operation is a small, focused incision, often same-day, removing only the overactive gland with the calcium-regulating glands that are healthy left alone. Experienced hands keep the voice nerve and the remaining glands safe — the same principles as thyroid surgery.",
+            "Afterwards calcium is watched closely — hungry-bone syndrome is expected and managed — and the cure is measured by a normal calcium on follow-up. Your surgeon should give you those numbers at the first review.",
+          ],
+        },
+      ],
+      faqs: [
+        {
+          q: "Does high calcium always mean parathyroid surgery?",
+          a: "No — high calcium has other causes that are excluded first. When the diagnosis is confirmed parathyroid overactivity and the gland is localised, surgery is the curative answer.",
+        },
+        {
+          q: "Is parathyroid surgery a big operation?",
+          a: "It is small and targeted — a focused incision, often day-case — but it is endocrine surgery: precision matters more than incision size, which is why experience counts.",
+        },
+        {
+          q: "What happens to my calcium after surgery?",
+          a: "It is watched closely for days — dips are expected and managed with calcium and vitamin D — and the long-term cure is confirmed by normal calcium at follow-up.",
+        },
+      ],
+      guideLinks: ["thyroid"],
+      ctaTitle: "High calcium deserves a clear pathway",
+      ctaBody:
+        "The clinic sees patients Saturday to Wednesday, 16:00–19:30 (Iraq time), at CMC Private Hospital, Koya Street, Erbil. Bring your blood-test history.",
+      disclaimer:
+        "This article is educational and does not replace a personal consultation or establish a diagnosis. Individual decisions are made at assessment. In an emergency, go to the nearest emergency department.",
+    },
+    ar: {
+      metaTitle: "الغدد الجارات الدرقية والكالسيوم: متى تكون الجراحة الجواب",
+      metaDescription:
+        "الغدد الجارات الدرقية — بجانب الدرقية — تنظم الكالسيوم. عندما تفرط إحداها، الجراحة إجراء صغير وموجه مع نسبة شفاء عالية. من ممارسة د. هرمان في أربيل.",
+      title: "الغدد الجارات الدرقية — منظمة الكالسيوم، مشروحة",
+      dek: "أربع غدد صغيرة بجانب الدرقية تتحكم بالكالسيوم. عندما تخطئ إحداها، الإصلاح صغير مفاجئ — والتقييم محدد جداً.",
+      sections: [
+        {
+          h2: "ماذا تفعل الغدد الجارات الدرقية",
+          paras: [
+            "الغدد الجارات الدرقية — الغدد المنظمة للكالسيوم — تقع خلف الدرقية، عادة أربع. تقرأ كالسيوم الدم دقيقة بدقيقة وتعدّله بهرمون واحد. عندما تفرط إحداها، يرتفع الكالسيوم — بهدوء، على سنوات.",
+            "النمط الكلاسيكي يُكتشف بالصدفة: كالسيوم مرتفع في تحليل دم روتيني، يُكرر ويُؤكد. الأعراض — إن وُجدت — خفية: إرهاق، حصوات كلية، آلام عظمية، ضعف تركيز، إمساك.",
+          ],
+        },
+        {
+          h2: "التقييم محدد جداً",
+          paras: [
+            "سلسلة التشخيص: كالسيوم مرتفع متكرر مع هرمون جارات درقي مرتفع بشكل غير لائق، فحوصات الكبد والفيتامين د، تقييم العظم، وتصوير موضعي لإيجاد الغدة المفرطة قبل الجراحة.",
+            "هذا من قليلات مشكلات الغدد الصماء التي تشفى بالجراحة — عندما تتفق الصورة البيوكيميائية والتصوير وتكون غدة واحدة هي السبب، الإزالة الموجهة هي الجواب المعياري.",
+          ],
+        },
+        {
+          h2: "العملية وبعدها",
+          paras: [
+            "العملية شق صغير مركّز، غالباً في اليوم ذاته، تزيل الغدة المفرطة فقط مع إبقاء الغدد السليمة. الأيدي المتمرسة تحمي عصب الصوت والغدد الباقية — المبادئ نفسها كجراحة الدرقية.",
+            "بعدها يُراقب الكالسيوم بدقة — متلازمة العظم الجوعي متوقعة وتُدار — والشفاء يُقاس بكالسيوم طبيعي في المتابعة. جراحك يعطيك هذه الأرقام في أول مراجعة.",
+          ],
+        },
+      ],
+      faqs: [
+        {
+          q: "هل الكالسيوم المرتفع يعني دائماً جراحة جارات درقية؟",
+          a: "لا — للكالسيوم المرتفع أسباب أخرى تُستبعد أولاً. عندما يُثبت التشخيص فرط نشاط الجارات الدرقية وتُحدَّد الغدة، الجراحة هي الجواب الشافي.",
+        },
+        {
+          q: "هل جراحة الجارات الدرقية عملية كبيرة؟",
+          a: "إنها صغيرة وموجهة — شق مركّز، غالباً يوم واحد — لكنها جراحة غدد صماء: الدقة أهم من حجم الشق، ولهذا الخبرة مهمة.",
+        },
+        {
+          q: "ماذا يحدث للكالسيوم بعد الجراحة؟",
+          a: "يُراقب بدقة لأيام — الانخفاضات متوقعة وتُدار بالكالسيوم وفيتامين د — والشفاء طويل الأمد يُؤكد بكالسيوم طبيعي في المتابعة.",
+        },
+      ],
+      guideLinks: ["thyroid"],
+      ctaTitle: "الكالسيوم المرتفع يستحق مساراً واضحاً",
+      ctaBody:
+        "العيادة تستقبل المرضى السبت إلى الأربعاء، 16:00–19:30 بتوقيت العراق، في مستشفى CMC الخاص، شارع كويه، أربيل. أحضر تاريخ تحاليل الدم.",
+      disclaimer:
+        "هذا المقال تعليمي ولا يحل محل استشارة شخصية ولا يُنشئ تشخيصاً. تُتخذ القرارات الفردية عند التقييم. في حال الطوارئ، توجّه إلى أقرب قسم طوارئ.",
+    },
+    ku: {
+      metaTitle: "رژێنەکانی تەنیشت رژێنی دەرەقی و کالسیۆم: کەی نەشتەرگەری وەڵامەکەیە",
+      metaDescription:
+        "رژێنەکانی تەنیشت رژێنی دەرەقی (رژێنەکانی رێکخەری کالسیۆم) کالسیۆم ڕێک دەخەن. کاتێک یەکێک زیاد کاردەکات، نەشتەرگەری ڕەفتاریەکی بچووک و تایبەتە بە ئاستی چاکبوونەوەی بەرز. لە ڕەفتاری دکتۆر هەرمان لە هەولێر.",
+      title: "رژێنەکانی تەنیشت رژێنی دەرەقی — ڕێکخەرەکانی کالسیۆم، ڕوونکراون",
+      dek: "چوار رژێنی بچووک لە تەنیشت رژێنی دەرەقیدا کالسیۆمی تۆ ڕێک دەخەن. کاتێک یەکێک هەڵە دەکات، چاککردنەوەکە بەچاوەڕوانی بچووکە — و هەڵسەنگاندنەکە زۆر تایبەتە.",
+      sections: [
+        {
+          h2: "رژێنەکانی تەنیشت رژێنی دەرەقی چی دەکەن",
+          paras: [
+            "رژێنەکانی تەنیشت رژێنی دەرەقی — رژێنەکانی رێکخەری کالسیۆم — لە پشتی رژێنی دەرەقیدا دانراون، زۆرجار چوار ڕادەگرن. کالسیۆمی خوێنەکەت بە خولەک بە خولەک دەخوێنەوە و بە هۆرمۆنێکی تاکە ڕێکی دەخەن. کاتێک یەکێک زیاد کاردەکات، کالسیۆم بەرز دەبێت — بە ئارامی، لە ماوەی ساڵاندا.",
+            "شێوازی کلاسیکی بە ڕاستەوخۆ دەدۆزرێتەوە: کالسیۆمی بەرز لەسەر تاقیکردنەوەی ڕوتینی خوێن، دووبارە و پشتڕاستکراو. نیشانەکان — ئەگەر هەبن — لەنەدراون: ماندووبون، بەردی کلی، ژانی ئێسک، کەمی تێکەڵبوون، قورسبوونی ناو ڕێگا.",
+          ],
+        },
+        {
+          h2: "هەڵسەنگاندنەکە زۆر تایبەتە",
+          paras: [
+            "زنجیرەی دیاریکردنەوە: کالسیۆمی بەرزی دووبارە لەگەڵ هۆرمۆنی رژێنی تەنیشتی بەرزی نەگونجاو، پشکنینی کلی و vitamin D، هەڵسەنگاندنی ئێسک، و وێنەبرداری شوێنیی بۆ دۆزینەوەی ئەو رژێنە زیادکارە پێش نەشتەرگەری.",
+            "ئەمە یەکێکە لە کەم کێشەکانی سیستەمی هۆرمۆندا کە نەشتەرگەری چاکی دەکاتەوە — کاتێک وێنە و بایۆکیمیا یەکتر دەبژێنەوە و تاکە رژێنەکە بەرپرسە، لابردنی تایبەت وەڵامی پێوەنددارە.",
+          ],
+        },
+        {
+          h2: "نەشتەرگەرییەکە و دوایی",
+          paras: [
+            "نەشتەرگەرییەکە برینێکی بچووک و تایبەتە، زۆرجار هەمان ڕۆژ، تەنها ئەو رژێنە زیادکارە لادەبات و رژێنە تەندروستەکانی رێکخەری کالسیۆم بەجێ دەهێلێت. دەستی شارەزاکان ڕگەی دەنگ و رژێنە ماوەکان پاراستوو دەهێڵن — هەمان بنەمای نەشتەرگەری رژێنی دەرەقی.",
+            "دوای ئەوە کالسیۆم بە وردی چاودێری دەکرێت — نەخۆشی ئێسکی برس لەچاوەڕواندایە و ڕێبەری دەکرێت — و چاکبوونەوەکە بە کالسیۆمی ئاسایی لە شوێنکەوتندا پێوانە دەکرێت. نەشتەرگەرەکەت دەبێت ئەو ژمارانە لە یەکەم پێداچوونەوە بدات.",
+          ],
+        },
+      ],
+      faqs: [
+        {
+          q: "ئایا کالسیۆمی بەرز هەمیشە واتای نەشتەرگەری رژێنی تەنیشتییە؟",
+          a: "نەخێر — کالسیۆمی بەرز هۆکاری تری هەیە کە یەکەم لادەخرێن. کاتێک دیاریکردنەوەکە پشتڕاست دەکرێتەوە و رژێنەکە دەدۆزرێتەوە، نەشتەرگەرییەکە وەڵامی چاکبوونەوەیە.",
+        },
+        {
+          q: "ئایا نەشتەرگەری رژێنی تەنیشتی نەشتەرگەرییەکی گەورەیە؟",
+          a: "بچووک و تایبەتە — برینێکی تایبەت، زۆرجار ڕۆژانە — بەڵام نەشتەرگەرییەکی هۆرمۆنییە: وردی زیاتر لە قەبارەی برینەکە گرنگە، و بۆیە ئەزموون گرنگە.",
+        },
+        {
+          q: "چی دەبێتەوە کالسیۆمەکەم دوای نەشتەرگەری؟",
+          a: "بە وردی بۆ چەند ڕۆژێک چاودێری دەکرێت — دابەشبوونەکان لەچاوەڕواندایە و بە کالسیۆم و vitamin D ڕێبەری دەکرێن — و چاکبوونەوەی درێژخایەن بە کالسیۆمی ئاسایی لە شوێنکەوتندا دەسەلمێنرێت.",
+        },
+      ],
+      guideLinks: ["thyroid"],
+      ctaTitle: "کالسیۆمی بەرز شایانی ڕێگایەکی ڕوونە",
+      ctaBody:
+        "کلینیک شەممە تا چوارشەممە، ٤:٠٠–٧:٣٠ ئێوارە بە کاتی عێراق، لە نەخۆشخانەی تایبەتی CMC ڕێگای کۆیە، هەولێر نەخۆش وەردەگرێت. مێژووی تاقیکردنەوەکانی خوێنەکانت بهێنە.",
+      disclaimer:
+        "ئەم وتارە ڕێنمایییە و جێگای چاوپێکەوتنی کەسی ناکات و دیاریکەر ناساز ناکات. بڕیاری کەسی لە کاتی هەڵسەنگاندندا دەکرێت. لە دۆخی داروخانەییەوە، بڕۆ بۆ نزیکترین بەشی داروخانە.",
+    },
+  },
+
+  // ── C8 · scar care ──
+  {
+    slug: "scar-care-after-surgery",
+    publishedOn: "2026-12-15",
+    en: {
+      metaTitle: "Scar Care After Surgery: What Actually Works",
+      metaDescription:
+        "Scar care is simple, cheap, and genuinely effective — if you do the right things at the right time. A practical timeline from Dr. Harman's practice in Erbil.",
+      title: "Scar care — the practical timeline that works",
+      dek: "A scar is the operation's lasting signature. A few simple habits decide how it reads a year from now.",
+      sections: [
+        {
+          h2: "The first weeks: protection",
+          paras: [
+            "While the wound is closed and healing, the job is protection: keep dressings clean and dry as instructed, avoid tension on the area, and do not pick at scabs or stitches. Nutrition, hydration and not smoking genuinely speed healing — the boring things are the powerful things.",
+            "Warning signs that need review rather than cream: spreading redness, increasing pain, discharge, gaping edges or fever.",
+          ],
+        },
+        {
+          h2: "Weeks to months: the active phase",
+          paras: [
+            "Once fully healed — no scabs, no openings — scar care becomes active: silicone gel or sheets (the best-evidenced option), gentle massage to keep the scar soft and mobile, and strict sun protection for months, because young scars pigment permanently in sunlight.",
+            "Hypertrophic or keloid-prone scars — raised, red, itchy — deserve earlier review; there are effective treatments, and timing matters.",
+          ],
+        },
+        {
+          h2: "What does not work",
+          paras: [
+            "Vitamin E oil, miracle creams and 'scar removal' products sold with dramatic claims: none outperforms silicone plus sun protection plus patience. Scars mature for 12–18 months; the final result is worth judging late, not early.",
+            "Your surgeon should tell you which scar type you have and its realistic outlook — that honest frame is part of the operation's aftercare.",
+          ],
+        },
+      ],
+      faqs: [
+        {
+          q: "When can I start scar massage?",
+          a: "When the wound is fully closed with no scabs or openings — usually a few weeks after surgery. Your discharge instructions give your specific timing.",
+        },
+        {
+          q: "Does silicone gel really work?",
+          a: "Yes — it is the best-evidenced scar treatment available over the counter, alongside sun protection. Consistency for months is what makes it work.",
+        },
+        {
+          q: "My scar is raised and itchy — is that normal?",
+          a: "A raised, red, itchy scar may be hypertrophic or keloid-prone and deserves earlier review — effective treatments exist, and timing improves them.",
+        },
+      ],
+      guideLinks: ["wounds"],
+      ctaTitle: "A scar that worries you deserves a look",
+      ctaBody:
+        "The clinic sees patients Saturday to Wednesday, 16:00–19:30 (Iraq time), at CMC Private Hospital, Koya Street, Erbil.",
+      disclaimer:
+        "This article is educational and does not replace a personal consultation or establish a diagnosis. Individual decisions are made at assessment. In an emergency, go to the nearest emergency department.",
+    },
+    ar: {
+      metaTitle: "العناية بالندبات بعد الجراحة: ما ينجح فعلاً",
+      metaDescription:
+        "العناية بالندبات بسيطة ورخيصة وفعالة فعلاً — إذا فعلت الأشياء الصحيحة في الوقت الصحيح. جدول عملي من ممارسة د. هرمان في أربيل.",
+      title: "العناية بالندبات — الجدول العملي الذي ينجح",
+      dek: "الندبة التوقيع الدائم للعملية. عادات بسيطة قليلة تقرر كيف تُقرأ بعد سنة.",
+      sections: [
+        {
+          h2: "الأسابيع الأولى: الحماية",
+          paras: [
+            "بينما الجرح مغلق ويلتئم، المهمة الحماية: حافظ على الضمادات نظيفة وجافة كما أُرشدت، تجنب الشد على المنطقة، ولا تنتزع القشور أو الغرز. التغذية والترطيب وعدم التدخين تسرّع الالتئام فعلاً — الأشياء المملة هي القوية.",
+            "علامات إنذار تحتاج مراجعة لا كريماً: احمرار منتشر، ألم متزايد، إفراز، جوانب متباعدة أو حمى.",
+          ],
+        },
+        {
+          h2: "أسابيع إلى أشهر: المرحلة النشطة",
+          paras: [
+            "بعد الالتئام الكامل — دون قشور أو فتحات — تصبح العناية نشطة: جل أو ألواح السيليكون (الخيار الأكثر إثباتاً)، تدليك لطيف لإبقاء الندة ناعمة ومتحركة، وحماية صارمة من الشمس لأشهر، لأن الندبات الحديثة تصطبغ بشكل دائم في ضوء الشمس.",
+            "الندبات البارزة أو الميالة للكلويد — مرتفعة، حمراء، حاكّة — تستحق مراجعة أبكر؛ هناك علاجات فعالة، والتوقيت مهم.",
+          ],
+        },
+        {
+          h2: "ما لا ينجح",
+          paras: [
+            "زيت فيتامين هـ، الكريمات المعجزة ومنتجات «إزالة الندبات» المباعة بادعاءات درامية: لا شيء يتفوق على السيليكون مع الحماية من الشمس والصبر. تنضج الندبات 12–18 شهراً؛ النتيجة النهائية تستحق الحكم المتأخر لا المبكر.",
+            "جراحك ينبغي أن يخبرك بنوع ندبتك وواقعها — ذلك الإطار الصريح جزء من العناية اللاحقة بالعملية.",
+          ],
+        },
+      ],
+      faqs: [
+        {
+          q: "متى أبدأ تدليك الندبة؟",
+          a: "عندما يكون الجرح مغلقاً بالكامل دون قشور أو فتحات — عادة بضعة أسابيع بعد الجراحة. تعليمات الخروج تعطي توقيتك المحدد.",
+        },
+        {
+          q: "هل جل السيليكون يعمل حقاً؟",
+          a: "نعم — إنه العلاج الأكثر إثباتاً المتاح دون وصفة، إلى جانب الحماية من الشمس. الاتظام لأشهر هو ما يجعله يعمل.",
+        },
+        {
+          q: "ندبتي بارزة وحكّة — هل هذا طبيعي؟",
+          a: "الندبة البارزة الحمراء الحاكّة قد تكون مفرطحة أو ميالة للكلويد وتستحق مراجعة أبكر — علاجات فعالة موجودة، والتوقيت يحسّنها.",
+        },
+      ],
+      guideLinks: ["wounds"],
+      ctaTitle: "ندبة تقلقك تستحق نظرة",
+      ctaBody:
+        "العيادة تستقبل المرضى السبت إلى الأربعاء، 16:00–19:30 بتوقيت العراق، في مستشفى CMC الخاص، شارع كويه، أربيل.",
+      disclaimer:
+        "هذا المقال تعليمي ولا يحل محل استشارة شخصية ولا يُنشئ تشخيصاً. تُتخذ القرارات الفردية عند التقييم. في حال الطوارئ، توجّه إلى أقرب قسم طوارئ.",
+    },
+    ku: {
+      metaTitle: "چاودێری برین دوای نەشتەرگەری: ئەوەی بەڕاستی کاردەکات",
+      metaDescription:
+        "چاودێری برین سادە و کەم خرجە و بەڕاستی کاریگەرە — ئەگەر ئەو شتانەی ڕاستەکان لە کاتی ڕاستدا بکەیت. خشتەیەکی کرداری لە ڕەفتاری دکتۆر هەرمان لە هەولێر.",
+      title: "چاودێری برین — خشتەی کرداری کە کاردەکات",
+      dek: "برینەکە واژۆی بەردەوامی نەشتەرگەرییەکەیە. چەند ئادەتی سادە دیاری دەکەن چۆن لە یەک ساڵی داهاتوودا دەخوێندرێتەوە.",
+      sections: [
+        {
+          h2: "هەفتە یەکەمەکان: پاراستن",
+          paras: [
+            "کاتێک برینەکە داخراوە و چاک دەبێتەوە، کارەکە پاراستنە: پانییەکان پاک و وشک بپارێزە وەک ڕێنماییت کراوە، کێشان لەسەر ناوچەکە دوور بکەوە، و قوڕاغ یان تەرکیس مەکەنە. خواردن، ئاوخواردن و نە چەکاندن بەڕاستی چاکبوونەوە خێرا دەکەن — ئەو شت ماندووانە ئەو شت بەهێزانە.",
+            "نیشانە ئاگادارییەکانی پێویستیان بە پێداچوونەوەیە نە کرێم: سووری بڵاوکراو، ئاگری زیادەوە، دەرد، لێواری لادراو یان تا.",
+          ],
+        },
+        {
+          h2: "هەفتە تا مانگ: قۆناغی چالاک",
+          paras: [
+            "کاتێک بە تەواوی چاک بووەتەوە — بێ قوڕاغ، بێ کردنەوە — چاودێری برین چالاک دەبێت: ژێل یان پەنگەلی silicone (گونجاوترین هەڵبژاردنی بەڵگەدار)، ماساژی نەرم بۆ نەرم و جوڵاو هێشتنی برینەکە، و پاراستنی سەخت لە تیشکی خۆر بۆ چەند مانگێک، چونکە برینە نوێکان لە تیشکی خۆردا بە بەردەوامی ڕەنگ دەگرن.",
+            "برینە بەرزەکان یان ئەوەی مایلی کەلۆیدن — بەرز، سوور، ئاوسووک — شایانی پێداچوونەوەی زووترن؛ چارەسەری کاریگەر هەیە، و کات گرنگە.",
+          ],
+        },
+        {
+          h2: "ئەوەی ناکات",
+          paras: [
+            "تۆپی vitamin E، کرێمی سەرسوڕهێنەر، و بەرهەمەکانی «لابردنی برین» کە بە بەڵگەی سەرسوڕهێنەر دەفرۆشرێن: هیچیان لە silicone لەگەڵ پاراستنی خۆر و ئارامی باشتر نین. برینەکان لە ماوەی ١٢–١٨ مانگدا پەرە دەگرن؛ ئەنجامی کۆتایی شایانی هەڵسەنگاندنی دواوەیە، نە زوو.",
+            "نەشتەرگەرەکەت دەبێت پێت بڵێت کام جۆری برینت هەیە و چاوەڕوانیی ڕاستەقینەکەی — ئەو چوارچێوە ڕاستەقینەیە بەشێکە لە چاودێری دوای نەشتەرگەرییەکە.",
+          ],
+        },
+      ],
+      faqs: [
+        {
+          q: "کەی دەتوانم ماساژی برین دەست پێ بکەم؟",
+          a: "کاتێک برینەکە بە تەواوی داخراوە بێ قوڕاغ یان کردنەوە — زۆرجار چەند هەفتەیەک دوای نەشتەرگەری. ڕێنماییی دەرچوونەکەت کاتی تایبەتی تۆ پێت دەدات.",
+        },
+        {
+          q: "ئایا ژێلی silicone بەڕاستی کاردەکات؟",
+          a: "بەڵێ — گونجاوترین چارەسەری برینی بەڵگەدارە کە بێ نووسین بەردەستە، لەگەڵ پاراستنی خۆر. بەردەوامی بۆ چەند مانگێک ئەوەیە کە کاری دەکات.",
+        },
+        {
+          q: "برینەکەم بەرزە و ئاوسووکە — ئایا ئەمە ئاسایییە؟",
+          a: "برینێکی بەرزی سووری ئاوسووک لەوانەیە hypertrophic یان مایلی کەلۆید بێت و شایانی پێداچوونەوەی زووترە — چارەسەری کاریگەر هەیە، و کات باشیان دەکات.",
+        },
+      ],
+      guideLinks: ["wounds"],
+      ctaTitle: "برینێکی نیگەرانت هەیە شایانی سەیرکردنە",
+      ctaBody:
+        "کلینیک شەممە تا چوارشەممە، ٤:٠٠–٧:٣٠ ئێوارە بە کاتی عێراق، لە نەخۆشخانەی تایبەتی CMC ڕێگای کۆیە، هەولێر نەخۆش وەردەگرێت.",
+      disclaimer:
+        "ئەم وتارە ڕێنمایییە و جێگای چاوپێکەوتنی کەسی ناکات و دیاریکەر ناساز ناکات. بڕیاری کەسی لە کاتی هەڵسەنگاندندا دەکرێت. لە دۆخی داروخانەییەوە، بڕۆ بۆ نزیکترین بەشی داروخانە.",
+    },
+  },
+
+  // ── C9 · abdominal pain ──
+  {
+    slug: "abdominal-pain-when-to-see-a-surgeon",
+    publishedOn: "2026-12-15",
+    service: "gi",
+    en: {
+      metaTitle: "Abdominal Pain: When to See a Surgeon",
+      metaDescription:
+        "Most abdominal pain settles — but a specific pattern means surgical assessment, not another antacid. Know when to see a surgeon, and when it is an emergency. From Dr. Harman's practice in Erbil.",
+      title: "Abdominal pain — when is it a surgeon's question?",
+      dek: "Belly pain is the most common complaint in any clinic. The trick is knowing which kind belongs to a surgeon.",
+      sections: [
+        {
+          h2: "The kinds that settle on their own",
+          paras: [
+            "Cramps after eating, gas, a stomach bug, constipation — most abdominal pain is functional or infectious and settles within days with simple measures. Recurring mild pain is worth discussing at a visit, but it rarely belongs to a surgeon.",
+            "The pattern matters more than the intensity: where it hurts, what makes it better or worse, and how it behaves over time.",
+          ],
+        },
+        {
+          h2: "The surgical pattern",
+          paras: [
+            "See a surgeon when pain is localised and persistent in one spot, when it follows meals predictably (gallbladder pattern), when it comes with a lump, a previous surgery, or groin pain that worsens with effort (hernia pattern), or when scans have found something that needs a surgical opinion.",
+            "Appendicitis, cholecystitis, hernia complications, bowel obstruction and perforation are the classic surgical emergencies behind abdominal pain — and each has its own warning pattern worth knowing.",
+          ],
+        },
+        {
+          h2: "The emergency list",
+          paras: [
+            "Emergency department now: severe rigid abdomen, pain with fever and vomiting, pain with fainting, vomiting blood, black stools, a painful hard lump that will not settle, or sudden tearing pain through to the back.",
+            "Do not 'wait and see' with these — several of them are measured in hours, not days.",
+          ],
+        },
+      ],
+      faqs: [
+        {
+          q: "How do I know my belly pain needs a surgeon?",
+          a: "Localised persistent pain, predictable meal-related patterns, a lump, groin pain worsening with effort, or an imaging finding needing an opinion — these deserve surgical assessment. Everything else usually settles or belongs to another specialty first.",
+        },
+        {
+          q: "Is every severe belly pain an emergency?",
+          a: "Severity alone is not the rule — the rigid abdomen, the fever combination, the fainting, the bleeding and the tearing pain are. That list is worth memorising.",
+        },
+        {
+          q: "Should I see a surgeon before or after a scan?",
+          a: "Either way works — but a surgeon reads scans with an operative eye and can tell you which findings actually change treatment. Bring every report you have.",
+        },
+      ],
+      guideLinks: ["gi"],
+      ctaTitle: "Pain with a pattern deserves an opinion",
+      ctaBody:
+        "The clinic sees patients Saturday to Wednesday, 16:00–19:30 (Iraq time), at CMC Private Hospital, Koya Street, Erbil. Bring your medication list and any reports.",
+      disclaimer:
+        "This article is educational and does not replace a personal consultation or establish a diagnosis. Individual decisions are made at assessment. In an emergency, go to the nearest emergency department.",
+    },
+    ar: {
+      metaTitle: "ألم البطن: متى تراجع جراحاً",
+      metaDescription:
+        "معظم ألم البطن يهدأ — لكن نمط محدد يعني تقييماً جراحياً، لا مضاد حموضة آخر. اعرف متى تراجع جراحاً، ومتى يكون طوارئ. من ممارسة د. هرمان في أربيل.",
+      title: "ألم البطن — متى يكون سؤال جراح؟",
+      dek: "ألم البطن أكثر الشكاوى شيوعاً في أي عيادة. الحيلة هي معرفة أي نوع ينتمي لجراح.",
+      sections: [
+        {
+          h2: "الأنواع التي تهدأ من تلقاء نفسها",
+          paras: [
+            "تقلصات بعد الأكل، غازات، عدوى معدية، إمساك — معظم ألم البطن وظيفي أو معدٍ ويهدأ خلال أيام بتدابير بسيطة. الألم الخفيف المتكرر يستحق المناقشة في زيارة، لكنه نادراً ما ينتمي لجراح.",
+            "النمط أهم من الشدة: أين يؤلم، ما يحسّنه أو يسيئه، وكيف يتصرف مع الوقت.",
+          ],
+        },
+        {
+          h2: "النمط الجراحي",
+          paras: [
+            "راجع جراحاً عندما يكون الألم موضعيًا ومستمراً في نقطة واحدة، أو يتبع الوجبات بتوقع (نمط المرارة)، أو يأتي مع كتلة، عملية سابقة، أو ألم أربية يزداد مع الجهد (نمط الفتق)، أو عندما تجد الأشعة شيئاً يحتاج رأياً جراحياً.",
+            "التهاب الزائدة، التهاب المرارة، مضاعفات الفتق، انسداد الأمعاء والانثقاب هي الطوارئ الجراحية الكلاسيكية خلف ألم البطن — ولكل منها نمط إنذار يستحق المعرفة.",
+          ],
+        },
+        {
+          h2: "قائمة الطوارئ",
+          paras: [
+            "قسم الطوارئ الآن: بطن مشدود صلب، ألم مع حمى وقيء، ألم مع إغماء، قيء بدمي، براز أسود، كتلة صلبة مؤلمة لا تهدأ، أو ألم مفاجئ تمدّد للخلف.",
+            "لا «انتظر وانظر» مع هذه — عدداً منها يُقاس بالساعات لا الأيام.",
+          ],
+        },
+      ],
+      faqs: [
+        {
+          q: "كيف أعرف أن ألم بطني يحتاج جراحاً؟",
+          a: "ألم موضعي مستمر، أنماط مرتبطة بالوجبات، كتلة، ألم أربية يزداد مع الجهد، أو نتيجة تصوير تحتاج رأياً — هذه تستحق تقييماً جراحياً. الباقي عادة يهدأ أو ينتمي لتخصص آخر أولاً.",
+        },
+        {
+          q: "هل كل ألم بطن شديد طوارئ؟",
+          a: "الشدة وحدها ليست القاعدة — البطن المشدود، التركيب مع الحمى، الإغماء، النزف والألم المتمدد هي. تلك القائمة تستحق الحفظ.",
+        },
+        {
+          q: "هل أرى الجراحاً قبل أو بعد الأشعة؟",
+          a: "أيّاهما يصلح — لكن الجراح يقرأ الأشعة بعين جراحية ويقول لك أي النتائج تغيّر العلاج فعلاً. أحضر كل تقرير لديك.",
+        },
+      ],
+      guideLinks: ["gi"],
+      ctaTitle: "ألم بنمط يستحق رأياً",
+      ctaBody:
+        "العيادة تستقبل المرضى السبت إلى الأربعاء، 16:00–19:30 بتوقيت العراق، في مستشفى CMC الخاص، شارع كويه، أربيل. أحضر قائمة أدويك وأي تقارير.",
+      disclaimer:
+        "هذا المقال تعليمي ولا يحل محل استشارة شخصية ولا يُنشئ تشخيصاً. تُتخذ القرارات الفردية عند التقييم. في حال الطوارئ، توجّه إلى أقرب قسم طوارئ.",
+    },
+    ku: {
+      metaTitle: "ژانی ناو سک: کەی بڕۆیت لای نەشتەرگەر",
+      metaDescription:
+        "زۆربەی ژانی ناو سک ئارام دەبێتەوە — بەڵام شێوازێکی دیاریکراو واتای هەڵسەنگاندنی نەشتەرگەرییە، نە ترشەکەشی تر. کەی بڕۆیت لای نەشتەرگەر، و کەی داروخانەییە تێبگە. لە ڕەفتاری دکتۆر هەرمان لە هەولێر.",
+      title: "ژانی ناو سک — کەی پرسیاری نەشتەرگەرە؟",
+      dek: "ژانی سک یان زگ باوترین شکایاتە لە هەر کلینیکێکدا. تاکتیکەکە ئەوەیە کە بزانیت کام جۆرەکەی نەشتەرگەرە.",
+      sections: [
+        {
+          h2: "ئەو جۆرانەی خۆیان ئارام دەبنەوە",
+          paras: [
+            "ئاڵۆزی دوای خواردنەوە، گاز، کوژانەوەی گەدە، قورسبوونی ناو ڕێگا — زۆربەی ژانی ناو سک فەنکشنال یان کوژراوە و لە ماوەی چەند ڕۆژێکدا بە چارەسەری سادە ئارام دەبێتەوە. ژانی سووکی دووبارەبوونەوە شایانی گفتوگۆ لە سەردانێکدایە، بەڵام بە نایابی نەشتەرگەرە.",
+            "شێوازەکە زیاتر لە توندی گرنگە: لە کوێ ئاگر دەکات، چی باشی دەکات یان خراپی، و چۆن لە کاتدا ڕوو دەدات.",
+          ],
+        },
+        {
+          h2: "شێوازی نەشتەرگەری",
+          paras: [
+            "بڕۆ لای نەشتەرگەر کاتێک ژانەکە کەندراو و بەردەوامە لە خاڵێکی تاکەدا، کاتێک بەپێی خواردنەوە بە شێوەیەکی پێشبینیکراو دێت (شێوازی تورەگە)، کاتێک لەگەڵ گرێ، نەشتەرگەری پێشوو، یان ژانی سەرمیزەلانێک کە لەگەڵ هەوڵ گەرمتر دەبێت (شێوازی فتق)، یان کاتێک وێنەبرداری شتێکی دۆزیوەتەوە کە پێویستی بە بۆچۆنی نەشتەرگەرییە.",
+            "التهابی زائدە، التهابی تورەگە، کێشەکانی فتق، ئاستنگی ڕێگای هەڵمەسین و تێکەڵبوون ئەو داروخانەی نەشتەرگەریی کلاسیکانەن لە پشتی ژانی ناو سکەوە — و هەر یەکێک شێوازی ئاگاداری تایبەتی خۆی هەیە کە شایانی ناسینە.",
+          ],
+        },
+        {
+          h2: "لیستی داروخانە",
+          paras: [
+            "ئێستا بۆ بەشی داروخانە: ناو سکی سەخت و وەک تەخت، ژانی لەگەڵ تا و رشانەوە، ژانی لەگەڵ لەخۆچوون، رشانەوە لەگەڵ خوێن، پیسایی ڕەنگ کال، گرێیەکی سەختی ئاگردار کە ئارام نابێتەوە، یان ژانی کەتایی لێدراوی ناکاو تا پشتەوە.",
+            "لەگەڵ ئەمانە «چاوەڕوانی و بینین» مەکە — هەندێکیان بە کاتژمێر پێوانە دەکرێن، نە ڕۆژ.",
+          ],
+        },
+      ],
+      faqs: [
+        {
+          q: "چۆن دەزانم ژانی سکەکەم پێویستی بە نەشتەرگەر هەیە؟",
+          a: "ژانی کەندراوی بەردەوام، شێوازە پەیوەندیدار بە خواردنەوە، گرێ، ژانی سەرمیزەلان کە لەگەڵ هەوڵ گەرمتر دەبێت، یان دۆزینەوەیەکی وێنەبرداری کە پێویستی بە بۆچۆنە — ئەمانە شایانی هەڵسەنگاندنی نەشتەرگەرین. ئەوەی تر زۆرجار ئارام دەبنەوە یان یەکەم پێوەندیان بە پسپۆریەکی ترە.",
+        },
+        {
+          q: "ئایا هەموو ژانی توندی ناو سک داروخانەییە؟",
+          a: "توندی تەنها یاسا نییە — ئەو ناو سکی سەختە، ئەو تێکەڵەی تاوە، ئەو لەخۆچوونە، ئەو خوێنڕەکەنە و ئەو ژانی کەتایییانە. ئەو لیستە شایانی هەڵوێشتنە.",
+        },
+        {
+          q: "ئایا نەشتەرگەر یەکەم بینم یان دوای وێنەبرداری؟",
+          a: "هەردووک گونجاون — بەڵام نەشتەرگەر وێنەکان بە چاوی نەشتەرگەری دەخوێنێتەوە و دەتوانێت پێت بڵێت کام دۆزینەوە بەڕاستی چارەسەر دەگۆڕێت. هەر ڕاپۆرتێکت هەیە بهێنە.",
+        },
+      ],
+      guideLinks: ["gi"],
+      ctaTitle: "ژانییەکی شێوازدار شایانی بۆچۆنە",
+      ctaBody:
+        "کلینیک شەممە تا چوارشەممە، ٤:٠٠–٧:٣٠ ئێوارە بە کاتی عێراق، لە نەخۆشخانەی تایبەتی CMC ڕێگای کۆیە، هەولێر نەخۆش وەردەگرێت. لیستی دەرمانەکانت و هەر ڕاپۆرتێک بهێنە.",
       disclaimer:
         "ئەم وتارە ڕێنمایییە و جێگای چاوپێکەوتنی کەسی ناکات و دیاریکەر ناساز ناکات. بڕیاری کەسی لە کاتی هەڵسەنگاندندا دەکرێت. لە دۆخی داروخانەییەوە، بڕۆ بۆ نزیکترین بەشی داروخانە.",
     },
