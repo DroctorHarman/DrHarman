@@ -1541,7 +1541,7 @@ export const CLUSTERS: BlogPost[] = [
           h2: "کەی دەبێت چاکی بکەیتەوە",
           paras: [
             "چاککردنەوەی پلاندار شایانی قسەیە کاتێک فتقەکە گەورە دەبێت، ئاگردار بێت، لە جل یان پۆست دەستنیشان بێت، یان تەنها بیرت لێ بێت. فتقی بچووکی بێ ئاگر دەکرێت چاودێری بکرێت بە رێنماییی روون.",
-            "دۆخی داروخانەیی جیاوازە: ئاگری لەناکاو لە دەرپەڕیوەکە، رشانەوە، رەنگی سوور یان تاریک، یان گرێیەکی سروشت و ئاگردار کە ناگەڕێتەوە. ئەوە دەتوانێت واتای رودێکی گیراو یان دەستکەوتوبوو بێت — ئێستا بڕۆ بۆ بەشی فریاکەوتنی، نەک چاوپێکەوتنی کلینیک.",
+            "دۆخی داروخانەیی جیاوازە: ئاگری لەناکاو لە دەرپەڕیوەکە، رشانەوە، رەنگی سوور یان تاریک، یان گرێیەکی رەق و ئاگردار کە ناگەڕێتەوە. ئەوە دەتوانێت واتای رودێکی گیراو یان دەستکەوتوبوو بێت — ئێستا بڕۆ بۆ بەشی فریاکەوتنی، نەک چاوپێکەوتنی کلینیک.",
           ],
         },
         {
@@ -1696,7 +1696,7 @@ export const CLUSTERS: BlogPost[] = [
         {
           h2: "هەڵسەنگاندنەکە چی تێدەگرێت",
           paras: [
-            "هەڵسەنگاندنەکە بە ئاراستەی تەواوە: مێژوو و پشکنینی پزیشکی، تاقیکردنەوەی خوێن و پشکنینی میتابۆلیک، دڵ و پشکنینی بێهێنان، و سەردانی پسپۆڕی خۆراک. رەفتاری خواردن، ئامادەیی بۆ گۆڕان، جگەرەکێشی، و ئەو دەرمانانەی دەخۆیت سەیر دەکەین.",
+            "هەڵسەنگاندنەکە بە ئاراستەی تەواوە: مێژوو و پشکنینی پزیشکی، تاقیکردنەوەی خوێن و پشکنینی میتابۆلیک، دڵ و پشکنینی بێهێنان، و سەردانی پسپۆری خۆراک. رەفتاری خواردن، ئامادەیی بۆ گۆڕان، جگەرەکێشی، و ئەو دەرمانانەی دەخۆیت سەیر دەکەین.",
             "نەشتەرگەری ئامرازێکە، و شوێنکەوتن ئەوەیە کە بەردەوامی دەکات. بەشێک لە شایستەبوون ئامادەبوونە بۆ دوای کارەکە — ڤیتامینەکان، سەردانەکان، و ئەو رەفتارانەی ئەنجامەکە پاراست دەکەن.",
           ],
         },
@@ -1845,7 +1845,7 @@ export const CLUSTERS: BlogPost[] = [
         {
           h2: "شەقبووونی کۆم چییە",
           paras: [
-            "شەقبووونی کۆم برینێکی بچووکە لە پەردهی ناو رێگای کۆمدا، زۆرجار دوای پیساییی سروشت یان پێستاندن. لە کاتی پیساییکردن و دوایی توند ئاگر دەکات، و زۆرجار کەمێک خوێنی سووری تازە لەسەر کاغەز دیار دەبێت.",
+            "شەقبووونی کۆم برینێکی بچووکە لە پەردهی ناو رێگای کۆمدا، زۆرجار دوای پیساییی رەق یان پێستاندن. لە کاتی پیساییکردن و دوایی توند ئاگر دەکات، و زۆرجار کەمێک خوێنی سووری تازە لەسەر کاغەز دیار دەبێت.",
             "مایەسیری نییە. مایەسیری (خوێنڕەکەن) زۆرجار زیاتر خوێن دەدات و کەمتر ئاگر دەکات؛ شەقبووونی کۆم زۆر ئاگر دەکات و کەمتر خوێن دەدات. کششی دەوروبەری برینەکە ئەوەیە کە نایەڵێت شیا بێتەوە — بۆیە پچڕاندنی ئەو دەورەیە گرنگە، نەک تەنها بەسەرخەستنی ئاگر.",
           ],
         },
@@ -1880,6 +1880,474 @@ export const CLUSTERS: BlogPost[] = [
       ],
       guideLinks: ["colorectal"],
       ctaTitle: "ئاگر لەگەڵ خوێن شایانی سەیرکردندایە",
+      ctaBody:
+        "کلینیک شەممە تا چوارشەممە، ٤:٠٠–٧:٣٠ ئێوارە بە کاتی عێراق، لە نەخۆشخانەی تایبەتی CMC رێگای کۆیە، هەولێر نەخۆش وەردەگرێت. لیستی دەرمانەکانت و هەر راپۆرتێک بهێنە.",
+      disclaimer:
+        "ئەم وتارە رێنمایییە و جێگای چاوپێکەوتنی کەسی ناکات و دیاریکەر ناساز ناکات. بڕیاری کەسی لە کاتی هەڵسەنگاندندا دەکرێت. لە دۆخی داروخانەییەوە، بڕۆ بۆ نزیکترین بەشی داروخانە.",
+    },
+  },
+  // ── C13 · hiatal hernia & reflux ──
+  {
+    slug: "hiatal-hernia-symptoms-and-treatment",
+    publishedOn: "2026-12-15",
+    service: "gi",
+    en: {
+      metaTitle: "Hiatal Hernia and Acid Reflux: Symptoms and Treatment",
+      metaDescription:
+        "A hiatal hernia lets the stomach slide upward and acid into the oesophagus. Symptoms, when medicine is enough, and when surgery is the better path — from Dr. Harman's practice in Erbil.",
+      title: "Hiatal hernia and acid reflux — when it becomes a surgical question",
+      dek: "Heartburn that antacids no longer control is common — and for a specific group, a small keyhole operation changes the game.",
+      sections: [
+        {
+          h2: "What is happening inside",
+          paras: [
+            "The diaphragm is the breathing muscle separating chest from abdomen; the oesophagus passes through a natural opening in it. In a hiatal hernia that opening widens, and part of the stomach slides upward into the chest.",
+            "The result is a valve that no longer closes properly: acid travels back into the oesophagus and causes heartburn, regurgitation, and sometimes cough or disturbed sleep. The sliding type is by far the commonest; the type where the stomach squeezes alongside the oesophagus is rarer but more likely to need surgery.",
+          ],
+        },
+        {
+          h2: "When medicine and habits are enough",
+          paras: [
+            "Most people with reflux manage well without surgery: smaller meals, less late eating, raising the head of the bed, weight reduction where relevant, and medication that lowers stomach acid. An endoscopy is often part of the work-up to check the oesophagus lining and the size of the hernia.",
+            "Surgery is not a shortcut past the habits — it is offered when the anatomy itself is the problem.",
+          ],
+        },
+        {
+          h2: "When surgery is the better path",
+          paras: [
+            "Consider a surgical opinion when a large or paraesophageal hernia is present, when regurgitation continues despite proper medication, when swallowing is difficult, when anaemia or bleeding comes from the stomach, or when reflux disturbs breathing or sleep despite treatment.",
+            "The operation repairs the opening and restores the valve (fundoplication), usually by keyhole surgery. The opening is most often closed with stitches; mesh is reserved for selected situations. Many people go home within a day or two, return to light activity quickly, and take less acid medicine afterwards — how much less is decided at follow-up, case by case.",
+          ],
+        },
+      ],
+      faqs: [
+        {
+          q: "Does every hiatal hernia need surgery?",
+          a: "No. Many are small and controlled with habits and medication. Surgery is recommended when the hernia is large or atypical, or when symptoms stay troublesome despite proper treatment.",
+        },
+        {
+          q: "Is the operation keyhole or open?",
+          a: "Usually keyhole (laparoscopic). The repair and the valve reconstruction are done through small ports; open surgery is reserved for unusual anatomy or prior operations that prevent it.",
+        },
+        {
+          q: "Will I come off my reflux medicine?",
+          a: "Many people reduce it substantially after a good repair, but no blanket promise is honest. The medication plan is reviewed at follow-up based on how you feel and, where needed, on tests.",
+        },
+      ],
+      guideLinks: ["hiatal-hernia"],
+      ctaTitle: "Persistent heartburn deserves a straight answer",
+      ctaBody:
+        "The clinic sees patients Saturday to Wednesday, 16:00–19:30 (Iraq time), at CMC Private Hospital, Koya Street, Erbil. Bring your medication list and any reports.",
+      disclaimer:
+        "This article is educational and does not replace a personal consultation or establish a diagnosis. Individual decisions are made at assessment. In an emergency, go to the nearest emergency department.",
+    },
+    ar: {
+      metaTitle: "الفتق الحجابي وارتجاع المعدة: الأعراض والعلاج",
+      metaDescription:
+        "الفتق الحجابي يسمح للمعدة بالصعود ويُرجع الحمض إلى المريء. الأعراض، ومتى يكفي الدواء، ومتى تكون الجراحة الطريق الأفضل — من عيادة د. هرمان في أربيل.",
+      title: "الفتق الحجابي وارتجاع المعدة — متى يصبح سؤالاً جراحياً",
+      dek: "حرقة المعدة التي لم تعد مضادات الحموضة تسيطر عليها شائعة — ولمجموعة محددة، عملية صغيرة بالمنظار تغيّر اللعبة.",
+      sections: [
+        {
+          h2: "ماذا يحدث في الداخل",
+          paras: [
+            "الحجاب الحاجز عضلة التنفس التي تفصل الصدر عن البطن؛ يمر المريء عبر فتحة طبيعية فيه. في الفتق الحجابي تتسع هذه الفتحة، وتنزلق جزء من المعدة إلى الصدر.",
+            "النتيجة صمام لا يُغلق كما ينبغي: يعود الحمض إلى المريء فيسبب حرقة وارتجاع، وأحياناً سعالاً أو اضطراباً في النوم. النوع الانزلاقي هو الأشيع بكثير؛ والنوع الذي تنزلق فيه المعدة بجانب المريء أقدر لكنه أرجح أن يحتاج جراحة.",
+          ],
+        },
+        {
+          h2: "متى يكفي الدواء والعادات",
+          paras: [
+            "أغلب المرضى يتحسنون دون جراحة: وجبات أصغر، تجنب الأكل المتأخر، رفع رأس السرير، خفض الوزن عند الحاجة، ودواء يقلل حمض المعدة. التنظير غالباً جزء من الفحص لفحص بطانة المريء وحجم الفتق.",
+            "الجراحة ليست اختصاراً للعادات — تُطرح عندما يكون التشريح نفسه هو المشكلة.",
+          ],
+        },
+        {
+          h2: "متى تكون الجراحة الطريق الأفضل",
+          paras: [
+            "استشر الجراح عندما يكون الفتق كبيراً أو من النوع المحيط بالمريء، أو يستمر الارتجاع رغم الدواء الصحيح، أو يصبح البلع صعباً، أو يظهر فقر دم أو نزيف من المعدة، أو يعطل الارتجاع التنفس أو النوم رغم العلاج.",
+            "العملية تُرمّم الفتحة وتستعيد وظيفة الصمام (لف المعده)، عادةً بالمنظار. تُغلق الفتحة غالباً بالغرز؛ والشبكة للحالات المختارة. كثير من المرضى يغادرون خلال يوم أو يومين ويعودون للنشاط الخفيف — وكم يقل الدواء يُقرر عند المتابعة.",
+          ],
+        },
+      ],
+      faqs: [
+        {
+          q: "هل كل فتق حجابي يحتاج جراحة؟",
+          a: "لا. كثير منها صغير ويُتحكم به بالعادات والدواء. تُنصح الجراحة عندما يكون الفتق كبيراً أو غير معتاد، أو تبقى الأعراض مزعجة رغم العلاج الصحيح.",
+        },
+        {
+          q: "هل العملية بالمنظار أم مفتوحة؟",
+          a: "عادةً بالمنظار. الإصلاح واستعادة الصمام يتم عبر فتحات صغيرة؛ الجراحة المفتوحة للتشريح غير المعتاد أو العمليات السابقة التي تمنع المنظار.",
+        },
+        {
+          q: "هل أتوقف عن دواء الارتجاع؟",
+          a: "كثير من المرضى يقللونه بشكل كبير بعد إصلاح جيد، لكن لا وعد مطلق صادق. يُراجع الدواء عند المتابعة حسب حالتك والفحوص عند الحاجة.",
+        },
+      ],
+      guideLinks: ["hiatal-hernia"],
+      ctaTitle: "حرقة مستمرة تستحق إجابة صريحة",
+      ctaBody:
+        "العيادة تستقبل المرضى السبت إلى الأربعاء، 16:00–19:30 بتوقيت العراق، في مستشفى CMC الخاص، شارع كويه، أربيل. أحضر قائمة أدويك وأي تقارير.",
+      disclaimer:
+        "هذا المقال تعليمي ولا يحل محل استشارة شخصية ولا يُنشئ تشخيصاً. تُتخذ القرارات الفردية عند التقييم. في حال الطوارئ، توجّه إلى أقرب قسم طوارئ.",
+    },
+    ku: {
+      metaTitle: "فتقی ناوپەنچک و گەرانەوەی ترشەلۆکی گەدە — نیشانەکان و چارەسەر",
+      metaDescription:
+        "فتقی ناوپەنچک رێگا دەدات گەدەکە سەرەوە بچێت و ترشە بگەڕێتەوە بۆ ناو دەم. نیشانەکان، کاتێک دەرمانەکەسە، و کاتێک نەشتەرگەری رێگایەکی باشترە — لە کلینیکی د. هەرمان لە هەولێر.",
+      title: "فتقی ناوپەنچک و گەرانەوەی ترشەلۆکی گەدە — کەی دەبێتە پرسیاری نەشتەرگەری؟",
+      dek: "ترشێتی لە دەمدا کە بە دەرمانی ترشەش داناگرێتەوە ئاسایییە — و بۆ کۆمەڵێکی دیاریکراو، نەشتەرگەرییەکی بچووک بە نازوور کارەکە دەگۆڕێت.",
+      sections: [
+        {
+          h2: "ناوەوە چی روودەدات",
+          paras: [
+            "ناوپەنچکە ماسولکەی هەناسەدانە کە سینگ لە سک جیا دەکات؛ دەرگای خواردن لە کونێکی سروشتی لێدەبەزێت. لە فتقی ناوپەنچکدا — یان بە ناوی تر «فتقی دەرچەوانەی گەدە» — ئەو کونە فراوانتر دەبێت و بەشێک لە گەدە سەرەوە دەچێتە ناو سینگ.",
+            "ئەنجام: دەرگایەک کە بە باشی داناگرێتەوە — ترشە دەگەڕێتەوە بۆ ناو دەم و ترشێتی لە دەمدا، گەڕانەوەی خواردن، و هەندێک جار تووکە یان پریشانی خەو دروست دەکات. جۆری لێدانی باوترینە؛ جۆری تر کەمترە بەڵام زیاتر پێویستی بە نەشتەرگەری هەیە.",
+          ],
+        },
+        {
+          h2: "کاتێک دەرمان و رەفتارەکان بەسە",
+          paras: [
+            "زۆربەی خەڵکی بەبێ نەشتەرگەری دەستپێدەکەن: خواردنی کەمتر و نەک دوای کاتی خەو، بەرزکردنەوەی سەری نۆ، کەمکردنەوەی کێش کاتێک گونجاو بێت، و دەرمانی کەمکەرەوەی ترشە. ئەندۆسکۆپی زۆرجار بەشێکە لە پشکنین بۆ سەیرکردنەوەی پەردهی دەم و قەبارەی فتقەکە.",
+            "نەشتەرگەری رێگای کورتکراوەیەکی دەوری رەفتارەکان نییە — کاتێک پێشنیار دەکرێت کە لەەندەکە خۆی کێشەکەیە.",
+          ],
+        },
+        {
+          h2: "کەی نەشتەرگەری رێگایەکی باشترە",
+          paras: [
+            "بیر لە سەردانی نەشتەرگەر بکەوە کاتێک فتقێکی گەورە یان دەرچەوانەی هەبێت، گەڕانەوەی خواردن بەردەوام بمێنێتەوە سەرەوەی دەرمانی دروست، سەختی دەرەکردن هەبێت، کەمی خوێن یان خوێنەکە لە گەدەوە بێت، یان گەرانەوەی ترشەلۆکی گەدە هەناسەدان یان خەو لەبیر بکات سەرەوەی چارەسەر.",
+            "نەشتەرگەرییەکە کونەکە دەگاتەوە و دەرگاکە دەگەڕێنێتەوە (فندۆپلیکەیشن)، زۆرجار بە نازوور (لاپرۆسکۆپ). کونەکە زۆرجار بە دوور دەگیرێتەوە و مێش (شەبەکە) تەنها لە دۆخە تایبەتەکاندا بەکاردێت. زۆربەی خەڵکی یەک یان دوو رۆژ دەچنە ماڵەوە و بە خێرایی بەسەر جوڵەی سووک دەکەون — و چەند دەرمانی ترشەکە کەم دەکرێتەوە لە شوێنکەوتندا دیار دەبێت.",
+          ],
+        },
+      ],
+      faqs: [
+        {
+          q: "ئایا هەموو فتقی ناوپەنچک پێویستی بە نەشتەرگەرییە؟",
+          a: "نەخێر. زۆریان بچووکن و بە رەفتار و دەرمان دەکرێن. نەشتەرگەری پێشنیار دەکرێت کاتێک فتقەکە گەورە یان نائاسایی بێت، یان نیشانەکان سەرەوەی چارەسەری دروست بەردەوام بن.",
+        },
+        {
+          q: "نەشتەرگەرییەکە نازوورە یان کراوە؟",
+          a: "زۆرجار نازوور (لاپرۆسکۆپ). چاککردنەوەکە و گەڕاندنەوەی دەرگا لە رێگای کونی بچووکەوە ئەنجام دەدرێت؛ نەشتەرگەری کراوە بۆ دیارکردنی نائاسایی یان نەشتەرگەری پێشوو کە نازوور رێگری دەکات.",
+        },
+        {
+          q: "ئایا لە دەرمانی ترشە دەکەمەوە؟",
+          a: "زۆربەی خەڵکی دەرمانەکە زۆر کەم دەکەنەوە دوای چاککردنەوەیەکی باش، بەڵام بەڵێنی گشتی راستەقینە نییە. پلانی دەرمان لە شوێنکەوتندا دووبارە سەیر دەکرێت.",
+        },
+      ],
+      guideLinks: ["hiatal-hernia"],
+      ctaTitle: "ترشێتی بەردەوام شایانی وەڵامێکی راستە",
+      ctaBody:
+        "کلینیک شەممە تا چوارشەممە، ٤:٠٠–٧:٣٠ ئێوارە بە کاتی عێراق، لە نەخۆشخانەی تایبەتی CMC رێگای کۆیە، هەولێر نەخۆش وەردەگرێت. لیستی دەرمانەکانت و هەر راپۆرتێک بهێنە.",
+      disclaimer:
+        "ئەم وتارە رێنمایییە و جێگای چاوپێکەوتنی کەسی ناکات و دیاریکەر ناساز ناکات. بڕیاری کەسی لە کاتی هەڵسەنگاندندا دەکرێت. لە دۆخی داروخانەییەوە، بڕۆ بۆ نزیکترین بەشی داروخانە.",
+    },
+  },
+  // ── C14 · diet after bariatric surgery ──
+  {
+    slug: "diet-after-bariatric-surgery",
+    publishedOn: "2026-12-15",
+    service: "bariatric",
+    en: {
+      metaTitle: "Diet After Bariatric Surgery: Stages and the Rules That Last",
+      metaDescription:
+        "The weeks after weight-loss surgery follow a staged diet — and the habits that last matter more than any single rule. Protein, vitamins, and how to eat well — from Dr. Harman's practice in Erbil.",
+      title: "Diet after bariatric surgery — stages, rules, and the long game",
+      dek: "The operation changes the anatomy; the diet is what turns it into a lasting result. Here is how the weeks unfold.",
+      sections: [
+        {
+          h2: "The first weeks",
+          paras: [
+            "Every programme stages the diet: clear liquids first, then full liquids, then purée, then soft food, and finally regular textures — usually over four to six weeks. Sips, not gulps; no straws; stop at the first sign of fullness. The stages protect the healing while new habits form.",
+            "Your discharge plan is specific to your operation and your progress — follow it rather than a generic internet schedule.",
+          ],
+        },
+        {
+          h2: "The rules that last",
+          paras: [
+            "Protein comes first at every meal, for life. Vitamins and minerals are daily — blood tests at follow-up keep the plan honest. Drink between meals rather than with them, eat slowly, and chew thoroughly.",
+            "Sugar-heavy foods and drinks can cause dumping: sweating, dizziness, and cramps soon after eating. Alcohol is absorbed differently after these operations — treat it with respect. These rules are not temporary; they are the operation's long-term partner.",
+          ],
+        },
+        {
+          h2: "When it goes off track",
+          paras: [
+            "Persistent vomiting, inability to drink, or pain after eating means contact with the clinic promptly — most early problems are simple when caught early.",
+            "Weight regain months or years later is common enough to plan for, not to be ashamed of: dietitian review, protein and habit reset, and a look at medications and anatomy usually put things back on course. Support is part of the programme, not a failure of it.",
+          ],
+        },
+      ],
+      faqs: [
+        {
+          q: "How much protein should I eat?",
+          a: "The target is set by your team for your operation and body — but the durable rule is simpler: protein first at every meal. Your dietitian turns the rule into numbers at follow-up.",
+        },
+        {
+          q: "Are the vitamins really for life?",
+          a: "Yes. These operations change absorption permanently, so supplements and yearly blood tests are part of the treatment — the same way glasses are part of seeing clearly.",
+        },
+        {
+          q: "What happens if I eat something sweet?",
+          a: "Many people get dumping symptoms — sweating, dizziness, cramps — after sugar-heavy foods. It is uncomfortable rather than dangerous, and it is also the body's way of teaching the new limits.",
+        },
+      ],
+      guideLinks: ["bariatric"],
+      ctaTitle: "The diet is half the operation",
+      ctaBody:
+        "The clinic sees patients Saturday to Wednesday, 16:00–19:30 (Iraq time), at CMC Private Hospital, Koya Street, Erbil. Bring your medication list and any reports.",
+      disclaimer:
+        "This article is educational and does not replace a personal consultation or establish a diagnosis. Individual decisions are made at assessment. In an emergency, go to the nearest emergency department.",
+    },
+    ar: {
+      metaTitle: "النظام الغذائي بعد جراحة السمنة: المراحل والقواعد الدائمة",
+      metaDescription:
+        "أسابيع بعد جراحة إنقاص الوزن تتبع نظاماً غذائياً على مراحل — والعادات التي تدوم أهم من أي قاعدة واحدة. البروتين، الفيتامينات، وكيف تأكل جيداً — من عيادة د. هرمان في أربيل.",
+      title: "النظام الغذائي بعد جراحة السمنة — مراحل، قواعد، ولعبة طويلة",
+      dek: "العملية تغيّر التشريح؛ والنظام الغذائي هو ما يحوّلها إلى نتيجة دائمة. هكذا تمضي الأسابيع.",
+      sections: [
+        {
+          h2: "الأسابيع الأولى",
+          paras: [
+            "كل برنامج يقسم النظام إلى مراحل: سوائل صافية أولاً، ثم سوائل كاملة، ثم مهروس، ثم طعام طري، وأخيراً القوام المعتاد — عادةً خلال أربعة إلى ستة أسابيع. رشفات لا جرعات؛ بلا قش؛ وتوقف عند أول شبع. المراحل تحمي الالتئام بينما تتشكّل العادات الجديدة.",
+            "خطة الخروج خاصة بعملك وتقدمك — اتبعها لا جدولاً عاماً من الإنترنت.",
+          ],
+        },
+        {
+          h2: "القواعد التي تدوم",
+          paras: [
+            "البروتين أولاً في كل وجبة، مدى الحياة. الفيتامينات والمعادن يومية — والتحاليل عند المتابعة تبقي الخطة صادقة. اشرب بين الوجبات لا معها، وكَل ببطء وبمضغ جيد.",
+            "الأطعمة والمشروبات الغنية بالسكر قد تسبب الهبوط (ال dumping): تعرق، دوخة، وتشنجات قريباً بعد الأكل. الكحول يُمتص بشكل مختلف بعد هذه العمليات — تعامل معه باحترام. هذه القواعد ليست مؤقتة؛ إنها شريك العملية طويل الأمد.",
+          ],
+        },
+        {
+          h2: "عندما تتعثر الأمور",
+          paras: [
+            "القيء المستمر، أو العجز عن الشرب، أو الألم بعد الأكل يعني تواصلاً سريعاً مع العيادة — أغلب المشاكل المبكرة بسيطة إذا أُخذت مبكراً.",
+            "استرجاع الوزن بعد أشهر أو سنوات شائع بما يكفي للتخطيط له لا للخجل منه: مراجعة أخصائي التغذية، إعادة ضبط البروتين والعادات، ونظرة على الأدوية والتشريح — دعم جزء من البرنامج لا فشل فيه.",
+          ],
+        },
+      ],
+      faqs: [
+        {
+          q: "كم بروتين آكل؟",
+          a: "الهدف يحدده فريقك لعملك وجسمك — لكن القاعدة الدائمة أبسط: البروتين أولاً في كل وجبة. أخصائي التغذية يحوّل القاعدة إلى أرقام عند المتابعة.",
+        },
+        {
+          q: "هل الفيتامينات فعلاً مدى الحياة؟",
+          a: "نعم. هذه العمليات تغيّر الامتصاص بشكل دائم، فالكملات والتحاليل السنوية جزء من العلاج — كالنظارات جزء من الرؤية الواضحة.",
+        },
+        {
+          q: "ماذا لو أكلت شيئاً حلواً؟",
+          a: "كثير من المرضى يحصلون على أعراض الهبوط — تعرق، دوخة، تشنجات — بعد الأطعمة الغنية بالسكر. إنه مزعج أكثر منه خطير، وهو أيضاً طريقة الجسم لتعليم الحدود الجديدة.",
+        },
+      ],
+      guideLinks: ["bariatric"],
+      ctaTitle: "النظام الغذائي نصف العملية",
+      ctaBody:
+        "العيادة تستقبل المرضى السبت إلى الأربعاء، 16:00–19:30 بتوقيت العراق، في مستشفى CMC الخاص، شارع كويه، أربيل. أحضر قائمة أدويك وأي تقارير.",
+      disclaimer:
+        "هذا المقال تعليمي ولا يحل محل استشارة شخصية ولا يُنشئ تشخيصاً. تُتخذ القرارات الفردية عند التقييم. في حال الطوارئ، توجّه إلى أقرب قسم طوارئ.",
+    },
+    ku: {
+      metaTitle: "رێژخواردن دوای نەشتەرگەری گاژە — قۆناغەکان و یاساکانی درێژخایەن",
+      metaDescription:
+        "هەفتەکانی دوای نەشتەرگەری کەمکردنەوەی کێش شوێنی رێژخواردنێکی قۆناغ بە قۆناغ دەکەون — و ئەو رەفتارانەی بەردەوام دەکەیت زیاتر لە هەر یاسایەک گرنگن. پڕۆتین، ڤیتامین، و چۆن باش بخۆیت — لە کلینیکی د. هەرمان لە هەولێر.",
+      title: "رێژخواردن دوای نەشتەرگەری گاژە — قۆناغەکان و یاساکانی درێژخایەن",
+      dek: "نەشتەرگەرییەکە لەەندەکەت دەگۆڕێت؛ ئەو رێژخواردنەیە کە بەردەوام دەکەیت ئەنجامەکە بەردەوام دەکاتەوە. ئەوە چۆن هەفتەکان دەپچن.",
+      sections: [
+        {
+          h2: "هەفتەکانی یەکەم",
+          paras: [
+            "هەموو پرۆگرامێک رێژخواردنەکە بە قۆناغ دەدات: سەرەتا خواردنەوەی روون (ئاو و شەربەتی سووک)، پاشان خواردنەوەی تەواو، پاشان هەڵکەندراو، پاشان نەرم، و لە کۆتاییدا خواردنی ئاسایی — زۆرجار لە ماوەی چوار تا شەش هەفتەدا. وەک رزگە نەک وەک کوتە؛ بەبێ نی؛ و لە یەکەم هەستی پڕ بووندا بوەستە. ئەو قۆناغانە چاکبوونەوەکە پاراست دەکەن کاتێک رەفتاری نوێ دەدرێت.",
+            "پلانی دەرچوونەکەت تایبەتە بە نەشتەرگەرییەکەت و پێشکەوتنەکەت — شوێنی بکە، نەک پلانێکی گشتیی ئێنتەرنێت.",
+          ],
+        },
+        {
+          h2: "یاساکانی درێژخایەن",
+          paras: [
+            "پڕۆتین لە یەکەمی هەر خواردنێکدایە، بۆ هەمیشە. ڤیتامین و کانزا رۆژانەن — پشکنینی خوێن لە شوێنکەوتندا پلانەکە راستەقینە دەهێڵتەوە. ئاو لە نێوان خواردنەکان بنۆشە نەک لەگەڵیان، بە هێواشی بخۆ و بە باشی بچەشنە.",
+            "خواردن و خواردنەوەی پڕ لە شەکر دەتوانێت دەرچوون دروست بکات: خۆزی، سەرگێژی، و ئاگری چەماوەی لە دوای خواردن. مادەی سەرکەوتوو جیاواز دەوێنرێت دوای ئەم نەشتەرگەرییانە — بە رێزی لەگەڵیدا بکەوە. ئەم یاسانە کاتی نییەن؛ هاوبەشی نەشتەرگەرییەکەن بۆ ماوەی درێژ.",
+          ],
+        },
+        {
+          h2: "کاتێک شت لە رێ دەکەوێت",
+          paras: [
+            "رشانەوەی بەردەوام، نەتوانین خواردنەوە، یان ئاگر دوای خواردن واتای پەیوەندی خێرا بە کلینیکە — زۆربەی کێشەکانی سەرەتا ئاسایین کاتێک زوو بگیرێنەوە.",
+            "گەڕانەوەی کێش چەند مانگێک یان ساڵێک دوای کار زۆرتر لەوەیە کە بۆی پلان بکەیت، نەک بۆ شەرم: سەردانی پسپۆری خۆراک، رێکخستنەوەی پڕۆتین و رەفتار، و سەیرکردنی دەرمان و لەەندەکە زۆرجار شتەکان دەگەڕێنێتەوە بۆ رێگا. پاڵپشتی بەشێکە لە پرۆگرامەکە، نەک شکستی.",
+          ],
+        },
+      ],
+      faqs: [
+        {
+          q: "چەند پڕۆتین بخۆم؟",
+          a: "ئامانجەکە بەپێی تیمەکەت بۆ نەشتەرگەرییەکەت و لەشەکەت دیار دەکرێت — بەڵام یاسای بەردەوامەکە هێنەشترە: پڕۆتین لە یەکەمی هەر خواردنێک. پسپۆری خۆراکەکە یاساکە دەیگۆڕێت بۆ ژمارە لە شوێنکەوتندا.",
+        },
+        {
+          q: "ئایا ڤیتامینەکان بەڕاستی بۆ هەمیشەن؟",
+          a: "بەڵێ. ئەم نەشتەرگەرییانە وەرگرتن بە شێوەیەکی بەردەوام دەگۆڕن، بۆیە تەواوکەرەوەکان و تاقیکردنەوەی ساڵانەی خوێن بەشێکن لە چارەسەر — وەک چاوی لێکراو بەشێکە لە بینینی روون.",
+        },
+        {
+          q: "ئەگەر شتێکی شیرین بخۆم چی روودەدات؟",
+          a: "زۆربەی خەڵکی نیشانەکانی دەرچوون دەبینن — خۆزی، سەرگێژی، ئاگری چەماوە — دوای خواردنی پڕ لە شەکر. ناخۆشە بەڵام نەک ترسناک، و هەروەها شێوازی لەشە بۆ فێرکردنی ئەو سنوورانەی نوێیە.",
+        },
+      ],
+      guideLinks: ["bariatric"],
+      ctaTitle: "رێژخواردن نیوەی نەشتەرگەرییەکەیە",
+      ctaBody:
+        "کلینیک شەممە تا چوارشەممە، ٤:٠٠–٧:٣٠ ئێوارە بە کاتی عێراق، لە نەخۆشخانەی تایبەتی CMC رێگای کۆیە، هەولێر نەخۆش وەردەگرێت. لیستی دەرمانەکانت و هەر راپۆرتێک بهێنە.",
+      disclaimer:
+        "ئەم وتارە رێنمایییە و جێگای چاوپێکەوتنی کەسی ناکات و دیاریکەر ناساز ناکات. بڕیاری کەسی لە کاتی هەڵسەنگاندندا دەکرێت. لە دۆخی داروخانەییەوە، بڕۆ بۆ نزیکترین بەشی داروخانە.",
+    },
+  },
+  // ── C15 · rectal bleeding ──
+  {
+    slug: "rectal-bleeding-when-to-worry",
+    publishedOn: "2026-12-15",
+    service: "colorectal",
+    en: {
+      metaTitle: "Rectal Bleeding: Causes, and When It Needs a Surgeon",
+      metaDescription:
+        "Blood on the paper is usually piles or a fissure — but the pattern tells which it is, and some patterns need a proper look. From Dr. Harman's colorectal practice in Erbil.",
+      title: "Rectal bleeding — what the pattern tells us",
+      dek: "Bright red on the paper, blood in the bowl, or dark stools — where the blood is and what it looks like narrows the cause fast.",
+      sections: [
+        {
+          h2: "The usual causes",
+          paras: [
+            "Most rectal bleeding is benign: piles (haemorrhoids) usually bleed bright red without much pain; an anal fissure bleeds less but hurts sharply; polyps and inflammation of the colon can bleed too. Blood only on the paper behaves differently from blood mixed into the stool — and dark, tarry stools point to bleeding higher up.",
+            "The colorectal exam covers this whole map: piles, fissure, fistula, pilonidal disease, and the colon above — and the pattern of the bleeding is the first clue to which it is.",
+          ],
+        },
+        {
+          h2: "When it needs a proper look",
+          paras: [
+            "Get it checked — not assumed — when bleeding recurs, when bowel habits change, when there is weight loss or anaemia, when there is a family history of colon cancer, or simply when you are past 40–45 and it has never been assessed. A short clinic visit and, where indicated, a colonoscopy answer the question properly.",
+            "'It is probably piles' is fine once; as a permanent assumption it is how problems get missed.",
+          ],
+        },
+        {
+          h2: "The emergency pattern",
+          paras: [
+            "Go to the emergency department now for: heavy bleeding, black tarry stools, fainting or severe dizziness, pain with fever and swelling near the anus, or a hard lump that appears at the anus. Several of these are measured in hours.",
+            "Bring what you can describe: when it started, what the blood looks like, and any medicines — blood thinners especially.",
+          ],
+        },
+      ],
+      faqs: [
+        {
+          q: "Is bright red blood always piles?",
+          a: "Usually, but not always — fissures, polyps and colitis bleed bright red too. The pattern (pain, timing, surface vs mixed) and an exam tell them apart.",
+        },
+        {
+          q: "Do I need a colonoscopy for every bleed?",
+          a: "No — a first bright bleed in a young person with clear piles often needs only an exam. Recurrent bleeding, age over 40–45, changed habits or anaemia tip the balance toward a colonoscopy.",
+        },
+        {
+          q: "What happens at the visit?",
+          a: "A focused history, an exam of the anal area, and often a simple look inside — then a plan: treatment for piles or fissure, or a scope to check the colon. Most visits end with a clear answer.",
+        },
+      ],
+      guideLinks: ["colorectal"],
+      ctaTitle: "Bleeding always deserves an explanation",
+      ctaBody:
+        "The clinic sees patients Saturday to Wednesday, 16:00–19:30 (Iraq time), at CMC Private Hospital, Koya Street, Erbil. Bring your medication list and any reports.",
+      disclaimer:
+        "This article is educational and does not replace a personal consultation or establish a diagnosis. Individual decisions are made at assessment. In an emergency, go to the nearest emergency department.",
+    },
+    ar: {
+      metaTitle: "نزيف المستقيم: الأسباب، ومتى يحتاج جراحاً",
+      metaDescription:
+        "الدم على الورق عادةً بواسير أو شقاق — لكن النمط يحدد أيهما، وبعض الأنماط تحتاج فحصاً حقيقياً. من عيادة د. هرمان للأمراض القولونية في أربيل.",
+      title: "نزيف المستقيم — ما الذي يخبرنا به النمط",
+      dek: "دم أحمر ساطع على الورق، دم في المرحاض، أو براز داكن — أين الدم وكيف يبدو يضيّق السبب بسرعة.",
+      sections: [
+        {
+          h2: "الأسباب المعتادة",
+          paras: [
+            "أغلب نزيف المستقيم حميد: البواسير تنزف أحمر ساطع دون ألم كبير؛ الشقاق الشرجي ينزف أقل لكنه يؤلم حاداً؛ السلائل والتهاب القولون قد ينزفان أيضاً. الدم على سطح البراز يختلف عن الدم المختلط به — والبراز الداكن القاري يشير إلى نزيف أعلى.",
+            "الفحص القولوني الشرجي يغطي هذه الخريطة كلها: البواسير، الشقاق، الناسور، المرض الشعرية، والقولون أعلاه — ونمط النزيف هو الدليل الأول.",
+          ],
+        },
+        {
+          h2: "متى يحتاج فحصاً حقيقياً",
+          paras: [
+            "افحصه — لا تفترض — عندما يتكرر النزيف، أو تتغير عادات التبرز، أو يظهر فقدان وزن أو فقر دم، أو يوجد تاريخ عائلي لسرطان القولون، أو ببساطة عندما تجاوزت 40–45 ولم يُقيَّم قط. زيارة قصيرة وتنظير القولون عند الإشارة يجيبان بوضوح.",
+            "«غالباً بواسير» مقبول مرة؛ كافتراض دائم هكذا تُفوَّت المشاكل.",
+          ],
+        },
+        {
+          h2: "نمط الطوارئ",
+          paras: [
+            "توجّه إلى قسم الطوارئ الآن عند: نزيف حاد، براز داكن قاري، إغماء أو دوخة شديدة، ألم مع حمى وتورم قرب الشرج، أو كتلة صلبة تظهر عند الشرج. عديدة منها تُقاس بالساعات.",
+            "أحضر ما تستطيع وصفه: متى بدأ، كيف يبدو الدم، وأي أدوية — مميعات الدم تحديداً.",
+          ],
+        },
+      ],
+      faqs: [
+        {
+          q: "هل الدم الأحمر الساطع دائماً بواسير؟",
+          a: "عادةً نعم، لكن ليس دائماً — الشقاق والسلائل والتهاب القولون ينزفون أحمر ساطع أيضاً. النمط (الألم، التوقيت، سطحي أم مختلط) والفحص يفصلان بينها.",
+        },
+        {
+          q: "هل أحتاج تنظير قولون لكل نزيف؟",
+          a: "لا — أول نزيف أحمر ساطع لشخص شاب مع بواسير واضحة غالباً يحتاج فحصاً فقط. التكرار، أو تجاوز 40–45، أو تغير العادات أو فقر الدم يميلان الكفة نحو التنظير.",
+        },
+        {
+          q: "ماذا يحدث في الزيارة؟",
+          a: "تاريخ مركّز، فحص للمنطقة الشرجية، وغالباً نظرة بسيطة إلى الداخل — ثم خطة: علاج للبواسير أو الشقاق، أو تنظير لفحص القولون. أغلب الزيارات تنتهي بإجابة واضحة.",
+        },
+      ],
+      guideLinks: ["colorectal"],
+      ctaTitle: "النزيف يستحق تفسيراً دائماً",
+      ctaBody:
+        "العيادة تستقبل المرضى السبت إلى الأربعاء، 16:00–19:30 بتوقيت العراق، في مستشفى CMC الخاص، شارع كويه، أربيل. أحضر قائمة أدويك وأي تقارير.",
+      disclaimer:
+        "هذا المقال تعليمي ولا يحل محل استشارة شخصية ولا يُنشئ تشخيصاً. تُتخذ القرارات الفردية عند التقييم. في حال الطوارئ، توجّه إلى أقرب قسم طوارئ.",
+    },
+    ku: {
+      metaTitle: "خوێن لە کۆم و رێکە — هۆکارەکان و کاتی سەردانی نەشتەرگەر",
+      metaDescription:
+        "خوێن لەسەر کاغەز زۆرجار مایەسیری یان شەقبووونی کۆمە — بەڵام شێوازەکە دیاری دەکات کامییە، و هەندێک شێواز پێویستیان بە سەیرکردنەوەی راستە. لە بەشی کۆم و رێکەی د. هەرمان لە هەولێر.",
+      title: "خوێن لە کۆم و رێکە — ئەو شێوازەی نیشانەکە دەیبڵێت",
+      dek: "خوێنی سووری تازە لەسەر کاغەز، خوێن لە ناو تەرازوو، یان پیسایی رەنگ تۆخ — شوێن و شێوازی خوێنەکە هۆکارەکە بە خێرایی دەدایە نێوان.",
+      sections: [
+        {
+          h2: "هۆکارە ئاساییەکان",
+          paras: [
+            "زۆربەی خوێنی کۆم و رێکە سەلامەتییە: مایەسیری (خوێنڕەکەن) زۆرجار خوێنی سووری تازە دەدات بەبێ ئاگری زۆر؛ شەقبووونی کۆم کەمتر خوێن دەدات بەڵام بە توندی ئاگر دەکات؛ پۆلیپ و هەوکردنی کۆڵۆنیش دەتوانن خوێن بدەن. خوێنی سەرەوەی پیسایی جیاوازە لە خوێنەکەی تێکەڵی پیساییدایە — و پیسایی رەنگ تۆخ نیشانەی خوێنەکەی لە سەرەوەیە.",
+            "پشکنینی کۆم و رێکە ئەم نەخۆشییانە هەمووی دەگرێتەوە: مایەسیری، شەقبووونی کۆم، ناسور، کیسەی مووینە (ناسور)، و کۆڵۆنی سەرەوە — و شێوازی خوێنەکە یەکەم ئاماژەیە بۆ ئەوەی کامییە.",
+          ],
+        },
+        {
+          h2: "کاتێک پێویستی بە سەیرکردنەوەی راستە",
+          paras: [
+            "سەیری بکەوە — مەپێشبێتەوە — کاتێک خوێنەکە دووبارە دەبێتەوە، شێوازی پیساییکردن بگۆڕێت، کێشی بەردەوام یان کەمی خوێن هەبێت، مێژووی خێزان بۆ شێرپەنجەی کۆڵۆن هەبێت، یان تەنها لە ٤٠–٤٥ تێپەڕیوت و هەرگیز هەڵسەنگاندن نەکراوە. سەردانێکی کورت و، کاتێک ئاماژە بێت، کۆلۆنۆسکۆپی وەڵامەکە بە روونی دەدەنەوە.",
+            "«لەوانەیە مایەسیری بێت» یەک جار باشە؛ وەک بیرکردنەوەی هەمیشەیی ئەو شێوازەیە کە کێشەکان لەدەست دەچن.",
+          ],
+        },
+        {
+          h2: "شێوازی داروخانەیی",
+          paras: [
+            "ئێستا بڕۆ بۆ بەشی فریاکەوتنی بۆ: خوێنبەربوونی زۆر، پیسایی رەنگ تۆخ، بێهۆشبوون یان سەرگێژی توند، ئاگر لەگەڵ تا و وەرمکردن لە دەوروبەری کۆم، یان گرێیەکی رەق کە لە کۆم دەردەکەوێت. زۆربەی ئەمانە بە کاتژمێر دیار دەکرێن.",
+            "ئەوە ببهێنە کە دەتوانیت باسی بکەیت: کەی دەستی پێکرد، خوێنەکە چۆن دیارە، و هەر دەرمانێک — بەتایبەتی تەنککەرەوەکانی خوێن.",
+          ],
+        },
+      ],
+      faqs: [
+        {
+          q: "ئایا خوێنی سووری تازە هەمیشە مایەسیرییە؟",
+          a: "زۆرجار بەڵێ، بەڵام نەک هەمیشە — شەقبووونی کۆم، پۆلیپ و هەوکردنی کۆڵۆنیش خوێنی سووری تازە دەدەن. شێوازەکە (ئاگر، کات، سەرەوەی یان تێکەڵ) و پشکنین جیایان دەکەنەوە.",
+        },
+        {
+          q: "ئایا بۆ هەموو خوێنێک پێویستم بە کۆلۆنۆسکۆپییە؟",
+          a: "نەخێر — یەکەم خوێنی سووری تازەی گەنجێک لەگەڵ مایەسیریی روون زۆرجار تەنها پشکنینی دەوێت. دووبارەبوونەوە، تێپەڕینی ٤٠–٤٥، گۆڕانی رەفتار یان کەمی خوێن کەفەکە بەرەو کۆلۆنۆسکۆپی دەخات.",
+        },
+        {
+          q: "لە سەردانەکەدا چی روودەدات؟",
+          a: "مێژوویەکی تیڕ، پشکنینی ناوچەی کۆم، و زۆرجار سەیرکردنەوەیەکی سادە لە ناوەوە — پاشان پلانێک: چارەسەری مایەسیری یان شەقبووون، یان سەیرکردنەوە بۆ پشکنینی کۆڵۆن. زۆربەی سەردانەکان بە وەڵامێکی روون کۆتایی دەهێنن.",
+        },
+      ],
+      guideLinks: ["colorectal"],
+      ctaTitle: "خوێن هەمیشە شایانی روونکردنەوەیە",
       ctaBody:
         "کلینیک شەممە تا چوارشەممە، ٤:٠٠–٧:٣٠ ئێوارە بە کاتی عێراق، لە نەخۆشخانەی تایبەتی CMC رێگای کۆیە، هەولێر نەخۆش وەردەگرێت. لیستی دەرمانەکانت و هەر راپۆرتێک بهێنە.",
       disclaimer:
