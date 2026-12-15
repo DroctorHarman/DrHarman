@@ -12,16 +12,16 @@ below and the review process.
 
 | Concept | ✅ USE (approved) | ❌ NEVER USE | Approved | Notes |
 |---|---|---|---|---|
-| Ultrasound (imaging) | **سۆنار** | ئەڵتڕاساوند · ئەلتراساوند · الترا ساوند · any "ultrasound" transliteration | 2026-12-13 | Natural clinic Kurdish. Suffixes attach normally: سۆنارێکدا · سۆناری · ڕاپۆرتی سۆنار · سۆنارەکەت · سۆنارت |
+| Ultrasound (imaging) | **سۆنار** | ئەڵتڕاساوند · ئەلتراساوند · الترا ساوند · any "ultrasound" transliteration | 2026-12-13 | Natural clinic Kurdish. Suffixes attach normally: سۆنارێکدا · سۆناری · راپۆرتی سۆنار · سۆنارەکەت · سۆنارت |
 | "Save this post" (social CTA) | **هەلیگرە لای خۆت** ("keep it with yourself") | پاشەکەوت بکە · پاشەکەوتی بکە · خۆی پاشەکەوت بکە | 2026-12-13 | Fixed imperative CTA — use verbatim, don't re-inflect |
 | "Save/share this post" combined CTA | **هەلیگرە لای خۆت یان بینێرە بۆ کەسێکی خێزانەکەت** | ئەم پۆستە پاشەکەوت بکە یان بینێرە… | 2026-12-13 | Carousel-1 slide 5, regenerated |
 | "Keep this post…" (gerund sentence) | **ئەم پۆستە هەلیگرە لای خۆت — …** | پاشەکەوتکردنی ئەم پۆستە… | 2026-12-13 | Carousel-2 slide 5, regenerated |
 | "Keeping results after surgery" | **ئەنجامەکانی پاش نەشتەرگەری، لای خۆت هەلیگرە** | پاشەکەوت · پاشەکەوتکردنی (maintenance sense) | 2026-12-13 | Round-2 verbatim; spelling unified to «هەلیگرە» per Dr. Harman (round 7) |
 | Professional title (intro statements) | **د. هەرمان صابر نانەکەلی — پسپۆری نەشتەرگەری گشتی و نەشتەرگەری بە نازوور (لاپرۆسکۆپ) لە هەولێر** | پسپۆڕی باڵای نەشتەرگەری گشتی و لاپاراسکۆپی… (old phrasing, in intro statements) | 2026-12-13 | Round-3 verbatim («پسپۆری» plain ر; «نەشتەرگەری بە نازوور (لاپرۆسکۆپ)»). Badge lists / passing mentions unchanged per "the rest is okay" |
 | Credential line (intro statements) | **پزیشکی پسپۆری نەشتەرگەری، خاوەن بۆردی عێراقی (FICMS-GS)، و هاوەڵی کۆلێژی نێودەوڵەتی نەشتەرگەران (FICS)** | نەشتەرگەری خاوەنی بۆردی عێراقی… (old opening) | 2026-12-13 | Round-3 verbatim. He typed «FICMS - GS»; kept **FICMS-GS** (the form in the endorsed design + all credential records) — one tap to switch |
-| Colorectal/anal service card — title | **چارەسەری کێشەکانی کۆم و رێکە، بە شێوازی ئاسایی و بە لەیزەر** | چارەسەری ڕیخۆڵەی کۆتایی بە لەیزەر | 2026-12-13 | Round-4 verbatim |
+| Colorectal/anal service card — title | **چارەسەری کێشەکانی کۆم و رێکە، بە شێوازی ئاسایی و بە لەیزەر** | چارەسەری ریخۆڵەی کۆتایی بە لەیزەر | 2026-12-13 | Round-4 verbatim |
 | Colorectal/anal service card — conditions | **مایەسیری، ناسور، درزی کۆم، شەقبووونی کۆم، کیسەی مووینە (ناسور)، بە شێوازی نەشتەرگەری ئاسایه و بە لەیزەر** | بەواسیر، ناسوور، درزی قوون و کیسەی مووینە بە لەیزەر. | 2026-12-13 | Round-4 verbatim. Clinical terms: **مایەسیری** = piles/hemorrhoids (in copy; «بەواسیر» = SEO keyword only), **ناسور** = fistula/sinus (his spelling, not ناسوور), **درزی کۆم** — all verbatim. **Round-5 correction:** «شەقبووونی کۆم» = **anal fissure** (NOT anal stenosis — wrong gloss removed from the guide); **تەسکبوونی کۆم** = anal stenosis (his word, for future use). EN/AR render both fissure-words (درزی/شەقبووونی) as "anal fissure" — one tap to differentiate |
-| Transplant fellowship line (KU) | **هاوەل - چاندنی ئەندامەکانی ناو سک** | هاوەڵ · پیچاندنی ئەندامە ڕێکخراوەکانی ناو سک | 2026-12-13 | Round-5 verbatim («هاوەل» plain ل here). FICS lines keep «هاوەڵی» (round-3 verbatim) — spelling variant flagged for one-tap unification |
+| Transplant fellowship line (KU) | **هاوەل - چاندنی ئەندامەکانی ناو سک** | هاوەڵ · پیچاندنی ئەندامە رێکخراوەکانی ناو سک | 2026-12-13 | Round-5 verbatim («هاوەل» plain ل here). FICS lines keep «هاوەڵی» (round-3 verbatim) — spelling variant flagged for one-tap unification |
 | "Fellow" (KU spelling) | **هاوەل** in transplant context; **هاوەڵی** in the FICS credential line (both Dr. Harman's own spellings) | — | 2026-12-13 | Keep each verbatim in its context until he unifies |
 | Gastric banding (service scope) | **Not offered.** Only **band removal** (for complications or failure) — «removal of gastric bands placed elsewhere when they cause complications or fail to work» | any "we do banding" phrasing | 2026-12-13 | Dr. Harman's decision; band-removal FAQ + option line live in the bariatric guide ×3 |
 | MRCS | **Never list** — Dr. Harman does not hold MRCS; ORCID list is the complete authority | MRCS anywhere | 2026-12-13 | Confirmed by Dr. Harman |
@@ -31,7 +31,7 @@ below and the review process.
 | Concept | KU (usage) | AR (MT + review pending) | Status |
 |---|---|---|---|
 | Hernia | فتق («چارەسەری فتق» = his service card, established) | فتق / الفتوق | ✅ established (card) |
-| Inguinal / groin hernia | **فتقی سەرمیزەلان** (Dr. Harman's term; earlier proposal «فتقی ژێر ڕان» superseded) | الفتق الإربي | ✅ **APPROVED round 7** |
+| Inguinal / groin hernia | **فتقی سەرمیزەلان** (Dr. Harman's term; earlier proposal «فتقی ژێر ران» superseded) | الفتق الإربي | ✅ **APPROVED round 7** |
 | Umbilical hernia | فتقی ناوک | الفتق السرّي | ✅ native usage (Kurdish medical press) |
 | Incisional hernia | فتقی نەشتەرگەری | الفتق الندبي | ✅ native usage |
 | Ventral hernia | فتقی سک | فتق جداري/بطني | ✅ native usage |
@@ -160,14 +160,14 @@ Dr. Harman replaced the /gallbladder red-flag list with his exact wording (6 ite
 | 5 | رشانەوەی بەردەوام یان ووشکبونەوە |
 | 6 | بێهۆشبوون، لەخۆچوون، گێژبوون، یان ژانێکی توند کە بۆ پشت بچی. |
 
-**Word notes (his forms):** «رشانەوە» = vomiting (this list; site also uses «پۆرینەوە/بۆڕینەوە/بەهۆڕینەوە» elsewhere — normalize only on his word) · «میزی رەنگ تۆخ» = dark urine (was «میزی ڕەنگتۆخ») · «پیسایی رەنگ کال» = clay-coloured pale stools (was «کاکڵی زۆر کاڵ ڕەنگ») · «ووشکبونەوە» = dehydration · «لەخۆچوون، گێژبوون» = confusion, disorientation. Superseded in this list: «بخایەنێت», «بۆڕینەوە لەگەڵ», «هەڵگرتندا» phrasing.
+**Word notes (his forms):** «رشانەوە» = vomiting (this list; site also uses «پۆرینەوە/بۆڕینەوە/بەهۆڕینەوە» elsewhere — normalize only on his word) · «میزی رەنگ تۆخ» = dark urine (was «میزی رەنگتۆخ») · «پیسایی رەنگ کال» = clay-coloured pale stools (was «کاکڵی زۆر کاڵ رەنگ») · «ووشکبونەوە» = dehydration · «لەخۆچوون، گێژبوون» = confusion, disorientation. Superseded in this list: «بخایەنێت», «بۆڕینەوە لەگەڵ», «هەڵگرتندا» phrasing.
 EN/AR mirrors updated for content parity (6 items) — AR = translation (**MT + human review pending**).
 
 ## ✅ ROUND 7 resolutions (2026-12-13, Dr. Harman verbatim — authoritative)
 
 | Concept | Ruling | Applied |
 |---|---|---|
-| Inguinal / groin hernia | **«فتقی سەرمیزەلان»** (his term) — proposal «فتقی ژێر ڕان» superseded | hernia guide KU ×7 sites |
+| Inguinal / groin hernia | **«فتقی سەرمیزەلان»** (his term) — proposal «فتقی ژێر ران» superseded | hernia guide KU ×7 sites |
 | Surgical mesh | **«شەبەکە» یان «مێش» — both are correct** | hernia guide KU (مێش (شەبەکە)) |
 | Keep-verb spelling | **«هەلیگرە» is THE correct one** — «هەلبگرە» superseded | unified everywhere |
 | هاوەل / هاوەڵ (transplant line vs FICS line) | **Both of them are correct** — no unification needed; keep each verbatim in its context | question closed, zero changes |
@@ -189,7 +189,7 @@ EN/AR mirrors updated for content parity (6 items) — AR = translation (**MT + 
    Dr. Harman reviewed and wrote «the rest is okay, and correct» — only the professional
    intro (title + credential line) was corrected (rows 5–6 above, applied everywhere).
    **AR review still pending** — `docs/atlas-md/phase-1/REVIEW-CHECKLIST.md`.
-3. KU intro spelling detail: «پسپۆری» (his spelling, plain ر) vs corpus «پسپۆڕی» (dotted ڕ)
+3. KU intro spelling detail: «پسپۆری» (his spelling, plain ر) vs corpus «پسپۆڕی» (dotted ر)
    in badge lists/qualifications records — kept both contexts as given; one tap to unify.
 
 ## RULE (COMPLIANCE-SENTINEL / TRANSLATION-BRIDGE)
@@ -224,4 +224,15 @@ his corrections are law, applied within one working day.
 | glands | **«رژێنەکان»** | |
 | lymph gland | **«رژێنی لیمفاوی»** | Plural: «رژێنەکانی لیمفاوی». Supersedes «گەڵە جوان(انە)» (retired). |
 | thyroid nodule / thyroid mass | **«گرێی رژێنی دەرەقی»** | Supersedes «کڵکی مروارید» (retired). Consistent with «گرێی مەمک» family. |
-| parathyroid glands | **«رژێنەکانی تەنیشت رژێنی دەرەقی» یان «رژێنەکانی رێکخەری کالسیۆم»** | BOTH correct (his 2026-12-15 ruling). «قاپە ڕەشەکان»/«رژێنەکانی بچووک» retired. |
+| parathyroid glands | **«رژێنەکانی تەنیشت رژێنی دەرەقی» یان «رژێنەکانی رێکخەری کالسیۆم»** | BOTH correct (his 2026-12-15 ruling). «قاپە رەشەکان»/«رژێنەکانی بچووک» retired. |
+
+## ROUND-11 — 2026-12-15 — SPELLING LAW: ر vs ڕ (his grammatical rule — authoritative)
+
+**His verbatim:** "when (ر) is coming at the first letter of any word, its written (ر), never (ڕ), and it's automatically pronouncedated as (ڕ) ... but when it comes at the middle or at the end of the letter, it might be (ر) or (ڕ), accordingly. So **رژێن** is the correct spelling."
+
+**LAW — enforced site-wide:**
+1. Word-initial r is ALWAYS **ر** — never ڕ — even when pronounced heavy (as ڕ). Confirmed example: **«رژێن»** (NOT ڕژێن).
+2. Medial/final r is word-specific — ر or ڕ accordingly (e.g. «بڕۆ»، «پسپۆڕی»، «گەڕانەوە» keep ڕ; «رێکخەری» is plain ر per the term ruling + this law).
+3. Site sweep 2026-12-15: **1,207 word-initial ڕ→ر** across src/ (conditions 420 · blog 296 · specialties 267 · clusters 157 · info-pages 39 · i18n 19 · home-faq 4 · page.tsx 3 · qualifications 1 · SiteClient 1). Examples: ڕێگای→رێگای · ڕێنمایی→رێنمایی · ڕوون→روون · ڕاستەقینە→راستەقینە · ڕۆژ→روژ · ڕێکخراو→رێکخراو · ڕێکخەرەکانی→رێکخەرەکانی (the plural-construct variant the exact-string sweep missed).
+4. The card spelling «ڕژێن» (Guides #8–9 rows) is retained in this glossary only as the documented retired variant — the general law above is the reason it is retired.
+5. Medial/final ڕ unchanged everywhere (بڕۆ · بڕیار · پسپۆڕی · گەڕانەوە · دەگۆڕێت · چاوەڕێ · هەڕەشە ...). One-tap «پسپۆری/پسپۆڕی» remains open — both medial, both lawful spellings until he rules which word is correct.

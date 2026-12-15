@@ -512,7 +512,7 @@ export default function SiteClient({ lang }: { lang: Lang }) {
                   {lang === "ku" ? "تایبەتمەندی" : lang === "ar" ? "الخصوصية" : "Privacy"}
                 </Link>
                 <Link href={`/${lang}/consent`} className="inline-flex min-h-11 items-center underline-offset-4 hover:text-on-dark hover:underline">
-                  {lang === "ku" ? "ڕێژە" : lang === "ar" ? "الموافقة" : "Consent"}
+                  {lang === "ku" ? "رێژە" : lang === "ar" ? "الموافقة" : "Consent"}
                 </Link>
               </div>
               <div className="mt-4 flex flex-wrap gap-2 text-sm">
