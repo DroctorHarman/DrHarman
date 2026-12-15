@@ -3212,4 +3212,199 @@ export const CLUSTERS: BlogPost[] = [
       disclaimer: "ئەم وتارە رێنمایییە و جێگای هەڵسەنگاندنی کەسی ناکات. بڕیاری کەسی لە کاتی چاوپێکەوتندا دەکرێت."
     }
   },
+  {
+    slug: "wound-infection-after-surgery",
+    service: "wounds",
+    publishedOn: "2026-12-15",
+    en: {
+      metaTitle: "Wound Infection After Surgery — Signs & Timing | Dr. Harman Nanekeli",
+      metaDescription: "Redness, heat, discharge, or fever after an operation: the signs of wound infection, the 72-hour rule, and when it is an emergency. Dr. Harman Nanekeli, Erbil.",
+      title: "Wound Infection After Surgery: Know the Signs Early",
+      dek: "Most surgical wounds heal quietly. When they do not, the signs appear on a schedule — and early attention makes treatment simple.",
+      sections: [
+        { h2: "The signs and the clock", paras: ["Wound infection declares itself days 3–7 after surgery: spreading redness around the incision, warmth, swelling, increasing pain rather than decreasing, a discharge that turns cloudy or foul, and fever. Mild redness in the first two days is normal inflammation — the pattern that worsens after day three is the one that means infection. Photograph the wound daily if you are unsure: progression is easier to see in sequence."] },
+        { h2: "What to do", paras: ["Call, do not wait: early infection is often managed with opening a few stitches, draining, dressings, and a course of antibiotics — the wound still heals, sometimes with a wider scar. Keeping the wound clean and dry, following dressing instructions, and controlling sugar if diabetic are the daily work of prevention. Never apply unprescribed creams or powders to a surgical wound."] },
+        { h2: "When it is an emergency", paras: ["Spreading redness beyond the incision with fever, blackening skin, severe pain out of proportion, or pus tracking deep needs same-day surgical review. Infections in patients with diabetes, on immunosuppression, or with obesity deserve lower thresholds for calling — the same signs mean more."] }
+      ],
+      faqs: [
+        { q: "How long does a surgical wound take to heal?", a: "Most settle within 10–14 days with quiet healing: mild redness early is normal. The pattern that worsens after day three is what matters." },
+        { q: "Does a wound infection mean the surgery failed?", a: "No — it is a treatable complication of healing. Early attention keeps it simple; delay is what makes it complex." },
+        { q: "Which signs mean the emergency room now?", a: "Spreading redness with fever, blackening skin, severe disproportionate pain, or deep pus — same-day surgical assessment." }
+      ],
+      guideLinks: ["wounds"],
+      ctaTitle: "A wound that is not healing quietly?",
+      ctaBody: "Same-week review usually keeps it simple — bring a photo taken today and one taken two days ago. Clinic: Saturday–Wednesday 4:00–7:30 PM, CMC Private Hospital, Koya Street, Erbil.",
+      disclaimer: "This article is guidance and does not replace an in-person assessment. Individual decisions are made at consultation."
+    },
+    ar: {
+      metaTitle: "عوى الجرح بعد الجراحة — العلامات والتوقيت | د. هرمان نانەکەلی",
+      metaDescription: "احمرار أو حرارة أو إفرازات أو حمى بعد عملية: علامات عوى الجرح، قاعدة ٧٢ ساعة، ومتى تكون حالة طارئة. د. هرمان نانەکەلی، أربيل.",
+      title: "عوى الجرح بعد الجراحة: اعرف العلامات مبكراً",
+      dek: "معظم الجروح الجراحية تلتئم بهدوء. وعندما لا تلتئم، تظهر العلامات على جدول — والانتباه المبكر يجعل العلاج بسيطاً.",
+      sections: [
+        { h2: "العلامات والساعة", paras: ["عوى الجرح تعلن نفسها في الأيام ٣–٧ بعد الجراحة: احمرار منتشر حول الشق، حرارة، تورم، ألم متزايد بدل أن ينخفض، إفرازات تصبح عكرة أو كريهة الرائحة، وحمى. احمرار خفيف في اليومين الأولين التهاب طبيعي — النمط الذي يزداد سوءاً بعد اليوم الثالث هو ما يعني عوى. صوّر الجرح يومياً إن كنت متردداً: التطور أسهل رؤيته في صور متتابعة."] },
+        { h2: "ماذا تفعل", paras: ["اتصل، لا تنتظر: العوى المبكرة غالباً تُدار بفتح بعض الغرز والصرف وضمادات ودورة مضادات حيوية — الجرح يلتئم أيضاً، أحياناً بندبة أوسع. إبقاء الجرح نظيفاً وجافاً، وتعليمات الضمادات، وضبط السكر عند مرضى السكري هي العمل اليومي للوقاية. لا تضع كريماً أو مسحوقاً غير موصوف على جرح جراحي أبداً."] },
+        { h2: "متى تكون حالة طارئة", paras: ["احمرار منتشر خارج الشق مع حمى، اسوداد الجلد، ألم شديد مفرط، أو قيح يتعمق يحتاج مراجعة جراحية في اليوم نفسه. العدوى عند مرضى السكري أو من يتناولون مثبطات المناعة أو السمنة تستحق عتبة أقل للاتصال — العلامات نفسها تعني أكثر."] }
+      ],
+      faqs: [
+        { q: "كم يستغرق التئام الجرح الجراحي؟", a: "معظمها يستقر خلال ١٠–١٤ يوماً بهدوء: احمرار خفيف مبكراً طبيعي. النمط الذي يزداد بعد اليوم الثالث هو ما يهم." },
+        { q: "هل عوى الجرح تعني فشل الجراحة؟", a: "لا — إنها مضاعفة قابلة للعلاج في التئام. الانتباه المبكر يبقيها بسيطة؛ التأخير هو ما يعقدها." },
+        { q: "ما العلامات التي تعني غرفة الطوارئ الآن؟", a: "احمرار منتشر مع حمى، اسوداد الجلد، ألم شديد مفرط، أو قيح عميق — تقييم جراحي في اليوم نفسه." }
+      ],
+      guideLinks: ["wounds"],
+      ctaTitle: "جرح لا يلتئم بهدوء؟",
+      ctaBody: "مراجعة في الأسبوع نفسه تبقي الأمر بسيطاً عادةً — أحضر صورة اليوم وصورة قبل يومين. العيادة: السبت–الأربعاء ٤:٠٠–٧:٣٠ مساءً، مستشفى CMC الخاص، شارع كويه، أربيل.",
+      disclaimer: "هذا المقال إرشاد ولا يغني عن التقييم الشخصي. القرارات الفردية تُتخذ في الاستشارة."
+    },
+    ku: {
+      metaTitle: "هەوکردنی برین دوای نەشتەرگەری — نیشانەکان و کات | د. هەرمان نانەکەلی",
+      metaDescription: "سوری، گەرمی، دەرهێنان، یان تا دوای نەشتەرگەرییەک: نیشانەکانی هەوکردنی برین، یاسای٧٢ کاتژمێر، و کەی داروخانەیە. د. هەرمان نانەکەلی، هەولێر.",
+      title: "هەوکردنی برین دوای نەشتەرگەری: نیشانەکان بە زووی بناسەوە",
+      dek: "زۆربەی برینەکانی نەشتەرگەری بە ئارامی چاک دەبنەوە. کاتێک ناکەن، نیشانەکان بە جدولێک دەردەکەون — و تێبینی بەرەوپێش چارەسەری ئاسایی دەکات.",
+      sections: [
+        { h2: "نیشانەکان و کاتەکە", paras: ["هەوکردنی برین لە رۆژەکانی ٣–٧ی دوای نەشتەرگەریدا دەردەکەوێت: بوونەوەی سوری دەوروبەری برینەکەدا، گەرمی، وەرمکردنەوە، ژانی زیادە لە جیاتی کەمبوون، دەرهێنانێک کە رەنگی تۆخ یان بێزار دەبێت، و تا. سورییەکی کەم لە دوو رۆژی یەکەمدا هەوکردنی ئاسایییە — ئەو شێوازەی دوای رۆژی سێیەم زیاد دەبێت ئەوەیە کە واتای هەوکردنی. هەر رۆژ وێنەی برینەکە بگرە ئەگەر دودەلت هەبوو: گۆڕان لە ریزە وێنەکاندا ئاساتر دەبینرێت."] },
+        { h2: "چی بکەیت", paras: ["پەیوەندی بکە، چاوەڕێ مەکە: هەوکردنی بەرەوپێش زۆرجار بە کردنەوەی هەندێک تیک، دەرهێنان، پۆش، و کوورسی ئانتیبیۆتیک رێک دەخرێتەوە — برینەکە هێشتا چاک دەبێتەوە، هەندێک جار بە برینێکی فراوانتر. پاک و وشک هێشتنی برینەکە، شوێنکەوتنی رێنمایی پۆشەکان، و رێکخستنی شەکرە ئەگەر شەکرەت هەبوو، کاری رۆژانەی پاراستنە. هەرگیز کرێم یان خولی نەگونجاو بەسەر برینی نەشتەرگەریدا مەکە."] },
+        { h2: "کەی داروخانەیە", paras: ["بوونەوەی سوری دەرەوەی برینەکە لەگەڵ تا، رەشبوونی پەست، ژانی توندی نەگونجاو، یان پیی قووڵ پێویستی بە سەردانی نەشتەرگەری هەمان رۆژە. هەوکردن لە کەسانی بە شەکرە، لەسەر داری دابەزاندنی پاراستن، یان بە چەوری لایان پێویستی بە ئاستی نزمتری پەیوەندیان هەیە — هەمان نیشانەکان واتای زیاتریان تێدایە."] }
+      ],
+      faqs: [
+        { q: "برینی نەشتەرگەری چەند کات دەخایەنێت تا چاک بێتەوە؟", a: "زۆربە لە ماوەی ١٠–١٤ رۆژدا بە ئارامی دادەنێتەوە: سورییەکی کەم لە سەرەتا ئاسایییە. ئەو شێوازەی دوای رۆژی سێیەم زیاد دەبێت ئەوەیە کە گرنگە." },
+        { q: "ئایا هەوکردنی برین واتای شکستی نەشتەرگەرییەکەیە؟", a: "نەخێر — کێشەیەکی چارەسەرکراوی چاکبوونەوەیە. تێبینی بەرەوپێش سادەی دەهێڵێتەوە؛ درێژخستن ئەوەیە کە ئاڵوگۆڕی دەکات." },
+        { q: "کوو نیشانەکان واتای ئێستا داروخانەن؟", a: "بوونەوەی سوری لەگەڵ تا، رەشبوونی پەست، ژانی توندی نەگونجاو، یان پیی قووڵ — هەڵسەنگاندنی نەشتەرگەری هەمان رۆژ." }
+      ],
+      guideLinks: ["wounds"],
+      ctaTitle: "برینێکت هەیە کە بە ئارامی چاک نابێتەوە؟",
+      ctaBody: "سەردانی هەفتەیەک زۆرجار سادەی دەهێڵێتەوە — وێنەی ئێستا و وێنەی دوو رۆژ پێش بگەهێنە. کلینیک: شەممە تا چوارشەممە، ٤:٠٠–٧:٣٠ ئێوارە، نەخۆشخانەی تایبەتی CMC، رێگای کۆیە، هەولێر.",
+      disclaimer: "ئەم وتارە رێنمایییە و جێگای هەڵسەنگاندنی کەسی ناکات. بڕیاری کەسی لە کاتی چاوپێکەوتندا دەکرێت."
+    }
+  },
+  {
+    slug: "keyhole-vs-open-when-open-is-better",
+    service: "laparoscopy",
+    publishedOn: "2026-12-15",
+    en: {
+      metaTitle: "Keyhole vs Open Surgery — When Open Is the Better Choice | Dr. Harman Nanekeli",
+      metaDescription: "Keyhole surgery has clear advantages — but some situations are safer or better through an open incision. An honest comparison. Dr. Harman Nanekeli, Erbil.",
+      title: "Keyhole or Open? The Honest Comparison",
+      dek: "Keyhole is the default for good reasons — and a surgeon who never converts to open is a surgeon who has not operated enough. Here is how the choice is really made.",
+      sections: [
+        { h2: "Why keyhole usually wins", paras: ["Small incisions mean less pain, shorter stay, earlier return to work and food, fewer wound complications, and better scars — decades of evidence stand behind this. For gallbladder, hernia, appendix, and most diagnostic work, laparoscopy is the standard of care."] },
+        { h2: "When open is better", paras: ["Emergency surgery with hemodynamic instability, very large tumors, dense adhesions from previous operations, uncontrolled bleeding, some cancers requiring wider clearance, and hostile abdomens all favor open surgery — it gives the surgeon control, exposure, and speed when those matter most. Conversion from keyhole to open is not a failure: it is a safety decision made in the moment, and it should be explained as one."] },
+        { h2: "How the decision is made", paras: ["The choice comes from your scan, your history, the urgency, and the surgeon's honest assessment of both routes — including their own experience. Ask directly: what would make you convert, and what does that mean for my recovery? A surgeon who answers plainly is a surgeon who plans for both."] }
+      ],
+      faqs: [
+        { q: "Is keyhole always better than open?", a: "No — keyhole usually wins, but emergencies, large tumors, dense adhesions, bleeding, and some cancers are safer or better open. The route serves the patient, not the other way round." },
+        { q: "What does conversion to open mean?", a: "It is a safety decision made during surgery when keyhole cannot proceed safely — not a failure. It should be explained to you as one." },
+        { q: "Is recovery longer after open surgery?", a: "Generally yes — a longer incision means a longer early recovery. The trade is deliberate: control and safety when they matter most." }
+      ],
+      guideLinks: ["laparoscopy"],
+      ctaTitle: "Which route suits your case?",
+      ctaBody: "Bring your scan — an honest answer about keyhole, open, and what would change the plan. Clinic: Saturday–Wednesday 4:00–7:30 PM, CMC Private Hospital, Koya Street, Erbil.",
+      disclaimer: "This article is guidance and does not replace an in-person assessment. Individual decisions are made at consultation."
+    },
+    ar: {
+      metaTitle: "الجراحة بالمناظير مقابل المفتوحة — متى تكون المفتوحة أفضل | د. هرمان نانەکەلی",
+      metaDescription: "جراحة المناظير لها مزايا واضحة — لكن بعض المواقف أكثر أماناً أو أفضل عبر شق مفتوح. مقارنة صادقة. د. هرمان نانەکەلی، أربيل.",
+      title: "بالمناظير أم مفتوحة؟ المقارنة الصادقة",
+      dek: "المناظير هي الخيار الافتراضي لأسباب وجيهة — وجراح لا يحول أبداً إلى المفتوح هو جراح لم يشترط كفايته. هكذا يُتخذ الاختيار فعلاً.",
+      sections: [
+        { h2: "لماذا تفوز المناظير عادةً", paras: ["الشقوق الصغيرة تعني ألماً أقل، إقامة أقصر، عودة أسرع للعمل والطعام، مضاعفات جرح أقل، وندبات أفضل — عقود من الأدلة خلف هذا. للمرارة والفتق والزائدة ومعظم العمل التشخيصي، المناظير هي معيار الرعاية."] },
+        { h2: "متى تكون المفتوحة أفضل", paras: ["الجراحة الطارئة مع عدم استقرار الدورة الدموية، الأورام الكبيرة جداً، الالتصاقات الكثيفة من عمليات سابقة، نزيف لا يُسيطر عليه، بعض السرطانات التي تتطلب إفراغاً أوسع، والبطون العدائية كلها ترجّح الجراحة المفتوحة — تمنح الجراح السيطرة والرؤية والسرعة عندما تهم أكثر. التحويل من المناظير إلى المفتوح ليس فشلاً: إنه قرار أمان يُتخذ في اللحظة، ويجب شرحه كذلك."] },
+        { h2: "كيف يُتخذ القرار", paras: ["الاختيار يأتي من صورتك، تاريخك، الاستعجال، وتقييم الجراح الصادق للمسارين — بما في ذلك خبرته هو. اسأل مباشرة: ما الذي يجعلك تتحول، وماذا يعني ذلك لتعافي؟ جراح يجيب بوضوح هو جراح يخطط لكليهما."] }
+      ],
+      faqs: [
+        { q: "هل المناظير دائماً أفضل من المفتوحة؟", a: "لا — المناظير تفوز عادةً، لكن الطوارئ والأورام الكبيرة والالتصاقات الكثيفة والنزيف وبعض السرطانات أكثر أماناً أو أفضل مفتوحاً. المسار يخدم المريض لا العكس." },
+        { q: "ماذا يعني التحويل إلى المفتوحة؟", a: "قرار أمان يُتخذ أثناء الجراحة عندما لا يمكن المضي بالمناظير بأمان — ليس فشلاً. ويجب شرحه لك كذلك." },
+        { q: "هل التعافي أطول بعد الجراحة المفتوحة؟", a: "عموماً نعم — شق أطول يعني تعافياً مبكراً أطول. المقايضة مقصودة: السيطرة والأمان عندما يهمان أكثر." }
+      ],
+      guideLinks: ["laparoscopy"],
+      ctaTitle: "أي مسار يناسب حالتك؟",
+      ctaBody: "أحضر صورتك — إجابة صادقة عن المناظير والمفتوحة وما الذي يغير الخطة. العيادة: السبت–الأربعاء ٤:٠٠–٧:٣٠ مساءً، مستشفى CMC الخاص، شارع كويه، أربيل.",
+      disclaimer: "هذا المقال إرشاد ولا يغني عن التقييم الشخصي. القرارات الفردية تُتخذ في الاستشارة."
+    },
+    ku: {
+      metaTitle: "کلیلچی بەرامبەر کراوە — کەی کراوە باشترە | د. هەرمان نانەکەلی",
+      metaDescription: "نەشتەرگەری کلیلچی سوودی روونی هەیە — بەڵام هەندێی دۆخ سەلامەتتر یان باشترن بە برینی کراوە. بەراوردێکی راست. د. هەرمان نانەکەلی، هەولێر.",
+      title: "کلیلچی یان کراوە؟ بەراوردی راست",
+      dek: "کلیلچی هەڵبژاردنی بنەڕەتییە بۆ هۆکاری راستن — و نەشتەرگەرێک کە هەرگیز ناگۆڕێتەوە بۆ کراوە نەشتەرگەرێکە کە بەس لێنەکراوە. ئەمە چۆنیەتی هەڵبژاردنەکەی راستەقینە.",
+      sections: [
+        { h2: "بۆچی کلیلچی زۆرجار دەباتەوە", paras: ["برینی بچووک یعنی ژانی کەمتر، مایەوەی کورتر، گەڕانەوەی خێراتر بۆ کار و خواردن، کێشەی برینی کەمتر، و برینی باشتر — چەندین دەیەک بەڵگە لە پشتی ئەمەیە. بۆ تورەگەی زەرداو، فتق، زائیدەی دووایی، و زۆربەی کاری دیاریکردن، لاپرۆسکۆپ پێوەنی پاراستنە."] },
+        { h2: "کەی کراوە باشترە", paras: ["نەشتەرگەری داروخانەیی لەگەڵ نەوەستبوونی دەروونی گشتی (هێماودینامیک)، گرێ گەورە زۆر، لەپەچاندنی قووڵ لە نەشتەرگەرییە کۆنەکانەوە، خوێنڕۆشتنی وەستانە، هەندێک شێرپەنجەی پێویستی بە لابردنی فراوانتر، و سکی دوژمن هەمووی رێگە بۆ نەشتەرگەری کراوە دەدەن — کۆنترۆڵ و بینین و خێرایی بۆ نەشتەرگەرەکە دەدات کاتێک گرنگترن. گۆڕینەوە لە کلیلچیەوە بۆ کراوە شکست نییە: بڕیارێکی سەلامەتییە کە لە هەمان کاتدا دەکرێت، و دەبێت وەک ئەوە روون بکرێتەوە."] },
+        { h2: "چۆن بڕیارەکە دەکرێت", paras: ["هەڵبژاردنەکە لە وێنەکەت، مێژووت، خێرایی، و هەڵسەنگاندنی راستی نەشتەرگەرەکەی هەردوو رێگاکەوە دێت — بە تایبەتی ئەزموونی خۆی. راستەوخۆ بپرسە: چی وای دەکات بگۆڕیتەوە، و ئەوە واتای چی بۆ چاکبوونەوەکەم هەیە؟ نەشتەرگەرێک کە روون وەڵام دەدات نەشتەرگەرێکە کە بۆ هەردووکی دەپلانێت."] }
+      ],
+      faqs: [
+        { q: "ئایا کلیلچی هەمیشە باشترە لە کراوە؟", a: "نەخێر — کلیلچی زۆرجار دەباتەوە، بەڵام داروخانەییەکان و گرێ گەورەکان و لەپەچاندنی قووڵ و خوێنڕۆشتن و هەندێک شێرپەنجە سەلامەتترن یان باشترن کراوە. رێگاکە نەخۆش دەخاتە سەر، نەک پێچەوانە." },
+        { q: "گۆڕینەوە بۆ کراوە واتای چییە؟", a: "بڕیارێکی سەلامەتییە کە لە کاتی نەشتەرگەریدا دەکرێت کاتێک ناتوانرێت بە کلیلچی بە سەلامەتی بەردەوام بێت — شکست نییە. و دەبێت وەک ئەوە روون بکرێتەوە." },
+        { q: "ئایا چاکبوونەوەکە درێژترە دوای نەشتەرگەری کراوە؟", a: "بە گشتی بەڵێ — برینێکی درێژتر یعنی چاکبوونەوەیەکی سەرەتایی درێژتر. ئەو بازاڕکردنە بە ئامانجە: کۆنترۆڵ و سەلامەتی کاتێک گرنگترن." }
+      ],
+      guideLinks: ["laparoscopy"],
+      ctaTitle: "کوو رێگایەک گونجای دۆخی تۆیە؟",
+      ctaBody: "وێنەکەت بهێنە — وەڵامێکی راست دەربارەی کلیلچی و کراوە و ئەوەی پلانەکە دەگۆڕێت. کلینیک: شەممە تا چوارشەممە، ٤:٠٠–٧:٣٠ ئێوارە، نەخۆشخانەی تایبەتی CMC، رێگای کۆیە، هەولێر.",
+      disclaimer: "ئەم وتارە رێنمایییە و جێگای هەڵسەنگاندنی کەسی ناکات. بڕیاری کەسی لە کاتی چاوپێکەوتندا دەکرێت."
+    }
+  },
+  {
+    slug: "when-gallstones-need-surgery",
+    service: "gallbladder",
+    publishedOn: "2026-12-15",
+    en: {
+      metaTitle: "When Gallstones Need Surgery — and When to Watch | Dr. Harman Nanekeli",
+      metaDescription: "Silent gallstones vs symptomatic ones: which attacks and complications make surgery the right call, and why waiting has costs. Dr. Harman Nanekeli, Erbil.",
+      title: "Gallstones: When Surgery Is the Right Call",
+      dek: "Not every stone needs an operation — but the ones that cause attacks or complications do, and the timing matters more than most people think.",
+      sections: [
+        { h2: "Silent stones", paras: ["Stones found incidentally — never having caused an attack — can often be observed with dietary advice and a plan. A minority declare themselves over years; the risk calculus depends on stone size, count, and the gallbladder wall. Observation is a plan, not neglect."] },
+        { h2: "The stones that operate", paras: ["Biliary colic — meal-triggered pain that lasts hours — means the gallbladder is being obstructed, and each attack raises the risk of the next stage: inflammation of the gallbladder, stones entering the bile duct, pancreatitis, or jaundice. Once symptoms start, surgery is recommended rather than waiting for a complication: keyhole removal is routine, and emergency surgery is harder than planned surgery."] },
+        { h2: "Why timing matters", paras: ["Complicated gallbladder disease — severe inflammation, empyema, perforation, or a stone in the duct — turns a day-case operation into a longer admission with more risk. The right time for surgery is the elective window after a first clear pattern of attacks. Bring your ultrasound and attack history to the visit — the decision is made from both."] }
+      ],
+      faqs: [
+        { q: "Do all gallstones need surgery?", a: "No — silent stones can be observed with a plan. Stones causing attacks or complications do: the operation is recommended once symptoms start." },
+        { q: "What makes an attack an emergency?", a: "Pain beyond 6 hours with fever, jaundice, vomiting, or inability to eat needs same-day assessment — it may signal inflammation or a duct stone." },
+        { q: "Why not wait for surgery until it is convenient?", a: "Each attack risks the next stage — inflammation, duct stones, pancreatitis. Planned keyhole surgery is far gentler than emergency surgery for complications." }
+      ],
+      guideLinks: ["gallbladder"],
+      ctaTitle: "Attacks have started — or a scan showed stones?",
+      ctaBody: "Bring the ultrasound and the attack story: the decision is made from both. Clinic: Saturday–Wednesday 4:00–7:30 PM, CMC Private Hospital, Koya Street, Erbil.",
+      disclaimer: "This article is guidance and does not replace an in-person assessment. Individual decisions are made at consultation."
+    },
+    ar: {
+      metaTitle: "متى تتطلب الحصوات المرارية الجراحة — ومتى المراقبة | د. هرمان نانەکەلی",
+      metaDescription: "الحصوات الصامتة مقابل المسببة للأعراض: أي النوبات والمضاعفات تجعل الجراحة القرار الصحيح، ولماذا للانتظار كلفة. د. هرمان نانەکەلی، أربيل.",
+      title: "الحصوات المرارية: متى تكون الجراحة القرار الصحيح",
+      dek: "ليست كل حصاة تحتاج عملية — لكن التي تسبب نوبات أو مضاعفات تحتاجها، والتوقيت أهم مما يظن معظم الناس.",
+      sections: [
+        { h2: "الحصوات الصامتة", paras: ["الحصوات المكتشفة عرضاً — دون أن تسبب نوبة قط — يمكن مراقبتها غالباً بإرشاد غذائي وخطة. أقلية تعلن نفسها عبر سنوات؛ وحساب الخطر يعتمد على حجم الحصاة وعدد الجدار. المراقبة خطة لا إهمال."] },
+        { h2: "الحصوات التي تُستأصل", paras: ["المغص الصفراوي — ألم يُثار بالوجبات يستمر ساعات — يعني انسداد المرارة، وكل نوبة ترفع خطر المرحلة التالية: التهاب المرارة، حصوات تدخل القنوات الصفراوية، التهاب البنكرياس، أو اليرقان. بمجرد بدء الأعراض، تُوصى الجراحة بدل الانتظار لحدوث مضاعفة: الإزالة بالمناظير روتينية، والجراحة الطارئة أصعب من المخططة."] },
+        { h2: "لماذا التوقيت مهم", paras: ["مرض المرارة المعقّد — التهاب شديد، قيح، انثقاب، أو حصاة في القناة — يحول عملية يوم واحد إلى إقامة أطول بخطر أكثر. الوقت المناسب للجراحة هو النافذة الاختيارية بعد أول نمط واضح من النوبات. أحضر الموجات فوق الصوتية وتاريخ النوبات للزيارة — القرار يُتخذ من كليهما."] }
+      ],
+      faqs: [
+        { q: "هل كل الحصوات المرارية تحتاج جراحة؟", a: "لا — الحصوات الصامتة يمكن مراقبتها بخطة. التي تسبب نوبات أو مضاعفات تحتاجها: تُوصى الجراحة بمجرد بدء الأعراض." },
+        { q: "ما الذي يجعل النوبة حالة طارئة؟", a: "ألم يتجاوز ٦ ساعات مع حمى أو يرقان أو تقيؤ أو عدم القدرة على الأكل يحتاج تقييماً في اليوم نفسه — قد يشير إلى التهاب أو حصاة في القناة." },
+        { q: "لماذا لا ننتظر الجراحة حتى يناسب الوقت؟", a: "كل نوبة تعرّض للمرحلة التالية — التهاب، حصوات القنوات، التهاب البنكرياس. الجراحة المخططة بالمناظير ألطف بكثير من الطارئة للمضاعفات." }
+      ],
+      guideLinks: ["gallbladder"],
+      ctaTitle: "النوبات بدأت — أو الأشعة أظهرت حصوات؟",
+      ctaBody: "أحضر الموجات فوق الصوتية وقصة النوبات: القرار يُتخذ من كليهما. العيادة: السبت–الأربعاء ٤:٠٠–٧:٣٠ مساءً، مستشفى CMC الخاص، شارع كويه، أربيل.",
+      disclaimer: "هذا المقال إرشاد ولا يغني عن التقييم الشخصي. القرارات الفردية تُتخذ في الاستشارة."
+    },
+    ku: {
+      metaTitle: "کەی بەردەکانی زەرداب پێویستیان بە نەشتەرگەرییە — و کەی سەیرکردن | د. هەرمان نانەکەلی",
+      metaDescription: "بەردی بێ نیشانە بەرامبەر ئەو بەردانەی نیشانە دروست دەکەن: کوو هێرش و کێشەکان نەشتەرگەرییەکە دەکەن بە بڕیاری راست، و بۆچی چاوەڕێکردن نرخی هەیە. د. هەرمان نانەکەلی، هەولێر.",
+      title: "بەردەکانی زەرداب: کەی نەشتەرگەرییەکە بڕیاری راستە",
+      dek: "نە هەموو بەردێک پێویستی بە نەشتەرگەرییە — بەڵام ئەو بەردانەی هێرش یان کێشە دروست دەکەن پێویستیان پێیەتی، و کات گرنگترە لەوەی زۆربەی خەڵک بیری دەکەن.",
+      sections: [
+        { h2: "بەردی بێ نیشانە", paras: ["بەردەکانی بە تێپەڕبوون دۆزرایەوە — هەرگیز هێرشێک نەبوونەتەوە — دەکرێن بە رێنمایی خواردن و پلانێک سەیر بکرێن. کەمێک لە ماوەی ساڵاندا خۆیان دەردەکات؛ ژماردنی مەترسی بەپێی قەبارە و ژمارەی بەردەکان و دیواری تورەگەی زەرداوە. سەیرکردن پلانە، نەک لەبەرچوون."] },
+        { h2: "ئەو بەردانەی نەشتەرگەری دەکەن", paras: ["ژانی زەردابی — ژانێک کە بە خواردن دەستپێدەکات و چەند کاتژمێرییە — یعنی تورەگەی زەرداو داخراوە، و هەر هێرشێک مەترسی بازنەی داهاتوو زیاد دەکات: هەوکردنی تورەگەی زەرداو، بەردەکان چوونە ناو رێگای زەرداب، هەوکردنی پێستک، یان زەردەبوون. هەرکاتێک نیشانەکان دەستپێکرد، نەشتەرگەری پێشنیار دەکرێت لە جیاتی چاوەڕێکردن بۆ کێشەیەک: لابردنی کلیلچی رۆتینە، و نەشتەرگەری داروخانەیی سەختترە لە نەشتەرگەری پلانکراو."] },
+        { h2: "بۆچی کات گرنگە", paras: ["نەخۆشی پێچەوانەی تورەگەی زەرداو — هەوکردنی توند، پیکردنەوە، برینکردنەوە، یان بەردێک لە رێگادا — نەشتەرگەرییەکی هەمان رۆژ دەکاتەوە مایەوەیەکی درێژتر بە مەترسییەکی زیاتر. کاتی گونجاو بۆ نەشتەرگەری پەنجەرەی هەڵبژێردراوە دوای یەکەم شێوازی روونی هێرشەکانە. سۆنارەکەت و مێژووی هێرشەکان بهێنە بۆ سەردانەکە — بڕیارەکە لە هەردووکەوە دەکرێت."] }
+      ],
+      faqs: [
+        { q: "ئایا هەموو بەردەکانی زەرداب پێویستیان بە نەشتەرگەرییە؟", a: "نەخێر — بەردی بێ نیشانە دەکرێت بە پلانێک سەیر بکرێت. ئەو بەردانەی هێرش یان کێشە دروست دەکەن پێویستیان پێیەتی: نەشتەرگەری پێشنیار دەکرێت هەرکاتێک نیشانەکان دەستپێکرد." },
+        { q: "چی هێرشەکە دەکاتە داروخانەیی؟", a: "ژانی زیاتر لە ٦ کاتژمێر لەگەڵ تا یان زەردەبوون یان رشانەوە یان نەتوانینی خواردن پێویستی بە هەڵسەنگاندنی هەمان رۆژە — لەوانەیە ئاماژە بۆ هەوکردن یان بەردێک لە رێگادا بێت." },
+        { q: "بۆچی نەچاوەڕێین بۆ نەشتەرگەری تا کات گونجاو بێت؟", a: "هەر هێرشێک مەترسی بازنەی داهاتوو هەیە — هەوکردن، بەردی رێگاکان، هەوکردنی پێستک. نەشتەرگەری پلانکراوی کلیلچی زۆر نەرمترە لە داروخانەیی بۆ کێشەکان." }
+      ],
+      guideLinks: ["gallbladder"],
+      ctaTitle: "هێرشەکان دەستپێکردوون — یان سۆنار بەرد نیشانداوە؟",
+      ctaBody: "سۆنارەکەت و چیرۆکی هێرشەکان بهێنە: بڕیارەکە لە هەردووکەوە دەکرێت. کلینیک: شەممە تا چوارشەممە، ٤:٠٠–٧:٣٠ ئێوارە، نەخۆشخانەی تایبەتی CMC، رێگای کۆیە، هەولێر.",
+      disclaimer: "ئەم وتارە رێنمایییە و جێگای هەڵسەنگاندنی کەسی ناکات. بڕیاری کەسی لە کاتی چاوپێکەوتندا دەکرێت."
+    }
+  },
 ];
