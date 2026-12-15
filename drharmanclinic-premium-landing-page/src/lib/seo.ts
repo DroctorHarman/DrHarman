@@ -5,6 +5,7 @@ import { HOME_FAQ } from "./home-faq";
 import { dict, LANGS, type Lang } from "./i18n";
 import { APPOINTMENTS, DEGREES, FELLOWSHIPS, MEMBERSHIPS, POST_NOMINALS, PUBLICATIONS } from "./qualifications";
 import { SERVICE_ORDER, canonicalServiceLabel } from "./validation";
+import { SPECIALTIES, type SpecialtySlug } from "./specialties";
 
 export const SITE_URL = (process.env.NEXT_PUBLIC_SITE_URL ?? "https://dr-harman.vercel.app").replace(/\/+$/, "");
 
@@ -453,4 +454,93 @@ export function buildConditionJsonLd(lang: Lang, slug: ConditionSlug) {
 
 export function safeJsonLd(data: unknown): string {
   return JSON.stringify(data).replace(/</g, "\\u003c");
+}
+
+// ── Specialty pillar pages (DOMINATION ENGINE) ────────────────────────────
+
+export function specialtyUrl(lang: Lang, slug: SpecialtySlug): string {
+  return `${localeUrl(lang)}/specialties/${slug}`;
+}
+
+export function specialtyHreflang(slug: SpecialtySlug): Record<string, string> {
+  const entries: Record<string, string> = {};
+  for (const l of LANGS) entries[l.code] = specialtyUrl(l.code, slug);
+  entries["x-default"] = specialtyUrl("en", slug);
+  return entries;
+}
+
+export function specialtyMetadata(lang: Lang, slug: SpecialtySlug): Metadata {
+  const s = SPECIALTIES[slug][lang];
+  const url = specialtyUrl(lang, slug);
+  return {
+    title: s.metaTitle,
+    description: s.metaDescription,
+    alternates: {
+      canonical: url,
+      languages: specialtyHreflang(slug),
+    },
+    openGraph: {
+      type: "article",
+      url,
+      siteName: "Dr. Harman Saber Nanekeli — CMC Private Hospital, Erbil",
+      title: s.metaTitle,
+      description: s.metaDescription,
+      locale: SEO_META[lang].ogLocale,
+      alternateLocale: LANGS.filter((l) => l.code !== lang).map((l) => SEO_META[l.code].ogLocale),
+      images: [{ url: `${SITE_URL}/opengraph-image`, width: 1200, height: 630, alt: clinic.doctor[lang] }],
+    },
+    twitter: {
+      card: "summary_large_image",
+      title: s.metaTitle,
+      description: s.metaDescription,
+    },
+  };
+}
+
+/**
+ * Specialty pillar structured data: MedicalWebPage about the MedicalSpecialty,
+ * a breadcrumb, an FAQPage mirroring the pillar FAQ, and significantLink to the
+ * cluster guides (silo signal).
+ */
+export function buildSpecialtyJsonLd(lang: Lang, slug: SpecialtySlug) {
+  const entry = SPECIALTIES[slug];
+  const s = entry[lang];
+  const url = specialtyUrl(lang, slug);
+  const breadcrumbId = `${url}#breadcrumb`;
+  const faqId = `${url}#faq`;
+  return {
+    "@context": "https://schema.org",
+    "@graph": [
+      {
+        "@type": "MedicalWebPage",
+        "@id": `${url}#webpage`,
+        url,
+        name: s.metaTitle,
+        description: s.metaDescription,
+        inLanguage: lang,
+        breadcrumb: { "@id": breadcrumbId },
+        about: { "@type": "MedicalSpecialty", name: entry.schemaName },
+        reviewedBy: { "@id": `${SITE_URL}/#physician` },
+        significantLink: entry.guides.map((g) => conditionUrl(lang, g)),
+        mainEntity: { "@id": faqId },
+      },
+      {
+        "@type": "BreadcrumbList",
+        "@id": breadcrumbId,
+        itemListElement: [
+          { "@type": "ListItem", position: 1, name: "Home", item: localeUrl(lang) },
+          { "@type": "ListItem", position: 2, name: s.h1, item: url },
+        ],
+      },
+      {
+        "@type": "FAQPage",
+        "@id": faqId,
+        mainEntity: s.faqs.map((f) => ({
+          "@type": "Question",
+          name: f.q,
+          acceptedAnswer: { "@type": "Answer", text: f.a },
+        })),
+      },
+    ],
+  };
 }
