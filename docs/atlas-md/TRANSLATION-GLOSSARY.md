@@ -204,3 +204,13 @@ his corrections are law, applied within one working day.
 | EN | KU (canonical) | Notes |
 |---|---|---|
 | breast lump / breast lesion / breast mass | **«گرێی مەمک»** | ONE term for all three EN terms (his 2026-12-15 ruling). «دانک» RETIRED — never use. Generic non-breast "lump" = «گرێ» (already in use site-wide). |
+
+## ROUND-9 — 2026-12-15 (his rulings, authoritative)
+
+| EN | KU (canonical) | Notes |
+|---|---|---|
+| gynecomastia (male breast enlargement) | **«بە مەمکبوونی پیاوان» یان «نێرە مەمک»** | BOTH correct (his 2026-12-15 ruling). Service offered: operation + treatment. |
+| oncosurgery | **«نەشتەرگەری بۆ لابردنی گرێ و شێرپەنجە» یان «نەشتەرگەری ئۆنکۆلۆژی»** | BOTH correct. Compounds like «نەشتەرگەری شێرپەنجەی مەمک» keep their form. |
+| GERD / acid reflux | **«گەرانەوەی ترشەلۆکی گەدە»** | Supersedes «گەڕانەوەی ژەم» (retired). Note his spelling گەرانەوە. |
+| hiatal hernia | **«فتقی ناوپەنچک» یان «فتقی دەرچەوانەی گەدە»** | BOTH correct. Supersedes «فتقی گەدە» (retired). |
+| lump (generic) | «گرێ» | Per his oncosurgery phrasing «گرێ و شێرپەنجە». «کڵک» retired. |
