@@ -1,9 +1,10 @@
 import type { MetadataRoute } from "next";
 import { CONDITION_SLUGS } from "@/lib/conditions";
 import { LANGS } from "@/lib/i18n";
-import { blogPostHreflang, blogPostUrl, blogUrl, conditionUrl, hreflangLanguages, localeUrl, specialtyHreflang, specialtyUrl } from "@/lib/seo";
+import { blogPostHreflang, blogPostUrl, blogUrl, conditionUrl, faqPageHreflang, faqPageUrl, hreflangLanguages, localeUrl, specialtyHreflang, specialtyUrl } from "@/lib/seo";
 import { BLOG_POSTS } from "@/lib/blog";
 import { CLUSTERS } from "@/lib/clusters";
+import { FAQ_PAGES } from "@/lib/faq-pages";
 import { SPEC_SLUGS } from "@/lib/specialties";
 
 export const dynamic = "force-static";
@@ -63,6 +64,24 @@ export default function sitemap(): MetadataRoute.Sitemap {
     }));
   });
 
+  const faqIndexEntries: MetadataRoute.Sitemap = LANGS.map(({ code }) => ({
+    url: `${localeUrl(code)}/faq`,
+    lastModified: LAST_MODIFIED,
+    changeFrequency: "weekly" as const,
+    priority: code === "ku" ? 0.7 : 0.6,
+  }));
+
+  const faqPageEntries: MetadataRoute.Sitemap = FAQ_PAGES.flatMap((page) => {
+    const languages = faqPageHreflang(page.slug);
+    return LANGS.map(({ code }) => ({
+      url: faqPageUrl(code, page.slug),
+      lastModified: LAST_MODIFIED,
+      changeFrequency: "monthly" as const,
+      priority: code === "ku" ? 0.8 : 0.7,
+      alternates: { languages },
+    }));
+  });
+
   const INFO_KEYS = ["publications", "privacy", "consent"] as const;
   const infoEntries: MetadataRoute.Sitemap = INFO_KEYS.flatMap((key) => {
     const languages: Record<string, string> = {
@@ -83,5 +102,5 @@ export default function sitemap(): MetadataRoute.Sitemap {
   return [...homeEntries, ...conditionEntries,
     ...specialtyEntries,
     ...blogIndexEntries,
-    ...blogPostEntries, ...infoEntries];
+    ...blogPostEntries, ...faqIndexEntries, ...faqPageEntries, ...infoEntries];
 }
