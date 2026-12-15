@@ -1,0 +1,79 @@
+name: Uptime — production health
+
+# Silent-outage monitor for https://dr-harman.vercel.app (Dr. Harman's clinic site).
+# Probes GET /api/health every 5 minutes and asserts the BODY contains "ok":true —
+# a status-code-only check would slip through a hypothetical 200-with-ok:false.
+# On failure: a GitHub Issue (label: uptime) is opened AND the run fails, which
+# triggers GitHub's workflow-failure email to the repository owner.
+# On recovery: the open issue is closed with a comment.
+
+on:
+  schedule:
+    - cron: "*/5 * * * *"
+  workflow_dispatch:
+
+permissions:
+  issues: write
+
+jobs:
+  probe:
+    runs-on: ubuntu-latest
+    steps:
+      - name: Self-test the body assertion
+        run: |
+          echo '{"ok":true,"alerts":true}' | grep -q '"ok":true' || { echo "assert broken: ok:true body must pass"; exit 1; }
+          if echo '{"ok":false,"alerts":true}' | grep -q '"ok":true'; then echo "assert broken: ok:false body must FAIL"; exit 1; fi
+          if echo '{"status":200,"ok":false}' | grep -q '"ok":true'; then echo "assert broken: 200-with-ok:false must FAIL"; exit 1; fi
+          echo 'assert OK: only an explicit "ok":true body passes'
+
+      - name: Probe GET /api/health
+        id: probe
+        run: |
+          set +e
+          body=$(curl -sS --max-time 30 https://dr-harman.vercel.app/api/health 2>&1)
+          rc=$?
+          printf '%s' "$body" > /tmp/health-body.txt
+          echo "curl_rc=$rc" >> "$GITHUB_OUTPUT"
+          if [ "$rc" -eq 0 ] && grep -q '"ok":true' /tmp/health-body.txt; then
+            echo "result=ok" >> "$GITHUB_OUTPUT"
+          else
+            echo "result=down" >> "$GITHUB_OUTPUT"
+          fi
+
+      - name: Alert on outage (issue + failed run email)
+        if: steps.probe.outputs.result == 'down'
+        env:
+          GH_TOKEN: ${{ secrets.GITHUB_TOKEN }}
+          GH_REPO: ${{ github.repository }}
+        run: |
+          body=$(head -c 500 /tmp/health-body.txt)
+          ts=$(date -u +%FT%TZ)
+          detail="Probe time: $ts (UTC)
+          curl exit: ${{ steps.probe.outputs.curl_rc }}
+          Body (first 500 bytes): \`$body\`
+
+          The check asserts the body contains \`\"ok\":true\` — not just HTTP 200.
+          Booking traffic may be affected: https://dr-harman.vercel.app"
+          existing=$(gh issue list --label uptime --state open --json number --jq '.[0].number')
+          if [ -n "$existing" ]; then
+            echo "Outage continues — issue #$existing already open (not re-alerting)."
+          else
+            gh issue create --label uptime \
+              --title "🔴 Uptime alert: /api/health not OK — $ts" \
+              --body "$detail"
+          fi
+          echo "::error::/api/health check failed at $ts"
+          exit 1
+
+      - name: Close alert on recovery
+        if: steps.probe.outputs.result == 'ok'
+        env:
+          GH_TOKEN: ${{ secrets.GITHUB_TOKEN }}
+          GH_REPO: ${{ github.repository }}
+        run: |
+          existing=$(gh issue list --label uptime --state open --json number --jq '.[0].number')
+          if [ -n "$existing" ]; then
+            gh issue comment "$existing" --body "✅ Recovered at $(date -u +%FT%TZ) — /api/health reports \"ok\":true again."
+            gh issue close "$existing" --comment "Closed automatically — recovery verified by the uptime monitor."
+          fi
+          echo "Health OK — body contains \"ok\":true."
