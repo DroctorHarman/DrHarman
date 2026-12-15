@@ -743,4 +743,848 @@ export const BLOG_POSTS: BlogPost[] = [
         "ئەم وتارە ڕێنمایییە و جێگای چاوپێکەوتنی کەسی ناکات و دیاریکەر ناساز ناکات. بڕیاری کەسی لە کاتی هەڵسەنگاندندا دەکرێت. لە دۆخی داروخانەییەوە، بڕۆ بۆ نزیکترین بەشی داروخانە.",
     },
   },
+
+  // ─────────────────────────── POST 5 ───────────────────────────
+  {
+    slug: "gastric-sleeve-vs-gastric-bypass",
+    publishedOn: "2026-12-19",
+    service: "bariatric",
+    en: {
+      metaTitle: "Gastric Sleeve vs Gastric Bypass: How the Choice Is Made",
+      metaDescription:
+        "Sleeve or bypass? Understand how a bariatric surgeon matches the operation to the patient — weight, reflux, diabetes, medication — and why the choice is tailored, from Dr. Harman's practice in Erbil.",
+      title: "Gastric sleeve or gastric bypass — how is the choice actually made?",
+      dek: "There is no single 'best' weight-loss operation. There is the best operation for a particular patient — and the reasons are more medical than you might think.",
+      sections: [
+        {
+          h2: "Two operations, two different tools",
+          paras: [
+            "In sleeve gastrectomy, most of the stomach is removed along its curve, leaving a narrow tube. In gastric bypass, a small stomach pouch is created and joined directly to the small intestine, so food bypasses the first part of the gut. Both are established, evidence-based operations — they simply work in partly different ways.",
+            "The sleeve mainly restricts how much you can eat and changes hunger hormones. The bypass restricts intake and also changes how food, bile and digestive juices mix, which has particular metabolic effects. Neither is 'stronger' in the abstract; they are different tools for different problems.",
+          ],
+        },
+        {
+          h2: "What actually decides the recommendation",
+          paras: [
+            "The choice is tailored to the patient: the amount of weight to lose, whether reflux or a hiatal problem is present, type 2 diabetes and other metabolic conditions, previous abdominal surgery, medication burden, and your own preferences after a fair explanation of the trade-offs.",
+            "A responsible bariatric consultation should end with a clear recommendation and the reasoning behind it — not a menu. If a surgeon offers only one operation to every patient, that is worth questioning; if they cannot explain why it fits you, that is worth questioning too.",
+          ],
+        },
+        {
+          h2: "What both operations share",
+          paras: [
+            "Whichever operation is chosen, it is a tool, not a guarantee. Long-term results depend on follow-up, nutrition, activity and the habits that drove the weight in the first place. Lifelong vitamin and mineral supplementation and scheduled blood tests are part of the deal — not optional extras.",
+            "Modern bariatric surgery is keyhole (laparoscopic) in most cases, with short hospital stays and rapid early recovery. Serious complications are uncommon but real, and they are exactly what the consent conversation is for.",
+          ],
+        },
+        {
+          h2: "Questions worth asking at your consultation",
+          paras: [
+            "Which operation do you recommend for me, and why? How many of each do you perform? What does follow-up look like — who checks my bloods, and how often? What are the specific risks in my case, and what happens if something goes wrong?",
+            "Bring your medication list, any previous scans or blood tests, and a written list of questions. A good consultation answers all three.",
+          ],
+        },
+        {
+          h2: "Warning signs after bariatric surgery",
+          paras: [
+            "Severe abdominal pain that is increasing, repeated vomiting that will not settle, fever, a painful swollen leg, chest pain or breathlessness, or fainting mean emergency care now — not a phone call tomorrow.",
+            "These are uncommon, but they are time-critical. Know the warning signs before surgery, not after.",
+          ],
+        },
+      ],
+      faqs: [
+        {
+          q: "Which is better — sleeve or bypass?",
+          a: "Neither is universally better. The right operation depends on your weight, reflux, diabetes, medications and preferences. A proper consultation matches the tool to the patient and explains why.",
+        },
+        {
+          q: "Is bariatric surgery keyhole surgery?",
+          a: "In most cases, yes — laparoscopic (keyhole) techniques are standard, with small incisions and short hospital stays. Rarely, safety requires an open approach; your surgeon should tell you if your case carries that risk.",
+        },
+        {
+          q: "Do I have to take vitamins forever?",
+          a: "Yes. After any bariatric operation, lifelong supplementation and scheduled blood tests are essential to prevent deficiencies. This is part of the treatment, not an optional extra.",
+        },
+        {
+          q: "What about a gastric band?",
+          a: "Bands are no longer a primary weight-loss operation in modern practice; when problems occur, band removal is the standard care. Your surgeon will explain which modern options fit your case.",
+        },
+      ],
+      guideLinks: ["bariatric"],
+      ctaTitle: "Want a recommendation tailored to you?",
+      ctaBody:
+        "The clinic sees patients Saturday to Wednesday, 16:00–19:30 (Iraq time), at CMC Private Hospital, Koya Street, Erbil. Bring your medication list and any blood tests.",
+      disclaimer:
+        "This article is educational and does not replace a personal consultation or establish a diagnosis. Individual decisions are made at assessment. In an emergency, go to the nearest emergency department.",
+    },
+    ar: {
+      metaTitle: "تكميم المعدة أم تحويلة المعدة: كيف يتم الاختيار؟",
+      metaDescription:
+        "تكميم أم تحويلة؟ تعرّف على كيفية مطابقة الجراح السمنة العملية مع المريض — الوزن، الارتجاع، السكري، الأدوية — ولماذا يكون الاختيار مخصصاً، من ممارسة د. هرمان في أربيل.",
+      title: "تكميم المعدة أم تحويلة المعدة — كيف يتم الاختيار فعلاً؟",
+      dek: "لا توجد عملية «أفضل» واحدة لإنقاص الوزن. توجد العملية الأفضل لمريض بعينه — والأسباب طبية أكثر مما تظن.",
+      sections: [
+        {
+          h2: "عمليتان، أداتان مختلفتان",
+          paras: [
+            "في تكميم المعدة يُزال معظم المعدة على طول منحناها لتبقى أنبوبة ضيقة. وفي تحويلة المعدة يُصنع جيب صغير من المعدة يُوصل مباشرة بالأمعاء الدقيقة، فيمر الطعام متجاوزاً الجزء الأول من الأمعاء. كلتاهما عمليتان راسختان قائمتان على الأدلة — لكنهما تعملان بطرق مختلفة جزئياً.",
+            "التكميم يحدّ أساساً من كمية الطعام ويغيّر هرمونات الجوع. أما التويلة فتُحدّ منتناول الطعام وتغيّر أيضاً طريقة اختلاط الطعام والعصارة الصفراوية والهضمية، ولها آثار أيضية محددة. ليست إحداهما «أقوى» بالمطلق؛ إنهما أداتان مختلفتان لمشكلات مختلفة.",
+          ],
+        },
+        {
+          h2: "ما الذي يقرر التوصية فعلاً",
+          paras: [
+            "الاختيار يُخصص لكل مريض: مقدار الوزن المطلوب خفضه، وجود ارتجاع أو مشكلة في الحجاب الحاجز، السكري من النوع الثاني وغيرها من الحالات الأيضية، الجراحات السابقة في البطن، حمل الأدوية، وتفضيلاتك بعد شرح عادل للإيجابيات والسلبيات.",
+            "يجب أن تنتهي الاستشارة الجراحية المسؤولة بتوصية واضحة والمنطق وراءها — لا قائمة خيارات. إذا كان الجراح يعرض عملية واحدة لكل مريض، فذلك يستحق السؤال؛ وإن لم يستطع شرح لماذا تناسبك، فذلك أيضاً يستحق السؤال.",
+          ],
+        },
+        {
+          h2: "ما تشترك فيه العمليتان",
+          paras: [
+            "أيّاً كانت العملية المختارة، فهي أداة وليست ضماناً. تعتمد النتائج طويلة المدى على المتابعة والتغذية والنشاط والعادات التي أدت إلى الوزن أصلاً. تناول الفيتامينات والمعادن مدى الحياة وتحاليل الدم الدورية جزء من العلاج — ليست إضافات اختيارية.",
+            "جراحة السمنة الحديثة بالمنظار في معظم الحالات، مع إقامة قصيرة في المستشفى وتعافٍ مبكر سريع. المضاعفات الخطيرة غير شائعة لكنها حقيقية، وهي موضوع حوار الموافقة بالضبط.",
+          ],
+        },
+        {
+          h2: "أسئلة تستحق السؤال في الاستشارة",
+          paras: [
+            "أي عملية تنصحني بها، ولماذا؟ كم عملية من كل نوع تُجري؟ كيف تبدو المتابعة — من يفحص تحاليلي، وكلما؟ ما المخاطر المحددة في حالتي، وماذا يحدث إذا سار أمرٌ على غير ما يُخطَّط؟",
+            "أحضر قائمة أدويتك وأي أشعة أو تحاليل سابقة، وقائمة أسئلة مكتوبة. الاستشارة الجيدة تجيب عن الثلاثة.",
+          ],
+        },
+        {
+          h2: "علامات إنذار بعد جراحة السمنة",
+          paras: [
+            "ألم شديد في البطن يزداد، قيء متكرر لا يهدأ، حمى، ساق مؤلمة منتفخة، ألم في الصدر أو ضيق تنفس، أو إغماء تعني الرعاية الطارئة الآن — لا اتصالاً غداً.",
+            "هذه نادرة، لكنها حرجة زمنياً. اعرف علامات الإنذار قبل الجراحة لا بعدها.",
+          ],
+        },
+      ],
+      faqs: [
+        {
+          q: "أيهما أفضل — التكميم أم التويلة؟",
+          a: "لا يوجد أفضل على الإطلاق. العملية المناسبة تعتمد على وزنك والارتجاع والسكري والأدوية وتفضيلاتك. الاستشارة الجيدة تطابق الأداة مع المريض وتشرح السبب.",
+        },
+        {
+          q: "هل جراحة السمنة بالمنظار؟",
+          a: "في معظم الحالات نعم — التقنيات التنظيرية هي المعيار، مع شقوق صغيرة وإقامة قصيرة. ونادراً ما تتطلب السلامة مفتوحاً؛ وسيُعلمك جراحك إذا كانت حالتك تحمل هذا الخطر.",
+        },
+        {
+          q: "هل عليّ تناول الفيتامينات مدى الحياة؟",
+          a: "نعم. بعد أي عملية سمنة، المكملات مدى الحياة والتحاليل الدورية ضرورية لمنع النقص. هذا جزء من العلاج.",
+        },
+        {
+          q: "ماذا عن رباط المعدة؟",
+          a: "الرباط لم يعد عملية إنقاص وزن أساسية في الممارسة الحديثة؛ وعند حدوث مشكلات يكون إزالته هو العلاج المعتاد. سيشرح لك جراحك الخيارات الحديثة المناسبة لحالتك.",
+        },
+      ],
+      guideLinks: ["bariatric"],
+      ctaTitle: "تريد توصية مخصصة لك؟",
+      ctaBody:
+        "العيادة تستقبل المرضى السبت إلى الأربعاء، 16:00–19:30 بتوقيت العراق، في مستشفى CMC الخاص، شارع كويه، أربيل. أحضر قائمة أدويك وتحاليلك.",
+      disclaimer:
+        "هذا المقال تعليمي ولا يحل محل استشارة شخصية ولا يُنشئ تشخيصاً. تُتخذ القرارات الفردية عند التقييم. في حال الطوارئ، توجّه إلى أقرب قسم طوارئ.",
+    },
+    ku: {
+      metaTitle: "sleeve یان gastric bypass: چۆن هەڵبژێردرێت؟",
+      metaDescription:
+        "sleeve یان gastric bypass؟ تێبگە چۆن نەشتەرگەری کەمکردنەوەی قورسی لە زیادەوە نەشتەرگەرییەکە بە پێی نەخۆش دەگونجێنێت — قورسی، reflux، شەکر، دەرمان — و بۆ هەڵبژاردن تایبەتە، لە ڕەفتاری دکتۆر هەرمان لە هەولێر.",
+      title: "sleeve یان gastric bypass — چۆن هەڵبژاردنەکە ئەنجام دەدرێت؟",
+      dek: "نەشتەرگەرییەکی «باو»ی گشتی بۆ کەمکردنەوەی قورسی نییە. ئەوەی باوە نەشتەرگەرییەکی تایبەتە بۆ کەسێکی تایبەت — و هۆکارەکان زیاتر پزیشکین تەواوکەوتنی زانستن.",
+      sections: [
+        {
+          h2: "دوو نەشتەرگەری، دوو ئامرازی جیاواز",
+          paras: [
+            "لە sleeve، زۆربەی مێدا لەگەڵ کێڵگەکەی لادەبرێت و تەنها لوولێکی باریک دەمێنێتەوە. لە gastric bypass، جیبێکی بچووک لە مێدا دروست دەکرێت و ڕاستەوخۆ بە زەوی باریکەوە دەبەسترێت، بۆیە خواردن لە یەکەم بەشی ڕێگای هەڵمەسین بەسەر دەپەڕێت. هەردووک نەشتەرگەرییە دامەزراو و پشت بە بەڵگەوەن — بەڵام بە شێوازەکانی جیاواز کاردەکەن.",
+            "sleeve زۆرجار چەندی خواردن دەکەمێت و هۆرمۆنی برسی بەدەست دەگۆڕێت. gastric bypass بەجیا بردنی خواردن دەکات و چۆنیەتی تێکەڵبوونی خواردن و زەردی و شیرەی هەڵمەسینش دەگۆڕێت، کە کاریگەری تایبەتی میتابۆلیکی هەیە. هیچیان لە گشتی «بەهێزتر» نین؛ دوو ئامرازن بۆ کێشە جیاوازەکان.",
+          ],
+        },
+        {
+          h2: "چی بەڕاستی پێشنیارەکە دیاری دەکات",
+          paras: [
+            "هەڵبژاردنەکە بەپێی نەخۆش دەکرێت: ئەو قورسییەی دەبێت کەم بکرێتەوە، ئایا reflux یان کێشەیەکی هێڵی دڵ هەیە، شەکری جۆری ٢ و دۆخەکانی تری میتابۆلیک، نەشتەرگەری پێشووی ناو سک، باری دەرمان، و هەڵبژاردنی خۆت دوای شرحێکی ئادڵانەی قورس و سوودەکان.",
+            "پێداچوونەوەیەکی سەرپەرشتیاری نەشتەرگەری دەبێت بە پێشنیارێکی ڕوون و بەهۆکارەکەی تەواو بکەوێتەوە — نە لیستێکی هەڵبژاردن. ئەگەر نەشتەرگەرێک تەنها نەشتەرگەرییەک بۆ هەموو نەخۆشێک پێشنیار دەدات، پرسیارکردنی لێ پێویستە؛ ئەگەر نەیتوانیت هەڵسەنگاندنی بکات بۆ چی گونجاویتە، ئەوەش پێویستی بە پرسیارە.",
+          ],
+        },
+        {
+          h2: "ئەوەی هەردوو نەشتەرگەرییە هاوبەشن",
+          paras: [
+            "هەر نەشتەرگەرییەک بە هەڵبژێنرێت، ئامرازە و دڵنیایی ناکات. ئەنجامە درێژخایەنەکان بە پەیوەندی و شوێنکەوتن، خواردن، چالاکی و ئەو ئادەتانە پشت بەبن، کە سەرەتا قورسییەکە دروستیان کردووە. خواردنی ویتامین و مینەراڵ بۆ هەمیشە و تاقیکردنەوەی خوێنی ڕێکخراو بەشێکن لە چارەسەرەکە — نە زیادکراوی هەڵبژێنراو.",
+            "نەشتەرگەری کەمکردنەوەی قورسی لە زیادەوەی مۆدێرن زۆرجار بە کلیلچی (لاپرۆسکۆپ) ئەنجام دەدرێت، بە ماوەی نەخۆشخانەی کورت و چاکبوونەوەی خێرای سەرەتا. هەڕەشە گرنگەکان نایابن بەڵام ڕاستن — و چاوپێکەوتنی ڕەزامەندی بۆیانە.",
+          ],
+        },
+        {
+          h2: "پرسیارە گونجاوەکان بۆ پێداچوونەوەکەت",
+          paras: [
+            "کام نەشتەرگەری بۆ من پێشنیار دەکەیت، و بۆ؟ چەند جار هەر نەشتەرگەرییەک ئەنجام دەدەیت؟ شوێنکەوتنەکە چۆنە — کەس تاقیکردنەوەکانم دەکاتەوە، و چەند جار؟ ئەو هەڕەشە تایبەتانەی لە دۆخی مندا چین، و چی دەبێتەوە ئەگەر شتێک بە پێی پلان نەچێت؟",
+            "لیستی دەرمانەکانت و هەر وێنە یان تاقیکردنەوەیەکی پێشوو بهێنە، و لیستێکی نووسراوی پرسیارەکان. پێداچوونەوەیەکی باش بە هەر سێ وەڵام دەدات.",
+          ],
+        },
+        {
+          h2: "نیشانە ئاگادارییەکان دوای نەشتەرگەری کەمکردنەوەی قورسی",
+          paras: [
+            "ژانی توندی ناو سک کە زیاد دەبێت، رشانەوەی دووبارە کە ناچێتەوە، تا، پێیەکی ئاگردار و گۆشکراو، ژانی سنگ یان هەناسەبەستبوون، یان لەخۆچوون واتای پێداچوونەوەی داروخانەی ناکاوە — نە پەیوەندییەکی سەردانی سبەی.",
+            "ئەمانە نایابن، بەڵام کات گرنگە. نیشانە ئاگادارییەکان پێش نەشتەرگەرییەکە بزانە، نە دوایی.",
+          ],
+        },
+      ],
+      faqs: [
+        {
+          q: "کام باوە — sleeve یان gastric bypass؟",
+          a: "هیچیان لە گشتی باوتر نین. نەشتەرگەرییە گونجاوەکە بە پێی قورسی و reflux و شەکر و دەرمان و هەڵبژاردنەکانت دیاری دەکرێت. پێداچوونەوەیەکی باش ئامرازەکە بە نەخۆشەکە دەگونجێنێت و هۆکاری دەگێڕێتەوە.",
+        },
+        {
+          q: "ئایا نەشتەرگەری کەمکردنەوەی قورسی لە زیادەوە بە کلیلچییە؟",
+          a: "لە زۆربەی دۆخەکاندا بەڵێ — تەکنیکە لاپرۆسکۆپییەکان پێوەنددارن، بە برینی بچووک و ماوەی نەخۆشخانەی کورت. بە نایابی پاراستن پێویستی بە شێوازی کراوە هەیە؛ نەشتەرگەرەکەت ئاگادارت دەکات ئەگەر دۆخی تۆ ئەم هەڕەشەی هەبێت.",
+        },
+        {
+          q: "ئایا دەبێت تا هەمیشە ویتامین بخۆم؟",
+          a: "بەڵێ. دوای هەر نەشتەرگەرییەکی کەمکردنەوەی قورسی، تەواوکراوەکان بۆ هەمیشە و تاقیکردنەوە ڕێکخراوەکان پێویستن بۆ ئەوەی نەگونجێت. ئەمە بەشێکە لە چارەسەرەکە.",
+        },
+        {
+          q: "چی دەبێتەوە سەبارەت بە gastric band؟",
+          a: "بەندەکانی مێدا دی نەشتەرگەرییەکی سەرەکیی کەمکردنەوەی قورسی لە ڕەفتاری مۆدێرندایە؛ کاتێک کێشە ڕوو دەدەن، لابردنی بەندەکە چارەسەری ئاسایییە. نەشتەرگەرەکەت ئەو هەڵبژاردنە مۆدێرنانەی گونجاو بۆ دۆخی تۆ پێشێردەکات.",
+        },
+      ],
+      guideLinks: ["bariatric"],
+      ctaTitle: "دەتەوێت پێشنیارێکی تایبەت بۆ خۆت؟",
+      ctaBody:
+        "کلینیک شەممە تا چوارشەممە، ٤:٠٠–٧:٣٠ ئێوارە بە کاتی عێراق، لە نەخۆشخانەی تایبەتی CMC ڕێگای کۆیە، هەولێر نەخۆش وەردەگرێت. لیستی دەرمانەکانت و هەر تاقیکردنەوەی خوێن بهێنە.",
+      disclaimer:
+        "ئەم وتارە ڕێنمایییە و جێگای چاوپێکەوتنی کەسی ناکات و دیاریکەر ناساز ناکات. بڕیاری کەسی لە کاتی هەڵسەنگاندندا دەکرێت. لە دۆخی داروخانەییەوە، بڕۆ بۆ نزیکترین بەشی داروخانە.",
+    },
+  },
+
+  // ─────────────────────────── POST 6 ───────────────────────────
+  {
+    slug: "what-is-ercp",
+    publishedOn: "2026-12-20",
+    service: "hpb",
+    en: {
+      metaTitle: "ERCP: What It Is and When You Need It",
+      metaDescription:
+        "ERCP is a keyhole-camera procedure that treats bile-duct stones and blockages without open surgery. Understand when it is needed, what happens during it, and the warning signs that make it urgent — from Dr. Harman's practice in Erbil.",
+      title: "ERCP — what it is, and when it is genuinely needed",
+      dek: "ERCP is not a scan and not an operation in the usual sense. It is an endoscopic procedure that treats problems inside the bile duct — and knowing when it is needed matters.",
+      sections: [
+        {
+          h2: "What ERCP actually is",
+          paras: [
+            "ERCP (endoscopic retrograde cholangiopancreatography) uses a flexible camera passed through the mouth to reach the point where the bile duct opens into the intestine. Dye is injected to outline the duct on X-ray, and — crucially — treatment can be done through the same scope: stones can be removed and a narrowed or blocked duct can be opened or stented.",
+            "That combination of diagnosis and treatment in one session is what makes ERCP special. It is how bile-duct stones, jaundice from blockage, and certain duct injuries are managed without open surgery.",
+          ],
+        },
+        {
+          h2: "When ERCP is genuinely needed",
+          paras: [
+            "The usual reasons: gallstones that have moved into the bile duct (often with jaundice, pale stools, dark urine or pain), inflammation of the bile duct (cholangitis — a medical emergency), pancreatitis caused by a duct stone, or a narrowing that needs a stent to restore bile flow.",
+            "ERCP is not needed for ordinary gallbladder stones that have never moved — those are treated by removing the gallbladder. Your team decides based on ultrasound, blood tests including liver function, and sometimes an MRCP scan first.",
+          ],
+        },
+        {
+          h2: "What happens during and after",
+          paras: [
+            "ERCP is done under sedation, usually as a day case. A small cut is made in the muscle of the duct opening to extract stones; a temporary stent may be placed if there is swelling, infection or a stricture. You rest, are observed, and go home with clear instructions.",
+            "A stent is a fine tube that keeps the duct open while the underlying problem settles. Some stents are temporary and are removed or exchanged later — your team will tell you which kind you have and when it needs attention.",
+          ],
+        },
+        {
+          h2: "Risks worth understanding",
+          paras: [
+            "ERCP is generally safe in experienced hands, but it is an invasive procedure: pancreatitis of the duct opening, bleeding after a cut, infection, or perforation are uncommon but recognised risks. These are exactly why ERCP is done for a clear reason — not 'just to look'.",
+            "Ask how many ERCPs your centre performs and who does them. Volume and experience matter for this procedure.",
+          ],
+        },
+        {
+          h2: "Warning signs that mean urgent care",
+          paras: [
+            "Severe upper-abdominal pain with fever and vomiting, yellow eyes or skin, shaking chills with fever, fainting, or confusion mean emergency care now. These can signal an infected blocked duct — a time-critical emergency.",
+            "After an ERCP, the same warning signs — plus severe pain that settles then suddenly worsens — need urgent review. Do not wait for a routine appointment.",
+          ],
+        },
+      ],
+      faqs: [
+        {
+          q: "Is ERCP a surgery?",
+          a: "It is an endoscopic procedure: no skin incision, done through the mouth under sedation. It treats problems inside the bile duct — removing stones or placing stents — without open surgery.",
+        },
+        {
+          q: "Does having gallstones mean I need ERCP?",
+          a: "No. Gallbladder stones alone are treated by removing the gallbladder. ERCP is for stones or blockages inside the bile duct, or for drainage when the duct is infected or obstructed.",
+        },
+        {
+          q: "What is a stent?",
+          a: "A fine tube placed inside the bile duct to keep it open while swelling, infection or narrowing settles. Some are temporary and need removal or exchange later — your team will tell you which you have.",
+        },
+        {
+          q: "How long is recovery after ERCP?",
+          a: "Most patients rest for the remainder of the day and resume normal activity within a day or two. Your team gives written instructions — including which symptoms mean urgent review.",
+        },
+      ],
+      guideLinks: ["gallbladder", "gi"],
+      ctaTitle: "Been told you may need an ERCP?",
+      ctaBody:
+        "The clinic sees patients Saturday to Wednesday, 16:00–19:30 (Iraq time), at CMC Private Hospital, Koya Street, Erbil. Bring your ultrasound and blood tests.",
+      disclaimer:
+        "This article is educational and does not replace a personal consultation or establish a diagnosis. Individual decisions are made at assessment. In an emergency, go to the nearest emergency department.",
+    },
+    ar: {
+      metaTitle: "تنظير القناة الصفراوية (ERCP): ما هو ومتى تحتاجه؟",
+      metaDescription:
+        "التنظير الكبدي البنكرياسي الصفراوي (ERCP) إجراء بالمنظار يعالج حصيات وانسدادات القناة الصفراوية دون جراحة مفتوحة. تعرّف على متى يلزم، وماذا يحدث أثناءه، وعلامات الإنذار التي تجعله عاجلاً — من ممارسة د. هرمان في أربيل.",
+      title: "تنظير القناة الصفراوية (ERCP) — ما هو، ومتى يلزم فعلاً؟",
+      dek: "الـ ERCP ليس أشعة وليس عملية بالمعنى المعتجرف. إنه إجراء تنظيري يعالج مشكلات داخل القناة الصفراوية — ومعرفة متى يلزم مهمة.",
+      sections: [
+        {
+          h2: "ما هو الـ ERCP فعلاً",
+          paras: [
+            "يستخدم الـ ERCP منظاراً مرناً يُمرَّر عبر الفم للوصول إلى موضع فتحة القناة الصفراوية في الأمعاء. يُحقن الصبغة لإبراز القناة على الأشعة، والأهم — يمكن العلاج عبر المنظار نفسه: إخراج الحصيات، وفتح القناة الضيقة أو المسدودة أو تركدعامة فيها.",
+            "هذا المزيج من التشخيص والعلاج في جلسة واحدة هو ما يجعل الـ ERCP مميزاً. به تُدار حصيات القناة الصفراوية، واليرقان الناتج عن الانسداد، وإصابات القناة المحددة — دون جراحة مفتوحة.",
+          ],
+        },
+        {
+          h2: "متى يُلزم الـ ERCP فعلاً",
+          paras: [
+            "الأسباب المعتادة: حصيات صفراوية انتقلت إلى القناة الصفراوية (غالباً مع يرقان، براز فاتح، بول داكن أو ألم)، التهاب القناة الصفراوية (التهاب الأقنية الصفراوية — طوارئ طبية)، التهاب البنكرياس بسبب حصاة في القناة، أو تضيّق يحتاج دعامة لاستعادة مرور العصارة.",
+            "لا يُلزم الـ ERCP لحصيات المرارة العادية التي لم تنتقل أبداً — تلك تُعالج بإزالة المرارة. يقرر فريقك بناءً على الموجات فوق الصوتية وتحاليل الدم بما فيها وظائف الكبد، وأحياناً أشعة MRCP أولاً.",
+          ],
+        },
+        {
+          h2: "ماذا يحدث أثناء الإجراء وبعده",
+          paras: [
+            "يُجرى الـ ERCP تحت التخدير، عادةً في اليوم ذاته. يُجرى قطع صغير في عضلة فتحة القناة لاستخراج الحصيات؛ وقد تُوضع دعامة مؤقتة إذا كان هناك تورم أو التهاب أو تضيّق. ترتاح وتُراقَب وتذهب إلى المنزل بتعليمات واضحة.",
+            "الدعامة أنبوب دقيق يُبقي القناة مفتوحة بينما تهدأ المشكلة الأساسية. بعض الدعامات مؤقتة وتُزال أو تُستبدل لاحقاً — سيُعلمك فريقك أي نوع لديك ومتى تحتاج متابعة.",
+          ],
+        },
+        {
+          h2: "مخاطر تستحق الفهم",
+          paras: [
+            "الـ ERCP آمن عموماً بأيدٍ خبيرة، لكنه إجراء توغلي: التهاب البنكرياس، نزف بعد القطع، عدوى، أو انثقاب — مخاطر معروفة غير شائعة. لهذا بالضبط يُجرى الـ ERCP لسبب واضح — لا «للنظر فقط».",
+            "اسأل كم عدد إجراءات الـ ERCP التي يجريها مركزك ومن يجريها. الخبرة والعدد مهمان في هذا الإجراء.",
+          ],
+        },
+        {
+          h2: "علامات إنذار تعني رعاية طارئة",
+          paras: [
+            "ألم شديد أعلى البطن مع حمى وقيء، عيون أو جلد أصفر، قشعريرة مع حمى، إغماء، أو تخليط ذهني تعني الرعاية الطارئة الآن. قد تشير إلى قناة مسدودة مصابة — طوارئ حرجة زمنياً.",
+            "بعد الـ ERCP، العلامات نفسها — إضافة إلى ألم شديد يهدأ ثم يشتد فجأة — تحتاج تقييماً عاجلاً. لا تنتظر موعداً اعتيادياً.",
+          ],
+        },
+      ],
+      faqs: [
+        {
+          q: "هل الـ ERCP جراحة؟",
+          a: "إنه إجراء تنظيري: دون شق في الجلد، يُجرى عبر الفم تحت التخدير. يعالج مشكلات داخل القناة الصفراوية — إخراج حصيات أو وضع دعامات — دون جراحة مفتوحة.",
+        },
+        {
+          q: "هل وجود حصيات يعني أنني أحتاج ERCP؟",
+          a: "لا. حصيات المرارة وحدها تُعالج بإزالة المرارة. الـ ERCP للحصيات أو الانسدادات داخل القناة الصفراوية، أو للتصريف عندما تكون القناة مصابة أو مسدودة.",
+        },
+        {
+          q: "ما هي الدعامة؟",
+          a: "أنبوب دقيق يُوضع داخل القناة الصفراوية ليبقيها مفتوحة بينما يهدأ التورم أو التهاب أو التضيّق. بعضها مؤقت ويحتاج إزالة أو استبدالاً لاحقاً — سيُعلمك فريقك أيها لديك.",
+        },
+        {
+          q: "كم يستغرق التعافي بعد الـ ERCP؟",
+          a: "معظم المرضى يرتاحون لبقية اليوم ويعودون لنشاطهم الطبيعي خلال يوم أو يومين. يمنحك فريقك تعليمات مكتوبة — بما فيها العلامات التي تعني مراجعة عاجلة.",
+        },
+      ],
+      guideLinks: ["gallbladder", "gi"],
+      ctaTitle: "قيل لك إنك قد تحتاج ERCP؟",
+      ctaBody:
+        "العيادة تستقبل المرضى السبت إلى الأربعاء، 16:00–19:30 بتوقيت العراق، في مستشفى CMC الخاص، شارع كويه، أربيل. أحضر تقرير الموجات فوق الصوتية وتحاليل الدم.",
+      disclaimer:
+        "هذا المقال تعليمي ولا يحل محل استشارة شخصية ولا يُنشئ تشخيصاً. تُتخذ القرارات الفردية عند التقييم. في حال الطوارئ، توجّه إلى أقرب قسم طوارئ.",
+    },
+    ku: {
+      metaTitle: "ERCP: چییە و کەی پێویستت پێیەتی؟",
+      metaDescription:
+        "ERCP ڕەفتاریەکی کامێرای کلیلچییە کە بەرد و ئاستنگیی بۆری زەرداو بێ نەشتەرگەری کراوە چارەسەر دەکات. تێبگە کەی پێویستە، لە کاتی ڕەفتاردا چی ڕوو دەدات، و ئەو نیشانە ئاگادارییانەی بی دەکەن بە پێویستی ناکاو — لە ڕەفتاری دکتۆر هەرمان لە هەولێر.",
+      title: "ERCP — چییە، و کەی بەڕاستی پێویستە؟",
+      dek: "ERCP سکان نییە و نەشتەرگەری بە ئاسایی واتای نییە. ڕەفتاریەکی تاقیکردنەوەی ناو ڕێگایییە کە کێشەکانی ناو بۆری زەرداو چارەسەر دەکات — و زانیاری کەی پێویستە گرنگە.",
+      sections: [
+        {
+          h2: "ERCP بەڕاستی چییە",
+          paras: [
+            "ERCP (تاقیکردنەوەی ناو ڕێگاییی) کامێرایەکی نەرم بە دەمدا بەسەر دەپەڕێت بۆ گەیشتنە ئەو شوێنەی بۆری زەرداو لە زەوییەوە دەکرێتەوە. ڕەنگێک دەخەنە ناو بۆرەکەوە بۆ وێنەکردنەوەی لەسەر تەکنەرۆن، و — گرنگتر — چارەسەر لە هەمان کاتدا دەکرێت: بەردەکان دەخرێنە دەرەوە و بۆرێ ئاستنگیکراو دەکرێتەوە یان قاڵب (stent) تێدا دادەنرێت.",
+            "ئەو تێکەڵەی دیاریکردن و چارەسەر لە یەک دانیشتندا ئەوەی ERCP تایبەتی دەکات. بەوە بەردی زەرداوی ناو بۆری، زەردبوونی چاو یان پێست بە هۆی ئاستنگی، و برینە تایبەتانەی بۆری بە نەشتەرگەری کراوە ڕێبەری دەکرێن.",
+          ],
+        },
+        {
+          h2: "کەی ERCP بەڕاستی پێویستە",
+          paras: [
+            "هۆکارە ئاساییەکان: بەردی زەرداو کە گۆڕیووەتە ناو بۆری زەرداوەوە (زۆرجار لەگەڵ زەردبوونی چاو یان پێست، پیسایی ڕەنگ کال، میزی رەنگ تۆخ یان ژانی)، التهابی بۆری زەرداو (cholangitis — داروخانەی ناکاوە)، التهابی مێدەپێ (پانکریاتیت) بە هۆی بەردێک لە بۆرەکە، یان ئاستنگییەک کە پێویستی بە قاڵب (stent) هەیە بۆ ڕادەگەیاندنەوەی زەرد.",
+            "ERCP بۆ بەردە ئاساییەکانی تورەگە کە هەرگیز نەگۆڕیوون — ناکرێت. ئەوەکان بە لابردنی تورەگە چارەسەر دەکرێن. تیمەکەت بەپێی سۆنار و تاقیکردنەوەی خوێن و بەپێی پزیشکی کلیڤ، و هەندێک جار MRCP پێشتر بڕیار دەدات.",
+          ],
+        },
+        {
+          h2: "لە کاتی ڕەفتار و دوایی چی ڕوو دەدات",
+          paras: [
+            "ERCP لە ژێر ئارامکردنەوەدا ئەنجام دەدرێت، زۆرجار وەک ڕۆژێکی نەخۆشخانە. برینێکی بچووک لە عضلەی کردنەوەی بۆرەکە دەکرێت بۆ دەرهێنانی بەردەکان؛ قاڵبێکی (stent) کاتی دەکرێت لەوانەی گۆشکردنەوە، کوژانەوە یان ئاستنگی هەبێت. دەئارەیت، چاودێریت دەکەن، و بە ڕێنماییی ڕوون دەچیتە ماڵەوە.",
+            "قاڵب (stent) لوولێکی وردە کە بۆرەکە کراوە دەهێڵێتەوە تا کێشەی سەرەکییەکە ئارام ببێتەوە. هەندێک قاڵب کاتین و دوای کات دەخرێنە دەرەوە یان دەگۆڕدرێن — تیمەکەت پێت دەڵێت کام جۆر لەگەڵتە و کەی پێویستی بە چاودێری هەیە.",
+          ],
+        },
+        {
+          h2: "هەڕەشەکانی شایانی تێگەیشتن",
+          paras: [
+            "ERCP لە گشتی پاراستووە لە دەستی شارەزاکاندا، بەڵام ڕەفتاریەکی ناوخۆیییە: التهابی مێدەپێ، خوێنڕەکەن لە دوای برین، کوژانەوە، یان تێکەڵبوون — هەڕەشە نایابەکانی ناسراون. بۆیە تەنها بۆ هۆکارێکی ڕوون ئەنجام دەدرێت — نە «تەنها بۆ بینین».",
+            "بپرسە چەند ERCP ناوەندەکەتان ئەنجام دەدات و کە ئەنجامی دەدات. ئەزموون و ژمارە گرنگن بۆ ئەم ڕەفتارە.",
+          ],
+        },
+        {
+          h2: "نیشانە ئاگادارییەکانی پێداچوونەوەی ناکاو",
+          paras: [
+            "ژانی توندی سەرەوەی ناو سک لەگەڵ تا و رشانەوە، زەردبوونی چاو یان پێست، لەرزین لەگەڵ تا، لەخۆچوون، یان گێژبوون واتای پێداچوونەوەی ناکاوە. ئەمانە دەتوانن نیشانەی بۆری ئاستنگیکراوی کوژراو بن — داروخانەیەکی کات-گرنگ.",
+            "دوای ERCP، هەمان نیشانەکان — لەگەڵ ژانی توندێک کە ئارام دەبێتەوە و لەناکاو گەرمتر دەبێت — پێوستیان بە هەڵسەنگاندنی خێرا هەیە. چاوەڕێی چاوپێکەوتنی ئاسایی مەکە.",
+          ],
+        },
+      ],
+      faqs: [
+        {
+          q: "ئایا ERCP نەشتەرگەرییە؟",
+          a: "ڕەفتاریەکی تاقیکردنەوەی ناو ڕێگایییە: بێ برینی پێست، لە دەمدا ئەنجام دەدرێت لە ژێر ئارامکردنەوەدا. کێشەکانی ناو بۆری زەرداو چارەسەر دەکات — دەرهێنانی بەرد یان دانینی قاڵب (stent) — بێ نەشتەرگەری کراوە.",
+        },
+        {
+          q: "ئایا هەبوونی بەردی زەرداو واتای ئەوەیە کە ERCP پێویستم پێیەتی؟",
+          a: "نەخێر. بەردی تورەگەی تەنها بە لابردنی تورەگە چارەسەر دەکرێت. ERCP بۆ بەرد یان ئاستنگی لە ناو بۆری زەرداودایە، یان بۆ دەردەکردن کاتێک بۆرەکە کوژراوە یان ئاستنگیی هەیە.",
+        },
+        {
+          q: "قاڵب (stent) چییە؟",
+          a: "لوولێکی وردە کە لە ناو بۆری زەرداودا دادەنرێت بۆ ئەوەی کراوە بمێنێتەوە تا گۆشکردنەوە، کوژانەوە یان ئاستنگی ئارام ببێتەوە. هەندێک کاتین و دوای کات دەخرێنە دەرەوە یان دەگۆڕدرێن — تیمەکەت پێت دەڵێت کامی لەگەڵتە.",
+        },
+        {
+          q: "چاکبوونەوە دوای ERCP چەند دەخایەنێت؟",
+          a: "زۆربەی نەخۆشان بۆ ماوەی ڕۆژەکە دەئارەن و لە ماوەی ڕۆژێک یان دوو ڕۆژدا چالاکی ئاسایی دەگەڕێنەوە. تیمەکەت ڕێنماییی نووسراو پێت دەدات — لەوانەوە ئەو نیشانانەی پێداچوونەوەی خێرا دەوێن.",
+        },
+      ],
+      guideLinks: ["gallbladder", "gi"],
+      ctaTitle: "پێت گووترووە کە لەوانەیە ERCP پێویست بێت؟",
+      ctaBody:
+        "کلینیک شەممە تا چوارشەممە، ٤:٠٠–٧:٣٠ ئێوارە بە کاتی عێراق، لە نەخۆشخانەی تایبەتی CMC ڕێگای کۆیە، هەولێر نەخۆش وەردەگرێت. ڕاپۆرتی سۆنار و تاقیکردنەوەکانی خوێن بهێنە.",
+      disclaimer:
+        "ئەم وتارە ڕێنمایییە و جێگای چاوپێکەوتنی کەسی ناکات و دیاریکەر ناساز ناکات. بڕیاری کەسی لە کاتی هەڵسەنگاندندا دەکرێت. لە دۆخی داروخانەییەوە، بڕۆ بۆ نزیکترین بەشی داروخانە.",
+    },
+  },
+
+  // ─────────────────────────── POST 7 ───────────────────────────
+  {
+    slug: "breast-lump-what-happens-next",
+    publishedOn: "2026-12-21",
+    service: "breast",
+    en: {
+      metaTitle: "Breast Lump: What Happens Next? The Assessment Path",
+      metaDescription:
+        "Found a breast lump or change? Understand the triple-assessment pathway — clinical exam, imaging, biopsy — why most lumps are not cancer, and why prompt review is still essential. From Dr. Harman's practice in Erbil.",
+      title: "A breast lump or change — what actually happens next?",
+      dek: "Finding a change in your breast is frightening. Knowing the assessment pathway — and that most lumps are not cancer — replaces fear with a plan.",
+      sections: [
+        {
+          h2: "Most breast changes are not cancer",
+          paras: [
+            "The great majority of breast lumps and changes turn out to be benign — cysts, fibroadenomas, hormonal changes, or harmless thickening. But a minority are serious, and the only way to tell the difference is proper assessment. That is why the correct response to a new lump is not panic and not ignoring it — it is prompt, structured review.",
+            "Warning signs that should be checked quickly: a new lump or thickening, nipple discharge (especially bloody), a skin dimple or retraction, an orange-peel texture, a nipple pulled inward, or a persistent red, hot area. Any of these deserves assessment — most turn out benign, and the ones that do not benefit most from early attention.",
+          ],
+        },
+        {
+          h2: "Triple assessment: three tools, one decision",
+          paras: [
+            "Breast assessment rests on three pillars: a clinical examination by a specialist, imaging (ultrasound and/or mammography depending on age), and a biopsy if anything needs sampling. The three are cross-checked — the decision follows the whole picture, not any single test.",
+            "This structure is why breast clinics can be both careful and fast: most patients leave with a clear benign answer at the first visit, and anything uncertain moves quickly to the next step instead of 'watchful waiting'.",
+          ],
+        },
+        {
+          h2: "What a biopsy does and does not mean",
+          paras: [
+            "A biopsy takes a tiny tissue sample from the area of concern, under local anaesthetic, usually guided by ultrasound. It is a test — not a treatment, and not a verdict. Being sent for a biopsy means the team wants certainty; it does not mean cancer.",
+            "Results are usually reported as clearly benign, clearly suspicious, or uncertain-but-likely-benign — and each has a defined next step. Ask for your result in plain language and for the plan that follows it.",
+          ],
+        },
+        {
+          h2: "Why speed matters without panic",
+          paras: [
+            "Breast cancer found early has excellent treatment prospects — which is exactly why the guidance everywhere is 'prompt assessment', not 'wait and see'. The assessment itself is usually completed within one or two visits.",
+            "Meanwhile, do not press, squeeze or 'test' the lump repeatedly, and do not start unproven remedies. Write down when you noticed it, whether it changes with your cycle, and any family history of breast or ovarian cancer — that information genuinely helps the assessment.",
+          ],
+        },
+        {
+          h2: "What to bring to your appointment",
+          paras: [
+            "Any previous breast imaging or reports, your note of when the change appeared, medication list (including hormones), and your family history. If you have already had a biopsy elsewhere, bring the report — it changes what the team needs to do next.",
+            "The consultation should end with one of three statements: benign and reassurance with safety-net advice, one specific test will decide, or a clear treatment pathway. Anything vague deserves a second question.",
+          ],
+        },
+      ],
+      faqs: [
+        {
+          q: "Does a breast lump mean cancer?",
+          a: "No. Most breast lumps and changes are benign. But only proper assessment — exam, imaging and, when needed, biopsy — can tell which is which. Prompt review replaces worry with an answer.",
+        },
+        {
+          q: "Do I need a biopsy for every lump?",
+          a: "No. Many lumps are confidently diagnosed as benign on exam and imaging alone. A biopsy is taken when something is uncertain or suspicious — it is a test for clarity, not a cancer verdict.",
+        },
+        {
+          q: "How quickly should a breast lump be checked?",
+          a: "Promptly — weeks, not months. Early assessment is standard guidance everywhere, and most pathways are completed within one or two visits with a clear answer.",
+        },
+        {
+          q: "What if there is no lump, just discharge or skin change?",
+          a: "New nipple discharge (especially bloody), skin dimpling, or an orange-peel texture deserve the same prompt assessment as a lump. Most turn out benign — assessment is how you know.",
+        },
+      ],
+      guideLinks: ["breast"],
+      ctaTitle: "Found a change and want a clear answer?",
+      ctaBody:
+        "The clinic sees patients Saturday to Wednesday, 16:00–19:30 (Iraq time), at CMC Private Hospital, Koya Street, Erbil. Bring any previous imaging or reports.",
+      disclaimer:
+        "This article is educational and does not replace a personal consultation or establish a diagnosis. Individual decisions are made at assessment. In an emergency, go to the nearest emergency department.",
+    },
+    ar: {
+      metaTitle: "كتلة في الثدي: ماذا يحدث بعد ذلك؟ مسار التقييم",
+      metaDescription:
+        "وجدت كتلة أو تغيّراً في الثدي؟ تعرّف على مسار التقييم المزدوج — الفحص السريري، التصوير، الخزعة — لماذا معظم الكتل ليست سرطاناً، ولماذا يبقى التقييم العاجل ضرورياً. من ممارسة د. هرمان في أربيل.",
+      title: "كتلة أو تغيّر في الثدي — ماذا يحدث فعلاً بعد ذلك؟",
+      dek: "اكتشاف تغيّر في الثدي مخيف. معرفة مسار التقييم — وأن معظم الكتل ليست سرطاناً — تُحلّ محل الخوف خطة.",
+      sections: [
+        {
+          h2: "معظم تغيّرات الثدي ليست سرطاناً",
+          paras: [
+            "أغلبية كتل وتغيّرات الثدي تظهر حميدة — كيسات، أورام ليفية، تغيّرات هرمونية، أو سماكة غير ضارة. لكن أقلية خطيرة، والطريقة الوحيدة للتمييز هي التقييم الصحيح. لهذا فإن الرد الصحيح على كتلة جديدة ليس ذعراً ولا تجاهلاً — بل مراجعة سريعة منظمة.",
+            "علامات تستحق الفحص السريعاً: كتلة أو سماكة جديدة، إفراز من الحلمة (خصوصاً دموي)، انكماش أو تجعد في الجلد، قشرة برتقالية، حلمة مسحوبة للداخل، أو منطقة حمراء ساخنة مستمرة. أيٌّ منها يستحق التقييم — معظمها يظهر حميداً، والجدي يستفيد أكثر من الاهتمام المبكر.",
+          ],
+        },
+        {
+          h2: "التقييم المزدوج: أدوات ثلاثة، قرار واحد",
+          paras: [
+            "يقوم تقييم الثدي على ثلاثة أعمدة: فحص سريري من أخصائي، تصوير (موجات فوق صوتية و/أو تصوير الثدي حسب العمر)، وخزعة إذا كان هناك ما يحتاج أخذ عينة. الثلاثة تُقارن ببعضها — القرار يتبع الصورة الكاملة، لا فحصاً واحداً.",
+            "هذا البنية تجعل عيادات الثدي دقيقة وسريعة في آن: معظم المرضى يغادرون بإجابة حميدة واضحة في الزيارة الأولى، وأي شيء غير مؤكد ينتقل بسرعة إلى الخطوة التالية بدل «المراقبة».",
+          ],
+        },
+        {
+          h2: "ماذا تعني الخزعة وماذا لا تعني",
+          paras: [
+            "الخزعة تأخذ عينة أنسجة صغيرة من المنطقة الموضع القلق، تحت تخدير موضعي، عادةً بإرشاد الموجات فوق الصوتية. إنها فحص — لا علاج، ولا حكم. الإحالة للخزعة تعني أن الفريق يريد يقيناً؛ لا تعني سرطاناً.",
+            "تُبلَّغ النتائج عادةً كحميدة بوضوح، أو مشبوهة بوضوح، أو غير مؤكدة لكنها غالباً حميدة — ولكل منها خطوة تالية محددة. اطلب نتيجتك بلغة بسيطة والخطة التي تليها.",
+          ],
+        },
+        {
+          h2: "لماذا السرعة مهمة دون ذعر",
+          paras: [
+            "سرطان الثدي المكتشف مبكراً له آفاق علاج ممتازة — وهذا بالضبط لماذا التوجيه في كل مكان «تقييم عاجل»، لا «الانتظار والمشاهدة». يكتمل التقييم نفسه عادةً في زيارة أو زياراتين.",
+            "في الأثناء، لا تضغط أو تعصر الكتلة أو «تجربها» مراراً، ولا تبدأ علاجات غير مجرَّبة. دوّن متى لاحظتها، وهل تتغير مع الدورة، وأي تاريخ عائلي لسرطان الثدي أو المبيض — هذه المعلومات تساعد التقييم فعلاً.",
+          ],
+        },
+        {
+          h2: "ماذا تحضر إلى موعدك",
+          paras: [
+            "أي تصوير ثدي أو تقارير سابقة، ملاحظتك متى ظهر التغيير، قائمة الأدوية (بما فيها الهرمونات)، والتاريخ العائلي. إذا أُخذت خزعة في مكان آخر، أحضر التقرير — يغيّر ما يحتاج الفريق لفعله بعد ذلك.",
+            "يجب أن تنتهي الاستشارة بإحدى ثلاث: حميد وطمأنة مع نصائح أمان، فحص واحد محدد يقرر، أو مسار علاج واضح. أي شيء غامض يستحق سؤالاً ثانياً.",
+          ],
+        },
+      ],
+      faqs: [
+        {
+          q: "هل كتلة في الثدي تعني سرطاناً؟",
+          a: "لا. معظم كتل وتغيّرات الثدي حميدة. لكن التقييم الصحيح وحده — الفحص والتصوير وعند الحاجة الخزعة — يميز بينهما. المراجعة العاجلة تُحل محل القلق إجابة.",
+        },
+        {
+          q: "هل أحتاج خزعة لكل كتلة؟",
+          a: "لا. كثير من الكتل تُشخَّص بثقة كحميدة بالفحص والتصوير وحدهما. تؤخذ الخزعة عندما يكون هناك شيء غير مؤكد أو مشبوه — إنها فحص للوضوح، لا حكماً بالسرطان.",
+        },
+        {
+          q: "كم يجب أن يُفحص ثديي بسرعة؟",
+          a: "بسرعة — أسابيع لا شهور. التقييم المبكر توجيه معياري في كل مكان، ومعظم المسارات تكتمل في زيارة أو زياراتين بإجابة واضحة.",
+        },
+        {
+          q: "ماذا لو لم توجد كتلة، فقط إفراز أو تغيّر جلدي؟",
+          a: "إفراز الحلمة الجديد (خصوصاً الدموي)، أو تجعد الجلد، أو قشرة برتقالية تستحق التقييم العاجل نفسه مثل الكتلة. معظمها يظهر حميداً — التقييم هو كيف تعرف.",
+        },
+      ],
+      guideLinks: ["breast"],
+      ctaTitle: "وجدت تغيّراً وتريد إجابة واضحة؟",
+      ctaBody:
+        "العيادة تستقبل المرضى السبت إلى الأربعاء، 16:00–19:30 بتوقيت العراق، في مستشفى CMC الخاص، شارع كويه، أربيل. أحضر أي تصوير أو تقارير سابقة.",
+      disclaimer:
+        "هذا المقال تعليمي ولا يحل محل استشارة شخصية ولا يُنشئ تشخيصاً. تُتخذ القرارات الفردية عند التقييم. في حال الطوارئ، توجّه إلى أقرب قسم طوارئ.",
+    },
+    ku: {
+      metaTitle: "دانک یان گۆڕانکاری لە مەمکدا: چی دەبێتەوە؟",
+      metaDescription:
+        "دانک یان گۆڕانکارییەکت لە مەمکدا دۆزیوەتەوە؟ ڕێگای هەڵسەنگاندنی سێ لایەنە تێبگە — پشکنینی کلینیکی، وێنەبرداری، بایۆپسی — بۆ زۆربەی دانکەکان شێرپەنجە نین، و پێداچوونەوەی خێرا بۆچی پێویستە. لە ڕەفتاری دکتۆر هەرمان لە هەولێر.",
+      title: "دانک یان گۆڕانکاری لە مەمکدا — بەڕاستی چی دەبێتەوە؟",
+      dek: "دۆزینەوەی گۆڕانکارییەک لە مەمکدا ترسناکە. زانیاری ڕێگای هەڵسەنگاندنەکە — و ئەوەی زۆربەی دانکەکان شێرپەنجە نین — ترس بە پلان دەگۆڕێت.",
+      sections: [
+        {
+          h2: "زۆربەی گۆڕانکارییەکانی مەمک شێرپەنجە نین",
+          paras: [
+            "زۆربەی دانک و گۆڕانکارییەکانی مەمک بە حەز دەدەرێنەوە — کیسە، فایبرۆئادێنۆما، گۆڕانکاریی هۆرمۆنی، یان قورسبوونی بێ زیان. بەڵام کەمێک جدین، و تەنها ڕێگای جیاکردنەوە هەڵسەنگاندنی ڕاستە. بۆیە وەڵامی ڕاست بۆ دانکێکی نوێ نە ترسە و نە لەبەرچوون — پێداچوونەوەی خێرا و ڕێکخراوە.",
+            "نیشانە ئاگادارییەکانی شایانی پشکنینی خێرا: دانک یان قورسبوونی نوێ، دەردانی سووکی مەمک (تایبەت بە میزی رەنگ تۆخ)، گاڵتەجیاری پێست، ڕەنگی پرتەقاڵی، سووکی چوونە ناو، یان ناوچەیەکی سوور و گەرمی بەردەوام. هەر یەکێکیان شایانی هەڵسەنگاندنە — زۆربەیان بە حەز دەدەرێنەوە، و ئەو جدییانە زیاتر سوود لە چاودێریی زوودەوە وەردەگرن.",
+          ],
+        },
+        {
+          h2: "هەڵسەنگاندنی سێ لایەن: سێ ئامراز، یەک بڕیار",
+          paras: [
+            "هەڵسەنگاندنی مەمک سەر سێ ستوون دادەنرێت: پشکنینی کلینیکی لە لایەن پسپۆرەوە، وێنەبرداری (سۆنار و/یان مامۆگرافی بەپێی تەمەن)، و بایۆپسی ئەگەر شتێک پێویستی بە نموونە هەبێت. سێیەکە بە یەکتر دەبژێندرێنەوە — بڕیارەکە شوێنی وێنەی تەواو دەکەوێت، نە تاقیکردنەوەیەکی تاکە.",
+            "ئەم پێکهاتەیە هۆکاری ئەوەیە کە کلینیکەکانی مەمک هەم ورد و هەم خێران: زۆربەی نەخۆشان لە یەکەم سەرداندا بە وەڵامێکی ڕوونی حەز دەچنە دەرەوە، و هەر شتێکی نادیار بە خێرایی دەچێتە هەنگاوی داهاتوو لە جیاتی «چاوەڕوانی».",
+          ],
+        },
+        {
+          h2: "بایۆپسی چی دەکات و چی ناکات",
+          paras: [
+            "بایۆپسی نموونەیەکی زۆر بچووکی بافت لەو ناوچەی نیگەرانییەوە وەردەگات، لە ژێر ئەنیستیزیای ناووخۆیدا، زۆرجار بە ڕێنمایی سۆنار. تاقیکردنەوەیەکە — نە چارەسەر، و نە بڕیاری کۆتایی. ناردن بۆ بایۆپسی واتای ئەوەیە کە تیمەکە دڵنیایی دەوێت؛ واتای شێرپەنجە ناکات.",
+            "ئەنجامەکان زۆرجار وەک ڕوون بە حەز، ڕوون بە گومان، یان نادیار بەڵام بە زۆری حەز ڕاپۆرت دەکرێن — و هەر یەکێک هەنگاوی داهاتووی دیاریکراوی هەیە. ئەنجامەکەت بە زمانی سادە و پلانی دوایی بخوازە.",
+          ],
+        },
+        {
+          h2: "بۆچی خێرایی گرنگە بەبێ ترس",
+          paras: [
+            "شێرپەنجەی مەمک کە زوو دەدۆزرێتەوە چاوەڕوانی چارەسەری زۆر باشی هەیە — بۆیە ڕێنمایی هەموو شوێنێک «هەڵسەنگاندنی خێرا»یە، نە «چاوەڕوانی و بینین». هەڵسەنگاندنەکەی خۆی زۆرجار لە یەک یان دوو سەرداندا تەواو دەبێت.",
+            "لەم کاتەدا، دانکەکە دووبارە دووبارە مەکەکە یان مەچکەیەوە، و چارەسەری سەرخودی سەلمەنراو مەدەستپێکە. لەبەرچوونی ئەوەی کەی تێیاریت، ئایا لەگەڵ سووکی مەمک دەگۆڕێت، و مێژووی خێزانی شێرپەنجەی مەمک یان مەکێ — ئەو زانیارییە بەڕاستی یارمەتی هەڵسەنگاندنەکە دەدات.",
+          ],
+        },
+        {
+          h2: "چی بهێنیت بۆ چاوپێکەوتنەکەت",
+          paras: [
+            "هەر وێنەبرداری مەمک یان ڕاپۆرتی پێشوو، تۆماری ئەوەی کەی گۆڕانکارییەکە دەرکەوت، لیستی دەرمانەکان (بە تایبەتی هۆرمۆنەکان)، و مێژووی خێزانەکەت. ئەگەر بایۆپسی لە شوێنێکی تر لێت کراوە، ڕاپۆرتەکە بهێنە — ئەوە ئەوەی تیمەکە دەبێت لە داهاتوودا بکات دەگۆڕێت.",
+            "پێداچوونەوەکە دەبێت بە یەکێک لە سێ کۆتایی بگات: حەز و ئارامکردنەوە لەگەڵ ڕێنمایی پاراستن، تاقیکردنەوەیەکی تاکە دیاریکراو بڕیار دەدات، یان ڕێگای چارەسەری ڕوون. هەر شتێکی ناڕوون شایانی پرسیاری دووەمە.",
+          ],
+        },
+      ],
+      faqs: [
+        {
+          q: "ئایا دانک لە مەمکدا واتای شێرپەنجەیە؟",
+          a: "نەخێر. زۆربەی دانک و گۆڕانکارییەکانی مەمک بە حەزن. بەڵام تەنها هەڵسەنگاندنی ڕاست — پشکنین و وێنەبرداری و لە پێویستدا بایۆپسی — جیایان دەکاتەوە. پێداچوونەوەی خێرا جێگای نیگەرانی بە وەڵام دەگۆڕێت.",
+        },
+        {
+          q: "ئایا بۆ هەموو دانکێک بایۆپسیم پێویستە؟",
+          a: "نەخێر. زۆربەی دانکەکان بە دڵنیایی لە پشکنین و وێنەبرداریدا وەک حەز دیاری دەکرێن. بایۆپسی کاتێک دەخرێت کە شتێک نادیار یان گومانبار بێت — تاقیکردنەوەیەکی ڕوونکردندایە، نە بڕیاری شێرپەنجە.",
+        },
+        {
+          q: "دانکی مەمک چەند خێرا دەبێت پشکنین بکرێت؟",
+          a: "بە خێرایی — هەفتە، نە مانگ. هەڵسەنگاندنی زوو ڕێنماییی پێوەنددارە لە هەموو شوێنێکدا، و زۆربەی ڕێگاکان لە یەک یان دوو سەرداندا بە وەڵامێکی ڕوون تەواو دەبن.",
+        },
+        {
+          q: "ئەگەر دانک نەبوو، تەنها دەردان یان گۆڕانکاری پێست؟",
+          a: "دەردانی نوێی سووکی مەمک (تایبەت بە میزی رەنگ تۆخ)، یان گاڵتەجیاری پێست، یان ڕەنگی پرتەقاڵی شایانی هەڵسەنگاندنی خێرای وەک دانکەکەن. زۆربەیان بە حەز دەدەرێنەوە — هەڵسەنگاندنەکەی ئەوەیە کە چۆن دەیزانیت.",
+        },
+      ],
+      guideLinks: ["breast"],
+      ctaTitle: "گۆڕانکارییەکت دۆزیوەتەوە و دەتەوێت وەڵامێکی ڕوون؟",
+      ctaBody:
+        "کلینیک شەممە تا چوارشەممە، ٤:٠٠–٧:٣٠ ئێوارە بە کاتی عێراق، لە نەخۆشخانەی تایبەتی CMC ڕێگای کۆیە، هەولێر نەخۆش وەردەگرێت. هەر وێنەبرداری یان ڕاپۆرتی پێشوو بهێنە.",
+      disclaimer:
+        "ئەم وتارە ڕێنمایییە و جێگای چاوپێکەوتنی کەسی ناکات و دیاریکەر ناساز ناکات. بڕیاری کەسی لە کاتی هەڵسەنگاندندا دەکرێت. لە دۆخی داروخانەییەوە، بڕۆ بۆ نزیکترین بەشی داروخانە.",
+    },
+  },
+
+  // ─────────────────────────── POST 8 ───────────────────────────
+  {
+    slug: "infected-wound-warning-signs",
+    publishedOn: "2026-12-22",
+    service: "wounds",
+    en: {
+      metaTitle: "Infected Wound? Warning Signs and When to Seek Care",
+      metaDescription:
+        "Red, hot, draining or painful wounds — know the warning signs of wound infection, the diabetic-foot urgency, and when it is an emergency. Clear safety-net guidance from Dr. Harman's practice in Erbil.",
+      title: "Is my wound infected? The warning signs that matter",
+      dek: "Most wounds heal quietly. The skill is knowing the handful of signs that mean 'get assessed today' — especially if you have diabetes.",
+      sections: [
+        {
+          h2: "What normal healing looks like",
+          paras: [
+            "A healing wound settles day by day: pain eases, redness shrinks rather than spreads, swelling reduces, and any discharge becomes less. Mild warmth and a thin pink scar line in the first days are normal. Knowing this baseline is what makes the warning signs recognisable.",
+            "Wound care basics do most of the work: keep the dressing clean and dry as instructed, do not pick at scabs, and follow the specific instructions for your wound — different wounds need different dressings and timings.",
+          ],
+        },
+        {
+          h2: "Warning signs of wound infection",
+          paras: [
+            "Get the wound assessed the same day if: redness spreads beyond the wound edge, it becomes increasingly hot or painful, discharge turns thick, yellow-green or foul-smelling, the wound gapes open, or you develop fever or shivering.",
+            "These signs mean the balance has tipped toward infection. Early assessment usually means simple treatment — cleaning, a change of dressing, and sometimes antibiotics. Waiting rarely helps and often costs more tissue.",
+          ],
+        },
+        {
+          h2: "Diabetic feet are a special case",
+          paras: [
+            "If you have diabetes, inspect your feet daily. Diabetes can blunt pain sensation, so a wound may be advanced before it hurts — and healing is slower, infection faster. Any diabetic foot wound — even a small blister or crack — deserves prompt surgical review, not watchful waiting.",
+            "Never walk on an unassessed diabetic foot wound, and never use over-the-counter acids or blades on calluses at home. Bring your glucose records to the appointment — they genuinely change the plan.",
+          ],
+        },
+        {
+          h2: "When it is an emergency",
+          paras: [
+            "Go to the emergency department now if: red streaks run from the wound toward the body, the area turns black or dusky, you have fever with confusion or fainting, the wound is deep and gaping after an injury, or bleeding will not stop with firm pressure.",
+            "These can signal spreading infection, dying tissue, or uncontrolled bleeding — all time-critical. Do not wait for a clinic slot.",
+          ],
+        },
+        {
+          h2: "What to bring to wound review",
+          paras: [
+            "The original injury story (when, how, what was done), your medication list — blood thinners especially — and your glucose records if you have diabetes. If dressings have been changed elsewhere, note what was used.",
+            "The review should end with a clear plan: which dressing, how often to change it, what to watch for, and when to return. 'Keep it clean' alone is not a plan.",
+          ],
+        },
+      ],
+      faqs: [
+        {
+          q: "How do I know if a wound is infected?",
+          a: "Spreading redness, increasing heat or pain, thick or foul-smelling discharge, gaping edges, fever or shivering. Any of these means same-day assessment — early treatment is simple; delay costs tissue.",
+        },
+        {
+          q: "I have diabetes — when should a foot wound be seen?",
+          a: "Immediately, even if it is small or painless. Diabetes blunts pain and slows healing, so any diabetic foot wound deserves prompt surgical review — that is the safe default, not an overreaction.",
+        },
+        {
+          q: "Can I clean an infected wound at home and wait?",
+          a: "Cleaning and covering are correct first aid, but the warning signs above mean the wound needs professional assessment the same day. Waiting rarely helps and often means a larger problem.",
+        },
+        {
+          q: "When is a wound an emergency?",
+          a: "Red streaks spreading toward the body, black or dusky skin, fever with confusion or fainting, deep gaping injury, or bleeding that will not stop with pressure — go to the emergency department now.",
+        },
+      ],
+      guideLinks: ["wounds", "skin"],
+      ctaTitle: "A wound that worries you deserves a same-day answer",
+      ctaBody:
+        "The clinic sees patients Saturday to Wednesday, 16:00–19:30 (Iraq time), at CMC Private Hospital, Koya Street, Erbil. Bring your medication list and glucose records if you have diabetes.",
+      disclaimer:
+        "This article is educational and does not replace a personal consultation or establish a diagnosis. Individual decisions are made at assessment. In an emergency, go to the nearest emergency department.",
+    },
+    ar: {
+      metaTitle: "جرح مصاب؟ علامات الإنذار ومتى تطلب الرعاية",
+      metaDescription:
+        "جروح حمراء ساخنة مفرزة أو مؤلمة — اعرف علامات إنذار إصابة الجرح بعدوى، وضرورة قدم السكري، ومتى تكون طوارئ. إرشادات أمان واضحة من ممارسة د. هرمان في أربيل.",
+      title: "هل جرحي مصاب؟ علامات الإنذار المهمة",
+      dek: "معظم الجروح تلتئم بهدوء. المهارة هي معرفة الحفنة من العلامات التي تعني «اطلب التقييم اليوم» — خصوصاً إذا كنت مصاباً بالسكري.",
+      sections: [
+        {
+          h2: "كيف يبدو الالتئام الطبيعي",
+          paras: [
+            "الجرح الملتئم يهدأ يوماً بعد يوم: الألم يخف، الاحمرار ينكمش لا ينتشر، التورم يقل، وأي إفراز يقل أيضاً. دفء خفيف وخط ندبة وردية في الأيام الأولى طبيعي. معرفة هذا الأساس هو ما يجعل علامات الإنذار مميزة.",
+            "أساسيات عناية بالجرح تُنجز معظم العمل: حافظ على الضمادة نظيفة وجافة كما أُرشدت، لا تنتزع القشور، واتبع التعليمات المحددة لجرحك — الجروح المختلفة تحتاج ضمادات ومواعيد مختلفة.",
+          ],
+        },
+        {
+          h2: "علامات إنذار إصابة الجرح بعدوى",
+          paras: [
+            "اطلب تقييم الجرح في اليوم نفسه إذا: انتشر الاحمرار بعد حافة الجرح، أصبح ساخناً أو مؤلماً بشكل متزايد، تغير الإفراز إلى كثيف أصفر مخضرر أو كريه الرائحة، انفرجت الجوانب، أو أصبت بحمى أو قشعريرة.",
+            "هذه العلامات تعني أن الميلان انتقل نحو العدوى. التقييم المبكر يعني عادةً علاجاً بسيطاً — تنظيف، تغيير الضمادة، وأحياناً مضادات حيوية. الانتظار نادراً ما يفيد وغالباً يكلّف نسيجاً أكثر.",
+          ],
+        },
+        {
+          h2: "أقدام السكري حالة خاصة",
+          paras: [
+            "إذا كنت مصاباً بالسكري، افحص قدميك يومياً. السكري يُخدر الإحساس بالألم، لذا قد يكون الجرح متقدماً قبل أن يؤلم — والالتئام أبطأ، والعدوى أسرع. أي جرح في قدم السكري — حتى فقاع أو شق صغير — يستحق مراجعة جراحية عاجلة، لا مراقبة.",
+            "لا تمشِ أبداً على جرح قدم سكري غير مقيَّم، ولا تستخدم أحماض أو شفرات من الصيدلية على الثآليل في المنزل. أحضر سجلات السكر إلى الموعد — تُغيّر الخطة فعلاً.",
+          ],
+        },
+        {
+          h2: "متى يكون طوارئ",
+          paras: [
+            "توجّه إلى قسم الطوارئ الآن إذا: امتدت خطوط حمراء من الجرح نحو الجسم، تحولت المنطقة إلى سوداء أو داكنة، أصبت بحمى مع تخليط أو إغماء، كان الجرح عميقاً مفتوحاً بعد إصابة، أو استمر النزف رغم الضغط القوي.",
+            "قد تشير إلى عدوى منتشرة، نسيج ميت، أو نزف غير مسيطر عليه — جميعها حرجة زمنياً. لا تنتظر موعد عيادة.",
+          ],
+        },
+        {
+          h2: "ماذا تحضر لمراجعة الجرح",
+          paras: [
+            "قصة الإصابة الأصلية (متى، كيف، ماذا جرى)، قائمة أدويك — مميعات الدم خصوصاً — وسجلات السكر إذا كنت مصاباً بالسكري. إذا غُيّرت الضمادات في مكان آخر، دوّن ما استُخدم.",
+            "يجب أن تنتهي المراجعة بخطة واضحة: أي ضمادة، كلما تُغيّر، ماذا تراقب، ومتى تعود. «حافظ على نظافته» وحدها ليست خطة.",
+          ],
+        },
+      ],
+      faqs: [
+        {
+          q: "كيف أعرف أن جرحي مصاب؟",
+          a: "احمرار منتشر، سخونة أو ألم متزايد، إفراز كثيف أو كريه الرائحة، جوانب متباعدة، حمى أو قشعريرة. أي منها يعني تقييماً في اليوم نفسه — العلاج المبكر بسيط؛ التأخير يكلّف نسيجاً.",
+        },
+        {
+          q: "أنا مصاب بالسكري — متى يُفحص جرح القدم؟",
+          a: "فوراً، حتى لو كان صغيراً أو غير مؤلم. السكري يُخدر الألم ويبطئ الالتئام، لذا أي جرح في قدم السكري يستحق مراجعة جراحية عاجلة — هذا هو الوضع الآمن، لا مبالغة.",
+        },
+        {
+          q: "هل يمكنني تنظيف جرح مصاب في المنزل والانتظار؟",
+          a: "التنظيف والتغطية إسعافات أولية صحيحة، لكن العلامات أعلاه تعني أن الجرح يحتاج تقييماً مهنياً في اليوم نفسه. الانتظار نادراً ما يفيد وغالباً يعني مشكلة أكبر.",
+        },
+        {
+          q: "متى يكون الجرح طوارئ؟",
+          a: "خطوط حمراء منتشرة نحو الجسد، جلد أسود أو داكن، حمى مع تخليط أو إغماء، إصابة عميقة مفتوحة، أو نزف لا يتوقف مع الضغط — توجّه إلى الطوارئ الآن.",
+        },
+      ],
+      guideLinks: ["wounds", "skin"],
+      ctaTitle: "جرح يقلقك يستحق إجابة في اليوم نفسه",
+      ctaBody:
+        "العيادة تستقبل المرضى السبت إلى الأربعاء، 16:00–19:30 بتوقيت العراق، في مستشفى CMC الخاص، شارع كويه، أربيل. أحضر قائمة أدويك وسجلات السكر إن كنت مصاباً بالسكري.",
+      disclaimer:
+        "هذا المقال تعليمي ولا يحل محل استشارة شخصية ولا يُنشئ تشخيصاً. تُتخذ القرارات الفردية عند التقييم. في حال الطوارئ، توجّه إلى أقرب قسم طوارئ.",
+    },
+    ku: {
+      metaTitle: "برینی کوژراو؟ نیشانە ئاگادارییەکان و کەی یارمەتی بخوازیت",
+      metaDescription:
+        "برینی سوور، گەرم، دەردەکات یان ئاگردار — نیشانە ئاگادارییەکانی کوژانەوەی برین، تایبەتی پێی شەکر، و کەی داروخانەییە. ڕێنمایی ڕوونی پاراستن لە ڕەفتاری دکتۆر هەرمان لە هەولێر.",
+      title: "ئایا برینەکەم کوژراوە؟ نیشانە ئاگادارییە گرنگەکان",
+      dek: "زۆربەی برینەکان بە ئارامی چاک دەبنەوە. توانا ئەوەیە کە ئەو نیشانە کەمیانە بزانیت کە واتای «ئەمڕۆ هەڵسەنگاندن بکە» دەدەن — تایبەت ئەگەر شەکرت هەیە.",
+      sections: [
+        {
+          h2: "چاکبوونەوەی ئاسایی چۆنە",
+          paras: [
+            "برینێکی چاکبوو ڕۆژ بە ڕۆژ ئارام دەبێتەوە: ئاگر کەم دەبێت، سووری کەم دەبێتەوە لە جیاتی بڵاوبوونەوە، گۆشکردنەوە کەم دەبێت، و هەر دەردێک کەمتر دەبێت. گەرمی سووک و هێڵێکی ڕەنگ گوڵاوی لە ڕۆژە سەرەتاکاندا ئاسایین. زانیاری ئەم بنەمایە ئەوەیە کە نیشانە ئاگادارییەکان ناسراو دەکات.",
+            "بنەمای پاراستنی برین زۆربەی کارەکە دەکات: پانییەکە پاک و وشک بپارێزە وەک ئەوەی ڕێنماییت کراوە، قوڕاغەکان مەکەنە، و شوێنی ئەو ڕێنمایی تایبەتانە بکەوە بۆ برینەکەت — برینە جیاوازەکان پانی و کاتی جیاواز دەوێن.",
+          ],
+        },
+        {
+          h2: "نیشانە ئاگادارییەکانی کوژانەوەی برین",
+          paras: [
+            "برینەکە بۆ هەمان ڕۆژ هەڵسەنگاندن بکە ئەگەر: سووری زیاتر لە لێواری برینەکەوە بڵا بووەتەوە، زیاتر گەرم یان ئاگردار بووە، دەردەکە ڕەنگێکی قووڵی زەرد-سەوز یان بۆنە خراپ بوو، لێواریەکان لادراون، یان تا یان لەرزینت دروست بووە.",
+            "ئەم نیشانانە واتای ئەوەیە کە هاوسەنگییەکە ڕووی کوژانەوە کردووە. هەڵسەنگاندنی زوو زۆرجار واتای چارەسەری سادەیە — پاککردنەوە، گۆڕینی پانی، و هەندێک جار دەرمانی کوژانەوە. چاوەڕوانی کردن کەم سوود هەیە و زۆرجار بافتی زیاتر خۆش دەکات.",
+          ],
+        },
+        {
+          h2: "پێی شەکر دۆخی تایبەتە",
+          paras: [
+            "ئەگەر شەکرت هەیە، هەموو ڕۆژ پێکەت پشکنین بکە. شەکر هەستی ئاگر کەم دەکاتەوە، بۆیە لەوانەیە برینەکە پێش ئەوەی ئاگرت لێ بکات پەرە بگرێتەوە — و چاکبوونەوە هێواشترە، کوژانەوە خێراترە. هەر برینێکی پێی شەکر — تەنها پقڵەیەکی بچووک یان شکێنەکی ورد — شایانی پێداچوونەوەی خێرای نەشتەرگەرییە، نە چاوەڕوانی.",
+            "هەرگیز لەسەر برینێکی پێی شەکری نەهەڵسەنگێنراو نەڕۆ، و هەرگیز ترشا یان تیشکی دەرمانی لە بازاڕ لەسەر برینەکانی پێ مەکە لە ماڵەوە. تۆماری شەکرەکانت بهێنە بۆ چاوپێکەوتنەکە — بەڕاستی پلانەکە دەگۆڕن.",
+          ],
+        },
+        {
+          h2: "کەی داروخانەییە",
+          paras: [
+            "ئێستا بڕۆ بۆ بەشی داروخانە ئەگەر: هێڵی سوور لە برینەکەوە بۆ لەشەوە ڕایکەوت، ناوچەکە ڕەش یان تاریک بووە، تا لەگەڵ گێژبوون یان لەخۆچوونت هەبوو، برینەکە قووڵ و کراوەیە دوای برینێک، یان خوێنڕەکەن لەگەڵ فشاری بەهێز وەستانی.",
+            "ئەمانە دەتوانن نیشانەی کوژانەوەی بڵاوکراو، بافتی مردوو، یان خوێنڕەکەنی نەڕێکخراو بن — هەموویان کات-گرنگن. چاوەڕێی کاتی کلینیک مەکە.",
+          ],
+        },
+        {
+          h2: "چی بهێنیت بۆ پێداچوونەوەی برینەکە",
+          paras: [
+            "چیرۆکی سەرەتای برینەکە (کەی، چۆن، چی ڕووی دا)، لیستی دەرمانەکانت — تایبەت بە دەرمانی خوێنڕەکەن — و تۆماری شەکرەکانت ئەگەر شەکرت هەیە. ئەگەر پانییەکان لە شوێنێکی تر گۆڕاون، ئەوەی بەکارهاتووە تۆمار بکە.",
+            "پێداچوونەوەکە دەبێت بە پلانێکی ڕوون بکەوێتەوە: کام پانی، چەند جار بگۆڕدرێت، چی چاودێری بکەیت، و کەی بگەڕێیتەوە. «پاکی بپارێزە» تەنها پلان نییە.",
+          ],
+        },
+      ],
+      faqs: [
+        {
+          q: "چۆن دەزانم برینەکەم کوژراوە؟",
+          a: "سووری بڵاوکراو، گەرمی یان ئاگری زیادەوە، دەردی قووڵ یان بۆنە خراپ، لێواری لادراو، تا یان لەرزین. هەر یەکێک واتای هەڵسەنگاندنی هەمان ڕۆژە — چارەسەری زوو سادەیە؛ درێژخایەنی بافت خۆش دەکات.",
+        },
+        {
+          q: "شەکرم هەیە — کەی برینی پێ دەبێت پشکنین بکرێت؟",
+          a: "بەناکاو، تەنها بچووک بێت یان ئاگری نەبێت. شەکر ئاگر کەم دەکاتەوە و چاکبوونەوە هێواش دەکات، بۆیە هەر برینێکی پێی شەکر شایانی پێداچوونەوەی خێرای نەشتەرگەرییە — ئەمە دۆخی پاراستووییە، نە زۆرکردن.",
+        },
+        {
+          q: "ئایا دەتوانم برینێکی کوژراو لە ماڵەوە پاک بکەمەوە و چاوەڕوان بم؟",
+          a: "پاککردنەوە و پۆشاندن یارمەتی یەکەمی ڕاستن، بەڵام ئەو نیشانانەی سەرەوە واتای ئەوەیە کە برینەکە پێویستی بە هەڵسەنگاندنی پیشەیی لە هەمان ڕۆژدا هەیە. چاوەڕوانی کردن کەم سوود هەیە و زۆرجار واتای کێشەیەکی گەورەترە.",
+        },
+        {
+          q: "کەی برینەکە داروخانەییە؟",
+          a: "هێڵی سووری بڵاوکراو بۆ لەش، پێستی ڕەش یان تاریک، تا لەگەڵ گێژبوون یان لەخۆچوون، برینی قووڵی کراوی دوای ئاسیب، یان خوێنڕەکەنی وەستانەوە لەگەڵ فشار — ئێستا بڕۆ بۆ داروخانە.",
+        },
+      ],
+      guideLinks: ["wounds", "skin"],
+      ctaTitle: "برینێکی نیگەرانت هەیە شایانی وەڵامی هەمان ڕۆژە",
+      ctaBody:
+        "کلینیک شەممە تا چوارشەممە، ٤:٠٠–٧:٣٠ ئێوارە بە کاتی عێراق، لە نەخۆشخانەی تایبەتی CMC ڕێگای کۆیە، هەولێر نەخۆش وەردەگرێت. لیستی دەرمانەکانت و تۆماری شەکرەکانت بهێنە ئەگەر شەکرت هەیە.",
+      disclaimer:
+        "ئەم وتارە ڕێنمایییە و جێگای چاوپێکەوتنی کەسی ناکات و دیاریکەر ناساز ناکات. بڕیاری کەسی لە کاتی هەڵسەنگاندندا دەکرێت. لە دۆخی داروخانەییەوە، بڕۆ بۆ نزیکترین بەشی داروخانە.",
+    },
+  },
 ];
