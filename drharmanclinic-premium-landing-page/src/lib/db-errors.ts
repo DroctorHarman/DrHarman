@@ -35,3 +35,30 @@ function codeOf(e: unknown): string {
 export function classifyDbError(e: unknown): DbFailureReason {
   return codes[codeOf(e)] ?? "unknown";
 }
+
+/**
+ * Which vendor hosts the database, derived server-side from the connection
+ * string's hostname. Only this hint string is ever exposed (e.g. "neon") —
+ * never the URL, host slug, user or password.
+ */
+export function dbProviderHint(connectionString: string | undefined): string {
+  if (!connectionString) return "unconfigured";
+  let host = "";
+  try {
+    host = new URL(connectionString).hostname.toLowerCase();
+  } catch {
+    return "unknown";
+  }
+  if (!host) return "unknown";
+  if (host.includes("neon.")) return "neon";
+  if (host.includes("supabase.")) return "supabase";
+  if (host.endsWith("render.com")) return "render";
+  if (host.includes("railway.") || host.endsWith("rlwy.net")) return "railway";
+  if (host.includes("vercel")) return "vercel";
+  if (host.endsWith("amazonaws.com")) return "rds";
+  if (host.endsWith("azure.com")) return "azure";
+  if (host.includes("aiven") || host.includes("timescale") || host.includes("cockroach") || host.includes("elephantsql"))
+    return "managed";
+  if (host === "127.0.0.1" || host === "localhost") return "local";
+  return "other";
+}
