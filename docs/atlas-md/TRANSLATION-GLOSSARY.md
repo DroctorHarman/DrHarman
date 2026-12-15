@@ -235,7 +235,7 @@ his corrections are law, applied within one working day.
 2. Medial/final r is word-specific — ر or ڕ accordingly (e.g. «بڕۆ»، «پسپۆڕی»، «گەڕانەوە» keep ڕ; «رێکخەری» is plain ر per the term ruling + this law).
 3. Site sweep 2026-12-15: **1,207 word-initial ڕ→ر** across src/ (conditions 420 · blog 296 · specialties 267 · clusters 157 · info-pages 39 · i18n 19 · home-faq 4 · page.tsx 3 · qualifications 1 · SiteClient 1). Examples: ڕێگای→رێگای · ڕێنمایی→رێنمایی · ڕوون→روون · ڕاستەقینە→راستەقینە · ڕۆژ→روژ · ڕێکخراو→رێکخراو · ڕێکخەرەکانی→رێکخەرەکانی (the plural-construct variant the exact-string sweep missed).
 4. The card spelling «ڕژێن» (Guides #8–9 rows) is retained in this glossary only as the documented retired variant — the general law above is the reason it is retired.
-5. Medial/final ڕ unchanged everywhere (بڕۆ · بڕیار · پسپۆڕی · گەڕانەوە · دەگۆڕێت · چاوەڕێ · هەڕەشە ...). One-tap «پسپۆری/پسپۆڕی» remains open — both medial, both lawful spellings until he rules which word is correct.
+5. Medial/final ڕ unchanged everywhere (بڕۆ · بڕیار · گەڕانەوە · دەگۆڕێت · چاوەڕێ · هەڕەشە ...). NOTE: «پسپۆری» is ruled plain ر (ROUND-13) — word-specific rulings supersede this generic guidance for their word.
 
 ## ROUND-12 — 2026-12-15 (his rulings, authoritative)
 
@@ -249,3 +249,19 @@ his corrections are law, applied within one working day.
 - Trouble-breathing sweep 2026-12-15: superseded «تەنک نەفەسی» (×2) «ئاستەنگی هەناسەدان» (×2) «کەمی هەناسە» (×1) → his terms (3× «تەنگە نەفەسی», 2× «هەناسە تەنگی»). NOT touched: «پچڕانی هەناسەی خەو» (sleep apnoea — separate condition name), «وەستانی هەناسە لە خەو» (apnoea description), «رێگای هەناسە» (airway).
 - «کارت» for the physical/UI card; the microcopy string is his own phrasing («بابەتەکە» = the item/card) — use exactly as ruled, do not "correct" to «کارتەکە».
 - Applied to all KU surfaces 2026-12-15; the microcopy rule governs the coming 30 social / carousel / video scripts.
+
+## ROUND-13 — 2026-12-15 (his rulings + confirmations — authoritative)
+
+| Concept | EN | KU (approved) | Status |
+|---|---|---|---|
+| Consultant / specialist (title) | specialist consultant | **پسپۆری** (plain ر — «پسپۆڕی» RETIRED) | ✅ ruled 2026-12-15 |
+| Inflammation AND infection | inflammation · infection | **هەوکردن** — ONE word for both | ✅ ruled 2026-12-15 |
+| Cholecystitis (his example) | cholecystitis | **هەوکردنی تورەگەی زەرداو** یان **هەوکردنی کیسەی زەرداو** (BOTH) | ✅ his verbatim |
+| Gallbladder service card | — | title «تورەگەی زەرداو» + desc «هەوکردن…» | ✅ CONFIRMED correct 2026-12-15 |
+| Bio-link microcopy | Tap the bio link | **«کرتە لە لینکی بایۆ بکە»** | ✅ CONFIRMED correct 2026-12-15 — keep in designs unchanged |
+
+**Notes:**
+- «پسپۆڕ»→«پسپۆر» sweep ×74 (specialties 55 · conditions 8 · qualifications 6 · i18n 2 · blog 2 · clusters 1). The word takes plain medial ر — word-level ruling, distinct from the generic ROUND-11 medial guidance.
+- Infection sweep: «تاکەوتن»→«هەوکردن» ×3 (specialties.ts: ER appendicitis blurb · pilonidal recurrence · bile-duct sepsis line). No «تاکراو» forms existed; infected-wound content already used «هەوکراو».
+- «کیسە» (sac/organ) accepted alongside «تورەگە» for the gallbladder in his example — both fine in medical KU composition.
+- Still open: top-banner «ئەم فۆڕمە» wording on pages without forms (his word pending).

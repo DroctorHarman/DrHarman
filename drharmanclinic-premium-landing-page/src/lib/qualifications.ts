@@ -59,7 +59,7 @@ export const DEGREES: CredentialItem[] = [
     },
     org: {
       en: "Iraqi Board for Medical Specializations · Scientific Council of General Surgery",
-      ku: "بۆردی عێراقی بۆ پسپۆڕییە پزیشکییەکان · ئەنجوومەنی زانستی نەشتەرگەری گشتی",
+      ku: "بۆردی عێراقی بۆ پسپۆرییە پزیشکییەکان · ئەنجوومەنی زانستی نەشتەرگەری گشتی",
       ar: "المجلس العراقي للاختصاصات الطبية · المجلس العلمي للجراحة العامة",
     },
     location: {
@@ -71,7 +71,7 @@ export const DEGREES: CredentialItem[] = [
     end: "2016",
     note: {
       en: "Fellow of the Iraqi Council for Medical Specializations — PhD equivalent",
-      ku: "هاوەڵی ئەنجوومەنی عێراقی بۆ پسپۆڕییە پزیشکییەکان — بریتییە لە دکتۆرا",
+      ku: "هاوەڵی ئەنجوومەنی عێراقی بۆ پسپۆرییە پزیشکییەکان — بریتییە لە دکتۆرا",
       ar: "زميل المجلس العراقي للاختصاصات الطبية — يعادل درجة الدكتوراه",
     },
   },
@@ -107,7 +107,7 @@ export const FELLOWSHIPS: CredentialItem[] = [
     },
     org: {
       en: "Kurdistan Higher Council of Medical Specialties · Surgical Council",
-      ku: "ئەنجوومەنی باڵای پسپۆڕییە پزیشکییەکانی کوردستان · ئەنجوومەنی نەشتەرگەری",
+      ku: "ئەنجوومەنی باڵای پسپۆرییە پزیشکییەکانی کوردستان · ئەنجوومەنی نەشتەرگەری",
       ar: "المجلس الكردستاني الأعلى للاختصاصات الطبية · المجلس الجراحي",
     },
     location: {
@@ -296,7 +296,7 @@ export const APPOINTMENTS: AppointmentItem[] = [
   {
     role: {
       en: "Senior Specialist in General & Laparoscopic Surgery",
-      ku: "پسپۆڕی باڵا لە نەشتەرگەری گشتی و نازووری",
+      ku: "پسپۆری باڵا لە نەشتەرگەری گشتی و نازووری",
       ar: "أخصائي أقدم في الجراحة العامة والتنظيرية",
     },
     org: {
@@ -320,7 +320,7 @@ export const APPOINTMENTS: AppointmentItem[] = [
     },
     org: {
       en: "Kurdistan Higher Council of Medical Specialties",
-      ku: "ئەنجوومەنی باڵای پسپۆڕییە پزیشکییەکانی کوردستان",
+      ku: "ئەنجوومەنی باڵای پسپۆرییە پزیشکییەکانی کوردستان",
       ar: "المجلس الكردستاني الأعلى للاختصاصات الطبية",
     },
     location: {
@@ -334,7 +334,7 @@ export const APPOINTMENTS: AppointmentItem[] = [
   {
     role: {
       en: "Specialist in General & Laparoscopic Surgery",
-      ku: "پسپۆڕی نەشتەرگەری گشتی و نازووری",
+      ku: "پسپۆری نەشتەرگەری گشتی و نازووری",
       ar: "أخصائي الجراحة العامة والتنظيرية",
     },
     org: {
