@@ -35,6 +35,7 @@ jobs:
           printf '%s' "$body" > /tmp/health-body.txt
           echo "curl_rc=$rc" >> "$GITHUB_OUTPUT"
           echo "health body: $(cat /tmp/health-body.txt)"
+          echo "::notice::health body: $(cat /tmp/health-body.txt)"
           if [ "$rc" -eq 0 ] && grep -q '"ok":true' /tmp/health-body.txt; then
             echo "result=ok" >> "$GITHUB_OUTPUT"
           else
