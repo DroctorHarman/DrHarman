@@ -4,8 +4,9 @@ import { classifyDbError, dbProviderHint } from "./db-errors";
 describe("classifyDbError", () => {
   it("maps connection-level failures to unreachable", () => {
     expect(classifyDbError({ code: "ECONNREFUSED" })).toBe("unreachable");
-    expect(classifyDbError({ code: "ENOTFOUND" })).toBe("unreachable");
+    expect(classifyDbError({ code: "ENOTFOUND" })).toBe("unknown-host");
     expect(classifyDbError({ cause: { code: "ECONNRESET" } })).toBe("unreachable");
+    expect(classifyDbError({ code: "ECONNREFUSED" })).toBe("unreachable");
   });
 
   it("maps timeouts separately", () => {
@@ -34,5 +35,7 @@ describe("dbProviderHint", () => {
     expect(dbProviderHint(undefined)).toBe("unconfigured");
     expect(dbProviderHint("not a url")).toBe("unknown");
     expect(dbProviderHint("postgres://u:p@db.example-host.net/db")).toBe("other");
+    expect(dbProviderHint("postgres://u:p@db.postgresql.ondigitalocean.com/db")).toBe("digitalocean");
+    expect(dbProviderHint("postgres://u:p@10.1.2.3:5432/db")).toBe("ip");
   });
 });

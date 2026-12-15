@@ -6,12 +6,12 @@
  * connection host or user).
  */
 
-export type DbFailureReason = "unreachable" | "timeout" | "auth" | "unknown";
+export type DbFailureReason = "unknown-host" | "unreachable" | "timeout" | "auth" | "unknown";
 
 const codes: Record<string, DbFailureReason> = {
   ECONNREFUSED: "unreachable",
-  ENOTFOUND: "unreachable",
-  EAI_AGAIN: "unreachable",
+  ENOTFOUND: "unknown-host",
+  EAI_AGAIN: "unknown-host",
   EHOSTUNREACH: "unreachable",
   ENETUNREACH: "unreachable",
   ECONNRESET: "unreachable",
@@ -57,8 +57,14 @@ export function dbProviderHint(connectionString: string | undefined): string {
   if (host.includes("vercel")) return "vercel";
   if (host.endsWith("amazonaws.com")) return "rds";
   if (host.endsWith("azure.com")) return "azure";
+  if (host.includes("digitalocean")) return "digitalocean";
+  if (host.includes("fly.dev") || host.includes("fly.io")) return "fly";
+  if (host.includes("googleapis") || host.includes("cloudsql")) return "gcp";
+  if (host.includes("heroku")) return "heroku";
+  if (host.includes("hetzner") || host.includes("ovh") || host.includes("scaleway")) return "vps";
   if (host.includes("aiven") || host.includes("timescale") || host.includes("cockroach") || host.includes("elephantsql"))
     return "managed";
   if (host === "127.0.0.1" || host === "localhost") return "local";
+  if (/^\d+\.\d+\.\d+\.\d+$/.test(host)) return "ip";
   return "other";
 }
