@@ -20,12 +20,12 @@ export async function generateMetadata({
   const titles: Record<Lang, string> = {
     en: "Surgical Guides & Answers — Blog | Dr. Harman Saber Nanekeli",
     ar: "أدلة جراحية وإجابات — المدونة | د. هرمان صابر نانكيلي",
-    ku: "ڕێنمایی و وەڵامەکانی نەشتەرگەری — بلۆگ | د. هەرمان صابر نانەکەلی",
+    ku: "رێنمایی و وەڵامەکانی نەشتەرگەری — بلۆگ | د. هەرمان صابر نانەکەلی",
   };
   const descs: Record<Lang, string> = {
     en: "Clear, evidence-based answers to the questions surgical patients actually ask — gallbladder, hernia, keyhole surgery, thyroid and more, from Dr. Harman's practice in Erbil.",
     ar: "إجابات واضحة قائمة على الأدلة للأسئلة التي يسألها المرضى الجراحيون فعلاً — المرارة، الفتق، المنظار، الدرقية وغيرها، من ممارسة الدكتور هرمان في أربيل.",
-    ku: "وەڵامە ڕوون و بنەمای بەڵگە بۆ ئەو پرسیارانەی نەخۆشانی نەشتەرگەری بەڕاستی دەیکەن — زەرداو، فتق، کلیلچی، رژێنی دەرەقی و تر، لە ڕەفتاری دکتۆر هەرمان لە هەولێر.",
+    ku: "وەڵامە روون و بنەمای بەڵگە بۆ ئەو پرسیارانەی نەخۆشانی نەشتەرگەری بەڕاستی دەیکەن — زەرداو، فتق، کلیلچی، رژێنی دەرەقی و تر، لە رەفتاری دکتۆر هەرمان لە هەولێر.",
   };
   return {
     title: titles[lang],

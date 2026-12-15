@@ -184,7 +184,7 @@ export const FELLOWSHIPS: CredentialItem[] = [
     abbr: "FGIE",
     title: {
       en: "Fellowship in Upper & Lower GI Endoscopy (FGIE)",
-      ku: "هاوبەشی ئەندۆسکۆپی گەدە و ڕیخۆڵەی سەروو و خواروو",
+      ku: "هاوبەشی ئەندۆسکۆپی گەدە و ریخۆڵەی سەروو و خواروو",
       ar: "زمالة تنظير الجهاز الهضمي العلوي والسفلي",
     },
     org: WLH_ORG,
