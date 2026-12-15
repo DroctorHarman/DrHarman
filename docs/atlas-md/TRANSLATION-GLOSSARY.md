@@ -236,3 +236,16 @@ his corrections are law, applied within one working day.
 3. Site sweep 2026-12-15: **1,207 word-initial ڕ→ر** across src/ (conditions 420 · blog 296 · specialties 267 · clusters 157 · info-pages 39 · i18n 19 · home-faq 4 · page.tsx 3 · qualifications 1 · SiteClient 1). Examples: ڕێگای→رێگای · ڕێنمایی→رێنمایی · ڕوون→روون · ڕاستەقینە→راستەقینە · ڕۆژ→روژ · ڕێکخراو→رێکخراو · ڕێکخەرەکانی→رێکخەرەکانی (the plural-construct variant the exact-string sweep missed).
 4. The card spelling «ڕژێن» (Guides #8–9 rows) is retained in this glossary only as the documented retired variant — the general law above is the reason it is retired.
 5. Medial/final ڕ unchanged everywhere (بڕۆ · بڕیار · پسپۆڕی · گەڕانەوە · دەگۆڕێت · چاوەڕێ · هەڕەشە ...). One-tap «پسپۆری/پسپۆڕی» remains open — both medial, both lawful spellings until he rules which word is correct.
+
+## ROUND-12 — 2026-12-15 (his rulings, authoritative)
+
+| Concept | EN | KU (approved) | AR | Status |
+|---|---|---|---|---|
+| Trouble / difficulty breathing (symptom) | trouble breathing | **تەنگە نەفەسی** یان **هەناسە تەنگی** (BOTH correct) | ضيق التنفس | ✅ ruled 2026-12-15 (ROUND-12) |
+| Card (UI object) | card | **کارت** | بطاقة | ✅ ruled 2026-12-15 (ROUND-12) |
+| "Tap the card" (UI microcopy) | Tap the card | **«کرتە (کلیک) لە سەر بابەتەکە بکە»** (his verbatim) | — | ✅ ruled 2026-12-15 — use for carousel/social/video CTAs |
+
+**Notes:**
+- Trouble-breathing sweep 2026-12-15: superseded «تەنک نەفەسی» (×2) «ئاستەنگی هەناسەدان» (×2) «کەمی هەناسە» (×1) → his terms (3× «تەنگە نەفەسی», 2× «هەناسە تەنگی»). NOT touched: «پچڕانی هەناسەی خەو» (sleep apnoea — separate condition name), «وەستانی هەناسە لە خەو» (apnoea description), «رێگای هەناسە» (airway).
+- «کارت» for the physical/UI card; the microcopy string is his own phrasing («بابەتەکە» = the item/card) — use exactly as ruled, do not "correct" to «کارتەکە».
+- Applied to all KU surfaces 2026-12-15; the microcopy rule governs the coming 30 social / carousel / video scripts.

@@ -1418,4 +1418,472 @@ export const CLUSTERS: BlogPost[] = [
         "ئەم وتارە رێنمایییە و جێگای چاوپێکەوتنی کەسی ناکات و دیاریکەر ناساز ناکات. بڕیاری کەسی لە کاتی هەڵسەنگاندندا دەکرێت. لە دۆخی داروخانەییەوە، بڕۆ بۆ نزیکترین بەشی داروخانە.",
     },
   },
+  // ── C10 · umbilical hernia ──
+  {
+    slug: "umbilical-hernia-repair",
+    publishedOn: "2026-12-15",
+    service: "hernia",
+    en: {
+      metaTitle: "Umbilical Hernia Repair: What It Involves and When to Have It",
+      metaDescription:
+        "An umbilical hernia is a small opening at the navel that can become a real emergency if it gets stuck. How repair works, open or keyhole, and when it is urgent — from Dr. Harman's practice in Erbil.",
+      title: "Umbilical hernia repair — a small opening, a real decision",
+      dek: "A bulge at the navel is common after pregnancy, weight gain, or prior surgery — and the repair is usually straightforward when it is planned.",
+      sections: [
+        {
+          h2: "What an umbilical hernia is",
+          paras: [
+            "An umbilical hernia is a small opening in the abdominal wall at the navel. Fat, and sometimes bowel, pushes through it and shows as a bulge that grows with coughing, standing, or effort and flattens when you lie down.",
+            "In adults it does not close on its own. Pregnancy, weight gain, chronic cough, constipation, and previous abdominal surgery all raise the pressure that makes the opening give way.",
+          ],
+        },
+        {
+          h2: "When to fix it",
+          paras: [
+            "Elective repair is worth discussing once the hernia is growing, painful, catching under clothing or skin, or simply on your mind. Small painless hernias can be watched with clear advice on what change would bring you back.",
+            "The emergency pattern is different: sudden severe pain at the bulge, vomiting, red or dark discolouration, or a hard tender lump that will not go back in. That can mean trapped or strangulated bowel — go to the emergency department now, not to a clinic appointment.",
+          ],
+        },
+        {
+          h2: "The repair and the recovery",
+          paras: [
+            "Small umbilical hernias are usually repaired open, stitching the opening closed; larger or recurrent ones are usually strengthened with mesh. Keyhole repair suits some anatomy and some histories. The choice is made at assessment, not from a scan picture alone.",
+            "We use highest-quality mesh to international standards — for both open and keyhole repair. Many repairs are day-case; light activity resumes within days and lifting is guided for a few weeks. Recurrence risk is lower with a well-performed mesh repair, and the follow-up plan matters as much as the operation.",
+          ],
+        },
+      ],
+      faqs: [
+        {
+          q: "Does an umbilical hernia always need surgery?",
+          a: "In adults the opening does not close by itself, but a small painless hernia can be observed safely. Repair is recommended once it is growing, painful, or interfering — and urgently if the emergency pattern appears.",
+        },
+        {
+          q: "Is the repair open or keyhole?",
+          a: "Both are used. Small hernias are usually repaired open; larger, bilateral, or recurrent ones may suit keyhole repair with mesh. Your anatomy and history decide, at the assessment.",
+        },
+        {
+          q: "How long is recovery?",
+          a: "Many people are home the same day and back to desk work within days. Lifting and heavy effort are guided for a few weeks — you leave with a specific plan.",
+        },
+      ],
+      guideLinks: ["hernia"],
+      ctaTitle: "A bulge you can see deserves an opinion",
+      ctaBody:
+        "The clinic sees patients Saturday to Wednesday, 16:00–19:30 (Iraq time), at CMC Private Hospital, Koya Street, Erbil. Bring your medication list and any reports.",
+      disclaimer:
+        "This article is educational and does not replace a personal consultation or establish a diagnosis. Individual decisions are made at assessment. In an emergency, go to the nearest emergency department.",
+    },
+    ar: {
+      metaTitle: "إصلاح الفتق السري: ما ينطوي عليه ومتى يُجرى",
+      metaDescription:
+        "الفتق السري فتحة صغيرة في السرة قد تصبح حالة طارئة حقيقية إذا انحبست. كيف يتم الإصلاح، مفتوحاً أو بالمنظار، ومتى يكون عاجلاً — من عيادة د. هرمان في أربيل.",
+      title: "إصلاح الفتق السري — فتحة صغيرة، قرار حقيقي",
+      dek: "انتفاخ عند السرة شائع بعد الحمل أو زيادة الوزن أو جراحة سابقة — والإصلاح عادةً مباشر عندما يكون مخططاً له.",
+      sections: [
+        {
+          h2: "ما هو الفتق السري",
+          paras: [
+            "الفتق السري فتحة صغيرة في جدار البطن عند السرة. يبرز منها دهون وأحياناً أمعاء، فيظهر انتفاخ يكبر مع السعال أو الوقوف أو المجهود ويستوي عند الاستلقاء.",
+            "عند البالغين لا تُغلق الفتحة من تلقاء نفسها. الحمل، زيادة الوزن، السعال المزمن، الإمساك، وجراحات البطن السابقة كلها تزيد الضغط الذي يجعل الفتحة تتفتح.",
+          ],
+        },
+        {
+          h2: "متى يُنصح بالإصلاح",
+          paras: [
+            "الإصلاح الاختياري يستحق النقاش عندما يكبر الفتق، أو يصبح مؤلماً، أو يحتك بالملابس أو الجلد، أو يشغل بالك. الفتق الصغير غير المؤلم يمكن مراقبته مع إرشادات واضحة.",
+            "الطوارئ مختلفة: ألم مفاجئ شديد عند الانتفاخ، قيء، تغير لون إلى الأحمر أو الداكن، أو كتلة صلبة مؤلمة لا تعود إلى مكانها. قد تعني معيقة أو مختنقة — توجّه إلى قسم الطوارئ الآن.",
+          ],
+        },
+        {
+          h2: "الإصلاح والتعافي",
+          paras: [
+            "الفتق السري الصغير يُصلَّح عادةً بالجراحة المفتوحة بإغلاق الفتحة؛ الأكبر أو المتكرر يُعزَّز عادةً بشبكة. الإصلاح بالمنظار يناسب بعض الحالات. القرار يُتخذ عند التقييم.",
+            "نستخدم أفضل شبكة عالية الجودة وفق المعايير الدولية — سواء في الجراحة المفتوحة أو بالمنظار. كثير من الإصلاحات تتم في يوم واحد؛ النشاط الخفيف خلال أيام ويُوجَّه التحول لبضعة أسابيع. متابعة الجراحة تهم بقدر العملية.",
+          ],
+        },
+      ],
+      faqs: [
+        {
+          q: "هل الفتق السري يحتاج دائماً إلى جراحة؟",
+          a: "عند البالغين لا تُغلق الفتحة من تلقاء نفسها، لكن الفتق الصغير غير المؤلم يمكن مراقبته بأمان. يُنصح بالإصلاح عند النمو أو الألم أو التأثير على الحياة — وعاجلاً عند ظهور علامات الطوارئ.",
+        },
+        {
+          q: "هل الإصلاح مفتوح أم بالمنظار؟",
+          a: "يُستخدم الاثنان. الصغير عادةً مفتوح؛ الأكبر أو المتكرر قد يناسبه المنظار مع شبكة. تشريحك وتاريخك يحددان، عند التقييم.",
+        },
+        {
+          q: "كم يستغرق التعافي؟",
+          a: "كثير من المرضى يعودون إلى المنزل في نفس اليوم وإلى العمل المكتبي خلال أيام. التحول والجهد الثقيل يُوجَّهان لبضعة أسابيع — تغادر بخطة محددة.",
+        },
+      ],
+      guideLinks: ["hernia"],
+      ctaTitle: "انتفاخ مرئي يستحق رأياً",
+      ctaBody:
+        "العيادة تستقبل المرضى السبت إلى الأربعاء، 16:00–19:30 بتوقيت العراق، في مستشفى CMC الخاص، شارع كويه، أربيل. أحضر قائمة أدويك وأي تقارير.",
+      disclaimer:
+        "هذا المقال تعليمي ولا يحل محل استشارة شخصية ولا يُنشئ تشخيصاً. تُتخذ القرارات الفردية عند التقييم. في حال الطوارئ، توجّه إلى أقرب قسم طوارئ.",
+    },
+    ku: {
+      metaTitle: "چاککردنەوەی فتقی ناوک — چییە و کەی دەکرێتەوە",
+      metaDescription:
+        "فتقی ناوک کردنەوەیەکی بچووکە لە شوێنی ناوک کە ئەگەر گیری بکرێت دەبێتە بۆڵێتەیەکی راستەقینە. چۆن چاک دەکرێتەوە، کراوە یان بە نازوور، و کەی جلییە — لە کلینیکی د. هەرمان لە هەولێر.",
+      title: "چاککردنەوەی فتقی ناوک — کردنەوەیەکی بچووک، بڕیارێکی گرنگ",
+      dek: "دەرپەڕیویەک لە شوێنی ناوک دوای دایکبوون، زیادبوونی کێش، یان نەشتەرگەری پێشوو شایە — و چاککردنەوەکە زۆرجار ئاسایییە کاتێک بە پلان بێت.",
+      sections: [
+        {
+          h2: "فتقی ناوک چییە",
+          paras: [
+            "فتقی ناوک کردنەوەیەکی بچووکە لە دیواری سک لە شوێنی ناوکدا. چەوری، و هەندێک جار رودەک، لێ دەدەنە دەرەوە و وەک دەرپەڕیویەک دیار دەبێت کە لەگەڵ تووکە و وەستان گەورە دەبێت و کاتێک دادەنیتە خوارەوە هاوسەنگ دەبێت.",
+            "لە پێغەمباراندا بە خۆی داناگرێتەوە. دایکبوون، زیادبوونی کێش، تووکەی بەردەوام، قەبووڵبوون، و نەشتەرگەری پێشووی سک هەمووی فشار زیاد دەکەن کە کردنەوەکە دەدەنەوە.",
+          ],
+        },
+        {
+          h2: "کەی دەبێت چاکی بکەیتەوە",
+          paras: [
+            "چاککردنەوەی پلاندار شایانی قسەیە کاتێک فتقەکە گەورە دەبێت، ئاگردار بێت، لە جل یان پۆست دەستنیشان بێت، یان تەنها بیرت لێ بێت. فتقی بچووکی بێ ئاگر دەکرێت چاودێری بکرێت بە رێنماییی روون.",
+            "دۆخی داروخانەیی جیاوازە: ئاگری لەناکاو لە دەرپەڕیوەکە، رشانەوە، رەنگی سوور یان تاریک، یان گرێیەکی سروشت و ئاگردار کە ناگەڕێتەوە. ئەوە دەتوانێت واتای رودێکی گیراو یان دەستکەوتوبوو بێت — ئێستا بڕۆ بۆ بەشی فریاکەوتنی، نەک چاوپێکەوتنی کلینیک.",
+          ],
+        },
+        {
+          h2: "چاککردنەوەکە و دوایی",
+          paras: [
+            "فتقی ناوکی بچووک زۆرجار بە نەشتەرگەری کراوە چاک دەکرێتەوە، کردنەوەکە دەگیرێتەوە؛ ئەو گەورەکان یان دووبارەکان زۆرجار بە مێش (شەبەکە) بەهێز دەکرێنەوە. چاککردنەوە بە نازوور (لاپرۆسکۆپ) گونجاوی هەندێک دیارکردن و مێژوویە. بڕیار لە هەڵسەنگاندندا دەکرێت، نەک تەنها لە وێنەیەکەوە.",
+            "ئێمە باوترین مێش (شەبەکە)ی بەکوالیتی بەپێی پێوەنەکانی نێودەوڵەتی بەکاردەهێنین — هەم بۆ نەشتەرگەری کراوە و هەم بۆ نازوور. زۆربەی چاککردنەوەکان هەمان رۆژن؛ جوڵەی سووک چەند رۆژێکدا دەستپێدەکات و گەیاندن بۆ چەند هەفتەیەک رێنمایی دەکرێت. پلانی شوێنکەوتن وەک نەشتەرگەرییەکە گرنگە.",
+          ],
+        },
+      ],
+      faqs: [
+        {
+          q: "ئایا فتقی ناوک هەمیشە پێویستی بە نەشتەرگەرییە؟",
+          a: "لە پێغەمباراندا کردنەوەکە بە خۆی داناگرێتەوە، بەڵام فتقی بچووکی بێ ئاگر دەکرێت بە ئاسایی چاودێری بکرێت. چاککردنەوە پێشنیار دەکرێت کاتێک گەورە دەبێت، ئاگردار بێت، یان کارەکانت بگرێتەوە — و بە خێرایی کاتێک نیشانەکانی داروخانەیی دیار بن.",
+        },
+        {
+          q: "چاککردنەوەکە کراوەیە یان نازوور؟",
+          a: "هەردووکان بەکاردێن. فتقی بچووک زۆرجار کراوەیە؛ گەورەکان یان دووبارەکان لەوانەیە گونجاوی نازوور بن بە مێش. دیارکردن و مێژووت لە هەڵسەنگاندندا بڕیار دەدەن.",
+        },
+        {
+          q: "چاکبوونەوەکە چەند کاتە؟",
+          a: "زۆربەی خەڵکی هەمان رۆژ دەچنە ماڵەوە و چەند رۆژێکدا بۆ کاری دانیشتوو دەگەڕێنەوە. گەیاندن و هەستی توند بۆ چەند هەفتەیەک رێنمایی دەکرێت — بە پلانێکی دیاری دەرچیت.",
+        },
+      ],
+      guideLinks: ["hernia"],
+      ctaTitle: "دەرپەڕیویەکی بینراو شایانی بۆچۆنە",
+      ctaBody:
+        "کلینیک شەممە تا چوارشەممە، ٤:٠٠–٧:٣٠ ئێوارە بە کاتی عێراق، لە نەخۆشخانەی تایبەتی CMC رێگای کۆیە، هەولێر نەخۆش وەردەگرێت. لیستی دەرمانەکانت و هەر راپۆرتێک بهێنە.",
+      disclaimer:
+        "ئەم وتارە رێنمایییە و جێگای چاوپێکەوتنی کەسی ناکات و دیاریکەر ناساز ناکات. بڕیاری کەسی لە کاتی هەڵسەنگاندندا دەکرێت. لە دۆخی داروخانەییەوە، بڕۆ بۆ نزیکترین بەشی داروخانە.",
+    },
+  },
+  // ── C11 · bariatric eligibility ──
+  {
+    slug: "do-i-qualify-for-bariatric-surgery",
+    publishedOn: "2026-12-15",
+    service: "bariatric",
+    en: {
+      metaTitle: "Do I Qualify for Bariatric Surgery? Criteria and Assessment",
+      metaDescription:
+        "Weight-loss surgery eligibility is about health risk, not just a number on the scale. The criteria, the assessment, and how the operation is chosen — from Dr. Harman's bariatric practice in Erbil.",
+      title: "Do I qualify for bariatric surgery? — how eligibility really works",
+      dek: "Eligibility is a health decision built on risk, readiness, and a full assessment — never a single number.",
+      sections: [
+        {
+          h2: "The criteria",
+          paras: [
+            "The international guidelines are consistent: eligibility is usually BMI ≥ 40 kg/m², or BMI ≥ 35 kg/m² with a weight-related condition such as type 2 diabetes, high blood pressure, or sleep apnoea. Some people with BMI 30–34.9 and uncontrolled metabolic disease can also be considered.",
+            "The number opens the conversation — it does not close it. Health risk, your history, and what the assessment finds decide the final answer.",
+          ],
+        },
+        {
+          h2: "What the assessment involves",
+          paras: [
+            "Assessment is deliberately thorough: medical history and examination, blood tests and metabolic review, heart and anaesthetic review, and a dietitian visit. We look at eating patterns, readiness for change, smoking, and the medicines you take.",
+            "Surgery is a tool, and follow-up is what makes it durable. Part of qualifying is being ready for the after — the vitamins, the visits, and the habits that keep the result.",
+          ],
+        },
+        {
+          h2: "Choosing the operation",
+          paras: [
+            "There is no single best operation — there is the operation matched to your case. Sleeve gastrectomy, gastric bypass, mini gastric bypass, BPD/DS, and SASI each have a profile, and the choice follows your body, your history, and your goals. We do not place gastric bands — we remove them when they cause problems.",
+            "Whatever the operation, honest expectations matter: most weight loss happens over 12–18 months, some regain is common, and the plan is built to meet you where you are — not to promise a number.",
+          ],
+        },
+      ],
+      faqs: [
+        {
+          q: "Is BMI the only criterion?",
+          a: "No. BMI opens the door; weight-related conditions, overall health, previous attempts, and readiness for follow-up all shape the decision. The final call is made at assessment.",
+        },
+        {
+          q: "Which operation is the best one?",
+          a: "The one matched to your case. Sleeve, bypass, mini bypass, BPD/DS and SASI each suit different situations — the choice follows your anatomy, history, and goals, discussed openly at assessment.",
+        },
+        {
+          q: "What if my BMI is 30–34.9?",
+          a: "You may still be considered if you have an uncontrolled metabolic condition such as type 2 diabetes. It is assessed case by case — worth a conversation, not a closed door.",
+        },
+      ],
+      guideLinks: ["bariatric"],
+      ctaTitle: "Eligibility is decided at assessment, not by a calculator",
+      ctaBody:
+        "The clinic sees patients Saturday to Wednesday, 16:00–19:30 (Iraq time), at CMC Private Hospital, Koya Street, Erbil. Bring your medication list and any reports.",
+      disclaimer:
+        "This article is educational and does not replace a personal consultation or establish a diagnosis. Individual decisions are made at assessment. In an emergency, go to the nearest emergency department.",
+    },
+    ar: {
+      metaTitle: "هل أأهل لجراحة السمنة؟ المعايير والتقييم",
+      metaDescription:
+        "أهلية جراحة إنقاص الوزن قرار صحي مبني على المخاطر، لا مجرد رقم على الميزان. المعايير، والتقييم، وكيفية اختيار العملية — من عيادة د. هرمان في أربيل.",
+      title: "هل أأهل لجراحة السمنة؟ — كيف تعمل الأهلية فعلاً",
+      dek: "الأهلية قرار صحي مبني على المخاطر والاستعداد وتقييم كامل — لا رقم واحد أبداً.",
+      sections: [
+        {
+          h2: "المعايير",
+          paras: [
+            "الإرشادات الدولية متسقة: الأهلية عادةً مؤشر كتلة الجسم ≥ 40، أو ≥ 35 مع حالة مصاحبة للوزن مثل السكري من النوع الثاني، ارتفاع ضغط الدم، أو انقطاع النفس أثناء النوم. بعض الأشخاص بمؤشر 30–34.9 مع مرض أيضي غير متحكم يمكن مراعاتهم أيضاً.",
+            "الرقم يفتح الحوار — لا يغلقه. المخاطر الصحية، تاريخك، وما يجده التقييم يحددون الإجابة النهائية.",
+          ],
+        },
+        {
+          h2: "ما يشمله التقييم",
+          paras: [
+            "التقييم شامل عن قصد: تاريخ وفحص طبي، تحاليل ومراجعة أيضية، قلب ومراجعة تخدير، وزيارة أخصائي تغذية. ننظر في أنماط الأكل، الاستعداد للتغيير، التدخين، والأدوية.",
+            "الجراحة أداة، والمتابعة هي ما يجعلها دائمة. جزء من الأهلية هو الاستعداد لما بعد العملية — الفيتامينات، الزيارات، والعادات التي تحفظ النتيجة.",
+          ],
+        },
+        {
+          h2: "اختيار العملية",
+          paras: [
+            "لا توجد أفضل عملية واحدة — توجد العملية المطابقة لحالتك. تكميم المعدة، تحويل المعدة، التحويل المصغر، BPD/DS، وSASI لكل منها ملفها، والاختيار يتبع جسمك وتاريخك وأهدافك. لا نقوم بتركيب حزام المعدة — نقوم بإزالته عند الحاجة.",
+            "أياً كانت العملية، التوقعات الواقعية مهمة: أغلق فقدان الوزن خلال 12–18 شهراً، وعودة جزئية شائعة، والخطة تبنى لتلبي حالتك — لا لوعد برقم.",
+          ],
+        },
+      ],
+      faqs: [
+        {
+          q: "هل مؤشر الكتلة هو المعيار الوحيد؟",
+          a: "لا. المؤشر يفتح الباب؛ الحالات المصاحبة للوزن، الصحة العامة، المحاولات السابقة، والاستعداد للمتابعة كلها تشكل القرار. القرار النهائي عند التقييم.",
+        },
+        {
+          q: "ما هي العملية الأفضل؟",
+          a: "الملائمة لحالتك. التكميم، التحويل، المصغر، BPD/DS وSASI تناسب حالات مختلفة — الاختيار يتبع تشريحك وتاريخك وأهدافك، ويُناقش بوضوح عند التقييم.",
+        },
+        {
+          q: "ماذا لو كان مؤشري 30–34.9؟",
+          a: "قد تُراعى حالتك إذا كان لديك مرض أيضي غير متحكم مثل السكري من النوع الثاني. يُقيَّم كل حالة على حدة — يستحق حواراً، لا باباً مغلقاً.",
+        },
+      ],
+      guideLinks: ["bariatric"],
+      ctaTitle: "تُحدد الأهلية عند التقييم لا بآلة حاسبة",
+      ctaBody:
+        "العيادة تستقبل المرضى السبت إلى الأربعاء، 16:00–19:30 بتوقيت العراق، في مستشفى CMC الخاص، شارع كويه، أربيل. أحضر قائمة أدويك وأي تقارير.",
+      disclaimer:
+        "هذا المقال تعليمي ولا يحل محل استشارة شخصية ولا يُنشئ تشخيصاً. تُتخذ القرارات الفردية عند التقييم. في حال الطوارئ، توجّه إلى أقرب قسم طوارئ.",
+    },
+    ku: {
+      metaTitle: "ئایا شایستەی نەشتەرگەری گاژەم؟ مەرجەکان و هەڵسەنگاندن",
+      metaDescription:
+        "شایستەبوون بۆ نەشتەرگەری کەمکردنەوەی کێش بڕیارێکی تەندروستییە لەسەر مەترسی، نەک تەنها ژمارەیەک لەسەر تەرازوو. مەرجەکان، هەڵسەنگاندنەکە، و چۆن نەشتەرگەرییەکە هەڵدەبژێنرێت — لە کلینیکی د. هەرمان لە هەولێر.",
+      title: "شایستەبوون بۆ نەشتەرگەری گاژە — چۆن کار دەکات",
+      dek: "شایستەبوون بڕیارێکی تەندروستییە لەسەر مەترسی و ئامادەیی و هەڵسەنگاندنی تەواو — هەرگیز ژمارەیەکی تەنها.",
+      sections: [
+        {
+          h2: "مەرجەکان",
+          paras: [
+            "رێنماییی نێودەوڵەتییەکان هەتاکەن: شایستەبوون زۆرجار BMI ≥ 40 kg/m² یە، یان BMI ≥ 35 kg/m² لەگەڵ نەخۆشی پەیوەست بە کێش وەک شەکرەی جۆری دووەم، فشاری خوێن، یان پچڕانی هەناسەی خەو. هەندێک کەس بە BMI 30–34.9 و نەخۆشی میتابۆلیکی کۆنترۆڵنەکراویش دەکرێت هەڵسەنگێندرێن.",
+            "ژمارەکە قسەکە دەکاتەوە — نەک داخاتەوە. مەترسیی تەندروستی، مێژووت، و ئەوەی هەڵسەنگاندنەکە دەیدۆزێت وەڵامی کۆتایی دەدەن.",
+          ],
+        },
+        {
+          h2: "هەڵسەنگاندنەکە چی تێدەگرێت",
+          paras: [
+            "هەڵسەنگاندنەکە بە ئاراستەی تەواوە: مێژوو و پشکنینی پزیشکی، تاقیکردنەوەی خوێن و پشکنینی میتابۆلیک، دڵ و پشکنینی بێهێنان، و سەردانی پسپۆڕی خۆراک. رەفتاری خواردن، ئامادەیی بۆ گۆڕان، جگەرەکێشی، و ئەو دەرمانانەی دەخۆیت سەیر دەکەین.",
+            "نەشتەرگەری ئامرازێکە، و شوێنکەوتن ئەوەیە کە بەردەوامی دەکات. بەشێک لە شایستەبوون ئامادەبوونە بۆ دوای کارەکە — ڤیتامینەکان، سەردانەکان، و ئەو رەفتارانەی ئەنجامەکە پاراست دەکەن.",
+          ],
+        },
+        {
+          h2: "هەڵبژاردنی نەشتەرگەرییەکە",
+          paras: [
+            "هیچ نەشتەرگەرییەکی تەنها باشترین نییە — ئەو نەشتەرگەرییەیە کە لەگەڵ دۆخەکەت دەگونجێت. سلیڤی زەردو، گاستریک باپاس، مینی گاستریک باپاس، BPD/DS، و SASI هەریەکەت پرۆفایلێکی هەیە، و هەڵبژاردنەکە شوێن لەەندەکەت، مێژووت و ئامانجەکانت دەکات. ئێمە بەندی گەدە نادەین — تەنها لای دەدەین کاتێک کێشە دروست دەکات.",
+            "بە هەر نەشتەرگەرییەک بیرهەڵدانە راستەقینەکان گرنگن: زۆربەی کەمکردنەوەی کێش لە ماوەی ١٢–١٨ مانگدا روودەدات، هەندێک گەڕانەوە ئاسایییە، و پلانەکە بۆ ئەوە دروست دەکرێت کە تۆیت — نەک بۆ بەڵێنی ژمارەیەک.",
+          ],
+        },
+      ],
+      faqs: [
+        {
+          q: "ئایا BMI تەنها مەرجە؟",
+          a: "نەخێر. BMI دەرگاکە دەکاتەوە؛ نەخۆشییەکانی پەیوەست بە کێش، تەندروستیی گشتی، هەوڵەکانی پێشوو، و ئامادەیی بۆ شوێنکەوتن هەمووی بڕیار دەدەن. وەڵامی کۆتایی لە هەڵسەنگاندندا دەدرێت.",
+        },
+        {
+          q: "کام نەشتەرگەری باشترینە؟",
+          a: "ئەوەی لەگەڵ دۆخەکەت دەگونجێت. سلیڤی، باپاس، مینی باپاس، BPD/DS و SASI دۆخی جیاوازیان تێدەگرێت — هەڵبژاردنەکە شوێن لە لەەندەکەت، مێژووت و ئامانجەکانت دەکات و لە هەڵسەنگاندندا بە روونی باس دەکرێت.",
+        },
+        {
+          q: "ئەگەر BMI ـەکەم 30–34.9 بوو؟",
+          a: "لەوانەیە هێشتا هەڵسەنگێندرێیت ئەگەر نەخۆشییەکی میتابۆلیکی کۆنترۆڵنەکراوت هەبێت وەک شەکرەی جۆری دووەم. بە پێی دۆخ هەڵسەنگاندن دەکرێت — شایانی قسەیە، نەک داخکردنی دەرگا.",
+        },
+      ],
+      guideLinks: ["bariatric"],
+      ctaTitle: "شایستەبوون لە هەڵسەنگاندندا دیار دەبێت، نەک بە حیسابکەر",
+      ctaBody:
+        "کلینیک شەممە تا چوارشەممە، ٤:٠٠–٧:٣٠ ئێوارە بە کاتی عێراق، لە نەخۆشخانەی تایبەتی CMC رێگای کۆیە، هەولێر نەخۆش وەردەگرێت. لیستی دەرمانەکانت و هەر راپۆرتێک بهێنە.",
+      disclaimer:
+        "ئەم وتارە رێنمایییە و جێگای چاوپێکەوتنی کەسی ناکات و دیاریکەر ناساز ناکات. بڕیاری کەسی لە کاتی هەڵسەنگاندندا دەکرێت. لە دۆخی داروخانەییەوە، بڕۆ بۆ نزیکترین بەشی داروخانە.",
+    },
+  },
+  // ── C12 · anal fissure ──
+  {
+    slug: "anal-fissure-treatment",
+    publishedOn: "2026-12-15",
+    service: "colorectal",
+    en: {
+      metaTitle: "Anal Fissure: Symptoms, Treatment, and When It Heals",
+      metaDescription:
+        "An anal fissure is a small tear that makes going to the toilet painful — and most heal without surgery. First-line care, when an operation helps, and the warning signs — from Dr. Harman's practice in Erbil.",
+      title: "Anal fissure — a small tear, a very real pain",
+      dek: "Bright red blood on wiping and sharp pain during bowel movements usually means a fissure — treatable, and worth treating properly.",
+      sections: [
+        {
+          h2: "What a fissure is",
+          paras: [
+            "An anal fissure is a small tear in the lining of the anal canal, most often after hard stools or straining. It hurts sharply during and after a bowel movement, and often shows a little bright red blood on the paper.",
+            "It is not piles. Piles (haemorrhoids) usually bleed more and hurt less; a fissure hurts a lot and bleeds less. The spasm around the tear is what keeps it from healing — which is why treating the cycle matters, not just the pain.",
+          ],
+        },
+        {
+          h2: "First-line care",
+          paras: [
+            "Most acute fissures heal within weeks with simple care: fibre and fluids to keep stools soft, avoiding straining and long sitting on the toilet, warm sitz baths, and a short course of protective cream. This is straight treatment, not overtreatment.",
+            "The constipation behind the tear is the real target — a fissure treated without soft, regular stools comes back.",
+          ],
+        },
+        {
+          h2: "When surgery is considered",
+          paras: [
+            "If a fissure stays painful beyond 6–8 weeks despite proper care, or keeps returning, a small procedure can break the cycle. Fissurectomy and sphincterotomy, open or with laser, are the standard options — done as day-case in most cases.",
+            "Warning signs that need urgent assessment: fever, swelling, worsening pain, or a discharge near the anus — an abscess or fistula may be forming. Bleeding that keeps recurring also deserves a proper look; fissures, piles, and other conditions all share that symptom.",
+          ],
+        },
+      ],
+      faqs: [
+        {
+          q: "Is an anal fissure the same as piles?",
+          a: "No. A fissure is a tear — sharp pain during bowel movements with a little bright red blood. Piles are swollen cushions that usually bleed more and hurt less. The treatment paths differ, which is why the assessment matters.",
+        },
+        {
+          q: "Will it heal without surgery?",
+          a: "Most acute fissures do — with fibre, soft stools, warm baths, and a short course of cream. Surgery is reserved for the ones that stay painful or keep returning despite proper care.",
+        },
+        {
+          q: "When should I see a surgeon?",
+          a: "Pain or bleeding beyond a few weeks, a fissure that keeps coming back, fever or swelling near the anus, or any doubt about the diagnosis — all worth a visit. Early assessment usually means simpler treatment.",
+        },
+      ],
+      guideLinks: ["colorectal"],
+      ctaTitle: "Pain with bleeding deserves a look",
+      ctaBody:
+        "The clinic sees patients Saturday to Wednesday, 16:00–19:30 (Iraq time), at CMC Private Hospital, Koya Street, Erbil. Bring your medication list and any reports.",
+      disclaimer:
+        "This article is educational and does not replace a personal consultation or establish a diagnosis. Individual decisions are made at assessment. In an emergency, go to the nearest emergency department.",
+    },
+    ar: {
+      metaTitle: "الشقاق الشرجي: الأعراض، العلاج، ووقت الالتئام",
+      metaDescription:
+        "الشقاق الشرجي تمزق صغير يجعل التبرز مؤلماً — وأغلبه يلتئم دون جراحة. العلاج الأولي، متى تُجرى العملية، وعلامات التحذير — من عيادة د. هرمان في أربيل.",
+      title: "الشقاق الشرجي — تمزق صغير، ألم حقيقي جداً",
+      dek: "دم أحمر ساطع عند المسح وألم حاد أثناء التبرز يعني عادةً شقاً — قابل للعلاج، ويستحق علاجاً صحيحاً.",
+      sections: [
+        {
+          h2: "ما هو الشقاق",
+          paras: [
+            "الشقاق الشرجي تمزق صغير في بطانة القناة الشرجية، غالباً بعد براز صلب أو إجهاد. يسبب ألماً حاداً أثناء التبرز وبعده، وغالباً يظهر قليل من الدم الأحمر الساطع على الورق.",
+            "ليس البواسير. البواسير عادةً تنزف أكثر وتؤلم أقل؛ الشق يؤلم كثيراً وينزف أقل. التشنج حول التمزق هو ما يمنع الالتئام — ولهذا علاج الدورة أهم من تسكين الألم.",
+          ],
+        },
+        {
+          h2: "العلاج الأولي",
+          paras: [
+            "أغلب الشقوق الحادة تلتئم خلال أسابيع بعناية بسيطة: ألياف وسوائل لجعل البراز طرياً، تجنب الإجهاد والجلوس الطويل على المرحاض، حمامات ماء دافئة، ودورة قصيرة من كريم واقٍ. هذا علاج مباشر، لا مبالغة في العلاج.",
+            "الإمساك خلف التمزق هو الهدف الحقيقي — شق يُعالج دون براز طري منتظم يعود.",
+          ],
+        },
+        {
+          h2: "متى تُفكر الجراحة",
+          paras: [
+            "إذا بقي الشق مؤلماً أكثر من 6–8 أسابيع رغم العناية الصحيحة، أو عاد مراراً، إجراء صغير يمكن أن يكسر الدورة. استئصال الشق وقطع العاصرة، مفتوحاً أو بالليزر، هما الخياران المعتادان — وتجرى في يوم واحد في أغلب الحالات.",
+            "علامات تستحق تقييماً عاجلاً: حمى، تورم، تفاقم الألم، أو إفرازات قرب الشرج — قد يتكوّن خراج أو الناسور. النزيف المتكرر أيضاً يستحق فحصاً صحيحاً؛ الشق والبواسير وغيرها تشترك في العرض نفسه.",
+          ],
+        },
+      ],
+      faqs: [
+        {
+          q: "هل الشقاق الشرجي نفس البواسير؟",
+          a: "لا. الشق تمزق — ألم حاد أثناء التبرز مع قليل من الدم الأحمر الساطع. البواسير وسائد متورمة تنزف عادةً أكثر وتؤلم أقل. طرق العلاج مختلفة، ولهذا يهم التقييم.",
+        },
+        {
+          q: "هل يلتئم دون جراحة؟",
+          a: "أغلب الشقوق الحادة نعم — بالألياف، البراز الطري، الحمامات الدافئة، ودورة قصيرة من الكريم. الجراحة للحالات التي تبقى مؤلمة أو تتكرر رغم العناية الصحيحة.",
+        },
+        {
+          q: "متى أزور الجراح؟",
+          a: "ألم أو نزيف أكثر من بضعة أسابيع، شق يتكرر، حمى أو تورم قرب الشرج، أو أي شك في التشخيص — كلها تستحق زيارة. التقييم المبكر يعني علاجاً أبسط عادةً.",
+        },
+      ],
+      guideLinks: ["colorectal"],
+      ctaTitle: "ألم مع نزيف يستحق فحصاً",
+      ctaBody:
+        "العيادة تستقبل المرضى السبت إلى الأربعاء، 16:00–19:30 بتوقيت العراق، في مستشفى CMC الخاص، شارع كويه، أربيل. أحضر قائمة أدويك وأي تقارير.",
+      disclaimer:
+        "هذا المقال تعليمي ولا يحل محل استشارة شخصية ولا يُنشئ تشخيصاً. تُتخذ القرارات الفردية عند التقييم. في حال الطوارئ، توجّه إلى أقرب قسم طوارئ.",
+    },
+    ku: {
+      metaTitle: "شەقبووونی کۆم — نیشانەکان، چارەسەر، و کاتی شیاکردنەوە",
+      metaDescription:
+        "شەقبووونی کۆم برینێکی بچووکە کە پیساییکردن دەکاتە ئاگردار — و زۆربەیان بەبێ نەشتەرگەری شیا دەبنەوە. چارەسەری یەکەم هەنگاو، کەی نەشتەرگەری سودی دەبێت، و نیشانەکانی ئاگداری — لە کلینیکی د. هەرمان لە هەولێر.",
+      title: "شەقبووونی کۆم — برینێکی بچووک، ئاگرێکی زۆر راستەقینە",
+      dek: "خوێنی سووری تازە لەسەر کاغەز و ئاگری توند لە کاتی پیساییکردندا زۆرجار واتای شەقبووونی کۆم دەدەن — چارەسەری هەیە، و شایانی چارەسەری دروستە.",
+      sections: [
+        {
+          h2: "شەقبووونی کۆم چییە",
+          paras: [
+            "شەقبووونی کۆم برینێکی بچووکە لە پەردهی ناو رێگای کۆمدا، زۆرجار دوای پیساییی سروشت یان پێستاندن. لە کاتی پیساییکردن و دوایی توند ئاگر دەکات، و زۆرجار کەمێک خوێنی سووری تازە لەسەر کاغەز دیار دەبێت.",
+            "مایەسیری نییە. مایەسیری (خوێنڕەکەن) زۆرجار زیاتر خوێن دەدات و کەمتر ئاگر دەکات؛ شەقبووونی کۆم زۆر ئاگر دەکات و کەمتر خوێن دەدات. کششی دەوروبەری برینەکە ئەوەیە کە نایەڵێت شیا بێتەوە — بۆیە پچڕاندنی ئەو دەورەیە گرنگە، نەک تەنها بەسەرخەستنی ئاگر.",
+          ],
+        },
+        {
+          h2: "چارەسەری یەکەم هەنگاو",
+          paras: [
+            "زۆربەی شەقبووونە تازەکان لە ماوەی چەند هەفتەیەکدا بە چارەسەری سادە شیا دەبنەوە: ریشا و ئاو بۆ نەرمکردنەوەی پیسایی، دوورکەوتنەوە لە پێستاندن و نیشتنی درێژ لەسەر رۆژوور، گاوەنی گەرمی ئاو، و ماوەی کورتی کرێمی پاراستن. ئەمە چارەسەری راستە، نە دستکەشان.",
+            "قەبووڵبوونی پشتی برینەکە ئامانجی راستەقینەیە — شەقبووونێک کە بەبێ پیساییی نەرم و بەردەوام چارەسەری بکرێت دووبارە دەبێتەوە.",
+          ],
+        },
+        {
+          h2: "کەی نەشتەرگەری بیر دەکرێتەوە",
+          paras: [
+            "ئەگەر شەقبووونەکە زیاتر لە ٦–٨ هەفتە ئاگردار بمێنێتەوە سەرەوەی چارەسەری دروست، یان بەردەوام دەگەڕێتەوە، نەشتەرگەرییەکی بچووک دەتوانێت ئەو دەورەیە بشکێنێت. دەرکردنی برین و کورتکردنەوەی ماسولکە، بە شێوازی ئاسایی یان بە لەیزەر، هەڵبژاردەکانی ستانداردن — زۆرجار هەمان رۆژ.",
+            "نیشانەکانی ئاگداری کە هەڵسەنگاندنی خێرا دەوێن: تا، وەرمکردن، زیادبوونی ئاگر، یان کۆکردنەوە لە دەوروبەری کۆم — لەوانەیە کۆت یان ناسور دەدرێت. خوێنەکەی بەردەوامیش شایانی سەیرکردنەوەی راستە؛ شەقبووون، مایەسیری، و شتی تر هەمووی ئەم نیشانەیانە هەیە.",
+          ],
+        },
+      ],
+      faqs: [
+        {
+          q: "ئایا شەقبووونی کۆم هەمان مایەسیرییە؟",
+          a: "نەخێر. شەقبووون برینێکە — ئاگری توند لە کاتی پیساییکردندا لەگەڵ کەمێک خوێنی سووری تازە. مایەسیری خوێنڕەکانی وەرمکراون کە زۆرجار زیاتر خوێن دەدەن و کەمتر ئاگر دەکەن. رێگاکانی چارەسەر جیاوازن، بۆیە هەڵسەنگاندنەکە گرنگە.",
+        },
+        {
+          q: "ئایا بەبێ نەشتەرگەری شیا دەبێتەوە؟",
+          a: "زۆربەی شەقبووونە تازەکان بەڵێ — بە ریشا، پیساییی نەرم، گاوەنی گەرم، و ماوەی کورتی کرێم. نەشتەرگەری بۆ ئەو دۆخانەیە کە ئاگردار دەمێنێتەوە یان دووبارە دەبێتەوە سەرەوەی چارەسەری دروست.",
+        },
+        {
+          q: "کەی بچم نزیکی نەشتەرگەر؟",
+          a: "ئاگر یان خوێنەکەی زیاتر لە چەند رۆژێک، شەقبووونێکی دووبارەبووەوە، تا یان وەرمکردن لە دەوروبەری کۆم، یان هەر گومانێک دەربارەی دیاریکردنەوە — هەمووی شایانی سەردانن. هەڵسەنگاندنی زوو زۆرجار چارەسەری سادەتر دەهێنێت.",
+        },
+      ],
+      guideLinks: ["colorectal"],
+      ctaTitle: "ئاگر لەگەڵ خوێن شایانی سەیرکردندایە",
+      ctaBody:
+        "کلینیک شەممە تا چوارشەممە، ٤:٠٠–٧:٣٠ ئێوارە بە کاتی عێراق، لە نەخۆشخانەی تایبەتی CMC رێگای کۆیە، هەولێر نەخۆش وەردەگرێت. لیستی دەرمانەکانت و هەر راپۆرتێک بهێنە.",
+      disclaimer:
+        "ئەم وتارە رێنمایییە و جێگای چاوپێکەوتنی کەسی ناکات و دیاریکەر ناساز ناکات. بڕیاری کەسی لە کاتی هەڵسەنگاندندا دەکرێت. لە دۆخی داروخانەییەوە، بڕۆ بۆ نزیکترین بەشی داروخانە.",
+    },
+  },
 ];
