@@ -211,7 +211,7 @@ his corrections are law, applied within one working day.
 |---|---|---|
 | gynecomastia (male breast enlargement) | **«بە مەمکبوونی پیاوان» یان «نێرە مەمک»** | BOTH correct (his 2026-12-15 ruling). Service offered: operation + treatment. |
 | oncosurgery | **«نەشتەرگەری بۆ لابردنی گرێ و شێرپەنجە» یان «نەشتەرگەری ئۆنکۆلۆژی»** | BOTH correct. Compounds like «نەشتەرگەری شێرپەنجەی مەمک» keep their form. |
-| GERD / acid reflux | **«گەرانەوەی ترشەلۆکی گەدە»** | Supersedes «گەڕانەوەی ژەم» (retired). Note his spelling گەرانەوە. |
+| GERD / acid reflux | **«گەڕانەوەی ترشەلۆکی گەدە»** | Supersedes «گەڕانەوەی ژەم» (retired). Note his spelling گەڕانەوە. |
 | hiatal hernia | **«فتقی ناوپەنچک» یان «فتقی دەرچەوانەی گەدە»** | BOTH correct. Supersedes «فتقی گەدە» (retired). |
 | lump (generic) | «گرێ» یان «کڵک» | His oncosurgery phrasing uses «گرێ و شێرپەنجە»; «کڵک» remains valid generic lump vocabulary (e.g. «کڵکی مروارید» = thyroid nodule). ONLY breast lumps are mandated to «گرێی مەمک». |
 
@@ -265,3 +265,9 @@ his corrections are law, applied within one working day.
 - Infection sweep: «تاکەوتن»→«هەوکردن» ×3 (specialties.ts: ER appendicitis blurb · pilonidal recurrence · bile-duct sepsis line). No «تاکراو» forms existed; infected-wound content already used «هەوکراو».
 - «کیسە» (sac/organ) accepted alongside «تورەگە» for the gallbladder in his example — both fine in medical KU composition.
 - Still open: top-banner «ئەم فۆڕمە» wording on pages without forms (his word pending).
+
+
+## RULING 2026-12-15 (VERBATIM — OPEN / LAPAROSCOPIC / RETURN SPELLING)
+- **Open surgery = «نەشتەرگەری بە شێوازی کرانەوە»** (HIS verbatim). The bare surgical adjective = «بە شێوازی کرانەوە» («شێوازی کرانەوە» after a preposition). OLD «نەشتەرگەری کراوە»/«کراوە» (surgery sense) RETIRED — swept ×127 across clusters/blog/conditions/specialties. «کراوە» REMAINS VALID non-surgery: clinic open («کراوەیە شەممە»)، passive participle («دیزاین کراوە»، «نەکراوە»، «تاقیکراوە»، «بڵاوکراوە»)، general adjective («بۆرەکە کراوە دەهێڵێتەوە»، «برینەکە قووڵ و کراوەیە»).
+- **Laparoscopic surgery = «نەشتەرگەری بە نازوور» یان «نەشتەرگەری بە سکبین»** (BOTH — his verbatim). «نەشتەرگەری بە نازوور (لاپرۆسکۆپ)» site-title form stays; «کلیلچی» (keyhole) stays as colloquial.
+- **«گەڕانەوە» is the correct spelling of return/reflux** (HIS choice). «گەرانەوە» RETIRED everywhere incl. GERD term → **«گەڕانەوەی ترشەلۆکی گەدە»**. Swept ×45 (conditions 19 · blog 20 · clusters 4 · glossary 2). Supersedes the earlier "(his گەرانەوە)" note and the ROUND-13 گەڕانەوەی→گەرانەوەی sweep.
