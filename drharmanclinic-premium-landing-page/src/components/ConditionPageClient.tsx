@@ -6,8 +6,10 @@ import { useEffect } from "react";
 import { initAttribution, trackEvent, type CtaLocation } from "@/lib/analytics";
 import { clinic, whatsappUrl } from "@/lib/clinic";
 import { CONDITION_UI, CONDITIONS, OTHER_CONDITION, type ConditionSlug } from "@/lib/conditions";
+import { GUIDE_PARENT, SPECIALTIES, SPECIALTY_UI } from "@/lib/specialties";
 import { dayNames, dict, isRtl, LANG_COOKIE, LANGS, type Lang } from "@/lib/i18n";
 import { POST_NOMINALS } from "@/lib/qualifications";
+import { specialtyUrl } from "@/lib/seo";
 
 function Arrow({ className = "" }: { className?: string }) {
   return (
@@ -129,6 +131,19 @@ export default function ConditionPageClient({ lang, slug }: { lang: Lang; slug: 
       </header>
 
       <main id="condition-main">
+        {/* Silo breadcrumb: guide belongs to a specialty pillar */}
+        <div className="mx-auto flex max-w-6xl flex-wrap items-center gap-2 px-5 pt-4 text-xs text-ink-2 sm:px-8">
+          <Link href={`/${lang}`} className="hover:text-pine-800">
+            {ui.backHome}
+          </Link>
+          <span aria-hidden>/</span>
+          <Link
+            href={specialtyUrl(lang, GUIDE_PARENT[slug])}
+            className="font-semibold text-orange-700 hover:underline"
+          >
+            {SPECIALTY_UI[lang].partOf} {SPECIALTIES[GUIDE_PARENT[slug]][lang].h1}
+          </Link>
+        </div>
         {/* Hero */}
         <div className="on-dark relative overflow-hidden bg-gradient-to-br from-pine-950 via-pine-900 to-pine-800">
           <div aria-hidden="true" className="pointer-events-none absolute -end-24 -top-24 h-80 w-80 rounded-full bg-pine-500/20 blur-3xl" />

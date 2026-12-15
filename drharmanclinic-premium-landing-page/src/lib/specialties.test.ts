@@ -2,7 +2,7 @@ import { describe, expect, it } from "vitest";
 
 import { SERVICE_ORDER } from "./validation";
 import { buildSpecialtyJsonLd, specialtyUrl } from "./seo";
-import { SPECIALTIES, SPEC_SLUGS, SPECIALTY_UI, type SpecialtySlug } from "./specialties";
+import { GUIDE_PARENT, SPECIALTIES, SPEC_SLUGS, SPECIALTY_UI, type SpecialtySlug } from "./specialties";
 
 describe("specialty pillars", () => {
   it("every specialty has complete copy in all three locales", () => {
@@ -40,6 +40,13 @@ describe("specialty pillars", () => {
       expect(page.url).toBe(specialtyUrl("en", slug));
       expect(page.about.name.length).toBeGreaterThan(3);
       expect(page.significantLink.length).toBe(SPECIALTIES[slug].guides.length);
+    }
+  });
+
+  it("every guide maps to a valid parent specialty pillar", () => {
+    for (const [guide, parent] of Object.entries(GUIDE_PARENT)) {
+      expect(guide).toBeTruthy();
+      expect(SPEC_SLUGS).toContain(parent);
     }
   });
 
