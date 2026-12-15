@@ -214,3 +214,14 @@ his corrections are law, applied within one working day.
 | GERD / acid reflux | **«گەرانەوەی ترشەلۆکی گەدە»** | Supersedes «گەڕانەوەی ژەم» (retired). Note his spelling گەرانەوە. |
 | hiatal hernia | **«فتقی ناوپەنچک» یان «فتقی دەرچەوانەی گەدە»** | BOTH correct. Supersedes «فتقی گەدە» (retired). |
 | lump (generic) | «گرێ» یان «کڵک» | His oncosurgery phrasing uses «گرێ و شێرپەنجە»; «کڵک» remains valid generic lump vocabulary (e.g. «کڵکی مروارید» = thyroid nodule). ONLY breast lumps are mandated to «گرێی مەمک». |
+
+## ROUND-10 — 2026-12-15 (his rulings, authoritative)
+
+| EN | KU (canonical) | Notes |
+|---|---|---|
+| thyroid gland | **«رژێنی دەرەقی»** | Supersedes «قاپی زەوی» (retired) and the «مروارید» coinage. |
+| gland | **«رژێن»** | Supersedes «غدە» (KU only — AR «غدة» unchanged). |
+| glands | **«رژێنەکان»** | |
+| lymph gland | **«رژێنی لیمفاوی»** | Plural: «رژێنەکانی لیمفاوی». Supersedes «گەڵە جوان(انە)» (retired). |
+| thyroid nodule / thyroid mass | **«گرێی رژێنی دەرەقی»** | Supersedes «کڵکی مروارید» (retired). Consistent with «گرێی مەمک» family. |
+| parathyroid | «رژێنەکانی ڕێکخەری کالسیۆم» | Descriptive form in use (calcium-regulating glands). |
