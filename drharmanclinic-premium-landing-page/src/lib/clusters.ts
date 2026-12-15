@@ -3017,4 +3017,199 @@ export const CLUSTERS: BlogPost[] = [
       disclaimer: "ئەم وتارە رێنمایییە و جێگای هەڵسەنگاندنی کەسی ناکات. بڕیاری کەسی لە کاتی چاوپێکەوتندا دەکرێت."
     }
   },
+  {
+    slug: "colonoscopy-preparation-and-what-to-expect",
+    service: "gi",
+    publishedOn: "2026-12-15",
+    en: {
+      metaTitle: "Colonoscopy Prep & What to Expect | Dr. Harman Nanekeli",
+      metaDescription: "Colonoscopy step by step: the bowel-prep day, the procedure with sedation, polyp removal, and when results come back. Dr. Harman Nanekeli, Erbil.",
+      title: "Colonoscopy: The Prep Day, the Procedure, the Results",
+      dek: "The exam most people fear is the easy part — the prep day is the real work, and it is very doable with a plan.",
+      sections: [
+        { h2: "The prep day", paras: ["Bowel prep means clearing the colon so the camera sees a clean wall: a prescribed solution is drunk over several hours, with clear fluids only and no solid food. It is uncomfortable and keeps you near a bathroom — but it is finite, and good prep means a good exam; poor prep means the whole thing may need repeating."] },
+        { h2: "The procedure", paras: ["With sedation you sleep through it: the scope advances gently, air opens the view, and the exam takes around twenty minutes. Polyps — the small growths that can turn into cancer over years — are removed painlessly during the exam and sent to pathology. You rest an hour afterwards and go home the same day; no driving that day."] },
+        { h2: "Results and follow-up", paras: ["Biopsy and polyp results return within days to a week. The follow-up interval depends entirely on what was found: clean exam means a long interval; polyps mean a planned next look in a few years. Colonoscopy is prevention at its most concrete — it removes the problem before the problem becomes cancer."] }
+      ],
+      faqs: [
+        { q: "Is colonoscopy painful?", a: "With sedation you sleep through the exam and feel little or nothing. The prep day is the uncomfortable part — and it is finite." },
+        { q: "Why remove polyps if they are not cancer?", a: "Polyps are the growths cancer can arise from over years. Removing them during the exam breaks that chain — prevention in the most concrete sense." },
+        { q: "How often do I need a colonoscopy?", a: "It depends entirely on what is found: a clean exam means a long interval, polyps mean a planned next look in a few years. Your report sets the schedule." }
+      ],
+      guideLinks: ["colorectal"],
+      ctaTitle: "A colonoscopy due — or overdue?",
+      ctaBody: "Prep instructions tailored to you, the exam with sedation, and a clear follow-up plan. Clinic: Saturday–Wednesday 4:00–7:30 PM, CMC Private Hospital, Koya Street, Erbil.",
+      disclaimer: "This article is guidance and does not replace an in-person assessment. Individual decisions are made at consultation."
+    },
+    ar: {
+      metaTitle: "التحضير للمنظار القولوني وما تتوقعه | د. هرمان نانەکەلی",
+      metaDescription: "التنظير القولوني خطوة بخطوة: يوم تحضير الأمعاء، الإجراء مع التخدير، إزالة الحليمات، ومتى تعود النتائج. د. هرمان نانەکەلی، أربيل.",
+      title: "التنظير القولوني: يوم التحضير، الإجراء، النتائج",
+      dek: "الفحص الذي يخاف منه معظم الناس هو الجزء السهل — يوم التحضير هو العمل الحقيقي، ويمكن إنجازه بخطة.",
+      sections: [
+        { h2: "يوم التحضير", paras: ["تحضير الأمعاء يعني تفريغ القولون ليرى الكاميرا جداراً نظيفاً: يُشرب محلول موصوف على مدى ساعات، بسوائل صافية فقط وبلا طعام صلب. إنه مزعج ويُبقيك قريباً من الحمام — لكنه محدود، والتحضير الجيد يعني فحصاً جيداً؛ والتحضير الضعيف قد يعني إعادة كل شيء."] },
+        { h2: "الإجراء", paras: ["مع التخدير تنام طوال الفحص: يتقدم المنظار برفق، والهواء يفتح الرؤية، ويستغرق الفحص نحو عشرين دقيقة. الحليمات — النمو الصغير الذي قد يتحول إلى سرطان عبر سنوات — تُزال بلا ألم أثناء الفحص وتُرسل لعلم الأمراض. تستريح ساعة بعدها وتذهب للبيت في اليوم نفسه؛ بلا قيادة ذلك اليوم."] },
+        { h2: "النتائج والمتابعة", paras: ["نتائج الخزعات والحليمات تعود خلال أيام إلى أسبوع. موعد المتابعة يعتمد كلياً على ما وُجد: فحص نظيف يعني فترة طويلة؛ وحليمات تعني نظرة تالية مخططة بعد سنوات. التنظير القولوني وقاية بأكثر صورها وضوحاً — يزيل المشكلة قبل أن تصبح سرطاناً."] }
+      ],
+      faqs: [
+        { q: "هل التنظير القولوني مؤلم؟", a: "مع التخدير تنام طوال الفحص وتشعر بشيء قليل أو لا شيء. يوم التحضير هو الجزء المزعج — وهو محدود." },
+        { q: "لماذا تُزال الحليمات إن لم تكن سرطاناً؟", a: "الحليمات هي النمو الذي قد ينشأ منه السرطان عبر سنوات. إزالتها أثناء الفحص تقطع السلسلة — وقاية بأكثر صورها وضوحاً." },
+        { q: "كم مرة أحتاج التنظير؟", a: "يعتمد كلياً على ما يُوجد: فحص نظيف يعني فترة طويلة، وحليمات تعني نظرة تالية بعد سنوات. تقريرك يحدد الجدول." }
+      ],
+      guideLinks: ["colorectal"],
+      ctaTitle: "تنظير قولوني مستحق — أو متأخر؟",
+      ctaBody: "تعليمات تحضير ملائمة لك، الفحص مع التخدير، وخطة متابعة واضحة. العيادة: السبت–الأربعاء ٤:٠٠–٧:٣٠ مساءً، مستشفى CMC الخاص، شارع كويه، أربيل.",
+      disclaimer: "هذا المقال إرشاد ولا يغني عن التقييم الشخصي. القرارات الفردية تُتخذ في الاستشارة."
+    },
+    ku: {
+      metaTitle: "ئامادەبوون بۆ کۆلۆنۆسکۆپ و ئەوەی چاوەڕێت دەکات | د. هەرمان نانەکەلی",
+      metaDescription: "کۆلۆنۆسکۆپ بە هەنگاو: رۆژی پاککردنەوەی لەدونی، نەشتەرگەرییەکە بە داری ئارامکەر، لابردنی پۆلیپ، و کەی ئەنجامەکان دەگەڕێنەوە. د. هەرمان نانەکەلی، هەولێر.",
+      title: "کۆلۆنۆسکۆپ: رۆژی ئامادەبوون، نەشتەرگەرییەکە، ئەنجامەکان",
+      dek: "ئەو پشکنینەی زۆربەی خەڵک لێی دەترسن بەشی ئاسایییە — رۆژی ئامادەبوون کاری راستەقینەیە، و بە پلانێک زۆر ئاسایییە.",
+      sections: [
+        { h2: "رۆژی ئامادەبوون", paras: ["ئامادەبوونی لەدونی یعنی پاککردنەوەی کۆلۆن تا کامێراکە دیواریەکی پاک ببینێت: چارەسەرێکی دیاریکراو بە چەند کاتژمێرێکدا دەخرێتەوە، تەنها بە خواردنەوەی روون و بەبێ خواردنی ئاسایی. ئارام نییە و نزیکی ئەو شوێنە دەمێنیتەوە — بەڵام کۆتایی هەیە، و ئامادەبوونی باش یعنی پشکنینی باش؛ ئامادەبوونی لاواز لەوانەیە واتای دووبارەکردنەوەی هەموو شتێک بێت."] },
+        { h2: "کارەکە", paras: ["لەگەڵ داری ئارامکەردا لە نێو ئەو پشکنینەدا دەنۆت: ئامرازەکە بە هێواشی پێش دەچێت، هەوا رووناکی دەکاتەوە، و پشکنینەکە نزیکەی بیست خولەک دەخایەنێت. پۆلیپەکان — ئەو گەشە بچووکانەی دەتوانن لە ماوەی ساڵاندا شێرپەنجە بن — لە هەمان کاتدا بەبێ ژان دەبرێنەوە و بۆ پزیشکی نەشتەرگەری دەنێردرێن. دوای ئەوەیەک کاتژمێرێک دەئاراستیت و هەمان رۆژ دەچیتەوە ماڵەوە؛ ئەو رۆژە شۆفێری مەکە."] },
+        { h2: "ئەنجام و شوێنکەوتن", paras: ["ئەنجامی بیۆپسی و پۆلیپ لە چەند رۆژەوە تا هەفتەیەک دەگەڕێنەوە. ماوەی شوێنکەوتن بە تەواوی بەپێی ئەوەیە کە دۆزرایەوە دەکرێت: پشکنینی پاک یعنی ماوەیەکی درێژ؛ و پۆلیپ یعنی سەیرکردنەوەیەکی پلانکراو لە چەند ساڵێکدا. کۆلۆنۆسکۆپ پاراستنیەکە بە روونترین شێوە — کێشەکە لادەبات پێش ئەوەی کێشەکە شێرپەنجە بێت."] }
+      ],
+      faqs: [
+        { q: "ئایا کۆلۆنۆسکۆپ ژان دەدات؟", a: "لەگەڵ داری ئارامکەردا لە نێو پشکنینەکەدا دەنۆت و کەم یان هیچ هەست ناکەیت. رۆژی ئامادەبوون بەشی ناڕەحەتە — و کۆتایی هەیە." },
+        { q: "بۆچی پۆلیپ دەبرێنەوە ئەگەر شێرپەنجە نین؟", a: "پۆلیپەکان ئەو گەشەیەن کە لە ماوەی ساڵاندا شێرپەنجە لەوان دەبن. لابردنیان لە هەمان کاتدا زنجیرەکە دەپچڕێت — پاراستن بە روونترین شێوە." },
+        { q: "چەند جار پێویستم بە کۆلۆنۆسکۆپە؟", a: "بە تەواوی بەپێی ئەوەیە کە دەدۆزرێتەوە: پشکنینی پاک یعنی ماوەیەکی درێژ، و پۆلیپ یعنی سەیرکردنەوەیەکی پلانکراو لە چەند ساڵێکدا. راپۆرتەکەت جدولەکە دیاری دەکات." }
+      ],
+      guideLinks: ["colorectal"],
+      ctaTitle: "کۆلۆنۆسکۆپت پێویستە — یان درێژکەوتە؟",
+      ctaBody: "رێنمایی ئامادەبوونی تایبەت بە تۆ، پشکنینەکە بە داری ئارامکەر، و پلانی شوێنکەوتنی روون. کلینیک: شەممە تا چوارشەممە، ٤:٠٠–٧:٣٠ ئێوارە، نەخۆشخانەی تایبەتی CMC، رێگای کۆیە، هەولێر.",
+      disclaimer: "ئەم وتارە رێنمایییە و جێگای هەڵسەنگاندنی کەسی ناکات. بڕیاری کەسی لە کاتی چاوپێکەوتندا دەکرێت."
+    }
+  },
+  {
+    slug: "breast-cancer-surgery-options",
+    service: "breast",
+    publishedOn: "2026-12-15",
+    en: {
+      metaTitle: "Breast Cancer Surgery Options — Saving the Breast | Dr. Harman Nanekeli",
+      metaDescription: "Breast-conserving surgery, mastectomy, lymph-node assessment, and reconstruction: how the operation is chosen and what each option means. Dr. Harman Nanekeli, Erbil.",
+      title: "Breast Cancer Surgery: The Options, Clearly",
+      dek: "For most women the operation is one of several sound options — and the choice is made with you, from the tumor's biology and your preference.",
+      sections: [
+        { h2: "Breast-conserving surgery", paras: ["When the lump allows it, removing only the lump with a safe margin — breast-conserving surgery — is equal in survival to removing the whole breast, followed by radiotherapy planning. The sentinel lymph-node check answers the one question that changes staging, through a small incision rather than a full clearance."] },
+        { h2: "Mastectomy and reconstruction", paras: ["Mastectomy — removing the breast — is chosen when the disease is wide, multicentric, or when you prefer it; risk-reducing removal applies to high-risk situations. Reconstruction can be immediate or delayed, implant or your own tissue, and is planned with the cancer operation, not afterthought. None of these choices is made in a hurry."] },
+        { h2: "The whole pathway", paras: ["Surgery is one step of a pathway: tissue diagnosis first, then the operation, then the oncology team's plan — hormone therapy, chemotherapy, or radiotherapy based on the tumor's receptors and stage. The lump being removed is the visible part; the plan treats the whole disease. Bring a family member to the planning visit — decisions land better together."] }
+      ],
+      faqs: [
+        { q: "Is breast-conserving surgery as safe as mastectomy?", a: "For eligible tumors, survival is equal — the difference is the extent of the operation and the radiotherapy that follows. Eligibility is assessed from the tumor and your breast size." },
+        { q: "Do all lymph nodes need removal?", a: "No — the sentinel check answers the staging question through a small incision when the nodes look clear, avoiding a full clearance and its arm swelling risk." },
+        { q: "Can reconstruction happen at the same time?", a: "Often yes — immediate reconstruction is planned with the cancer operation when oncologically appropriate; delayed reconstruction is also a sound route." }
+      ],
+      guideLinks: ["breast"],
+      ctaTitle: "A diagnosis — or a decision to make?",
+      ctaBody: "Clear explanation of every option, with the tumor's biology and your preference both at the table. Clinic: Saturday–Wednesday 4:00–7:30 PM, CMC Private Hospital, Koya Street, Erbil.",
+      disclaimer: "This article is guidance and does not replace an in-person assessment. Individual decisions are made at consultation."
+    },
+    ar: {
+      metaTitle: "خيارات جراحة سرطان الثدي — حفظ الثدي | د. هرمان نانەکەلی",
+      metaDescription: "الجراحة المحافظة على الثدي، الاستئصال، تقييم العقد اللمفاوية، وإعادة البناء: كيف تُختار العملية وماذا يعني كل خيار. د. هرمان نانەکەلی، أربيل.",
+      title: "جراحة سرطان الثدي: الخيارات، بوضوح",
+      dek: "معظم النساء العملية أحد خيارات سليمة متعددة — والاختيار يُتخذ معك، من بيولوجية الورم وتفضيلك.",
+      sections: [
+        { h2: "الجراحة المحافظة على الثدي", paras: ["عندما يسمح الورم، إزالة الورم فقط بهامش آمن — الجراحة المحافظة — مساوية في البقاء لإزالة الثدي كاملاً، يتبعها تخطيط العلاج الشعاعي. فحص العقد اللمفاوية الحراسية يجيب عن السؤال الوحيد الذي يغير تحديد المرحلة، عبر شق صغير بدل الإفراغ الكامل."] },
+        { h2: "الاستئصال وإعادة البناء", paras: ["الاستئصال — إزالة الثدي — يُختار عندما يكون المرض عريضاً أو متعدد المراكز أو عندما تفضلينه؛ والإزالية المخففة للخطر تنطبق على حالات الخطر العالي. إعادة البناء قد تكون فورية أو مؤجلة، بزرع أو بنسيجك، وتُخطط مع عملية السرطان لا كتفكر لاحق. لا يُتخذ أي من هذه الخيارات على عجل."] },
+        { h2: "المسار كاملاً", paras: ["الجراحة خطوة من مسار: تشنسيع الأنسجة أولاً، ثم العملية، ثم خطة فريق الأورام — العلاج الهرموني أو الكيماوي أو الشعاعي حسب مستقبلات الورم ومرحلته. الورم المرئي هو الجزء الذي يُزال؛ والخطة تعالج المرض كاملاً. أحضر فرد عائلة لزيارة التخطيط — القرارات تستقر معاً."] }
+      ],
+      faqs: [
+        { q: "هل الجراحة المحافظة بقدر أمان الاستئصال؟", a: "للأورام المؤهلة، البقاء متساوٍ — الفرق في اتساع العملية والعلاج الشعاعي الذي يليها. الأهلية تُقيَّم من الورم وحجم ثديك." },
+        { q: "هل تُزال كل العقد اللمفاوية؟", a: "لا — فحص العقد الحراسية يجيب عن سؤال تحديد المرحلة عبر شق صغير عندما تبدو العقد سليمة، متجنباً الإفراغ الكامل وخطر تورم الذراع." },
+        { q: "هل إعادة البناء ممكنة في الوقت نفسه؟", a: "غالباً نعم — إعادة البناء الفورية تُخطط مع عملية السرطان عندما يناسب ذلك أورامياً؛ والمؤجلة أيضاً مسار سليم." }
+      ],
+      guideLinks: ["breast"],
+      ctaTitle: "تشخيص — أو قرار يجب اتخاذه؟",
+      ctaBody: "شرح واضح لكل خيار، ببيولوجية الورم وتفضيلك كليهما على الطاولة. العيادة: السبت–الأربعاء ٤:٠٠–٧:٣٠ مساءً، مستشفى CMC الخاص، شارع كويه، أربيل.",
+      disclaimer: "هذا المقال إرشاد ولا يغني عن التقييم الشخصي. القرارات الفردية تُتخذ في الاستشارة."
+    },
+    ku: {
+      metaTitle: "هەڵبژاردنەکانی نەشتەرگەری شێرپەنجەی مەمک — پاراستنی مەمک | د. هەرمان نانەکەلی",
+      metaDescription: "نەشتەرگەری پاراستنی مەمک، دەرخستنی مەمک، پشکنینی رژێنەکانی لیمفاوی، و دروستکردنەوە: چۆن کارەکە هەڵدەبژێرێت و واتای هەر هەڵبژاردنێک چییە. د. هەرمان نانەکەلی، هەولێر.",
+      title: "نەشتەرگەری شێرپەنجەی مەمک: هەڵبژاردنەکان، بە روونی",
+      dek: "بۆ زۆربەی ئافرەتان کارەکە یەکێکە لە چەند هەڵبژاردنێکی دروستەوە — و هەڵبژاردنەکە لەگەڵ تۆ دەکرێت، لە بایۆلۆژیا گرێکەوە و حەزی تۆیە.",
+      sections: [
+        { h2: "نەشتەرگەری پاراستنی مەمک", paras: ["کاتێک گرێی مەمک رێگە دەدات، تەنها لابردنی گرێی مەمک بە پاراستنێکی سەلامەت — نەشتەرگەری پاراستنی مەمک — لە ژیاندا هاوتای لابردنی تەواوی مەمکە، و دواییدا پلانی چارەسەری تیشکی (رادیۆتێراپی) دێت. پشکنینی رژێنەکانی لیمفاوی سەرەکی وەڵامی ئەو پرسیارەی دەدات کە پلەبەندی دەگۆڕێت، بە برینێکی بچووک لە جیاتی لابردنی تەواو."] },
+        { h2: "دەرخستنی مەمک و دروستکردنەوە", paras: ["دەرخستنی مەمک هەڵدەبژێرێت کاتێک نەخۆشییەکە فراوانە، چەند شوێنە، یان کاتێک تۆ حەزت لێیە؛ لابردنی کەمکەرەوەی مەترسی بۆ دۆخەکانی مەترسی بەرز دەگونجێت. دروستکردنەوەی مەمک دەتوانێت هەمان کات بێت یان دواتر، بە مێش یان بە بافتی خۆت، و لەگەڵ کاری شێرپەنجەکەدا دەپلانێت، نەک وەک بیرۆکەیەکی دوای کار. هیچ یەکێک لەم هەڵبژاردنانە بە خێرایی ناکرێت."] },
+        { h2: "رێگایەکە بە تەواوی", paras: ["نەشتەرگەرییەکە هەنگاوێکە لە رێگایەکدا: دیاریکردنی بافت یەکەمە، پاشان کارەکە، پاشان پلانی تیمی ئۆنکۆلۆژی — دەرمانی هۆرمۆن یان کیمۆتێراپی یان چارەسەری تیشکی بەپێی وەرگرەکانی گرێکە و پلەکە. گرێی مەمکی دەرکەوتوو ئەو بەشەیەی دەبینرێت؛ پلانەکە بە تەواوی نەخۆشییەکە چارەسەر دەکات. بەخێزانێک بۆ سەردانی پلانکردن بگەهێنە — بڕیارەکان لەگەڵ یەکتردا باشتر دادەنێنەوە."] }
+      ],
+      faqs: [
+        { q: "ئایا نەشتەرگەری پاراستنی مەمک وەک دەرخستنی مەمک سەلامەتە؟", a: "بۆ گرێ گونجاوەکان، ژیان هاوتایە — جیاوازییەکە لە فراوانی کارەکە و چارەسەری تیشکیی دواییدایە. گونجاویی لە گرێکەوە و قەبارەی مەمکەکەتەوە هەڵدەسەنگرێت." },
+        { q: "ئایا هەموو رژێنەکانی لیمفاوی دەبرێنەوە؟", a: "نەخێر — پشکنینی سەرەکی وەڵامی پرسیاری پلەبەندی دەدات بە برینێکی بچووک کاتێک رژێنەکان سەلامەت دیارن، و لابردنی تەواو و مەترسی ورمکردنەوەی دەست لادەبات." },
+        { q: "ئایا دروستکردنەوەی مەمک لە هەمان کات دەکرێت؟", a: "زۆرجار بەڵێ — دروستکردنەوەی هەمان کات لەگەڵ کاری شێرپەنجەکەدا دەپلانێت کاتێک گونجاوی ئۆنکۆلۆژیایی هەبێت؛ و دوای کاریش رێگایەکی دروستە." }
+      ],
+      guideLinks: ["breast"],
+      ctaTitle: "دیاریکردنێک — یان بڕیارێک دەبێت بگیرێتەوە؟",
+      ctaBody: "روونکردنەوەی هەموو هەڵبژاردنەکان، لەگەڵ بایۆلۆژیا گرێکە و حەزی تۆ لەسەر مێزەکە. کلینیک: شەممە تا چوارشەممە، ٤:٠٠–٧:٣٠ ئێوارە، نەخۆشخانەی تایبەتی CMC، رێگای کۆیە، هەولێر.",
+      disclaimer: "ئەم وتارە رێنمایییە و جێگای هەڵسەنگاندنی کەسی ناکات. بڕیاری کەسی لە کاتی چاوپێکەوتندا دەکرێت."
+    }
+  },
+  {
+    slug: "hydrocele-diagnosis-and-treatment",
+    service: "hernia",
+    publishedOn: "2026-12-15",
+    en: {
+      metaTitle: "Hydrocele — Painless Scrotal Swelling | Dr. Harman Nanekeli",
+      metaDescription: "A painless swelling of the scrotum: what a hydrocele is, how ultrasound settles the diagnosis, and the small day-case operation that fixes it. Dr. Harman Nanekeli, Erbil.",
+      title: "Hydrocele: Painless Swelling, Simple Fix",
+      dek: "A fluid-filled swelling that grows slowly and hurts rarely — and a small day-case operation that resolves it definitively.",
+      sections: [
+        { h2: "What it is", paras: ["A hydrocele is fluid collecting around the testicle: the scrotum feels heavy, smooth, and full — it does not hurt, and it grows slowly over months or years. It can follow an infection or a hernia repair, or simply come with age. It is benign — but any new scrotal swelling deserves an examination and an ultrasound, because the testicle itself must be checked."] },
+        { h2: "The diagnosis", paras: ["Examination and ultrasound settle it in one visit: the fluid surrounds the testicle and light passes through it — while solid lumps do neither. The ultrasound also screens for hernia, varicocele, and anything inside the testicle itself. When the fluid is tense and heavy, or fertility matters, surgery is discussed."] },
+        { h2: "The treatment", paras: ["The definitive fix is a small day-case operation: the sac is opened and the fluid drained, and the sac is closed off to prevent recurrence. You go home the same day with support underwear and light activity for a few days. Aspiration alone is reserved for those unfit for surgery — it reliably returns."] }
+      ],
+      faqs: [
+        { q: "Does a hydrocele need surgery?", a: "Not always — small comfortable ones can be observed. Tension, heaviness, size, or fertility concerns tip the balance toward the day-case operation." },
+        { q: "Could the swelling be something worse?", a: "Most scrotal swellings are benign — but any new swelling deserves examination and ultrasound to check the testicle itself." },
+        { q: "How long is recovery?", a: "Day-case: home the same day, light activity a few days, support underwear. Most return to normal activity within a week." }
+      ],
+      guideLinks: ["hernia"],
+      ctaTitle: "A swelling you have been ignoring?",
+      ctaBody: "One visit — examination and ultrasound — settles what it is and what to do. Clinic: Saturday–Wednesday 4:00–7:30 PM, CMC Private Hospital, Koya Street, Erbil.",
+      disclaimer: "This article is guidance and does not replace an in-person assessment. Individual decisions are made at consultation."
+    },
+    ar: {
+      metaTitle: "الاستسقاء — تورم كيس الصفن غير المؤلم | د. هرمان نانەکەلی",
+      metaDescription: "تورم غير مؤلم في كيس الصفن: ما هو الاستسقاء، وكيف يحسم الموجات فوق الصوتية التشخيص، والعملية الصغيرة في اليوم نفسه التي تحله. د. هرمان نانەکەلی، أربيل.",
+      title: "الاستسقاء: تورم غير مؤلم، حل بسيط",
+      dek: "تورم مملوء بالسوائل ينمو ببطء ونادراً ما يؤلم — وعملية صغيرة في اليوم نفسه تحله نهائياً.",
+      sections: [
+        { h2: "ما هو", paras: ["الاستسقاء تجمع سوائل حول الخصية: يصبح كيس الصفن ثقيلاً وأملس وممتلئاً — لا يؤلم، وينمو ببطء عبر أشهر أو سنوات. قد يعقب عدوى أو إصلاح فتق، أو يأتي مع العمر ببساطة. إنه حميد — لكن أي تورم جديد في كيس الصفن يستحق فحصاً وموجات فوق الصوتية، لأن الخصية نفسها يجب فحصها."] },
+        { h2: "التشخيص", paras: ["الفحص والموجات فوق الصوتية يحسمانه في زيارة واحدة: السائل يحيط بالخصية والضوء يخترقه — بينما الكتل الصلبة لا تفعل ذلك. والموجات تفحص أيضاً الفتق والدوالي وأي شيء داخل الخصية نفسها. عندما يكون السائل مشدوداً وثقيلة، أو يهم الخصوبة، تُناقش الجراحة."] },
+        { h2: "العلاج", paras: ["الحل النهائي عملية صغيرة في اليوم نفسه: يُفتح الكيس ويُصرَف السائل، ويُغلق الكيس لمنع الانتكاس. تعود للبيت في اليوم نفسه بملابس داعمة ونشاط خفيف لبضعة أيام. البزل وحده لمن لا يحتملون الجراحة — ويعود بموثوقية."] }
+      ],
+      faqs: [
+        { q: "هل الاستسقاء يحتاج جراحة؟", a: "ليس دائماً — الصغيرة المريحة يمكن مراقبتها. الشد والثقل والحجم أو مخاوف الخصوبة ترجّح العملية في اليوم نفسه." },
+        { q: "هل قد يكون التورم شيئاً أسوأ؟", a: "أغلب تورمات كيس الصفن حميدة — لكن أي تورم جديد يستحق فحصاً وموجات فوق الصوتية لفحص الخصية نفسها." },
+        { q: "كم تستغرق فترة التعافي؟", a: "في اليوم نفسه: البيت في اليوم نفسه، نشاط خفيف لبضعة أيام، ملابس داعمة. معظم الناس يعودون لنشاطهم الطبيعي خلال أسبوع." }
+      ],
+      guideLinks: ["hernia"],
+      ctaTitle: "تورم تتجاهله منذ فترة؟",
+      ctaBody: "زيارة واحدة — فحص وموجات فوق الصوتية — تحدد ما هو وما يجب فعله. العيادة: السبت–الأربعاء ٤:٠٠–٧:٣٠ مساءً، مستشفى CMC الخاص، شارع كويه، أربيل.",
+      disclaimer: "هذا المقال إرشاد ولا يغني عن التقييم الشخصي. القرارات الفردية تُتخذ في الاستشارة."
+    },
+    ku: {
+      metaTitle: "کۆکردنەوەی ئاو لە هێلکەدا (هایدرۆسێل) — قوڕبوونەوەی بێ ژان | د. هەرمان نانەکەلی",
+      metaDescription: "قوڕبوونەوەیەکی بێ ژان لە کیسەی هێلکەدا: هایدرۆسێل چییە، چۆن سۆنار دیاریکردنەکە دادەنێت، و نەشتەرگەرییەکی بچووکی هەمان رۆژ کە چاکی دەکاتەوە. د. هەرمان نانەکەلی، هەولێر.",
+      title: "هایدرۆسێل: قوڕبوونەوەی بێ ژان، چارەسەری ئاسایی",
+      dek: "قوڕبوونەوەیەکی پڕ لە ئاو کە بە هێواشی گەورە دەبێت و کەم ژان دەدات — و نەشتەرگەرییەکی بچووکی هەمان رۆژ کە بە راستەقینە چاکی دەکاتەوە.",
+      sections: [
+        { h2: "چییە", paras: ["هایدرۆسێل کۆکردنەوەی ئاوە دەوروبەری هێلکەدا: کیسەی هێلکە قورس و هموار و پڕ هەست دەکرێت — ژان نادات، و لە ماوەی مانگ یان ساڵاندا بە هێواشی گەورە دەبێت. دەتوانێت دوای هەوکردنێک یان چاککردنەوەی فتقێک بێت، یان تەنها لەگەڵ تەمەندا بێت. کەلێنە — بەڵام هەموو قوڕبوونەوەیەکی نوێی کیسەی هێلکە شایستەی پشکنین و سۆنارە، چونکی هێلکەکە خۆی دەبێت بپچڕێتەوە."] },
+        { h2: "دیاریکردنەکە", paras: ["پشکنین و سۆنار لە یەک سەرداندا دادەنێتەوە: ئاوەکە دەوری هێلکەکەی دەگرێتەوە و رووناکی بە تێیدا تێدەپەڕێت — کاتێک گرێ سەختەکان هەردووکی ناکەن. سۆنارەکە فتق و وریدی فراوان و هەر شتێک لە ناو هێلکەکەداش دەپچڕێتەوە. کاتێک ئاوەکە کێشی و قورسە، یان دەچێتە دەوری بەباڵەوە، نەشتەرگەرییەکە قسە لێ دەکرێت."] },
+        { h2: "چارەسەرەکە", paras: ["چارەسەری راستەقینە نەشتەرگەرییەکی بچووکی هەمان رۆژە: کیسەکە دەکرێتەوە و ئاوەکە دەبارێتەوە، و کیسەکە دادەخرێتەوە بۆ ئەوەی دووبارە نەبێتەوە. هەمان رۆژ دەچیتەوە ماڵەوە لەگەڵ جلی پشتگیر و چالاکییەکی سووک بۆ چەند رۆژێک. بارکردنەوەی تەنها بۆ ئەو کەسانەی گونجاوی نەشتەرگەریان نییە — بە دڵنیایی دەگەڕێتەوە."] }
+      ],
+      faqs: [
+        { q: "ئایا هایدرۆسێل پێویستی بە نەشتەرگەرییە؟", a: "هەمیشە نەخێر — بچووکە ئارامەکان دەکرێت سەیر بکرێن. کێش و قورسی و قەبارە یان نیگەرانی بەباڵەوە ئاماژە بۆ نەشتەرگەرییەکی هەمان رۆژن." },
+        { q: "ئایا لەوانەیە قوڕبوونەوەکە شتێکی تر بێت؟", a: "زۆربەی قوڕبوونەوەکانی کیسەی هێلکە کەلێنن — بەڵام هەموو قوڕبوونەوەیەکی نوێ شایستەی پشکنین و سۆنارە بۆ پشکنینی هێلکەکەی خۆی." },
+        { q: "چەند کات چاکبوونەوەکە دەخایەنێت؟", a: "هەمان رۆژ: ماڵەوە هەمان رۆژ، چالاکی سووک چەند رۆژێک، جلی پشتگیر. زۆربەی خەڵک لە ماوەی هەفتەیەکدا بە چالاکی ئاساییان دەگەڕێنەوە." }
+      ],
+      guideLinks: ["hernia"],
+      ctaTitle: "قوڕبوونەوەیەکت هەیە کە لەبەرچوویت؟",
+      ctaBody: "سەردانێکیەک — پشکنین و سۆنار — دیاری دەکات چییە و چی دەبێت بکرێت. کلینیک: شەممە تا چوارشەممە، ٤:٠٠–٧:٣٠ ئێوارە، نەخۆشخانەی تایبەتی CMC، رێگای کۆیە، هەولێر.",
+      disclaimer: "ئەم وتارە رێنمایییە و جێگای هەڵسەنگاندنی کەسی ناکات. بڕیاری کەسی لە کاتی چاوپێکەوتندا دەکرێت."
+    }
+  },
 ];
