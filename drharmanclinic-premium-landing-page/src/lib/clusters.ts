@@ -2822,4 +2822,199 @@ export const CLUSTERS: BlogPost[] = [
         "ئەم وتارە رێنمایییە و جێگای چاوپێکەوتنی کەسی ناکات و دیاریکەر ناساز ناکات. بڕیاری کەسی لە کاتی هەڵسەنگاندندا دەکرێت. لە دۆخی داروخانەییەوە، بڕۆ بۆ نزیکترین بەشی داروخانە.",
     },
   },
+  {
+    slug: "post-gallbladder-surgery-problems",
+    service: "gallbladder",
+    publishedOn: "2026-12-15",
+    en: {
+      metaTitle: "Problems After Gallbladder Removal — What Is Normal | Dr. Harman Nanekeli",
+      metaDescription: "Loose stools, fatty-food intolerance, and pain after gallbladder removal: what settles, what helps, and when to call your surgeon. Dr. Harman Nanekeli, Erbil.",
+      title: "After Gallbladder Removal: What Is Normal, What Needs a Call",
+      dek: "The gallbladder is storage, not a factory. The body adapts — here is the usual timeline and the few signs that mean something else.",
+      sections: [
+        { h2: "The first weeks", paras: ["Loose stools after fatty meals are the classic complaint: bile now drips continuously instead of being released in pulses, and the gut takes a few weeks to adjust. Small meals, less fat at first, and a gradual return — most people eat normally within a month or two. Persistent pain, fever, yellowing, or vomiting are not adaptation: they need a call."] },
+        { h2: "What helps", paras: ["Smaller portions spread through the day, fat spread rather than one heavy meal, and adding fiber if stools stay loose. If diarrhea persists beyond a few weeks, review — there are simple treatments, and other causes should be excluded. You can live fully without a gallbladder: digestion is not compromised, only re-timed."] },
+        { h2: "When something else is going on", paras: ["Fever with pain, yellow skin or eyes, vomiting that will not stop, or pain that mirrors your old gallbladder attacks deserve same-day review — retained stones and bile-duct problems are uncommon but treatable when caught. Bring your discharge note and any reports to the appointment."] }
+      ],
+      faqs: [
+        { q: "Is diarrhea normal after gallbladder removal?", a: "Loose stools after fatty meals are common in the first weeks and settle as the gut adapts. If it persists beyond a few weeks or wakes you at night, review — treatment is simple and other causes should be excluded." },
+        { q: "When can I eat normally again?", a: "Most people return to a normal diet gradually over a month or two: small meals first, fat added slowly. Few stay restricted long-term." },
+        { q: "Which symptoms are emergencies?", a: "Fever with pain, yellow skin or eyes, uncontrollable vomiting, or severe abdominal pain mean same-day review — do not wait for the next clinic." }
+      ],
+      guideLinks: ["gallbladder"],
+      ctaTitle: "Unsettled after your surgery?",
+      ctaBody: "Most of it is adaptation — and the rest is quick to check. One visit usually separates the two. Clinic: Saturday–Wednesday 4:00–7:30 PM, CMC Private Hospital, Koya Street, Erbil.",
+      disclaimer: "This article is guidance and does not replace an in-person assessment. Individual decisions are made at consultation."
+    },
+    ar: {
+      metaTitle: "مشاكل بعد إزالة المرارة — ما هو الطبيعي | د. هرمان نانەکەلی",
+      metaDescription: "الإسهال وعدم تحمل الدهون والألم بعد إزالة المرارة: ما يستقر وما يساعد ومتى تتصل بجراحك. د. هرمان نانەکەلی، أربيل.",
+      title: "بعد إزالة المرارة: ما هو الطبيعي وما يحتاج اتصالاً",
+      dek: "المرارة مخزن وليست مصنعاً. يتكيف الجسم — وهذه الجدول الزمني المعتاد والإشارات القليلة التي تعني شيئاً آخر.",
+      sections: [
+        { h2: "الأسابيع الأولى", paras: ["البراز السائب بعد الوجبات الدهنية هو الشكوى الكلاسيكية: الصفراء تصل الآن بتدفق مستمر بدل أن تُطلق على دفعات، والأمعاء تحتاج بضعة أسابيع للتكيف. وجبات صغيرة، دهون أقل في البداية، وعودة تدريجية — أغلب الناس يأكلون بشكل طبيعي خلال شهر أو شهرين. الألم المستمر أو الحمى أو الاصفرار أو التقيؤ ليست تكيفاً: تحتاج اتصالاً."] },
+        { h2: "ما يساعد", paras: ["حصص أصغر موزعة على اليوم، الدهون موزعة بدل وجبة ثقيلة واحدة، وإضافة الألياف إذا بقي البراز سائباً. إذا استمر الإسهال أكثر من أسابيع قليلة فراجع — هناك علاجات بسيطة، ويجب استبعاد أسباب أخرى. يمكنك العيش كاملاً بدون مرارة: الهضم ليس معطوباً، فقط إعادة توقيت."] },
+        { h2: "متى يكون للأمر سبب آخر", paras: ["الحمى مع ألم، أو اصفرار الجلد أو العينين، أو تقيؤ لا يتوقف، أو ألم يشبه نوبات المرارة القديمة تستحق مراجعة في اليوم نفسه — الحصوات المتروكة ومشكلات القنوات الصفراء نادرة لكنها قابلة للعلاج عند اكتشافها مبكراً. أحضر ورقة الخروج وأي تقارير."] }
+      ],
+      faqs: [
+        { q: "هل الإسهال طبيعي بعد إزالة المرارة؟", a: "البراز السائب بعد الوجبات الدهنية شائع في الأسابيع الأولى ويزول مع تكيف الأمعاء. إذا استمر أكثر من أسابيع قليلة أو أيظاك ليلاً فراجع — العلاج بسيط ويجب استبعاد أسباب أخرى." },
+        { q: "متى أعود للأكل الطبيعي؟", a: "معظم الناس يعودون تدريجياً خلال شهر أو شهرين: وجبات صغيرة أولاً، والدهون تُضاف ببطء. القليل يبقون مقيدين على المدى الطويل." },
+        { q: "ما الأعراض الطارئة؟", a: "الحمى مع ألم، أو اصفرار الجلد أو العينين، أو تقيؤ لا يُسيطر عليه، أو ألم شديد في البطن تعني مراجعة في اليوم نفسه." }
+      ],
+      guideLinks: ["gallbladder"],
+      ctaTitle: "حالتك ما زالت مضطربة بعد الجراحة؟",
+      ctaBody: "أغلب الأمر تكيف — والبقية سريعة الفحص. زيارة واحدة تفصل بينهما عادةً. العيادة: السبت–الأربعاء ٤:٠٠–٧:٣٠ مساءً، مستشفى CMC الخاص، شارع كويه، أربيل.",
+      disclaimer: "هذا المقال إرشاد ولا يغني عن التقييم الشخصي. القرارات الفردية تُتخذ في الاستشارة."
+    },
+    ku: {
+      metaTitle: "کێشەکان دوای دەرخستنی تورەگەی زەرداو — چی ئاسایییە | د. هەرمان نانەکەلی",
+      metaDescription: "پیسایی نەرم، نەگونجان بە خواردنی چەور، و ژان دوای دەرخستنی تورەگەی زەرداو: چی دەستڕاکەوێت، چی یارمەتی دەدات، و کەی پەیوەندی بکەیت بە نەشتەرگەرەکەت. د. هەرمان نانەکەلی، هەولێر.",
+      title: "دوای دەرخستنی تورەگەی زەرداو: چی ئاسایییە و کەی پەیوەندی بکەیت",
+      dek: "تورەگەی زەرداو کۆگایە، نە کارگەیەکی دروستکردن. لەش دەگۆڕێتەوە — ئەمە ئاساییترین بەرامبەرەکان و ئەو نیشانانەی کە واتای تریان تێدایە.",
+      sections: [
+        { h2: "هەفتە یەکەمەکان", paras: ["پیسایی نەرم دوای خواردنی چەور گرنگترین شکایەتە: زەرداب ئێستا بەردەوام دەبارێتەوە لەوەی بە دەستە کاتەکان بێت، و لەدونی دەچێت چەند هەفتەیەک چاوەڕێ بکات. خواردنی بچووک، چەوری کەمتر لە سەرەتا، و گەڕانەوەی بە هێواشی — زۆربەی خەڵک لە ماوەی مانگێک یان دووەکدا بە شێوەی ئاسایی دەخۆن. ژانی بەردەوام، تا، زەردەبوون، یان رشانەوە گۆڕین نین: پەیوەندی پێویستە."] },
+        { h2: "چی یارمەتی دەدات", paras: ["دانە بچووکەکان بە درێژی رۆژدا، چەوری بەشکراو لە جیاتی یەک خواردنی قورس، و زیادکردنی ریشا ئەگەر پیسایی نەرم ماوە. ئەگەر شیشاندن زیاتر لە چەند هەفتەیەک بەردەوام بوو، سەردان بکە — چارەسەری ئاسایی هەیە، و هۆکاری تر دەبێت لابکرێنەوە. دەتوانیت بە تەواوی ژیان بەجێ بەریت بەبێ تورەگەی زەرداو: هەزمکردن نەتێکچووە، تەنها لە کاتدا گۆڕدراوە."] },
+        { h2: "کەی شتێکی تر هەیە", paras: ["تا لەگەڵ ژان، زەردەبوونی پەست یان چاو، رشانەوەی وەستانە، یان ژانێکی وەک هێرشە کۆنەکانی تورەگەی زەرداو شایستەی سەردانی هەمان رۆژن — بەردە مایەوە و کێشەکانی رێگای زەرداب کەمن، بەڵام چارەسەر دەکەن کە زوو بگیرێتەوە. ئەکرێ ئەنجامی دەرچوون و هەر راپۆرتێک بهێنیت."] }
+      ],
+      faqs: [
+        { q: "ئایا شیشاندن ئاسایییە دوای دەرخستنی تورەگەی زەرداو؟", a: "پیسایی نەرم دوای خواردنی چەور لە هەفتە یەکەمەکاندا باوە و لەگەڵ گۆڕینەوەی لەدونی دەستڕادەکەوێت. ئەگەر زیاتر لە چەند هەفتەیەک بەردەوام بوو یان شەوانت هێنایەوە، سەردان بکە — چارەسەری ئاسایی هەیە." },
+        { q: "کەی دەتوانم بگەڕێمەوە بۆ خواردنی ئاسایی؟", a: "زۆربەی خەڵک لە ماوەی مانگێک یان دووەکدا بە هێواشی دەگەڕێنەوە: خواردنی بچووک یەکەم، و چەوری بە هێواشی زیاد دەکرێت. کەمێک ماوەی درێژ دەمێننەوە." },
+        { q: "کوو نیشانەی داروخانەن؟", a: "تا لەگەڵ ژان، زەردەبوونی پەست یان چاو، رشانەوەی وەستانە، یان ژانی توند لە سکدا واتای سەردانی هەمان رۆژن — چاوەڕێی کلینیکی داهاتوو مەکە." }
+      ],
+      guideLinks: ["gallbladder"],
+      ctaTitle: "دوای نەشتەرگەرییەکەت هێشتا رێک نییە؟",
+      ctaBody: "زۆربەی گۆڕینە — و ماوەکە خێرا دەپچڕێتەوە. سەردانێکیەک زۆرجار جیاکردەوەیان دەکاتەوە. کلینیک: شەممە تا چوارشەممە، ٤:٠٠–٧:٣٠ ئێوارە، نەخۆشخانەی تایبەتی CMC، رێگای کۆیە، هەولێر.",
+      disclaimer: "ئەم وتارە رێنمایییە و جێگای هەڵسەنگاندنی کەسی ناکات. بڕیاری کەسی لە کاتی چاوپێکەوتندا دەکرێت."
+    }
+  },
+  {
+    slug: "ventral-incisional-hernia",
+    service: "hernia",
+    publishedOn: "2026-12-15",
+    en: {
+      metaTitle: "Ventral & Incisional Hernia — Bulge After Surgery | Dr. Harman Nanekeli",
+      metaDescription: "A bulge at or near an old surgical scar: why incisional hernias happen, how they are repaired with mesh, and how recurrence is prevented. Dr. Harman Nanekeli, Erbil.",
+      title: "When a Surgical Scar Bulges: Incisional Hernia Explained",
+      dek: "Any abdominal operation leaves a weak point. When that point gives way, the contents push through — and modern repair is designed to make it stay fixed.",
+      sections: [
+        { h2: "Why scars give way", paras: ["An incision heals with scar tissue, which is never as strong as the original wall. Cough, constipation, heavy lifting, weight gain, wound infection, or poor nutrition at the time of surgery all push on that weak point. The bulge may appear months or years after the original operation — it grows with standing and coughing and flattens when you lie down."] },
+        { h2: "The repair", paras: ["Incisional hernias are repaired with mesh — the onlay or inlay placement is tailored to the defect and the tissue quality. Where the defect is wide or the wall thin, component separation may be needed to close it without tension. Laparoscopic and open approaches both have a place; the choice is made from your scan, your previous operations, and your general condition. Mesh repair keeps the best long-term rates of staying fixed — open and keyhole."] },
+        { h2: "Preventing it coming back", paras: ["Recurrence prevention is a partnership: weight management, treating cough and constipation before and after surgery, protein and nutrition repletion, no smoking, and staged return to lifting. If you have an existing wound complication or an enterostomy site that is bulging, early review gives more repair options than waiting."] }
+      ],
+      faqs: [
+        { q: "Does every scar hernia need surgery?", a: "No — small, symptom-free bulges can be watched with advice on lifting, cough, and weight. Pain, growth, or obstruction-risk signs tip the balance toward repair." },
+        { q: "Will the mesh fix it for good?", a: "Mesh repair gives the best long-term rates of staying fixed, with the technique tailored to the defect. Recurrence prevention — weight, cough, constipation, nutrition — is the other half." },
+        { q: "Is it an emergency if the bulge becomes hard and painful?", a: "Yes — a bulge that becomes hard, painful, or does not flatten when you lie down, especially with vomiting or constipation, needs same-day assessment." }
+      ],
+      guideLinks: ["hernia"],
+      ctaTitle: "A bulge at an old scar?",
+      ctaBody: "Assessment is quick — ultrasound and an examination usually settle the question. Clinic: Saturday–Wednesday 4:00–7:30 PM, CMC Private Hospital, Koya Street, Erbil.",
+      disclaimer: "This article is guidance and does not replace an in-person assessment. Individual decisions are made at consultation."
+    },
+    ar: {
+      metaTitle: "الفتق البطني والتجغيبي — انتفاخ عند ندبة قديمة | د. هرمان نانەکەلی",
+      metaDescription: "انتفاخ عند ندبة جراحية قديمة أو قربها: لماذا يحدث الفتق التجغيبي، وكيف يُرمَّم بالشِبكة، وكيف يُمنع الانتكاس. د. هرمان نانەکەلی، أربيل.",
+      title: "عندما تنتفخ ندبة جراحية: الفتق التجغيبي مشروحاً",
+      dek: "كل عملية في البطن تترك نقطة ضعف. عندما تتخلى هذه النقطة، يبرز المحتوى — والإصلاح الحديث مصمم ليثبت.",
+      sections: [
+        { h2: "لماذا تتخلى الندبات", paras: ["الندبة تلتئم بنسيج ندبي أبداً ليس بقوة الجدار الأصلي. الكحة والإمساك والرفع الثقيل وزيادة الوزن وعوى الجرح أو سوء التغذية وقت الجراحة كلها تدفع نحو تلك النقطة الضعيفة. قد يظهر الانتفاخ بعد شهور أو سنوات من العملية الأصلية — يكبر مع الوقوف والكحة ويتسطح عند الاستلقاء."] },
+        { h2: "الإصلاح", paras: ["الفتق التجغيبي يُرمَّم بالشِبكة — وتُختار الطريقة بحسب العيب وجودة الأنسجة. عندما يكون العيب عريضاً أو الجدار رقيقاً قد يلزم فصل مكوّنات لإغلاقه دون شد. المفتاح والجراحة المفتوحة كلاهما له مكانه؛ والاختيار يُتخذ من صورتك وعملياتك السابقة وحالتك العامة. إصلاح الشِبكة يمنح أفضل نتائج بقاء على المدى الطويل — مفتوحاً وبالمناظير."] },
+        { h2: "منع الانتكاس", paras: ["منع الانتكاس شراكة: ضبط الوزن، ومعالجة الكحة والإمساك قبل وبعد الجراحة، وتعويض البروتين والتغذية، وعدم التدخين، والعودة التدريجية للرفع. إذا كان لديك عوى جرح أو فتق عند فغرة قولون مبكرة، فالمراجعة المبكرة تفتح خيارات إصلاح أكثر من الانتظار."] }
+      ],
+      faqs: [
+        { q: "هل كل فتق عند ندبة يحتاج جراحة؟", a: "لا — الانتفاخات الصغيرة بلا أعراض يمكن مراقبتها مع إرشاد عن الرفع والكحة والوزن. الألم أو النمو أو علامات خطر الانسداد ترجّح الإصلاح." },
+        { q: "هل الشِبكة تصلحه للأبد؟", a: "إصلاح الشِبكة يمنح أفضل نتائج البقاء على المدى الطويل، بتقنية ملائمة للعيب. ومنع الانتكاس — الوزن والكحة والإمساك والتغذية — هو النصف الآخر." },
+        { q: "هل انتفاخ صلب ومؤلم حالة طارئة؟", a: "نعم — انتفاخ يصبح صلباً أو مؤلماً أو لا يتسطح عند الاستلقاء، خاصة مع التقيؤ أو الإمساك، يحتاج تقييماً في اليوم نفسه." }
+      ],
+      guideLinks: ["hernia"],
+      ctaTitle: "انتفاخ عند ندبة قديمة؟",
+      ctaBody: "التقييم سريع — الموجات فوق الصوتية والفحص يفصلان السؤال عادةً. العيادة: السبت–الأربعاء ٤:٠٠–٧:٣٠ مساءً، مستشفى CMC الخاص، شارع كويه، أربيل.",
+      disclaimer: "هذا المقال إرشاد ولا يغني عن التقييم الشخصي. القرارات الفردية تُتخذ في الاستشارة."
+    },
+    ku: {
+      metaTitle: "فتقی دیوارەی سک و فتقی برینی نەشتەرگەری — قوڕبوونەوە لەسەر جێگای کۆن | د. هەرمان نانەکەلی",
+      metaDescription: "قوڕبوونەوە لەسەر جێگای نەشتەرگەرییەکی کۆن یان نزیکی: بۆچی فتقی برینی نەشتەرگەری روودەدات، چۆن بە شەبەکە (مێش) چاک دەکرێتەوە، و چۆن لە دووبارەبوونەوە دەپارێزرێت. د. هەرمان نانەکەلی، هەولێر.",
+      title: "کاتێک برینی نەشتەرگەری قوڕ دەبێتەوە: فتقی برینی نەشتەرگەری",
+      dek: "هەموو نەشتەرگەرییەکی سک شوێنێکی لاواز دەهێڵێتەوە. کاتێک ئەو شوێنە گەیشتن، ناوەڕۆک دەردەکەوێت — و چاککردنەوەی مۆدێرن بۆ ئەوەیە جێگیر بمێنێتەوە.",
+      sections: [
+        { h2: "بۆچی برینەکان دەشکنن", paras: ["برینی نەشتەرگەری بە بافتی برین چاک دەبێتەوە، کە هەرگیز وەک دیوارەی رەسەن نابێت. کۆکبوون، قەپەزبوون، هەڵگرتنی قورس، زیادبوونی کێش، هەوکردنی برین، یان خواردنی ناچاک لە کاتی نەشتەرگەریدا هەمووی دەفشارێن بۆ ئەو شوێنی لاوازە. قوڕبوونەوەکە دەتوانێت مانگ یان ساڵ دوای نەشتەرگەرییە رەسەنەکە دەربکەوێت — لەگەڵ وەستان و کۆکبووندا گەورە دەبێت و کاتێک دادەنیت پەتی دەبێتەوە."] },
+        { h2: "چاککردنەوەکە", paras: ["فتقی برینی نەشتەرگەری بە شەبەکە (مێش) چاک دەکرێتەوە — شوێن و شێواز بەپێی کەمیلەکە و کوالیتی بافت دیاری دەکرێت. کاتێک کەمیلەکە فراوانە یان دیوارەکە باریکە، لەوانەیە پێویست بێت بەشەکان لەیەک جیا بکرێنەوە بۆ داخستنی بەبێ کێش. هەم لاپرۆسکۆپ و هەم کراوە شوێنیان هەیە؛ هەڵبژاردن لە وێنەکەت، نەشتەرگەرییە کۆنەکانەوە، و دۆخی گشتیتەوە دەکرێت. چاککردنەوەی مێش باشترین ئاستی مایەوەی درێژمایی دەدات — هەم کراوە و هەم بە کلیلچی."] },
+        { h2: "پاراستن لە دووبارەبوونەوە", paras: ["پاراستن هاوکارییەکە: رێکخستنی کێش، چارەسەرکردنی کۆکبوون و قەپەزبوون پێش و دوای نەشتەرگەری، تەواوکردنەوەی پرۆتین و خواردن، نەکەشتن، و گەڕانەوەی بە هێواشی بۆ هەڵگرتن. ئەگەر کێشەیەکی برینت هەبوو یان شوێنێکی فتقی لەسەر جێگای کەلۆستۆمیت هەبوو، سەردانی بەرەوپێش ھەڵیژاردنی زیاتر لە چاوەڕێکردن پێشکەش دەکات."] }
+      ],
+      faqs: [
+        { q: "ئایا هەموو فتقێکی برین پێویستی بە نەشتەرگەرییە؟", a: "نەخێر — قوڕبوونەوەی بچووکی بێ نیشانە دەکرێت سەیر بکرێن لەگەڵ رێنمایی دەربارەی هەڵگرتن و کۆکبوون و کێش. ژان، گەورەبوون، یان نیشانەکانی مەترسی داخستن ئاماژە بۆ چاککردنەوەن." },
+        { q: "ئایا مێشەکە بۆ هەمیشە چاکی دەکاتەوە؟", a: "چاککردنەوەی مێش باشترین ئاستی مایەوەی درێژمایی دەدات، بە تەکنیکێکی گونجاو بۆ کەمیلەکە. پاراستنی دووبارەبوونەوە — کێش و کۆکبوون و قەپەزبوون و خواردن — نیوەیەکی ترە." },
+        { q: "ئایا قوڕبوونەوەیەکی سەخت و ژاندار داروخانەیە؟", a: "بەڵێ — قوڕبوونەوەیەک کە سەخت دەبێت یان ژان دەدات یان کاتێک دادەنیت پەتی نابێتەوە، بەتایبەت لەگەڵ رشانەوە یان قەپەزبوون، پێویستی بە هەڵسەنگاندنی هەمان رۆژە." }
+      ],
+      guideLinks: ["hernia"],
+      ctaTitle: "قوڕبوونەوەیەک لەسەر جێگایەکی کۆن؟",
+      ctaBody: "هەڵسەنگاندن خێرا — سۆنار و پشکنینیەک زۆرجار وەڵامەکە دادەنێت. کلینیک: شەممە تا چوارشەممە، ٤:٠٠–٧:٣٠ ئێوارە، نەخۆشخانەی تایبەتی CMC، رێگای کۆیە، هەولێر.",
+      disclaimer: "ئەم وتارە رێنمایییە و جێگای هەڵسەنگاندنی کەسی ناکات. بڕیاری کەسی لە کاتی چاوپێکەوتندا دەکرێت."
+    }
+  },
+  {
+    slug: "weight-regain-after-bariatric-surgery",
+    service: "bariatric",
+    publishedOn: "2026-12-15",
+    en: {
+      metaTitle: "Weight Regain After Bariatric Surgery — It Is Part of the Program | Dr. Harman Nanekeli",
+      metaDescription: "Weight regain months or years after bariatric surgery is common and manageable: causes, what turns it around, and when revision is considered. Dr. Harman Nanekeli, Erbil.",
+      title: "Weight Regain After Bariatric Surgery: Treatable, Not Shameful",
+      dek: "Regain is a checkpoint, not a failure. Most cases turn around with review of diet, protein, behaviour, and medication — and a minority are candidates for revision.",
+      sections: [
+        { h2: "Why it happens", paras: ["The body defends weight: hormones adapt, portion discipline relaxes, protein slips, liquid calories creep back, activity falls, and medications or life events play their part. Regain of some percentage years after surgery is common — the question is never blame, it is mechanism."] },
+        { h2: "What turns it around", paras: ["Most turnarounds are medical, not surgical: dietitian review, protein-first structure, liquid calories cut, behaviour reset, a medication review (including diabetes and psychiatric drugs), thyroid check, and staged activity. Early review works better than waiting for the regain to compound."] },
+        { h2: "When revision is on the table", paras: ["For some — with substantial regain, anatomical stretch of the pouch or anastomosis, or inadequate primary effect — revisional surgery is a legitimate and effective option after full assessment. It is considered case by case, with the risks of re-operation weighed openly. The first step in every case is the same: an honest, structured review, not self-blame."] }
+      ],
+      faqs: [
+        { q: "Is weight regain normal after bariatric surgery?", a: "Some regain years after surgery is common. It is a checkpoint, not a failure — most cases turn around with structured review." },
+        { q: "Do I automatically need revision surgery?", a: "No — most turnarounds are medical: dietitian review, protein structure, behaviour, medication review, and activity. Revision is reserved for selected cases after full assessment." },
+        { q: "When should I come in?", a: "As soon as the trend is clear — early review works better than waiting for the regain to compound. Bring your recent weights and any medication changes." }
+      ],
+      guideLinks: ["bariatric"],
+      ctaTitle: "The trend is going the wrong way?",
+      ctaBody: "One structured review usually explains it — and starts the turn. Clinic: Saturday–Wednesday 4:00–7:30 PM, CMC Private Hospital, Koya Street, Erbil.",
+      disclaimer: "This article is guidance and does not replace an in-person assessment. Individual decisions are made at consultation."
+    },
+    ar: {
+      metaTitle: "استرجاع الوزن بعد جراحة السمنة — إنه جزء من البرنامج | د. هرمان نانەکەلی",
+      metaDescription: "استرجاع الوزن بعد شهور أو سنوات من جراحة السمنة شائع وقابل للإدارة: الأسباب وما يعكسه، ومتى يُفكر في المراجعة الجراحية. د. هرمان نانەکەلی، أربيل.",
+      title: "استرجاع الوزن بعد جراحة السمنة: قابل للعلاج وليست عاراً",
+      dek: "الاسترجاع نقطة تفتيش لا فشلاً. أغلب الحالات تتعكس بمراجعة الغذاء والبروتين والسلوك والدواء — وأقلية مرشحة للمراجعة الجراحية.",
+      sections: [
+        { h2: "لماذا يحدث", paras: ["الجسم يدافع عن الوزن: الهرمونات تتكيف، انضباط الحصص يرتخي، البروتين يختفي، السوائل السعرية تتسلل، النشاط ينخفط، والأدوية والأحداث الحياتية لها دورها. استرجاع نسبة ما بعد سنوات شائع — السؤال ليس لوماً بل آلية."] },
+        { h2: "ما يعكس الأمر", paras: ["معظم التحسينات طبية لا جراحية: مراجعة أخصائي التغذية، هيكل بروتين أولاً، قطع السوائل السعرية، إعادة ضبط السلوك، مراجعة الأدوية (بما فيها أدوية السكري والنفسية)، فحص الغدة الدرقية، ونشاط متدرج. المراجعة المبكرة أفضل من انتظار تراكم الاسترجاع."] },
+        { h2: "متى تُطرح المراجعة الجراحية", paras: ["لبعض الحالات — باسترجاع كبير، أو اتساع تشريحي في الجيب أو الوصلة، أو أثر أولي غير كافٍ — الجراحة المراجِعة خيار شرعي وفعّال بعد تقييم كامل. وتُناقش حالة بحالة، مع مناقشة مخاطر إعادة العملية بوضوح. الخطوة الأولى واحدة دائماً: مراجعة صادقة منظمة، لا لوم ذاتي."] }
+      ],
+      faqs: [
+        { q: "هل استرجاع الوزن طبيعي بعد جراحة السمنة؟", a: "بعض الاسترجاع بعد سنوات شائع. إنه نقطة تفتيش لا فشلاً — أغلب الحالات تتعكس بمراجعة منظمة." },
+        { q: "هل أحتاج تلقائياً جراحة مراجعة؟", a: "لا — معظم التحسينات طبية: مراجعة التغذية، هيكل البروتين، السلوك، مراجعة الأدوية، والنشاط. المراجعة الجراحية لحالات مختارة بعد تقييم كامل." },
+        { q: "متى آتي؟", a: "بمجرد أن يتضح الاتجاه — المراجعة المبكرة أفضل من انتظار التراكم. أحضر أوزانك الأخيرة وأي تغييرات دوائية." }
+      ],
+      guideLinks: ["bariatric"],
+      ctaTitle: "الاتجاه في الاتجاه الخاطئ؟",
+      ctaBody: "مراجعة منظمة واحدة تفسر الأمر عادةً — وتبدأ الانعكاس. العيادة: السبت–الأربعاء ٤:٠٠–٧:٣٠ مساءً، مستشفى CMC الخاص، شارع كويه، أربيل.",
+      disclaimer: "هذا المقال إرشاد ولا يغني عن التقييم الشخصي. القرارات الفردية تُتخذ في الاستشارة."
+    },
+    ku: {
+      metaTitle: "گەڕانەوەی کێش دوای نەشتەرگەری کێشکەمی — بەشێکە لە بەرنامەکە | د. هەرمان نانەکەلی",
+      metaDescription: "گەڕانەوەی کێش چەند مانگ یان ساڵ دوای نەشتەرگەری کێشکەمی باوە و دەکرێت رێک بخرێتەوە: هۆکارەکان، چی گۆڕیار دەکات، و کەی نەشتەرگەری راستکردنەوە بیر دەکرێتەوە. د. هەرمان نانەکەلی، هەولێر.",
+      title: "گەڕانەوەی کێش دوای نەشتەرگەری کێشکەمی: چارەسەر دەکرێت، نەک شەرم",
+      dek: "گەڕانەوەکە خاڵێکی پشکنینە، نەک شکست. زۆربەی دۆخەکان بە سەردانی خواردن و پرۆتین و رەفتار و دەرمان گۆڕیار دەکەن — و کەمێک بەشداری نەشتەرگەری راستکردنەوە دەکەن.",
+      sections: [
+        { h2: "بۆچی روودەدات", paras: ["لەش بەرامبەری کێش دەپارێزێت: هۆرمۆنەکان دەگۆڕن، رێکخستنی دانە کەم دەبێت، پرۆتین دەپچڕێت، خواردنەوەی سوورەتی خواردنەوە دەگەڕێتەوە، چالاکی دادەبەزێت، و دەرمان و رووداوەکانی ژیانیش هەن. گەڕانەوەی هەندێک لە رێژەیەک دوای ساڵەکان باوە — پرسیار هەرگیز نەتەوەکردنە، ئامرازە."] },
+        { h2: "چی گۆڕیار دەکات", paras: ["زۆربەی گۆڕینەکان پزیشکین، نەک نەشتەرگەری: سەردانی پسپۆری خواردن، پێکهاتەی پرۆتینی یەکەم، بریناندنی خواردنەوەی سوورەتی، رێکخستنەوەی رەفتار، سەردانی دەرمان (بە تایبەتی دەرمانەکانی شەکرە و دەروونی)، پشکنینی رژێنی دەرەقی، و چالاکی بە هێواشی. سەردانی بەرەوپێش کاریگەرترە لە چاوەڕێکردن تا گەڕانەوەکە کۆببێتەوە."] },
+        { h2: "کەی نەشتەرگەری راستکردنەوە بیر دەکرێتەوە", paras: ["بۆ هەندێک — بە گەڕانەوەیەکی گەورە، فراوانبوونی ئامراز یان گرێکە، یان ئەنجامی یەکەمی نەگونجاو — نەشتەرگەری راستکردنەوە هەڵبژاردنێکی رەسەن و کاریگەرە دوای هەڵسەنگاندنی تەواو. بەپێی هەر کەسێک جیا دەکرێتەوە، و مەترسییەکانی نەشتەرگەرییەوە دووبارە روون دەکرێنەوە. یەکەم هەنگاو لە هەموو دۆخێکدا هەمانە: هەڵسەنگاندنێکی راست و رێکخراو، نەک تەپاندنی خۆت."] }
+      ],
+      faqs: [
+        { q: "ئایا گەڕانەوەی کێش ئاسایییە دوای نەشتەرگەری کێشکەمی؟", a: "هەندێک گەڕانەوە دوای ساڵەکان باوە. خاڵێکی پشکنینە، نەک شکست — زۆربەی دۆخەکان بە هەڵسەنگاندنی رێکخراو گۆڕیار دەکەن." },
+        { q: "ئایا بە راستەوخۆ پێویستم بە نەشتەرگەری راستکردنەوەیە؟", a: "نەخێر — زۆربەی گۆڕینەکان پزیشکین: سەردانی خواردن، پێکهاتەی پرۆتین، رەفتار، سەردانی دەرمان، و چالاکی. نەشتەرگەری راستکردنەوە بۆ دۆخە هەڵبژێردراوەکانە دوای هەڵسەنگاندنی تەواو." },
+        { q: "کەی بێم؟", a: "هەرکاتێک ئاراستەکە روون بوو — سەردانی بەرەوپێش کاریگەرترە لە چاوەڕێکردن. ئەکرێ کێشە ئێستاکان و هەر گۆڕانی دەرمانێک بهێنیت." }
+      ],
+      guideLinks: ["bariatric"],
+      ctaTitle: "ئاراستەکە بەرەو لاوازییە؟",
+      ctaBody: "هەڵسەنگاندنێکی رێکخراو زۆرجار هۆکارەکە دەڕوونێتەوە — و گۆڕینەکە دەستپێدەکات. کلینیک: شەممە تا چوارشەممە، ٤:٠٠–٧:٣٠ ئێوارە، نەخۆشخانەی تایبەتی CMC، رێگای کۆیە، هەولێر.",
+      disclaimer: "ئەم وتارە رێنمایییە و جێگای هەڵسەنگاندنی کەسی ناکات. بڕیاری کەسی لە کاتی چاوپێکەوتندا دەکرێت."
+    }
+  },
 ];
