@@ -213,4 +213,4 @@ his corrections are law, applied within one working day.
 | oncosurgery | **«نەشتەرگەری بۆ لابردنی گرێ و شێرپەنجە» یان «نەشتەرگەری ئۆنکۆلۆژی»** | BOTH correct. Compounds like «نەشتەرگەری شێرپەنجەی مەمک» keep their form. |
 | GERD / acid reflux | **«گەرانەوەی ترشەلۆکی گەدە»** | Supersedes «گەڕانەوەی ژەم» (retired). Note his spelling گەرانەوە. |
 | hiatal hernia | **«فتقی ناوپەنچک» یان «فتقی دەرچەوانەی گەدە»** | BOTH correct. Supersedes «فتقی گەدە» (retired). |
-| lump (generic) | «گرێ» | Per his oncosurgery phrasing «گرێ و شێرپەنجە». «کڵک» retired. |
+| lump (generic) | «گرێ» یان «کڵک» | His oncosurgery phrasing uses «گرێ و شێرپەنجە»; «کڵک» remains valid generic lump vocabulary (e.g. «کڵکی مروارید» = thyroid nodule). ONLY breast lumps are mandated to «گرێی مەمک». |
