@@ -4,6 +4,7 @@ import Link from "next/link";
 import { useEffect } from "react";
 import { initAttribution, trackEvent } from "@/lib/analytics";
 import { BLOG_POSTS, BLOG_UI, type BlogPost } from "@/lib/blog";
+import { CLUSTERS } from "@/lib/clusters";
 import { clinic, whatsappUrl } from "@/lib/clinic";
 import { CONDITIONS } from "@/lib/conditions";
 import { dict, isRtl, LANG_COOKIE, LANGS, type Lang } from "@/lib/i18n";
@@ -122,6 +123,25 @@ export default function BlogView({ lang, post }: { lang: Lang; post?: BlogPost }
                     <h2 className="mt-2 text-xl font-bold text-pine-950">{c.title}</h2>
                     <p className="mt-2 text-sm leading-relaxed text-ink-2">{c.dek}</p>
                     <p className="mt-4 text-sm font-semibold text-orange-700">{ui.readMore} →</p>
+                  </Link>
+                );
+              })}
+            </div>
+          </section>
+          <section className="mx-auto max-w-6xl px-5 pb-14 sm:px-8">
+            <h2 className="text-2xl font-bold text-pine-950">{ui.quickAnswers}</h2>
+            <div className="mt-5 grid gap-4 md:grid-cols-3">
+              {CLUSTERS.map((b) => {
+                const c = b[lang];
+                return (
+                  <Link
+                    key={b.slug}
+                    href={blogPostUrl(lang, b.slug)}
+                    className="rounded-2xl border border-line bg-white p-5 shadow-sm transition hover:border-orange-300 hover:shadow-md"
+                  >
+                    <h3 className="text-lg font-bold text-pine-950">{c.title}</h3>
+                    <p className="mt-2 text-sm leading-relaxed text-ink-2">{c.dek}</p>
+                    <p className="mt-3 text-sm font-semibold text-orange-700">{ui.readMore} →</p>
                   </Link>
                 );
               })}

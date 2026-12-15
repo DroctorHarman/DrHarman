@@ -2,11 +2,12 @@ import type { Metadata } from "next";
 import { notFound } from "next/navigation";
 import BlogView from "@/components/BlogView";
 import { BLOG_POSTS } from "@/lib/blog";
+import { CLUSTERS } from "@/lib/clusters";
 import { isLang, LANGS } from "@/lib/i18n";
 import { buildBlogPostJsonLd, blogPostMetadata, safeJsonLd } from "@/lib/seo";
 
 export function generateStaticParams() {
-  return LANGS.flatMap((l) => BLOG_POSTS.map((b) => ({ lang: l.code, slug: b.slug })));
+  return LANGS.flatMap((l) => [...BLOG_POSTS, ...CLUSTERS].map((b) => ({ lang: l.code, slug: b.slug })));
 }
 
 export async function generateMetadata({
@@ -25,7 +26,7 @@ export default async function BlogPostPage({
 }) {
   const { lang: rawLang, slug } = await params;
   if (!isLang(rawLang)) notFound();
-  const post = BLOG_POSTS.find((b) => b.slug === slug);
+  const post = [...BLOG_POSTS, ...CLUSTERS].find((b) => b.slug === slug);
   if (!post) notFound();
   const lang = rawLang;
 
