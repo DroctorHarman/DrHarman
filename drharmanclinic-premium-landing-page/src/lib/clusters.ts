@@ -122,7 +122,7 @@ export const CLUSTERS: BlogPost[] = [
         {
           h2: "بە مەمکبوونی پیاوان چییە",
           paras: [
-            "بە مەمکبوونی پیاوان گەشەی بافتی غدیی مەمک لە پیاواندا — تەختەیەکی سەخت، هەندێک جار ئاگردار، لە ژێر سووکەوە. جیاوازە لە تەنها دانینی چەوری (pseudogynecomastia)، و جیاکردنەوەیان یەکەم هەنگاوی هەڵسەنگاندنەکەیە.",
+            "بە مەمکبوونی پیاوان گەشەی بافتی رژێنی مەمک لە پیاواندا — تەختەیەکی سەخت، هەندێک جار ئاگردار، لە ژێر سووکەوە. جیاوازە لە تەنها دانینی چەوری (pseudogynecomastia)، و جیاکردنەوەیان یەکەم هەنگاوی هەڵسەنگاندنەکەیە.",
             "هۆکارە باوەکان: گۆڕانکاری هۆرمۆنی، زیادبوونی وزن، هەندێک دەرمان، کحول، و هەندێک دۆخی پزیشکی. زۆرجار بە حەزن — بەڵام هەڵسەنگاندنی ڕاست ئەوە دەڵێتەوە پێش چارەسەری هەر شتێک.",
           ],
         },
@@ -136,7 +136,7 @@ export const CLUSTERS: BlogPost[] = [
         {
           h2: "نەشتەرگەرییەکە و چاکبوونەوە",
           paras: [
-            "هەڵبژاردنەکانی نەشتەرگەری بەپێی بافتەکەن: لیپوساکشن بۆ چەوری زیاتر، لابردنی غدە بۆ بافتی سەخت، یان تێکەڵەیەک — زۆرجار بە برینی بچووک و شوێنی بیرکراو. کاری هەمان ڕۆژە لە زۆربەی دۆخەکاندا.",
+            "هەڵبژاردنەکانی نەشتەرگەری بەپێی بافتەکەن: لیپوساکشن بۆ چەوری زیاتر، لابردنی رژێن بۆ بافتی سەخت، یان تێکەڵەیەک — زۆرجار بە برینی بچووک و شوێنی بیرکراو. کاری هەمان ڕۆژە لە زۆربەی دۆخەکاندا.",
             "چاکبوونەوە: جلی پەستانەوە، برینخواران و گۆشکردنەوەی چاوەڕوانکراو بۆ چەند ڕۆژ تا هەفتە، و شێوازیەکی کۆتایی کە لە ماوەی مانگەکاندا دادەنرێتەوە. نەشتەرگەرەکەت دەبێت ئەو چاوەڕوانییانە بە ڕاستی پێش ڕەزامەندی دابنێت.",
           ],
         },
@@ -148,11 +148,11 @@ export const CLUSTERS: BlogPost[] = [
         },
         {
           q: "ئایا دەکرێت بێ نەشتەرگەری چارەسەر بکرێت؟",
-          a: "کاتێک هۆکارێک دەدۆزرێتەوە — وزن، دەرمان، دۆخێکی چارەسەرکراو — مامەڵەکردنی دەتوانێت بافتەکە کەم بکاتەوە. بافتی غدیی دامەزراو زۆرجار پێویستی بە نەشتەرگەری هەیە؛ هەڵسەنگاندنەکە دیاری دەکات کام دۆخت تێدایە.",
+          a: "کاتێک هۆکارێک دەدۆزرێتەوە — وزن، دەرمان، دۆخێکی چارەسەرکراو — مامەڵەکردنی دەتوانێت بافتەکە کەم بکاتەوە. بافتی رژێنی دامەزراو زۆرجار پێویستی بە نەشتەرگەری هەیە؛ هەڵسەنگاندنەکە دیاری دەکات کام دۆخت تێدایە.",
         },
         {
           q: "ئایا دوای نەشتەرگەری دووبارە دەبێتەوە؟",
-          a: "کاتێک بافتی غدەکە بە دروستی دەخرێتە دەرەوە، ئەنجامەکان بەردەوامن — بەڵام ئەو هۆکارە بەردەوامانە (وزن، دەرمان) دەبێت مامەڵەیان لەگەڵ بکرێت، وە دەتوانن بافتی ماوە دووبارە دابەشن.",
+          a: "کاتێک بافتی رژێنکە بە دروستی دەخرێتە دەرەوە، ئەنجامەکان بەردەوامن — بەڵام ئەو هۆکارە بەردەوامانە (وزن، دەرمان) دەبێت مامەڵەیان لەگەڵ بکرێت، وە دەتوانن بافتی ماوە دووبارە دابەشن.",
         },
       ],
       guideLinks: ["breast"],
@@ -471,6 +471,477 @@ export const CLUSTERS: BlogPost[] = [
       ],
       guideLinks: ["colorectal"],
       ctaTitle: "دانانەوەی دووبارەبوونەوە شایانی پلانی کۆتایین",
+      ctaBody:
+        "کلینیک شەممە تا چوارشەممە، ٤:٠٠–٧:٣٠ ئێوارە بە کاتی عێراق، لە نەخۆشخانەی تایبەتی CMC ڕێگای کۆیە، هەولێر نەخۆش وەردەگرێت.",
+      disclaimer:
+        "ئەم وتارە ڕێنمایییە و جێگای چاوپێکەوتنی کەسی ناکات و دیاریکەر ناساز ناکات. بڕیاری کەسی لە کاتی هەڵسەنگاندندا دەکرێت. لە دۆخی داروخانەییەوە، بڕۆ بۆ نزیکترین بەشی داروخانە.",
+    },
+  },
+
+  // ── C4 · thyroid recovery ──
+  {
+    slug: "thyroid-surgery-recovery",
+    publishedOn: "2026-12-15",
+    service: "thyroid",
+    en: {
+      metaTitle: "Thyroid Surgery Recovery: Voice, Calcium, and the First Weeks",
+      metaDescription:
+        "Recovery after thyroid surgery centres on two things — the voice nerve and calcium. Understand both, plus the first weeks and scar care. From Dr. Harman's practice in Erbil.",
+      title: "Thyroid surgery recovery — the two things that matter most",
+      dek: "After thyroid surgery, most questions are about two things: the voice and the calcium. Here is why, and what the first weeks look like.",
+      sections: [
+        {
+          h2: "Why the voice is watched closely",
+          paras: [
+            "The nerve that moves the voice box runs right behind the thyroid. Protecting it is the central technical concern of every thyroid operation — experienced surgeons work with a deliberate, nerve-aware technique and tell you honestly what your specific risks are.",
+            "Hoarseness in the first days is common and usually temporary (tubes, swelling, positioning). Persisting change is rare — and it is exactly why voice and calcium are reviewed at every follow-up visit.",
+          ],
+        },
+        {
+          h2: "Why calcium is checked",
+          paras: [
+            "The small parathyroid glands — the calcium-regulating glands — sit on the thyroid and share part of their blood supply. After surgery, calcium can dip: tingling around the mouth or fingertips is the signal to report. Most dips are temporary and managed with calcium and vitamin D tablets.",
+            "Your discharge plan should include which calcium tablets to take, for how long, and which symptoms mean a blood test. That written plan matters more than any general reassurance.",
+          ],
+        },
+        {
+          h2: "The first weeks and the scar",
+          paras: [
+            "Most patients go home the next day or the same day, resume light activity quickly, and attend a wound check. Scar care — sun protection, massage once healed — gives the long-term cosmetic result; the incision line is planned to sit in a skin crease.",
+            "Follow-up covers the voice, calcium, the pathology report, and medication decisions where relevant. Keep every appointment — the thyroid plan continues after the wound heals.",
+          ],
+        },
+      ],
+      faqs: [
+        {
+          q: "Will my voice change after thyroid surgery?",
+          a: "Temporary hoarseness is common in the first days and usually settles. Permanent change is rare, and nerve-aware technique plus honest risk counselling are what keep it rare.",
+        },
+        {
+          q: "Why do I need calcium tablets?",
+          a: "Because the calcium-regulating glands beside the thyroid can be stunned by surgery. The tablets bridge that period; tingling is the symptom to report, and the plan is written at discharge.",
+        },
+        {
+          q: "How long until I am back to normal?",
+          a: "Light activity within days, full activity over weeks depending on the operation. Your surgeon gives the timeline for your specific case at discharge.",
+        },
+      ],
+      guideLinks: ["thyroid"],
+      ctaTitle: "Thyroid questions deserve a calm, direct answer",
+      ctaBody:
+        "The clinic sees patients Saturday to Wednesday, 16:00–19:30 (Iraq time), at CMC Private Hospital, Koya Street, Erbil.",
+      disclaimer:
+        "This article is educational and does not replace a personal consultation or establish a diagnosis. Individual decisions are made at assessment. In an emergency, go to the nearest emergency department.",
+    },
+    ar: {
+      metaTitle: "تعافي جراحة الغدة الدرقية: الصوت والكالسيوم والأسابيع الأولى",
+      metaDescription:
+        "التعافي بعد جراحة الدرقية يتركز على أمرين — عصب الصوت والكالسيوم. افهمهما، مع الأسابيع الأولى والعناية بالندبة. من ممارسة د. هرمان في أربيل.",
+      title: "تعافي جراحة الدرقية — أهم أمرين",
+      dek: "بعد جراحة الدرقية، معظم الأسئلة عن أمرين: الصوت والكالسيوم. إليك السبب، وكيف تبدو الأسابيع الأولى.",
+      sections: [
+        {
+          h2: "لماذا يُراقب الصوت بدقة",
+          paras: [
+            "العصب الذي يحرك الحنجرة يمر خلف الدرقية مباشرة. حمايته هو الاهتمام الفني المركزي لكل عملية درقية — الجراحون المتمرسون يعملون بتقنية واعية بالعصب ويقولون بصدق ما هي مخاطرك المحددة.",
+            "بحة الصوت في الأيام الأولى شائعة وعادة مؤقتة (أنابيب، تورم، وضعية). التغير المستمر نادر — ولهذا بالضبط يُراجع الصوت والكالسيوم في كل زيارة متابعة.",
+          ],
+        },
+        {
+          h2: "لماذا يُفحص الكالسيوم",
+          paras: [
+            "الغدد الجارات الدرقية الصغيرة — الغدد المنظمة للكالسيوم — تقع على الدرقية وتشارك جزءاً من إمدادها الدموي. بعد الجراحة قد ينخفض الكالسيوم: الخدر حول الفم أو أطراف الأصابع هو الإشارة التي تُبلَّغ. معظم الانخفاضات مؤقتة وتُدار بأقراص الكالسيوم وفيتامين د.",
+            "يجب أن تشمل خطة الخروج أي أقراص كالسيوم تأخذها، ولمدة، وأي أعراض تعني تحليل دم. تلك الخطة المكتوبة أهم من أي طمأنة عامة.",
+          ],
+        },
+        {
+          h2: "الأسابيع الأولى والندبة",
+          paras: [
+            "معظم المرضى يذهبون إلى المنزل في اليوم التالي أو ذاته، يستأنفون النشاط الخفيف بسرعة، ويحضران فحص الجرح. العناية بالندبة — الحماية من الشمس، التدليك بعد الالتئام — تعطي النتيجة التجميلية طويلة المدى؛ خط الشق يُخطط ليقع في ثنية الجلد.",
+            "المتابعة تشمل الصوت والكالسيوم وتقرير الأمراض وقرارات الدواء عند الصلة. التزم بكل موعد — خطة الدرقية تستمر بعد التئام الجرح.",
+          ],
+        },
+      ],
+      faqs: [
+        {
+          q: "هل يتغير صوتي بعد جراحة الدرقية؟",
+          a: "البحة المؤقتة شائعة في الأيام الأولى وعادة تهدأ. التغير الدائم نادر، والتقنية الواعية بالعصب مع المشورة الصادقة هي ما تبقيه نادراً.",
+        },
+        {
+          q: "لماذا أحتاج أقراص الكالسيوم؟",
+          a: "لأن الغدد المنظمة للكالسيوم بجانب الدرقية قد تُصاب بارتجاج من الجراحة. الأقراص تجسر تلك الفترة؛ الخدر هو العلامة التي تُبلَّغ، والخطة تُكتب عند الخروج.",
+        },
+        {
+          q: "متى أعود لطبيعتي؟",
+          a: "نشاط خفيف خلال أيام، نشاط كامل على أسابيع حسب العملية. جراحك يعطيك الجدول الزمني لحالتك عند الخروج.",
+        },
+      ],
+      guideLinks: ["thyroid"],
+      ctaTitle: "أسئلة الدرقية تستحق إجابة هادئة ومباشرة",
+      ctaBody:
+        "العيادة تستقبل المرضى السبت إلى الأربعاء، 16:00–19:30 بتوقيت العراق، في مستشفى CMC الخاص، شارع كويه، أربيل.",
+      disclaimer:
+        "هذا المقال تعليمي ولا يحل محل استشارة شخصية ولا يُنشئ تشخيصاً. تُتخذ القرارات الفردية عند التقييم. في حال الطوارئ، توجّه إلى أقرب قسم طوارئ.",
+    },
+    ku: {
+      metaTitle: "چاکبوونەوەی نەشتەرگەری رژێنی دەرەقی: دەنگ، کالسیۆم، و هەفتە یەکەمەکان",
+      metaDescription:
+        "چاکبوونەوەی دوای نەشتەرگەری رژێنی دەرەقی لەسەر دوو شت دادەنرێت — ڕگەی دەنگ و کالسیۆم. هەردووک تێبگە، لەگەڵ هەفتە یەکەمەکان و چاودێری برین. لە ڕەفتاری دکتۆر هەرمان لە هەولێر.",
+      title: "چاکبوونەوەی نەشتەرگەری رژێنی دەرەقی — ئەو دوو شتانەی زیاتر گرنگن",
+      dek: "دوای نەشتەرگەری رژێنی دەرەقی، زۆربەی پرسیارەکان سەبارەت بە دوو شتن: دەنگ و کالسیۆم. هۆکارەکە و ئەوەی هەفتە یەکەمەکان چۆنن.",
+      sections: [
+        {
+          h2: "بۆچی دەنگ بە وردی چاودێری دەکرێت",
+          paras: [
+            "ئەو ڕگەیەی دەنگ دەجوڵێت ڕاستەوخۆ لە پشتی رژێنی دەرەقیدایە. پاراستنی ئەوە سەرەکیترین نیگەرانی تەکنیکی هەر نەشتەرگەرییەکی رژێنی دەرەقییە — نەشتەرگەرە شارەزاکان بە تەکنیکێکی ئاگاداری ڕگە کاردەکەن و بە ڕاستی دەڵێن ئەو هەڕەشە تایبەتانەی تۆ چین.",
+            "دەنگی دۆرەوە لە ڕۆژە یەکەمەکاندا باوە و زۆرجار کاتییە (تیوب، گۆشکردنەوە، شوێن). گۆڕانکاری بەردەوام نایابە — و بۆیە تەنها دەنگ و کالسیۆم لە هەر سەردانی شوێنکەوتنێکدا پێداچوونەوە دەکرێن.",
+          ],
+        },
+        {
+          h2: "بۆچی کالسیۆم پشکنین دەکرێت",
+          paras: [
+            "رژێنەکانی ڕێکخەری کالسیۆمی بچووکەکان لەسەر رژێنی دەرەقیدان و بەشێک لە خوێنیان لەگەڵ ئەو هاوبەشن. دوای نەشتەرگەری، کالسیۆم دەتوانێت دابکەوێت: سووزە لە دەوروبەری دەم یان ئەنگۆتان ئەوە نیشانەیە کە دەبێت ڕاپۆرت بکرێت. زۆربەی دابکەوتنەکان کاتین و بە تابلێتی کالسیۆم و vitamin D ڕێبەری دەکرێن.",
+            "پلانی دەرچوونەکەت دەبێت لەخۆ بگرێت کام تابلێتی کالسیۆم بخۆیت، چەند ماوە، و کام نیشانە واتای تاقیکردنەوەی خوێنە. ئەو پلانی نووسراوە زیاتر لە هەر ئارامکردنەوەی گشتییەک گرنگە.",
+          ],
+        },
+        {
+          h2: "هەفتە یەکەمەکان و برینەکە",
+          paras: [
+            "زۆربەی نەخۆشان ڕۆژی داهاتوو یان هەمان ڕۆژ دەچنە ماڵەوە، چالاکی سووک بە خێرایی دەست پێدەکەن، و لە پشکنینی برین شرکت دەکەن. چاودێری برین — پاراستن لە تیشکی خۆر، ماساژ دوای چاکبوونەوە — ئەنجامی ئاسایی درێژخایەن دەدات؛ هێڵی برینەکە بۆ ئەوەی لە شکستی پێستدا دابنرێت پلان دەکرێت.",
+            "شوێنکەوتنەکە دەنگ، کالسیۆم، ڕاپۆرتی نەخۆشی، و بڕیارەکانی دەرمان لە کاتی پەیوەندیدا دەپۆشێت. لە هەر چاوپێکەوتنێک پابەند بە — پلانی رژێنی دەرەقی دوای چاکبوونەوەی برینەکە بەردەوامە.",
+          ],
+        },
+      ],
+      faqs: [
+        {
+          q: "ئایا دەنگم دەگۆڕێت دوای نەشتەرگەری رژێنی دەرەقی؟",
+          a: "دەنگی دۆرەوەی کاتی لە ڕۆژە یەکەمەکاندا باوە و زۆرجار ئارام دەبێتەوە. گۆڕانکاری بەردەوام نایابە، و تەکنیکی ئاگاداری ڕگە لەگەڵ ڕاوێژی ڕاستەقینەی هەڕەشە ئەوەیە نایابی دەهێڵێتەوە.",
+        },
+        {
+          q: "بۆچی تابلێتی کالسیۆم پێویستم پێیەتی؟",
+          a: "چونکە رژێنەکانی ڕێکخەری کالسیۆمی لە تێکەڵی رژێنی دەرەقیدا دەتوانن لە نەشتەرگەریدا سەرگیژ بن. تابلێتەکان ئەو ماوەیە دەپێکەن؛ سووزە ئەو نیشانەیە کە دەبێت ڕاپۆرت بکرێت، و پلانەکە لە کاتی دەرچووندا دەنووسرێت.",
+        },
+        {
+          q: "کەی دەگەڕێمەوە بۆ ئاسایی؟",
+          a: "چالاکی سووک لە ماوەی چەند ڕۆژێکدا، چالاکی تەواو لە ماوەی چەند هەفتەیەکدا بەپێی نەشتەرگەرییەکە. نەشتەرگەرەکەت کاتی تایبەتی دۆخی تۆ پێت دەدات لە کاتی دەرچووندا.",
+        },
+      ],
+      guideLinks: ["thyroid"],
+      ctaTitle: "پرسیارەکانی رژێنی دەرەقی شایانی وەڵامی ئارام و ڕاستن",
+      ctaBody:
+        "کلینیک شەممە تا چوارشەممە، ٤:٠٠–٧:٣٠ ئێوارە بە کاتی عێراق، لە نەخۆشخانەی تایبەتی CMC ڕێگای کۆیە، هەولێر نەخۆش وەردەگرێت.",
+      disclaimer:
+        "ئەم وتارە ڕێنمایییە و جێگای چاوپێکەوتنی کەسی ناکات و دیاریکەر ناساز ناکات. بڕیاری کەسی لە کاتی هەڵسەنگاندندا دەکرێت. لە دۆخی داروخانەییەوە، بڕۆ بۆ نزیکترین بەشی داروخانە.",
+    },
+  },
+
+  // ── C5 · gallstones ──
+  {
+    slug: "gallstones-symptoms-and-diet",
+    publishedOn: "2026-12-15",
+    service: "gallbladder",
+    en: {
+      metaTitle: "Gallstones: Symptoms, Diet, and What Actually Helps",
+      metaDescription:
+        "Gallstones and diet have a complicated relationship — diet triggers attacks but does not dissolve stones. Understand the symptoms, the honest dietary advice, and when surgery is the answer. From Dr. Harman's practice in Erbil.",
+      title: "Gallstones, diet, and the honest version of both",
+      dek: "Diet advice for gallstones is everywhere — and most of it either overpromises or oversimplifies. Here is the honest version.",
+      sections: [
+        {
+          h2: "How gallstones make themselves known",
+          paras: [
+            "Most gallstones are found by accident and never cause trouble. The ones that do announce themselves: fatty-meal-triggered pain in the right upper abdomen, pain that builds and lasts hours, nausea, and — when a stone blocks a duct — jaundice, pale stools, dark urine or fever.",
+            "The classic attack has a pattern: pain after fatty food, peaking and easing over hours. Recognising the pattern is what separates 'gallstones' from 'stomach pain' in the assessment.",
+          ],
+        },
+        {
+          h2: "Diet: what it can and cannot do",
+          paras: [
+            "Diet can trigger attacks — fatty, fried and heavy meals are the classic triggers — and reducing them genuinely reduces attacks. What diet cannot do is dissolve established gallstones or make them disappear. Claims that specific foods 'flush' the gallbladder are not supported.",
+            "The sensible pattern: smaller regular meals, less fried fat, steady weight (crash dieting itself provokes stones), and hydration. This is real symptom control — it is just not a cure.",
+          ],
+        },
+        {
+          h2: "When surgery is the actual answer",
+          paras: [
+            "When stones cause repeated attacks, inflammation, pancreatitis or duct blockage, keyhole removal of the gallbladder is the definitive treatment — diet cannot substitute for it at that point. The gallbladder is a storage organ; living without it is normal and well-studied.",
+            "Silent stones stay under observation with safety-net advice — including which symptoms change the plan to urgent.",
+          ],
+        },
+      ],
+      faqs: [
+        {
+          q: "Can gallstones be dissolved with diet or herbs?",
+          a: "Established stones do not dissolve with food or herbal remedies — and unproven 'flush' regimens can provoke attacks. Diet controls symptoms; surgery removes the problem when it is symptomatic.",
+        },
+        {
+          q: "What foods trigger gallbladder attacks?",
+          a: "Fatty, fried and heavy meals are the classic triggers. Smaller regular meals reduce attacks genuinely — that part of the diet advice really works.",
+        },
+        {
+          q: "Do I need surgery if my stones were found by accident?",
+          a: "Not automatically — silent stones are usually observed with clear safety-net advice. Your specific features and symptoms decide; the assessment explains which group you are in.",
+        },
+      ],
+      guideLinks: ["gallbladder"],
+      ctaTitle: "Attacks that keep returning deserve a real plan",
+      ctaBody:
+        "The clinic sees patients Saturday to Wednesday, 16:00–19:30 (Iraq time), at CMC Private Hospital, Koya Street, Erbil.",
+      disclaimer:
+        "This article is educational and does not replace a personal consultation or establish a diagnosis. Individual decisions are made at assessment. In an emergency, go to the nearest emergency department.",
+    },
+    ar: {
+      metaTitle: "حصيات المرارة: الأعراض والحمية وما يساعد فعلاً",
+      metaDescription:
+        "الحصيات والحمية علاقة معقدة — الحمية تُحفّز النوبات لكنها لا تذيب الحصيات. افهم الأعراض والنصيحة الغذائية الصادقة، ومتى تكون الجراحة الجواب. من ممارسة د. هرمان في أربيل.",
+      title: "حصيات المرارة والحمية — النسخة الصادقة من كليهما",
+      dek: "نصائح الحمية للحصيات موجودة في كل مكان — ومعظمها إما يَعِد أكثر من اللازم أو يُبسّط أكثر من اللازم. هذه النسخة الصادقة.",
+      sections: [
+        {
+          h2: "كيف تُعلن الحصيات عن نفسها",
+          paras: [
+            "معظم حصيات المرارة تُكتشف بالصدفة ولا تسبب مشكلات أبداً. التي تفعل تُعلن عن نفسها: ألم أعلى البطن الأيمن يُحفّزه الطعام الدهني، ألم يتصاعد وساعات، غثيان، وعندما تسد حصاة قناة — يرقان، براز فاتح، بول داكن أو حمى.",
+            "النوبة الكلاسيكية لها نمط: ألم بعد الدهون، يتصاعد ويخف على ساعات. تمييز النمط هو ما يفصل «حصيات المرارة» عن «ألم المعدة» في التقييم.",
+          ],
+        },
+        {
+          h2: "الحمية: ما تفعله وما لا تفعله",
+          paras: [
+            "الحمية يمكن أن تُحفّز النوبات — الدهون والمقلية والوجبات الثقيلة هي المحفزات الكلاسيكية — وتقليلها يقلل النوبات فعلاً. ما لا تستطيعه الحمية هو إذابة الحصيات الراسخة أو إختفاؤها. ادعاءات أن أطعمة محددة «تغسل» المرارة غير مدعومة.",
+            "النمط الحصيف: وجبات صغيرة منتظمة، دهون مقلية أقل، وزن ثابت (الحميات القاسية تُثير الحصيات نفسها)، وترطيب. هذا تحكم حقيقي بالأعراض — ليس علاجاً.",
+          ],
+        },
+        {
+          h2: "متى تكون الجراحة الجواب الفعلي",
+          paras: [
+            "عندما تسبب الحصيات نوبات متكررة، التهاب، التهاب بنكرياس أو انسداد قناة، إزالة المرارة بالمنظار هو العلاج النهائي — الحمية لا يمكن أن تحل محله عند تلك النقطة. المرارة عضو تخزين؛ العيش بدونها طبيعي ومدروس جيداً.",
+            "الحصيات الصامتة تبقى تحت المراقبة بنصائح أمان — بما فيها العلامات التي تغيّر الخطة إلى عاجلة.",
+          ],
+        },
+      ],
+      faqs: [
+        {
+          q: "هل تذاب حصيات المرارة بالحمية أو الأعشاب؟",
+          a: "الحصيات الراسخة لا تذوب بالطعام أو العلاجات العشبية — وأنظمة «الغسل» غير المثبتة قد تُثير النوبات. الحمية تتحكم بالأعراض؛ الجراحة تزيل المشكلة عند وجود أعراض.",
+        },
+        {
+          q: "ما الأطعمة التي تُحفّز نوبات المرارة؟",
+          a: "الدهون والمقلية والوجبات الثقيلة هي المحفزات الكلاسيكية. الوجبات الصغيرة المنتظمة تقلل النوبات فعلاً — هذا الجزء من نصيحة الحمية يعمل حقاً.",
+        },
+        {
+          q: "هل أحتاج جراحة إذا اكتشفت حصياتي بالصدفة؟",
+          a: "ليس تلقائياً — الحصيات الصامتة عادة تُراقَب بنصائح أمان واضحة. ملامحك وأعراضك المحددة تقرر؛ التقييم يشرح أي مجموعة أنت فيها.",
+        },
+      ],
+      guideLinks: ["gallbladder"],
+      ctaTitle: "نوبات متكررة تستحق خطة حقيقية",
+      ctaBody:
+        "العيادة تستقبل المرضى السبت إلى الأربعاء، 16:00–19:30 بتوقيت العراق، في مستشفى CMC الخاص، شارع كويه، أربيل.",
+      disclaimer:
+        "هذا المقال تعليمي ولا يحل محل استشارة شخصية ولا يُنشئ تشخيصاً. تُتخذ القرارات الفردية عند التقييم. في حال الطوارئ، توجّه إلى أقرب قسم طوارئ.",
+    },
+    ku: {
+      metaTitle: "بەردی زەرداو: نیشانەکان، ڕێژخواردن، و ئەوەی بەڕاستی یارمەتی دەدات",
+      metaDescription:
+        "بەردی زەرداو و ڕێژخواردن پەیوەندییەکی ئاڵۆزن — ڕێژخواردن هێشکی دەکات بەڵام بەردەکان ناتەکێت. نیشانەکان، ڕاوێژی ڕاستەقینەی خواردن، و کەی نەشتەرگەری وەڵامەکە تێبگە. لە ڕەفتاری دکتۆر هەرمان لە هەولێر.",
+      title: "بەردی زەرداو و ڕێژخواردن — وەڵامی ڕاستەقینەی هەردووک",
+      dek: "ڕاوێژی خواردن بۆ بەردی زەرداو لە هەموو شوێنێکە — و زۆربەی یان زیاتر لە تێپەڕی وەڵام دەدەن یان زۆر سادەی دەکەنەوە. ئەمە وەڵامی ڕاستەقینەیە.",
+      sections: [
+        {
+          h2: "بەردی زەرداو چۆن خۆی نیشان دەدات",
+          paras: [
+            "زۆربەی بەردی زەرداو بە ڕاستەوخۆ دەدۆزرێنەوە و هەرگیز کێشە دروست ناکەن. ئەوەی دەیکەن خۆیان نیشان دەدەن: ژانی سەرەوەی ناو سکی ڕاست لەسەر خواردنە چەورەوە، ژانیەک کە گەشە دەکات و چەند کاتژمێر دەخایەنێت، سەرگیژان، و — کاتێک بەردێک بۆریەک دەدات — زەردبوونی چاو یان پێست، پیسایی ڕەنگ کال، میزی رەنگ تۆخ یان تا.",
+            "هێشکی کلاسیکی شێوازێکی هەیە: ژانی دوای خواردنی چەور، لە چەند کاتژمێردا بەرز دەبێت و ئارام دەبێتەوە. ناسینەوەی ئەو شێوازە ئەوەیە کە «بەردی زەرداو» لە «ژانی گەدە» لە هەڵسەنگاندنەکەدا جیا دەکاتەوە.",
+          ],
+        },
+        {
+          h2: "ڕێژخواردن: ئەوەی دەیکات و ئەوەی ناکات",
+          paras: [
+            "ڕێژخواردن دەتوانێت هێشک دروست بکات — خواردنی چەور و سوورکراو و قورس ئەو محرکانە کلاسیکانە — و کەمکردنەوەیان بەڕاستی هێشک کەم دەکات. ئەوەی ڕێژخواردن ناکات ئەوەیە بەردە دامەزراوەکان دەکات یان لادەبات. بەڵگەی ئەوەی خواردنە تایبەتەکان تورەگە «دەشۆن» پشتگیری ناکرێن.",
+            "شێوازی بیرکراو: خواردنە بچووکە ڕێکخراوەکان، چەوری سوورکراو کەمتر، وزنی وەستاو (ژێربردنی خێرای وزن خۆی بەرد دروست دەکات)، و ئاوخواردن. ئەمە ڕێکخستنی ڕاستەقینەی نیشانەکانە — تەنها چارەسەر نییە.",
+          ],
+        },
+        {
+          h2: "کەی نەشتەرگەری وەڵامی ڕاستەقینەیە",
+          paras: [
+            "کاتێک بەردەکان هێشکی دووبارە دروست دەکەن، التهاب، التهابی مێدەپێ یان ئاستنگی بۆری، لابردنی تورەگە بە کلیلچی چارەسەری کۆتایییە — ڕێژخواردن ناتوانێت لەو خاڵەدا جێگای بکاتەوە. تورەگە ئەندامێکی هەڵگرتنە؛ ژیان بێ ئەوە ئاسایییە و بە باشی لێکۆڵینەوە کراوە.",
+            "بەردە بێ نیشانەکان لە ژێر چاودێریدا دەمێننەوە لەگەڵ ڕاوێژی پاراستن — لەوانەوە ئەو نیشانانەی پلانەکە دەگۆڕن بۆ خێرا.",
+          ],
+        },
+      ],
+      faqs: [
+        {
+          q: "ئایا بەردی زەرداو بە ڕێژخواردن یان ڕووەکان دەکەوێتەوە؟",
+          a: "بەردە دامەزراوەکان بە خواردن یان چارەسەری ڕووەکان ناکەوێنەوە — و ئەو ڕێنمایی «شۆنان»ی سەلمەنراوانە دەتوانن هێشک دروست بکەن. ڕێژخواردن نیشانەکان ڕێک دەخات؛ نەشتەرگەری کێشەکە لادەبات کاتێک نیشانە هەیە.",
+        },
+        {
+          q: "کام خواردنەکان هێشکی تورەگە دروست دەکەن؟",
+          a: "خواردنی چەور و سوورکراو و قورس ئەو محرکانە کلاسیکانە. خواردنە بچووکە ڕێکخراوەکان بەڕاستی هێشک کەم دەکەن — ئەو بەشەی ڕاوێژی خواردنەکە بەڕاستی کاردەکات.",
+        },
+        {
+          q: "ئایا نەشتەرگەریم پێویستە ئەگەر بەردەکانم بە ڕاستەوخۆ دۆزرایەوە؟",
+          a: "بە بەردەوامی نەخێر — بەردە بێ نیشانەکان زۆرجار لەژێر چاودێریدا دەمێننەوە لەگەڵ ڕاوێژی ڕوونی پاراستن. تایبەتمەندی و نیشانەکانت دیاری دەکەن؛ هەڵسەنگاندنەکە ڕوون دەکاتەوە کام کۆمەڵت تێدایە.",
+        },
+      ],
+      guideLinks: ["gallbladder"],
+      ctaTitle: "هێشکە دووبارەکان شایانی پلانی ڕاستەقینەن",
+      ctaBody:
+        "کلینیک شەممە تا چوارشەممە، ٤:٠٠–٧:٣٠ ئێوارە بە کاتی عێراق، لە نەخۆشخانەی تایبەتی CMC ڕێگای کۆیە، هەولێر نەخۆش وەردەگرێت.",
+      disclaimer:
+        "ئەم وتارە ڕێنمایییە و جێگای چاوپێکەوتنی کەسی ناکات و دیاریکەر ناساز ناکات. بڕیاری کەسی لە کاتی هەڵسەنگاندندا دەکرێت. لە دۆخی داروخانەییەوە، بڕۆ بۆ نزیکترین بەشی داروخانە.",
+    },
+  },
+
+  // ── C6 · what is keyhole surgery ──
+  {
+    slug: "what-is-keyhole-surgery",
+    publishedOn: "2026-12-15",
+    service: "laparoscopy",
+    en: {
+      metaTitle: "What Is Keyhole (Laparoscopic) Surgery? A Plain-Language Guide",
+      metaDescription:
+        "Keyhole surgery means operating through tiny incisions with a camera — with real benefits and real limits. Understand how it works, why conversion to open is a safety decision, and what recovery is like. From Dr. Harman's practice in Erbil.",
+      title: "Keyhole surgery — what it really means",
+      dek: "Everyone asks for 'the keyhole operation'. Here is what the term actually covers — including the part nobody advertises: conversion.",
+      sections: [
+        {
+          h2: "How keyhole surgery works",
+          paras: [
+            "In laparoscopic (keyhole) surgery, small incisions admit a camera and slender instruments; the surgeon works watching a screen, with carbon dioxide creating working space inside the abdomen. The incisions are millimetres, not centimetres — that is where the recovery advantage comes from.",
+            "It is used for gallbladder, hernia, appendix, reflux and many cancer operations — and the list grows as evidence grows. The technique follows the evidence and your anatomy, not the marketing.",
+          ],
+        },
+        {
+          h2: "Conversion is a safety decision, not a failure",
+          paras: [
+            "Sometimes the operation is completed open instead — 'conversion'. This happens when anatomy is unclear, inflammation is severe, bleeding needs open control, or safety simply demands it. Converting is what a careful surgeon does to protect the patient; it is documented and explained, not hidden.",
+            "A surgeon who never converts either selects extremely narrowly or does not recognise when to stop. Ask about conversion rates and the reasoning — the honest answer includes it.",
+          ],
+        },
+        {
+          h2: "Recovery and limits",
+          paras: [
+            "Typical benefits: less pain, shorter hospital stay, faster return to eating and work, smaller scars. Limits exist too: some conditions and some bodies are better served open, and every operation carries its own risks explained at consent.",
+            "Recovery is individual — but the pattern after keyhole surgery is consistently quicker than after open surgery for the same condition.",
+          ],
+        },
+      ],
+      faqs: [
+        {
+          q: "Is keyhole surgery always better than open?",
+          a: "No — it is better where evidence and anatomy support it. Open surgery remains the right tool in specific situations; the choice should be explained, not assumed.",
+        },
+        {
+          q: "What does 'converted to open' mean?",
+          a: "The operation was completed through a larger incision because safety required it. It is a protective decision made during surgery — recognised practice, explained afterwards.",
+        },
+        {
+          q: "Is the gallbladder operation always keyhole?",
+          a: "It is planned keyhole in nearly all cases, with a small planned-open group based on your specific features. The plan and its fallback are discussed before surgery.",
+        },
+      ],
+      guideLinks: ["laparoscopy"],
+      ctaTitle: "Want to know which approach fits your case?",
+      ctaBody:
+        "The clinic sees patients Saturday to Wednesday, 16:00–19:30 (Iraq time), at CMC Private Hospital, Koya Street, Erbil.",
+      disclaimer:
+        "This article is educational and does not replace a personal consultation or establish a diagnosis. Individual decisions are made at assessment. In an emergency, go to the nearest emergency department.",
+    },
+    ar: {
+      metaTitle: "ما هي جراحة المنظار (التنظيرية)؟ دليل بلغة بسيطة",
+      metaDescription:
+        "جراحة المنظار تعني العمل عبر شقوق صغيرة بكاميرا — مع فوائد حقيقية وحدود حقيقية. تعرّف على كيفية عملها، ولماذا التحويل إلى المفتوح قرار سلامة، وكيف يبدو التعافي. من ممارسة د. هرمان في أربيل.",
+      title: "جراحة المنظار — ماذا تعني فعلاً",
+      dek: "الجميع يسأل عن «عملية المنظار». إليك ما يغطيه المصطلح فعلاً — بما فيها الجزء الذي لا يُعلن عنه أحد: التحويل.",
+      sections: [
+        {
+          h2: "كيف تعمل جراحة المنظار",
+          paras: [
+            "في الجراحة التنظيرية (المنظار)، تسمح الشقوق الصغيرة بدخول كاميرا وأدوات نحيلة؛ الجراح يعمل متابعاً شاشة، مع ثاني أكسيد الكربون يخلق مساحة عمل داخل البطن. الشقوق مليمترات لا سنتيمترات — ومن هناك يأتي ميزة التعافي.",
+            "تُستخدم للمرارة، الفتق، الزائدة، الارتجاع وعمليات الأورام الكثيرة — والقائمة تنمو مع نمو الأدلة. التقنية تتبع الأدلة وتشريحك، لا التسويق.",
+          ],
+        },
+        {
+          h2: "التحويل قرار سلامة لا فشل",
+          paras: [
+            "أحياناً تُكمل العملية مفتوحة بدلاً من ذلك — «التحويل». يحدث عندما يكون التشريح غير واضح، أو الالتهاب شديداً، أو النزف يحتاج تحكماً مفتوحاً، أو السلامة تطلبه ببساطة. التحويل ما يفعله الجراح الحريص لحماية المريض؛ يُوثَّق ويُشرح، لا يُخفى.",
+            "جراح لا يحول أبداً إما يختار بانتقائية شديدة أو لا يتعرف متى يتوقف. اسأل عن معدلات التحويل والمنطق — الإجابة الصادقة تشمله.",
+          ],
+        },
+        {
+          h2: "التعافي والحدود",
+          paras: [
+            "الفوائد المعتادة: ألم أقل، إقامة أقصر، عودة أسرع للأكل والعمل، ندبات أصغر. هناك حدود أيضاً: بعض الحالات وبعض الأجساد تُخدَم أفضل مفتوحة، وكل عملية تحمل مخاطرها المشروحة عند الموافقة.",
+            "التعافي فردي — لكن النمط بعد المنظار أسرع باستمرار من المفتوحة للحالة نفسها.",
+          ],
+        },
+      ],
+      faqs: [
+        {
+          q: "هل المنظار دائماً أفضل من المفتوح؟",
+          a: "لا — أفضل حيث تدعمه الأدلة والتشريح. الجراحة المفتوحة تبقى الأداة الصحيحة في مواقف محددة؛ يجب شرح الاختيار لا افتراضه.",
+        },
+        {
+          q: "ماذا يعني «تحويل إلى مفتوح»؟",
+          a: "أُكملت العملية عبر شق أكبر لأن السلامة اقتضتها. إنه قرار حمايتي يُتخذ أثناء الجراحة — ممارسة معترف بها، تُشرح بعد ذلك.",
+        },
+        {
+          q: "هل عملية المرارة دائماً بالمنظار؟",
+          a: "تُخطط بالمنظار في gần كل الحالات، مع مجموعة مخططة-مفتوحة صغيرة حسب ملامحك. الخطة وبدائلها تُناقش قبل الجراحة.",
+        },
+      ],
+      guideLinks: ["laparoscopy"],
+      ctaTitle: "تريد معرفة أي نهج يناسب حالتك؟",
+      ctaBody:
+        "العيادة تستقبل المرضى السبت إلى الأربعاء، 16:00–19:30 بتوقيت العراق، في مستشفى CMC الخاص، شارع كويه، أربيل.",
+      disclaimer:
+        "هذا المقال تعليمي ولا يحل محل استشارة شخصية ولا يُنشئ تشخيصاً. تُتخذ القرارات الفردية عند التقييم. في حال الطوارئ، توجّه إلى أقرب قسم طوارئ.",
+    },
+    ku: {
+      metaTitle: "نەشتەرگەری کلیلچی (لاپرۆسکۆپ) چییە؟ ڕێنمایییەکی بە زمانی سادە",
+      metaDescription:
+        "نەشتەرگەری کلیلچی واتای کارکردن بە برینی بچووک و کامێراوە — لەگەڵ سوودی ڕاستەقینە و سنووری ڕاستەقینە. چۆن کاردەکات، بۆچی گۆڕینەوە بۆ کراوە بڕیاری پاراستنە، و چاکبوونەوە چۆنە تێبگە. لە ڕەفتاری دکتۆر هەرمان لە هەولێر.",
+      title: "نەشتەرگەری کلیلچی — بەڕاستی چی واتای",
+      dek: "هەموو کەس دەڵێت «نەشتەرگەرییە کلیلچییەکە». ئەمە ئەو بەشەیەی ناوەڕۆکەکە بەڕاستی دەیپۆشێت — لەوانەوە ئەو بەشەی هیچ کەس ڕیکلامی ناکات: گۆڕینەوە.",
+      sections: [
+        {
+          h2: "نەشتەرگەری کلیلچی چۆن کاردەکات",
+          paras: [
+            "لە نەشتەرگەری لاپرۆسکۆپ (کلیلچیدا)، برینە بچوووەکان کامێرا و ئامرازی باریک دەهێننە ناو؛ نەشتەرگەرەکە بە سەیری شاشەیەک کاردەکات، لەگەڵ کاربن دایئۆکساید کە شوێنی کار لە ناو سک دروست دەکات. برینەکان میلیمەترن، نە سێنتیمەتر — لەوێوە سوودی چاکبوونەوە دێتەوە.",
+            "بۆ تورەگە، فتق، زائدە، گەرانەوەی ترشەلۆکی گەدە و زۆر نەشتەرگەری شێرپەنجە بەکاردێت — و لیستەکە لەگەڵ گەشەی بەڵگە گەشە دەکات. تەکنیکەکە شوێنی بەڵگە و نەخۆشی تۆ دەکەوێت، نە ڕیکلامەکە.",
+          ],
+        },
+        {
+          h2: "گۆڕینەوە بڕیاری پاراستنە، نە سەرکەوتنی نەبوون",
+          paras: [
+            "هەندێک جار نەشتەرگەرییەکە بە کراوە تەواو دەکرێت — «گۆڕینەوە». ئەوە ڕوودەدات کاتێک نەخۆشی ڕوون نییە، التهاب توندە، خوێنڕەکەن پێویستی بە ڕێکخستنی کراوە هەیە، یان پاراستن بە سادەیی دەیوێت. گۆڕینەوە ئەوەیە نەشتەرگەرە وردەبین دەیکات بۆ پاراستنی نەخۆش؛ تۆمار دەکرێت و ڕوون دەکرێتەوە، نە شاردەکرێتەوە.",
+            "نەشتەرگەرێک کە هەرگیز ناگۆڕێتەوە یان بە هەڵبژاردنی زۆر تایبەت کاردەکات یان نەیزانێت کەی بوەستێت. لەسەر ئاستی گۆڕینەوە و بیرۆکەکە بپرسە — وەڵامی ڕاستەقینە لەخۆی دەگرێت.",
+          ],
+        },
+        {
+          h2: "چاکبوونەوە و سنوورەکان",
+          paras: [
+            "سوودە ئاساییەکان: ئاگری کەمتر، ماوەی نەخۆشخانەی کورتتر، گەڕانەوەی خێراتر بۆ خواردن و کار، برینی بچووکتر. سنوورش هەیە: هەندێک دۆخ و هەندێان لەش باشتر لە ڕێگای کراوەوە خزمەت دەکرێن، و هەر نەشتەرگەرییەک هەڕەشە تایبەتی خۆی هەیە کە لە کاتی ڕەزامەندیدا ڕوون دەکرێتەوە.",
+            "چاکبوونەوە تایبەتییە — بەڵام شێوازەکەی دوای کلیلچی بەردەوام خێراترە لە کراوە بۆ هەمان دۆخ.",
+          ],
+        },
+      ],
+      faqs: [
+        {
+          q: "ئایا نەشتەرگەری کلیلچی هەمیشە باوترە لە کراوە؟",
+          a: "نەخێر — باوترە لەوانەی بەڵگە و نەخۆشی پشتگیری بکەن. نەشتەرگەری کراوە ئامرازی ڕاست دەمێنێتەوە لە دۆخی دیاریکراودا؛ هەڵبژاردنەکە دەبێت ڕوون بکرێتەوە، نە ئەوەی بکرێتە هەڵسەنگاندن.",
+        },
+        {
+          q: "«گۆڕینەوە بۆ کراوە» چی واتای؟",
+          a: "نەشتەرگەرییەکە بە برینێکی گەورەتر تەواو بووە چونکە پاراستن پێویستی پێی بوو. بڕیاری پاراستنییە کە لە کاتی نەشتەرگەریدا دەکرێت — ڕەفتاری ناسراو، دوای کات ڕوون دەکرێتەوە.",
+        },
+        {
+          q: "ئایا نەشتەرگەری تورەگە هەمیشە کلیلچییە؟",
+          a: "تەنها لە نزیکەی هەموو دۆخێکدا کلیلچی پلان دەکرێت، لەگەڵ کۆمەڵێکی کراوەی پلانکراوی بچووک بەپێی تایبەتمەندییەکانت. پلانەکە و گەڕانەوەکەی پێش نەشتەرگەری گفتوگۆ دەکرێن.",
+        },
+      ],
+      guideLinks: ["laparoscopy"],
+      ctaTitle: "دەتەوێت بزانیت کام ڕێگا گونجای دۆخی تۆیە؟",
       ctaBody:
         "کلینیک شەممە تا چوارشەممە، ٤:٠٠–٧:٣٠ ئێوارە بە کاتی عێراق، لە نەخۆشخانەی تایبەتی CMC ڕێگای کۆیە، هەولێر نەخۆش وەردەگرێت.",
       disclaimer:
