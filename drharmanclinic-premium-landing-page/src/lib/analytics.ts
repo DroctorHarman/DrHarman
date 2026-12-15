@@ -21,6 +21,7 @@ export type CtaLocation =
   | "contact_card"
   | "qualifications"
   | "condition_page"
+  | "faq_page"
   | "footer"
   | "sticky_bar";
 

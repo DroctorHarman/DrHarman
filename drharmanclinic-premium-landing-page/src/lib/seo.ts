@@ -7,6 +7,7 @@ import { APPOINTMENTS, DEGREES, FELLOWSHIPS, MEMBERSHIPS, POST_NOMINALS, PUBLICA
 import { SERVICE_ORDER, canonicalServiceLabel } from "./validation";
 import { SPECIALTIES, type SpecialtySlug } from "./specialties";
 import { BLOG_POSTS, type BlogPost } from "./blog";
+import { FAQ_PAGES, type FaqPage } from "./faq-pages";
 
 export const SITE_URL = (process.env.NEXT_PUBLIC_SITE_URL ?? "https://dr-harman.vercel.app").replace(/\/+$/, "");
 
@@ -621,6 +622,80 @@ export function buildBlogPostJsonLd(lang: Lang, post: BlogPost) {
       {
         "@type": "FAQPage",
         "@id": faqId,
+        mainEntity: c.faqs.map((f) => ({
+          "@type": "Question",
+          name: f.q,
+          acceptedAnswer: { "@type": "Answer", text: f.a },
+        })),
+      },
+    ],
+  };
+}
+
+export function faqPageUrl(lang: Lang, slug: string): string {
+  return `${localeUrl(lang)}/faq/${slug}`;
+}
+
+export function faqPageHreflang(slug: string): Record<string, string> {
+  const entries: Record<string, string> = {};
+  for (const l of LANGS) entries[l.code] = faqPageUrl(l.code, slug);
+  entries["x-default"] = faqPageUrl("en", slug);
+  return entries;
+}
+
+export function faqPageMetadata(lang: Lang, slug: string): Metadata {
+  const page = FAQ_PAGES.find((f) => f.slug === slug);
+  if (!page) return {};
+  const c = page[lang];
+  const url = faqPageUrl(lang, slug);
+  return {
+    title: c.metaTitle,
+    description: c.metaDescription,
+    alternates: { canonical: url, languages: faqPageHreflang(slug) },
+    openGraph: {
+      type: "website",
+      url,
+      siteName: "Dr. Harman Saber Nanekeli — CMC Private Hospital, Erbil",
+      title: c.metaTitle,
+      description: c.metaDescription,
+      locale: SEO_META[lang].ogLocale,
+      alternateLocale: LANGS.filter((l) => l.code !== lang).map((l) => SEO_META[l.code].ogLocale),
+      images: [{ url: `${SITE_URL}/opengraph-image`, width: 1200, height: 630, alt: clinic.doctor[lang] }],
+    },
+    twitter: { card: "summary_large_image", title: c.metaTitle, description: c.metaDescription },
+  };
+}
+
+export function buildFaqPageJsonLd(lang: Lang, page: FaqPage) {
+  const c = page[lang];
+  const url = faqPageUrl(lang, page.slug);
+  const breadcrumbId = `${url}#breadcrumb`;
+  return {
+    "@context": "https://schema.org",
+    "@graph": [
+      {
+        "@type": "WebPage",
+        "@id": url,
+        url,
+        inLanguage: lang,
+        name: c.title,
+        description: c.metaDescription,
+        author: { "@id": `${SITE_URL}/#physician` },
+        reviewedBy: { "@id": `${SITE_URL}/#physician` },
+        publisher: { "@id": `${SITE_URL}/#clinic` },
+      },
+      {
+        "@type": "BreadcrumbList",
+        "@id": breadcrumbId,
+        itemListElement: [
+          { "@type": "ListItem", position: 1, name: "Home", item: localeUrl(lang) },
+          { "@type": "ListItem", position: 2, name: "FAQ", item: `${localeUrl(lang)}/faq` },
+          { "@type": "ListItem", position: 3, name: c.title, item: url },
+        ],
+      },
+      {
+        "@type": "FAQPage",
+        "@id": `${url}#faq`,
         mainEntity: c.faqs.map((f) => ({
           "@type": "Question",
           name: f.q,
