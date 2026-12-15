@@ -1,6 +1,7 @@
 import { describe, expect, it } from "vitest";
 
 import { BLOG_POSTS, BLOG_UI } from "./blog";
+import { CLUSTERS } from "./clusters";
 import { buildBlogPostJsonLd, blogPostUrl } from "./seo";
 import { CONDITIONS } from "./conditions";
 import { SERVICE_ORDER } from "./validation";
@@ -31,6 +32,22 @@ describe("blog posts", () => {
       const article = ld["@graph"][0] as { url: string; datePublished: string };
       expect(article.url).toBe(blogPostUrl("en", post.slug));
       expect(article.datePublished).toBe(post.publishedOn);
+    }
+  });
+
+  it("clusters are complete in all three locales", () => {
+    const slugs = new Set([...BLOG_POSTS, ...CLUSTERS].map((b) => b.slug));
+    expect(slugs.size).toBe(BLOG_POSTS.length + CLUSTERS.length);
+    for (const post of CLUSTERS) {
+      expect(post.slug).toMatch(/^[a-z0-9-]+$/);
+      if (post.service) expect(SERVICE_ORDER).toContain(post.service);
+      for (const lang of ["en", "ar", "ku"] as const) {
+        const c = post[lang];
+        expect(c.metaTitle.length).toBeGreaterThan(10);
+        expect(c.sections.length).toBeGreaterThanOrEqual(3);
+        expect(c.faqs.length).toBeGreaterThanOrEqual(2);
+        for (const g of c.guideLinks) expect(CONDITIONS[g]).toBeTruthy();
+      }
     }
   });
 

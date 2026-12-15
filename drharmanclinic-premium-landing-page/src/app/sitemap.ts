@@ -3,6 +3,7 @@ import { CONDITION_SLUGS } from "@/lib/conditions";
 import { LANGS } from "@/lib/i18n";
 import { blogPostHreflang, blogPostUrl, blogUrl, conditionUrl, hreflangLanguages, localeUrl, specialtyHreflang, specialtyUrl } from "@/lib/seo";
 import { BLOG_POSTS } from "@/lib/blog";
+import { CLUSTERS } from "@/lib/clusters";
 import { SPEC_SLUGS } from "@/lib/specialties";
 
 export const dynamic = "force-static";
@@ -51,7 +52,7 @@ export default function sitemap(): MetadataRoute.Sitemap {
     priority: code === "ku" ? 0.7 : 0.6,
   }));
 
-  const blogPostEntries: MetadataRoute.Sitemap = BLOG_POSTS.flatMap((post) => {
+  const blogPostEntries: MetadataRoute.Sitemap = [...BLOG_POSTS, ...CLUSTERS].flatMap((post) => {
     const languages = blogPostHreflang(post.slug);
     return LANGS.map(({ code }) => ({
       url: blogPostUrl(code, post.slug),

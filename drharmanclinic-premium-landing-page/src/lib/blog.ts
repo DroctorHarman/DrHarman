@@ -45,6 +45,7 @@ export const BLOG_UI: Record<
     bookCta: string;
     allGuides: string;
     faqTitle: string;
+    quickAnswers: string;
   }
 > = {
   en: {
@@ -53,6 +54,7 @@ export const BLOG_UI: Record<
     lead: "Clear, evidence-based answers to the questions patients actually ask — written by Dr. Harman's practice, reviewed for compliance, and always ending in a real consultation option.",
     readMore: "Read the answer",
     faqTitle: "Common questions",
+    quickAnswers: "Quick answers",
     publishedLabel: "Published",
     relatedGuides: "Patient guides on this topic",
     bookCta: "Request an appointment",
@@ -64,6 +66,7 @@ export const BLOG_UI: Record<
     lead: "إجابات واضحة قائمة على الأدلة للأسئلة التي يسألها المرضى فعلاً — من ممارسة الدكتور هرمان، مراجَعة للامتثال، وينتهي دائماً بخيار استشارة حقيقية.",
     readMore: "اقرأ الإجابة",
     faqTitle: "أسئلة شائعة",
+    quickAnswers: "إجابات سريعة",
     publishedLabel: "تاريخ النشر",
     relatedGuides: "أدلة المرضى حول هذا الموضوع",
     bookCta: "طلب موعد",
@@ -75,6 +78,7 @@ export const BLOG_UI: Record<
     lead: "وەڵامە ڕوون و بنەمای بەڵگە بۆ ئەو پرسیارانەی نەخۆشان بەڕاستی دەیکەن — لە ڕەفتاری دکتۆر هەرمان، پێداچوونەوەکراو بۆ پابەندی، و هەمیشە کۆتایی بە هەلبژاردنی چاوپێکەوتنی ڕاستەقینە دەهێنێت.",
     readMore: "وەڵامەکە بخوێنەرەوە",
     faqTitle: "پرسیارە باوەکان",
+    quickAnswers: "وەڵامی خێرا",
     publishedLabel: "بڵاوکراوەتەوە",
     relatedGuides: "ڕێنمایی نەخۆشان دەربارەی ئەم بابەتە",
     bookCta: "داواکردنی چاوپێکەوتن",
