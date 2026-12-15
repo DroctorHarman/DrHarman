@@ -6,6 +6,7 @@ import { dict, LANGS, type Lang } from "./i18n";
 import { APPOINTMENTS, DEGREES, FELLOWSHIPS, MEMBERSHIPS, POST_NOMINALS, PUBLICATIONS } from "./qualifications";
 import { SERVICE_ORDER, canonicalServiceLabel } from "./validation";
 import { SPECIALTIES, type SpecialtySlug } from "./specialties";
+import { BLOG_POSTS, type BlogPost } from "./blog";
 
 export const SITE_URL = (process.env.NEXT_PUBLIC_SITE_URL ?? "https://dr-harman.vercel.app").replace(/\/+$/, "");
 
@@ -536,6 +537,91 @@ export function buildSpecialtyJsonLd(lang: Lang, slug: SpecialtySlug) {
         "@type": "FAQPage",
         "@id": faqId,
         mainEntity: s.faqs.map((f) => ({
+          "@type": "Question",
+          name: f.q,
+          acceptedAnswer: { "@type": "Answer", text: f.a },
+        })),
+      },
+    ],
+  };
+}
+
+
+// ── Blog (DOMINATION ENGINE) ───────────────────────────────────────────
+
+export function blogUrl(lang: Lang): string {
+  return `${localeUrl(lang)}/blog`;
+}
+
+export function blogPostUrl(lang: Lang, slug: string): string {
+  return `${blogUrl(lang)}/${slug}`;
+}
+
+export function blogPostHreflang(slug: string): Record<string, string> {
+  const entries: Record<string, string> = {};
+  for (const l of LANGS) entries[l.code] = blogPostUrl(l.code, slug);
+  entries["x-default"] = blogPostUrl("en", slug);
+  return entries;
+}
+
+export function blogPostMetadata(lang: Lang, slug: string): Metadata {
+  const post = BLOG_POSTS.find((b) => b.slug === slug);
+  if (!post) return {};
+  const c = post[lang];
+  const url = blogPostUrl(lang, slug);
+  return {
+    title: c.metaTitle,
+    description: c.metaDescription,
+    alternates: { canonical: url, languages: blogPostHreflang(slug) },
+    openGraph: {
+      type: "article",
+      url,
+      siteName: "Dr. Harman Saber Nanekeli — CMC Private Hospital, Erbil",
+      title: c.metaTitle,
+      description: c.metaDescription,
+      locale: SEO_META[lang].ogLocale,
+      alternateLocale: LANGS.filter((l) => l.code !== lang).map((l) => SEO_META[l.code].ogLocale),
+      images: [{ url: `${SITE_URL}/opengraph-image`, width: 1200, height: 630, alt: clinic.doctor[lang] }],
+      publishedTime: post.publishedOn,
+    },
+    twitter: { card: "summary_large_image", title: c.metaTitle, description: c.metaDescription },
+  };
+}
+
+export function buildBlogPostJsonLd(lang: Lang, post: BlogPost) {
+  const c = post[lang];
+  const url = blogPostUrl(lang, post.slug);
+  const breadcrumbId = `${url}#breadcrumb`;
+  const faqId = `${url}#faq`;
+  return {
+    "@context": "https://schema.org",
+    "@graph": [
+      {
+        "@type": "Article",
+        "@id": `${url}#article`,
+        headline: c.title,
+        description: c.metaDescription,
+        datePublished: post.publishedOn,
+        inLanguage: lang,
+        url,
+        author: { "@id": `${SITE_URL}/#physician` },
+        reviewedBy: { "@id": `${SITE_URL}/#physician` },
+        publisher: { "@id": `${SITE_URL}/#clinic` },
+        mainEntityOfPage: { "@type": "WebPage", "@id": url },
+      },
+      {
+        "@type": "BreadcrumbList",
+        "@id": breadcrumbId,
+        itemListElement: [
+          { "@type": "ListItem", position: 1, name: "Home", item: localeUrl(lang) },
+          { "@type": "ListItem", position: 2, name: "Blog", item: blogUrl(lang) },
+          { "@type": "ListItem", position: 3, name: c.title, item: url },
+        ],
+      },
+      {
+        "@type": "FAQPage",
+        "@id": faqId,
+        mainEntity: c.faqs.map((f) => ({
           "@type": "Question",
           name: f.q,
           acceptedAnswer: { "@type": "Answer", text: f.a },
