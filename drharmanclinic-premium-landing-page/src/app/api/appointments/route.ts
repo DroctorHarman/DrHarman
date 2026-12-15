@@ -105,73 +105,80 @@ export async function POST(request: Request) {
       return json({ error: "invalid_time" }, 400);
     }
 
-    // Lightweight DB-backed abuse guard (max 3 requests per phone in 24h).
-    // NOTE: check-then-insert is not atomic — concurrent requests can race
-    // past this cap. This is a request queue (clinic confirms by phone),
-    // not a confirmed-slot system, so duplicates are triaged by staff.
-    const since = new Date(Date.now() - 24 * 60 * 60 * 1000);
-    const recent = await getDb()
-      .select({ id: appointments.id })
-      .from(appointments)
-      .where(
-        and(
-          or(eq(appointments.phone, phone), eq(appointments.phone, rawPhone.slice(0, 40))),
-          gte(appointments.createdAt, since),
-        ),
-      )
-      .limit(MAX_PER_PHONE_24H);
-    if (recent.length >= MAX_PER_PHONE_24H) {
-      return json({ error: "rate_limited" }, 429);
+    const language = ["en", "ar", "ku"].includes(str(body.language)) ? str(body.language) : "en";
+
+    // DB persistence + lightweight abuse guard (max 3 requests per phone in
+    // 24h; check-then-insert is not atomic — staff triage covers duplicates).
+    // A DB outage must NOT discard the request: when persistence fails we fall
+    // back to delivering the lead through the alert channels below.
+    let reference: string | null = null;
+    try {
+      const since = new Date(Date.now() - 24 * 60 * 60 * 1000);
+      const recent = await getDb()
+        .select({ id: appointments.id })
+        .from(appointments)
+        .where(
+          and(
+            or(eq(appointments.phone, phone), eq(appointments.phone, rawPhone.slice(0, 40))),
+            gte(appointments.createdAt, since),
+          ),
+        )
+        .limit(MAX_PER_PHONE_24H);
+      if (recent.length >= MAX_PER_PHONE_24H) {
+        return json({ error: "rate_limited" }, 429);
+      }
+      const [row] = await getDb()
+        .insert(appointments)
+        .values({
+          fullName: fullName.slice(0, 160),
+          phone: phone.slice(0, 40),
+          city: null,
+          service: canonicalServiceLabel(serviceKey).slice(0, 120),
+          preferredDate: preferredDate || null,
+          preferredTime: preferredTime === ANY_TIME ? null : preferredTime,
+          notes: str(body.notes).slice(0, 1000) || null,
+          language,
+        })
+        .returning({ id: appointments.id });
+      reference = `APT-${1000 + row.id}`;
+    } catch {
+      reference = null;
     }
 
-    const language = ["en", "ar", "ku"].includes(str(body.language)) ? str(body.language) : "en";
-    const [row] = await getDb()
-      .insert(appointments)
-      .values({
-        fullName: fullName.slice(0, 160),
-        phone: phone.slice(0, 40),
-        city: null,
-        service: canonicalServiceLabel(serviceKey).slice(0, 120),
-        preferredDate: preferredDate || null,
-        preferredTime: preferredTime === ANY_TIME ? null : preferredTime,
-        notes: str(body.notes).slice(0, 1000) || null,
-        language,
-      })
-      .returning({ id: appointments.id });
+    const payload = {
+      type: "appointment" as const,
+      reference: reference ?? `APT-X${Date.now().toString(36).toUpperCase()}`,
+      fullName: fullName.slice(0, 160),
+      phone: phone.slice(0, 40),
+      service: canonicalServiceLabel(serviceKey).slice(0, 120),
+      preferredDate: preferredDate || null,
+      preferredTime: preferredTime === ANY_TIME ? null : preferredTime,
+      language,
+      createdAt: new Date().toISOString(),
+      source: "dr-harman.vercel.app",
+    };
+    const summary = {
+      serviceKey,
+      phone,
+      preferredDate: preferredDate || null,
+      preferredTime,
+    };
 
-    const reference = `APT-${1000 + row.id}`;
+    if (reference) {
+      // Speed-to-lead: alert the clinic instantly (LEAD_WEBHOOK_URL → Make/n8n/GHL
+      // → WhatsApp/SMS/callback task). Runs after the response is flushed; never
+      // blocks or fails the booking. Logistics only — symptom notes stay out.
+      after(() => notifyNewAppointment(payload));
+      return json({ ok: true, reference, summary }, 201);
+    }
 
-    // Speed-to-lead: alert the clinic instantly (LEAD_WEBHOOK_URL → Make/n8n/GHL
-    // → WhatsApp/SMS/callback task). Runs after the response is flushed; never
-    // blocks or fails the booking. Logistics only — symptom notes stay out.
-    after(() =>
-      notifyNewAppointment({
-        type: "appointment",
-        reference,
-        fullName: fullName.slice(0, 160),
-        phone: phone.slice(0, 40),
-        service: canonicalServiceLabel(serviceKey).slice(0, 120),
-        preferredDate: preferredDate || null,
-        preferredTime: preferredTime === ANY_TIME ? null : preferredTime,
-        language,
-        createdAt: new Date().toISOString(),
-        source: "dr-harman.vercel.app",
-      }),
-    );
-
-    return json(
-      {
-        ok: true,
-        reference,
-        summary: {
-          serviceKey,
-          phone,
-          preferredDate: preferredDate || null,
-          preferredTime,
-        },
-      },
-      201,
-    );
+    // Degraded mode (DB down): deliver the lead through the alert channels NOW
+    // and acknowledge the patient only if at least one channel captured it.
+    const alerted = await notifyNewAppointment(payload);
+    if (!alerted) {
+      return json({ error: "unavailable" }, 503);
+    }
+    return json({ ok: true, reference: payload.reference, summary, fallback: true }, 202);
   } catch {
     return json({ error: "server_error" }, 500);
   }
