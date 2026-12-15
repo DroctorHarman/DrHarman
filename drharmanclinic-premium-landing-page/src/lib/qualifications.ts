@@ -217,7 +217,7 @@ export const MEMBERSHIPS: MembershipItem[] = [
   {
     org: {
       en: "Asia Pacific Society of Thyroid Surgery",
-      ku: "کۆمەڵەی ئاسیا و زەریای هێمن بۆ نەشتەرگەری ڕژێنی دەرەقی",
+      ku: "کۆمەڵەی ئاسیا و زەریای هێمن بۆ نەشتەرگەری رژێنی دەرەقی",
       ar: "جمعية آسيا والمحيط الهادئ لجراحة الغدة الدرقية",
     },
     role: {

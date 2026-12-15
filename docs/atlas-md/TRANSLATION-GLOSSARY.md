@@ -71,12 +71,12 @@ below and the review process.
 
 | Concept | KU (usage) | AR (MT + review pending) | Status |
 |---|---|---|---|
-| Thyroid gland | **ڕژێنی دەرەقی** (his card) | الغدة الدرقية | ✅ card-established |
+| Thyroid gland | **رژێنی دەرەقی** (his card; card spelled ڕژێن — site normalized to his 2026-12-15 ruling form ر) | الغدة الدرقية | ✅ card-established |
 | Goitre / nodule | **تەمبەڵی** · **گرێ** (his card) | الغُؤور · عقدة | ✅ card-established |
 | Hyperthyroidism | **ژەهراویبوون** (his card) | فرط نشاط | ✅ card-established |
-| Hypothyroidism | کەمکاری ڕژێنی دەرەقی | خمول | 🟡 proposed |
-| Total thyroidectomy | **هەڵگرتنی تەواوی ڕژێنی دەرەقی** (his card) | استئصال كامل | ✅ card-established |
-| Parathyroid | ڕژێنەکانی بچووک (descriptive) | الجارات الدرقية | 🟡 proposed |
+| Hypothyroidism | کەمکاری رژێنی دەرەقی | خمول | 🟡 proposed |
+| Total thyroidectomy | **هەڵگرتنی تەواوی رژێنی دەرەقی** (his card; card spelled ڕژێن — site normalized to his 2026-12-15 ruling form ر) | استئصال كامل | ✅ card-established |
+| Parathyroid | رژێنەکانی تەنیشت رژێنی دەرەقی / رژێنەکانی رێکخەری کالسیۆم | الجارات الدرقية | ✅ ruled 2026-12-15 (ROUND-10) |
 | Breast | **مەمک** (his card) | الثدي | ✅ card-established |
 | Breast cancer | **شێرپەنجەی مەمک** (his card) | سرطان الثدي | ✅ card-established |
 | Early detection | **دەستنیشانکردنی زوو** (his card) | الكشف المبكر | ✅ card-established |
@@ -224,4 +224,4 @@ his corrections are law, applied within one working day.
 | glands | **«رژێنەکان»** | |
 | lymph gland | **«رژێنی لیمفاوی»** | Plural: «رژێنەکانی لیمفاوی». Supersedes «گەڵە جوان(انە)» (retired). |
 | thyroid nodule / thyroid mass | **«گرێی رژێنی دەرەقی»** | Supersedes «کڵکی مروارید» (retired). Consistent with «گرێی مەمک» family. |
-| parathyroid | «رژێنەکانی ڕێکخەری کالسیۆم» | Descriptive form in use (calcium-regulating glands). |
+| parathyroid glands | **«رژێنەکانی تەنیشت رژێنی دەرەقی» یان «رژێنەکانی رێکخەری کالسیۆم»** | BOTH correct (his 2026-12-15 ruling). «قاپە ڕەشەکان»/«رژێنەکانی بچووک» retired. |
