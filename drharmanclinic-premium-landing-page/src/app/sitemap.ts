@@ -1,14 +1,15 @@
 import type { MetadataRoute } from "next";
 import { CONDITION_SLUGS } from "@/lib/conditions";
 import { LANGS } from "@/lib/i18n";
-import { conditionUrl, hreflangLanguages, localeUrl, specialtyHreflang, specialtyUrl } from "@/lib/seo";
+import { blogPostHreflang, blogPostUrl, blogUrl, conditionUrl, hreflangLanguages, localeUrl, specialtyHreflang, specialtyUrl } from "@/lib/seo";
+import { BLOG_POSTS } from "@/lib/blog";
 import { SPEC_SLUGS } from "@/lib/specialties";
 
 export const dynamic = "force-static";
 
 // Fixed last-modified: using `new Date()` on every build falsely signals
 // fresh content to Google on every deploy. Bump this when page content changes.
-const LAST_MODIFIED = new Date("2026-12-15T00:00:00.000Z");
+const LAST_MODIFIED = new Date("2026-12-18T00:00:00.000Z");
 
 export default function sitemap(): MetadataRoute.Sitemap {
   const homeLanguages = hreflangLanguages();
@@ -43,6 +44,24 @@ export default function sitemap(): MetadataRoute.Sitemap {
     }));
   });
 
+  const blogIndexEntries: MetadataRoute.Sitemap = LANGS.map(({ code }) => ({
+    url: blogUrl(code),
+    lastModified: LAST_MODIFIED,
+    changeFrequency: "weekly" as const,
+    priority: code === "ku" ? 0.7 : 0.6,
+  }));
+
+  const blogPostEntries: MetadataRoute.Sitemap = BLOG_POSTS.flatMap((post) => {
+    const languages = blogPostHreflang(post.slug);
+    return LANGS.map(({ code }) => ({
+      url: blogPostUrl(code, post.slug),
+      lastModified: LAST_MODIFIED,
+      changeFrequency: "monthly" as const,
+      priority: code === "ku" ? 0.8 : 0.7,
+      alternates: { languages },
+    }));
+  });
+
   const INFO_KEYS = ["publications", "privacy", "consent"] as const;
   const infoEntries: MetadataRoute.Sitemap = INFO_KEYS.flatMap((key) => {
     const languages: Record<string, string> = {
@@ -61,5 +80,7 @@ export default function sitemap(): MetadataRoute.Sitemap {
   });
 
   return [...homeEntries, ...conditionEntries,
-    ...specialtyEntries, ...infoEntries];
+    ...specialtyEntries,
+    ...blogIndexEntries,
+    ...blogPostEntries, ...infoEntries];
 }
