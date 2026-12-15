@@ -5,6 +5,7 @@ import Link from "next/link";
 import { useEffect } from "react";
 import { initAttribution, trackEvent } from "@/lib/analytics";
 import { clinic, whatsappUrl } from "@/lib/clinic";
+import { BLOG_UI } from "@/lib/blog";
 import { dayNames, dict, isRtl, LANG_COOKIE, LANGS, type Lang } from "@/lib/i18n";
 import { SPECIALTIES, SPECIALTY_UI, type SpecialtySlug } from "@/lib/specialties";
 import { conditionUrl, localeUrl, specialtyUrl } from "@/lib/seo";
@@ -47,6 +48,12 @@ export default function SpecialtyPageClient({ lang, slug }: { lang: Lang; slug: 
               className="hidden min-h-11 items-center rounded-lg px-3 text-sm font-medium text-ink-2 hover:bg-pine-50 hover:text-pine-800 md:inline-flex"
             >
               {ui.backServices}
+            </Link>
+            <Link
+              href={`/${lang}/blog`}
+              className="hidden min-h-11 items-center rounded-lg px-3 text-sm font-medium text-ink-2 hover:bg-pine-50 hover:text-pine-800 md:inline-flex"
+            >
+              {BLOG_UI[lang].blog}
             </Link>
             <nav aria-label={t.a11y.language} className="inline-flex overflow-hidden rounded-xl border border-line bg-white text-xs font-semibold">
               {LANGS.map((l) => {

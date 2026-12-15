@@ -5,6 +5,7 @@ import Link from "next/link";
 import { useEffect } from "react";
 import { initAttribution, trackEvent, type CtaLocation } from "@/lib/analytics";
 import { clinic, whatsappUrl } from "@/lib/clinic";
+import { BLOG_UI } from "@/lib/blog";
 import { CONDITION_UI, CONDITIONS, OTHER_CONDITION, type ConditionSlug } from "@/lib/conditions";
 import { GUIDE_PARENT, SPECIALTIES, SPECIALTY_UI } from "@/lib/specialties";
 import { dayNames, dict, isRtl, LANG_COOKIE, LANGS, type Lang } from "@/lib/i18n";
@@ -95,6 +96,12 @@ export default function ConditionPageClient({ lang, slug }: { lang: Lang; slug: 
               className="hidden min-h-11 items-center rounded-lg px-3 text-sm font-medium text-ink-2 hover:bg-pine-50 hover:text-pine-800 md:inline-flex"
             >
               {ui.backServices}
+            </Link>
+            <Link
+              href={`/${lang}/blog`}
+              className="hidden min-h-11 items-center rounded-lg px-3 text-sm font-medium text-ink-2 hover:bg-pine-50 hover:text-pine-800 md:inline-flex"
+            >
+              {BLOG_UI[lang].blog}
             </Link>
             <nav aria-label={t.a11y.language} className="inline-flex overflow-hidden rounded-xl border border-line bg-white text-xs font-semibold">
               {LANGS.map((l) => {
