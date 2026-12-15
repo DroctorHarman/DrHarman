@@ -49,19 +49,24 @@ export async function POST(request: Request) {
       return json({ error: "missing_fields" }, 400);
     }
 
-    const since = new Date(Date.now() - 24 * 60 * 60 * 1000);
-    const recent = await getDb()
-      .select({ id: messages.id })
-      .from(messages)
-      .where(and(eq(messages.contact, contact.slice(0, 160)), gte(messages.createdAt, since)))
-      .limit(MAX_PER_CONTACT_24H);
-    if (recent.length >= MAX_PER_CONTACT_24H) {
-      return json({ error: "rate_limited" }, 429);
+    try {
+      const since = new Date(Date.now() - 24 * 60 * 60 * 1000);
+      const recent = await getDb()
+        .select({ id: messages.id })
+        .from(messages)
+        .where(and(eq(messages.contact, contact.slice(0, 160)), gte(messages.createdAt, since)))
+        .limit(MAX_PER_CONTACT_24H);
+      if (recent.length >= MAX_PER_CONTACT_24H) {
+        return json({ error: "rate_limited" }, 429);
+      }
+      await getDb()
+        .insert(messages)
+        .values({ name: name.slice(0, 160), contact: contact.slice(0, 160), body: text.slice(0, 4000) });
+    } catch {
+      // DB unavailable — tell the patient honestly (messages have no alert
+      // fallback; the phone/WhatsApp paths are shown with the error).
+      return json({ error: "unavailable" }, 503);
     }
-
-    await getDb()
-      .insert(messages)
-      .values({ name: name.slice(0, 160), contact: contact.slice(0, 160), body: text.slice(0, 4000) });
     return json({ ok: true }, 201);
   } catch {
     return json({ error: "server_error" }, 500);

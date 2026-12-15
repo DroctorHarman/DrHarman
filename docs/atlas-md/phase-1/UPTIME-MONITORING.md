@@ -25,7 +25,11 @@ The code side is already wired (`<Analytics />` in the root layout + custom even
 | Criterion | Status |
 |---|---|
 | `script.js` returns 200 | ⏳ waiting on the one dashboard click (§3) |
-| Breaking the DB alerts within 10 min | ✅ monitor live: body assertion → issue + failed-run email ≤ ~6 min (§2) |
+| Breaking the DB alerts within 10 min | ✅ **proven by a real incident** (2026-12-15): the monitor's first run caught a live `{"ok":false}` DB failure and alerted within minutes (issue #48) |
+
+## 4b. Incident 2026-12-15 — DB unreachable in production (issue #48)
+
+The monitor's very first run caught the real thing: `/api/health` returned `{"ok":false,"alerts":{"telegram":true,"webhook":false}}` — the production Postgres connection fails, so booking/message writes were being discarded with 500s. Fix shipped alongside: **degraded booking mode** — when persistence fails, the lead is delivered through the alert channels (Telegram) and the patient is acknowledged (`202 fallback:true`) only if at least one channel captured it; if all sinks fail → `503 unavailable` (never a silent loss). `/api/health` now also reports a coarse `db` failure class (`unreachable`/`timeout`/`auth`/`unknown` — never the driver message). Root-cause remediation = check the database provider project (paused? credentials rotated?) and the `DATABASE_URL` value in the Vercel vault — Dr. Harman's side. Issue #48 auto-closes when the DB recovers.
 
 **To test end-to-end (safe drill):** temporarily point `DATABASE_URL` to an invalid host (Vercel env var) → `/api/health` starts returning `{"ok":false}` + 500 → the next probe files the `uptime` issue and the failure email lands → restore the real `DATABASE_URL` → issue auto-closes. (Dr. Harman runs the drill; never break the DB without restoring it the same session.)
 

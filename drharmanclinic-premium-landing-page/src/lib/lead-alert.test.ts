@@ -14,7 +14,7 @@ const payload: LeadAlertPayload = {
   source: "test",
 };
 
-function withEnv(env: Record<string, string>, fn: () => Promise<void>): Promise<void> {
+function withEnv<T>(env: Record<string, string>, fn: () => Promise<T>): Promise<T> {
   const saved: Record<string, string | undefined> = {};
   for (const k of Object.keys(env)) {
     saved[k] = process.env[k];
@@ -69,5 +69,53 @@ describe("notifyNewAppointment", () => {
     await withEnv({}, () => notifyNewAppointment(payload));
     expect(fetchMock).not.toHaveBeenCalled();
     expect(alertChannelsConfigured().telegram).toBe(false);
+  });
+});
+
+describe("notifyNewAppointment delivery result (degraded booking path)", () => {
+  afterEach(() => {
+    vi.unstubAllGlobals();
+  });
+
+  it("returns true when at least one channel accepts the payload", async () => {
+    process.env.TELEGRAM_BOT_TOKEN = "t";
+    process.env.TELEGRAM_CHAT_ID = "1";
+    const fetchMock = vi.fn(async (): Promise<Response> => new Response("{}", { status: 200 }));
+    vi.stubGlobal("fetch", fetchMock);
+    const ok = await notifyNewAppointment({
+      type: "appointment",
+      reference: "APT-1001",
+      fullName: "Test",
+      phone: "07500000000",
+      service: "General Surgery",
+      preferredDate: null,
+      preferredTime: null,
+      language: "en",
+      createdAt: new Date().toISOString(),
+      source: "test",
+    });
+    expect(ok).toBe(true);
+  });
+
+  it("returns false when every channel fails", async () => {
+    process.env.TELEGRAM_BOT_TOKEN = "t";
+    process.env.TELEGRAM_CHAT_ID = "1";
+    const fetchMock = vi.fn(async (): Promise<Response> => {
+      throw new Error("network down");
+    });
+    vi.stubGlobal("fetch", fetchMock);
+    const ok = await notifyNewAppointment({
+      type: "appointment",
+      reference: "APT-1002",
+      fullName: "Test",
+      phone: "07500000000",
+      service: "General Surgery",
+      preferredDate: null,
+      preferredTime: null,
+      language: "en",
+      createdAt: new Date().toISOString(),
+      source: "test",
+    });
+    expect(ok).toBe(false);
   });
 });

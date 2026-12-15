@@ -30,20 +30,21 @@ export type LeadAlertPayload = {
 
 const TIMEOUT_MS = 4_000;
 
-async function postJson(url: string, body: unknown, headers?: Record<string, string>): Promise<void> {
+async function postJson(url: string, body: unknown, headers?: Record<string, string>): Promise<boolean> {
   const controller = new AbortController();
   const timer = setTimeout(() => controller.abort(), TIMEOUT_MS);
   try {
-    await fetch(url, {
+    const res = await fetch(url, {
       method: "POST",
       headers: { "Content-Type": "application/json", ...headers },
       body: JSON.stringify(body),
       signal: controller.signal,
       cache: "no-store",
     });
+    return res.ok;
   } catch {
     // Alert delivery must never surface to the patient or block the booking.
-    // The appointment remains visible in /admin regardless.
+    return false;
   } finally {
     clearTimeout(timer);
   }
@@ -73,12 +74,17 @@ function telegramText(p: LeadAlertPayload): string {
   ].join("\n");
 }
 
-export async function notifyNewAppointment(payload: LeadAlertPayload): Promise<void> {
+/**
+ * Returns true when at least one alert channel accepted the payload — the
+ * degraded (DB-down) booking path uses this to prove the lead was captured
+ * before acknowledging the patient's request.
+ */
+export async function notifyNewAppointment(payload: LeadAlertPayload): Promise<boolean> {
   const token = process.env.TELEGRAM_BOT_TOKEN;
   const chatId = process.env.TELEGRAM_CHAT_ID;
   const webhook = process.env.LEAD_WEBHOOK_URL;
 
-  const jobs: Promise<void>[] = [];
+  const jobs: Promise<boolean>[] = [];
   if (token && chatId) {
     for (const id of chatId.split(",").map((s) => s.trim()).filter(Boolean)) {
       jobs.push(
@@ -92,5 +98,6 @@ export async function notifyNewAppointment(payload: LeadAlertPayload): Promise<v
   if (webhook) {
     jobs.push(postJson(webhook, payload));
   }
-  await Promise.all(jobs);
+  const results = await Promise.all(jobs);
+  return results.some(Boolean);
 }
