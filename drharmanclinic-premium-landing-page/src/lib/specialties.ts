@@ -59,7 +59,12 @@ export type SpecialtySlug =
   | "hernia-surgery"
   | "laparoscopic-surgery"
   | "colorectal-surgery"
-  | "thyroid-surgery";
+  | "thyroid-surgery"
+  | "upper-gi-surgery"
+  | "hpb-surgery"
+  | "oncosurgery"
+  | "transplant-surgery"
+  | "breast-surgery";
 
 export const SPEC_SLUGS = [
   "general-surgery",
@@ -68,7 +73,28 @@ export const SPEC_SLUGS = [
   "laparoscopic-surgery",
   "colorectal-surgery",
   "thyroid-surgery",
+  "upper-gi-surgery",
+  "hpb-surgery",
+  "oncosurgery",
+  "transplant-surgery",
+  "breast-surgery",
 ] as const satisfies readonly SpecialtySlug[];
+
+/** Guide → parent specialty pillar (silo "part of" link). */
+export const GUIDE_PARENT: Record<ConditionSlug, SpecialtySlug> = {
+  gallbladder: "general-surgery",
+  bariatric: "bariatric-surgery",
+  colorectal: "colorectal-surgery",
+  hernia: "hernia-surgery",
+  hpb: "hpb-surgery",
+  "hiatal-hernia": "upper-gi-surgery",
+  gi: "upper-gi-surgery",
+  thyroid: "thyroid-surgery",
+  breast: "breast-surgery",
+  laparoscopy: "laparoscopic-surgery",
+  wounds: "general-surgery",
+  skin: "general-surgery",
+};
 
 export const SPECIALTY_UI: Record<
   Lang,
@@ -79,6 +105,7 @@ export const SPECIALTY_UI: Record<
     readGuide: string;
     publicationsLink: string;
     privacy: string;
+    partOf: string;
   }
 > = {
   en: {
@@ -88,6 +115,7 @@ export const SPECIALTY_UI: Record<
     readGuide: "Read the patient guide",
     publicationsLink: "See all publications",
     privacy: "Privacy",
+    partOf: "Part of",
   },
   ar: {
     backServices: "كل الحالات والجراحة",
@@ -96,6 +124,7 @@ export const SPECIALTY_UI: Record<
     readGuide: "اقرأ دليل المريض",
     publicationsLink: "شاهد كل الأبحاث",
     privacy: "الخصوصية",
+    partOf: "ضمن",
   },
   ku: {
     backServices: "هەموو نەخۆشییەکان و نەشتەرگەری",
@@ -104,6 +133,7 @@ export const SPECIALTY_UI: Record<
     readGuide: "ڕێنمایی نەخۆش بخوێنەرەوە",
     publicationsLink: "هەموو بڵاوکردنەوەکان ببینە",
     privacy: "تایبەتمەندی",
+    partOf: "بەشێک لە",
   },
 };
 
@@ -1443,6 +1473,1100 @@ export const SPECIALTIES: Record<SpecialtySlug, SpecialtyEntry> = {
       ctaBody:
         "شەممە تا چوارشەممە، ٤:٠٠–٧:٣٠ ئێوارە بە کاتی عێراق، نەخۆشخانەی تایبەتی CMC ڕێگای کۆیە، هەولێر. وێنەکانی سۆنار و تاقیکردنەوەکانی پێشوو بهێنە.",
       whatsappPrefill: "سڵاو دکتۆر هەرمان، دەمەوێت چاوپێکەوتنی قاپی زەوی داوا بکەم.",
+      disclaimer:
+        "ئەم پەڕەیە ڕێنمایییە و جێگای چاوپێکەوتن ناکات و دیاریکەر ناساز ناکات. بڕیاری کەسی لە کاتی هەڵسەنگاندندا دەکرێت. لە دۆخی داروخانەییەوە، بڕۆ بۆ نزیکترین بەشی داروخانە.",
+    },
+  },
+
+  // ─────────────────────────── UPPER GI SURGERY ───────────────────────────
+  "upper-gi-surgery": {
+    schemaName: "Upper Gastrointestinal Surgery",
+    guides: ["hiatal-hernia", "gi"],
+    bookService: "gi",
+    en: {
+      metaTitle: "Upper GI Surgery in Erbil — Reflux & Hiatal Hernia | Dr. Harman Nanekeli",
+      metaDescription:
+        "Upper GI surgery in Erbil: acid reflux, hiatal hernia and stomach surgery — assessment-first with endoscopy (FGIE) at CMC Hospital. Chest pain is always heart-first. Book a consultation.",
+      eyebrow: "Specialty",
+      h1: "Upper GI Surgery in Erbil",
+      lead: "Surgery of the oesophagus and stomach — reflux, hiatal hernia and gastrectomy — after a heart-first, evidence-first assessment.",
+      credentialNote: "FGIE — Fellowship in Upper & Lower GI Endoscopy (2023) · FICMS-GS · FICS · FMAS · DMAS",
+      overviewTitle: "Upper GI problems, assessed in order",
+      overview: [
+        "Upper GI symptoms — heartburn, regurgitation, difficulty swallowing, upper abdominal pain — are common and treatable. One rule comes first: chest pain is a heart problem until proven otherwise. Only when the heart is excluded does the oesophagus become the focus.",
+        "Dr. Harman holds a Fellowship in Upper & Lower GI Endoscopy (FGIE, 2023) and assesses these conditions with endoscopy ( التنظيرية ) and imaging before any surgical decision. Hiatal hernia and reflux are treated on a ladder — lifestyle and medication first, surgery (fundoplication or hernia repair) when the ladder fails or complications appear.",
+      ],
+      conditionsTitle: "Conditions assessed & treated",
+      conditionsLead:
+        "The reflux & hiatal hernia guide has the full patient pathway. Chest pain, breathlessness or sweating with pain = emergency, not a clinic visit.",
+      conditions: [
+        { name: "Acid reflux (GERD)", blurb: "Burning behind the sternum, regurgitation and night cough — assessed with endoscopy when persistent.", guide: "hiatal-hernia" },
+        { name: "Hiatal hernia", blurb: "The stomach bulges through the diaphragm — a mechanical problem that may need mechanical repair.", guide: "hiatal-hernia" },
+        { name: "Difficulty swallowing", blurb: "Needs structured review — from benign narrowing to conditions that must be excluded.", guide: "gi" },
+        { name: "Stomach & duodenal conditions", blurb: "Ulcers, polyps and gastric symptoms — diagnosis before treatment.", guide: "gi" },
+        { name: "Gallstones mimicking reflux", blurb: "Upper pain after meals may be the gallbladder, not the stomach.", guide: "gallbladder" },
+        { name: "Post-surgical upper GI symptoms", blurb: "Assessment of symptoms after previous abdominal surgery." },
+      ],
+      proceduresTitle: "Procedures performed",
+      procedures: [
+        { name: "Diagnostic & therapeutic endoscopy", blurb: "FGIE-trained upper endoscopy ( التنظيرية ) — the test that answers the question." },
+        { name: "Fundoplication / hiatal hernia repair", blurb: "Laparoscopic repair of the diaphragm opening with anti-reflux reconstruction when indicated." },
+        { name: "Gastrectomy", blurb: "Partial or total stomach removal for cancer or selected benign disease, within multidisciplinary care." },
+        { name: "Anti-reflux surgery assessment", blurb: "Only for patients who fail medical therapy or cannot tolerate it — testing confirms the mechanism first." },
+        { name: "Stent & dilation procedures", blurb: "For narrowing of the gullet — coordinated with endoscopy (stent: qalb / دعامة)." },
+      ],
+      whenTitle: "When to book — and when to go to ER",
+      when: [
+        "Heartburn or regurgitation most days despite treatment.",
+        "Difficulty or pain when swallowing, or food sticking.",
+        "A hiatal hernia known from imaging with ongoing symptoms.",
+        "Weight loss, anaemia or black stools with upper symptoms — prompt assessment.",
+      ],
+      emergencyNote:
+        "Chest pain with breathlessness, sweating or radiation to the arm or jaw is a heart emergency until proven otherwise — go to the nearest emergency department now. Do not attribute chest pain to reflux before the heart is checked.",
+      journeyTitle: "Your care journey",
+      journey: [
+        "Heart-first assessment: chest pain is routed correctly before any reflux discussion.",
+        "Endoscopy & testing: endoscopy ( التنظيرية ), imaging and function tests only where they change the plan.",
+        "A stepped plan: lifestyle and medication first; surgery tailored when the ladder fails — explained honestly at each step.",
+      ],
+      recoveryTitle: "Recovery & follow-up",
+      recovery: [
+        "Laparoscopic anti-reflux surgery usually means two to three days in hospital with a staged diet; most patients return to desk work within one to two weeks.",
+        "New severe pain, repeated vomiting, fever or inability to swallow after upper GI surgery means contact the clinic or go to the nearest emergency department.",
+      ],
+      faqTitle: "Upper GI — common questions",
+      faqs: [
+        { q: "How do I know my chest pain is not my heart?", a: "You do not — and neither does a page like this. Chest pain is assessed as a heart problem first, with an ECG and evaluation. Only after the heart is excluded does reflux become the working diagnosis." },
+        { q: "Do I need surgery for reflux?", a: "Most reflux is controlled with lifestyle and medication. Surgery is for patients who fail medical therapy, cannot tolerate it, or have a mechanical problem such as a significant hiatal hernia." },
+        { q: "Is endoscopy necessary?", a: "When symptoms persist, recur, or include warning features (weight loss, anaemia, swallowing difficulty), endoscopy ( التنظيرية ) is the test that answers the question. The reasons are explained first." },
+        { q: "What is a hiatal hernia?", a: "A widening of the diaphragm opening through which part of the stomach moves into the chest — it can cause reflux, pain or swallowing symptoms. Small ones are watched; significant ones may be repaired." },
+        { q: "Can gallstones feel like reflux?", a: "Yes — upper pain after meals, especially fatty meals, may come from the gallbladder. Assessment separates the two before treatment starts." },
+      ],
+      authorityTitle: "Your surgeon",
+      authority:
+        "Dr. Harman Saber Nanekeli — MBChB, FICMS-GS (Iraqi Board, 2016), FICS (2021), FMAS & DMAS (2023), FGIE (Fellowship in Upper & Lower GI Endoscopy, 2023), FLBS (2023). Senior Specialist at CMC Private Hospital, Erbil.",
+      ctaTitle: "Book an upper GI consultation",
+      ctaBody:
+        "Saturday to Wednesday, 16:00–19:30 (Iraq time), CMC Private Hospital, Koya Street, Erbil. Bring previous endoscopy or imaging reports.",
+      whatsappPrefill: "Hello Dr. Harman, I would like to request an upper GI consultation.",
+      disclaimer:
+        "This page is educational and does not replace a personal consultation or establish a diagnosis. Individual decisions are made at assessment. In an emergency, go to the nearest emergency department.",
+    },
+    ar: {
+      metaTitle: "جراحة الجهاز الهضمي العلوي في أربيل — الارتجاع والحجاب الحاجز | د. هرمان",
+      metaDescription:
+        "جراحة الجهاز الهضمي العلوي في أربيل: ارتجاع المعدة، الحجاب الحاجز وجراحة المعدة — التقييم أولاً بالتنظيرية (FGIE) في مستشفى CMC. ألم الصدر يبدأ بالقلب أولاً. احجز.",
+      eyebrow: "التخصص",
+      h1: "جراحة الجهاز الهضمي العلوي في أربيل",
+      lead: "جراحة المريء والمعدة — الارتجاع، الحجاب الحاجز واستئصال المعدة — بعد تقييم يبدأ بالقلب وبالأدلة.",
+      credentialNote: "FGIE — زمالة تنظير الجهاز الهضمي العلوي والسفلي (2023) · البورد العراقي · FICS · FMAS · DMAS",
+      overviewTitle: "مشاكل الجهاز الهضمي العلوي، تُقيَّم بالترتيب",
+      overview: [
+        "أعراض الجهاز الهضمي العلوي — حرقة، ارتجاع، صعوبة بلع، ألم أعلى البطن — شائعة وقابلة للعلاج. قاعدة واحدة أولاً: ألم الصدر مشكلة قلب حتى يثبت العكس. وفقط بعد استبعاد القلب يصبح المريء محور الاهتمام.",
+        "الدكتور هرمان حاصل على زمالة تنظير الجهاز الهضمي العلوي والسفلي (FGIE، 2023) ويقيم هذه الحالات بالتنظيرية والتصوير قبل أي قرار جراحي. الحجاب الحاجز والارتجاع يُعالجَان على سلم — نمط الحياة والدواء أولاً، والجراحة (لف المعده أو إصلاح الفتق) عندما يفشل السلم أو تظهر مضاعفات.",
+      ],
+      conditionsTitle: "الحالات المقيَّمة والمعالجة",
+      conditionsLead:
+        "دليل الارتجاع والحجاب الحاجز يحوي المسار كاملاً. ألم الصدر مع ضيق النفس أو التعرق = طوارئ، لا زيارة عيادة.",
+      conditions: [
+        { name: "الارتجاع (GERD)", blurb: "حرقة خلف عظمة الصدر، ارتجاع وسعال ليلي — يُقيَّم بالتنظيرية عند الاستمرار.", guide: "hiatal-hernia" },
+        { name: "الحجاب الحاجز", blurb: "ينتفخ المعدة عبر الحجاب الحاجز — مشكلة آلية قد تحتاج إصلاحاً آلياً.", guide: "hiatal-hernia" },
+        { name: "صعوبة البلع", blurb: "تحتاج مراجعة منظمة — من التضييق الحميد إلى حالات يجب استبعادها.", guide: "gi" },
+        { name: "أمراض المعدة والاثني عشر", blurb: "القرحة والحميات وأعراض المعدة — التشخيص قبل العلاج.", guide: "gi" },
+        { name: "حصوات المرارة تشبه الارتجاع", blurb: "ألم أعلى البطن بعد الأكل قد يكون المرارة لا المعدة.", guide: "gallbladder" },
+        { name: "أعراض بعد جراحات سابقة", blurb: "تقييم الأعراض بعد جراحات بطنية سابقة." },
+      ],
+      proceduresTitle: "الإجراءات",
+      procedures: [
+        { name: "تنظير تشخيصي وعلاجي", blurb: "تنظير علوي بتدريب FGIE — الفحص الذي يجيب على السؤال." },
+        { name: "لف المعده وإصلاح الحجاب الحاجز", blurb: "إصلاح بالتنظيرية لفتحة الحجاب الحاجز مع إعادة بناء مضادة للارتجاع عند الاستطاعة." },
+        { name: "استئصال المعدة", blurb: "إزالة جزئية أو كاملة للسرطان أو أمراض حميدة مختارة، ضمن رعاية متعددة التخصصات." },
+        { name: "تقييم الجراحة المضادة للارتجاع", blurb: "للمرضى الذين يفشلون في العلاج الدوائي فقط — الفحوصات تؤكد الآلية أولاً." },
+        { name: "الدعامة والتوسيع", blurb: "لتضييق المريء — منسقة مع التنظيرية (الدعامة)." },
+      ],
+      whenTitle: "متى تحجز — ومتى تذهب للطوارئ",
+      when: [
+        "حرقة أو ارتجاع في معظم الأيام رغم العلاج.",
+        "صعوبة أو ألم عند البلع، أو توقف الطعام.",
+        "الحجاب الحاجز المعروف من التصوير مع أعراض مستمرة.",
+        "فقدان وزن أو فقر دم أو براز أسود مع أعراض علوية — تقييم عاجل.",
+      ],
+      emergencyNote:
+        "ألم الصدر مع ضيق النفس أو التعرق أو الانتشار إلى الذراع أو الفك طوارئ قلب حتى يثبت العكس — توجه إلى أقرب قسم طوارئ الآن. لا تنسب ألم الصدر للارتجاع قبل فحص القلب.",
+      journeyTitle: "رحلة العلاج",
+      journey: [
+        "تقييم يبدأ بالقلب: ألم الصدر يوجَّه بشكل صحيح قبل أي حديث عن الارتجاع.",
+        "التنظير والفحص: التنظيرية والتصوير والاختبارات الوظيفية فقط حيث تغيّر الخطة.",
+        "خطة متدرجة: نمط الحياة والدواء أولاً؛ والجراحة تصمم عندما يفشل السلم — تُشرح بصدق في كل خطوة.",
+      ],
+      recoveryTitle: "التعافي والمتابعة",
+      recovery: [
+        "جراحة الارتجاع بالتنظيرية تعني عادة يومين إلى ثلاثة في المستشفى بنظام غذائي متدرج؛ ويعود معظم المرضى للعمل المكتبي خلال أسبوع إلى أسبوعين.",
+        "ألم شديد جديد أو تقيؤ متكرر أو حمى أو عدم القدرة على البلع بعد جراحة الجهاز الهضمي العلوي تعني الاتصال بالعيادة أو الذهاب لأقرب طوارئ.",
+      ],
+      faqTitle: "أسئلة شائعة — الجهاز الهضمي العلوي",
+      faqs: [
+        { q: "كيف أعرف أن ألم صدري ليس قلبياً؟", a: "لا تعرف — ولا صفحة كهذه تعرف. ألم الصدر يُقيَّم كمشكلة قلب أولاً بتخطيط القلب والتقييم. وبعد استبعاد القلب فقط يصبح الارتجاع التشخيص العملي." },
+        { q: "هل أحتاج جراحة للارتجاع؟", a: "معظم الارتجاع يُضبط بنمط الحياة والدواء. الجراحة لمن يفشل في العلاج الدوائي أو لا يتحمله أو لديه مشكلة آلية كالحجاب الحاجز المهم." },
+        { q: "هل التنظيرية ضرورية؟", a: "عندما تستمر الأعراض أو تتكرر أو تحمل علامات تحذير (فقدان وزن، فقر دم، صعوبة بلع)، التنظيرية هي الفحص الذي يجيب. وتُشرح الأسباب أولاً." },
+        { q: "ما الحجاب الحاجز؟", a: "اتساع فتحة الحجاب الحاجز ينتقل عبرها جزء من المعدة إلى الصدر — قد يسبب ارتجاعاً أو ألماً أو أعراض بلع. الصغير يُراقَب؛ والكبير قد يُصلَّح." },
+        { q: "هل حصوات المرارة قد تشبه الارتجاع؟", a: "نعم — الألم العلوي بعد الأكل خاصة الدهني قد يأتي من المرارة. التقييم يفصل بينهما قبل بدء العلاج." },
+      ],
+      authorityTitle: "الجراح الخاص بك",
+      authority:
+        "الدكتور هرمان صابر نانكيلي — بكالوريوس طب وجراحة، البورد العراقي (2016)، FICS (2021)، FMAS و DMAS (2023)، FGIE (زمالة تنظير الجهاز الهضمي العلوي والسفلي، 2023)، FLBS (2023). أخصائي أول في مستشفى CMC الخاص، أربيل.",
+      ctaTitle: "احجز استشارة الجهاز الهضمي العلوي",
+      ctaBody:
+        "السبت إلى الأربعاء، 16:00–19:30 بتوقيت العراق، مستشفى CMC الخاص، شارع كويه، أربيل. أحضر تقارير التنظير أو التصوير السابقة.",
+      whatsappPrefill: "مرحباً دكتور هرمان، أود طلب استشارة في الجهاز الهضمي العلوي.",
+      disclaimer:
+        "هذه الصفحة للتثقيف ولا تغني عن الاستشارة ولا تُنشئ تشخيصاً. القرار الفردي يُتخذ عند التقييم. في الطوارئ توجه إلى أقرب قسم طوارئ.",
+    },
+    ku: {
+      metaTitle: "نەشتەرگەری گەشەپێدەری سەرەوە لە هەولێر — گەڕانەوەی تێژ و فتقی پەردەی دیافراگم | د. هەرمان",
+      metaDescription:
+        "نەشتەرگەری گەشەپێدەری سەرەوە لە هەولێر: گەڕانەوەی تێژ، فتقی پەردەی دیافراگم و نەشتەرگەری زەردو — هەڵسەنگاندنی یەکەم بە ئیندۆسکۆپ (FGIE) لە نەخۆشخانەی CMC. ئاگری دڵ یەکەم بە دڵ. چاوپێکەوتن حەب بکە.",
+      eyebrow: "پسپۆڕی",
+      h1: "نەشتەرگەری گەشەپێدەری سەرەوە لە هەولێر",
+      lead: "نەشتەرگەری خواردن ڕۆژ و زەردو — گەڕانەوەی تێژ، فتقی پەردەی دیافراگم و دەرخستنی زەردو — دوای هەڵسەنگاندنێک کە یەکەم بە دڵ و بەڵگەیە.",
+      credentialNote: "FGIE — هاوەری ئیندۆسکۆپی سەرەوە و خوارەوەی گەشەپێدەر (2023) · تەواوی نەشتەرگەری گشتی · FICS · FMAS · DMAS",
+      overviewTitle: "کێشەکانی سەرەوەی گەشەپێدەر، بە ڕیز هەڵسەنگاندن",
+      overview: [
+        "نیشانەکانی سەرەوەی گەشەپێدەر — سووتانی تێژ، گەڕانەوە، سەختی دەرگەنان، ئاگری سەرەوەی سک — باوە و چارەسەریان هەیە. یەکەم یاسا: ئاگری دڵ کێشەیەکی دڵە تا ئەوەی پێسەند نەکرێت. تەنها دوای لابردنی دڵە کە خواردن ڕۆژ کەندای دەبێت.",
+        "د. هەرمان هاوەری ئیندۆسکۆپی سەرەوە و خوارەوەی گەشەپێدەرە (FGIE، 2023) و ئەم کێشانەیە بە ئیندۆسکۆپ (التنظيرية) و وێنە هەڵسەنگاندن دەکات پێش هەر بڕیاری نەشتەرگەرییەک. فتقی پەردەی دیافراگم و گەڕانەوەی تێژ لەسەر هەنگاو دەچارەسەرێن — ژیان و دەرمان یەکەم، نەشتەرگەری کاتێک هەنگاوەکە سەرکەچوو نییە.",
+      ],
+      conditionsTitle: "کێشەکانی هەڵسەنگاندن و چارەسەری",
+      conditionsLead:
+        "ڕێنمایی گەڕانەوەی تێژ و فتقی پەردەی دیافراگم ڕێگای تەواوی هەیە. ئاگری دڵ لەگەڵ کەمی هەناسەدان یان خەریک = داروخانەیی، نەک سەردانی کلینیک.",
+      conditions: [
+        { name: "گەڕانەوەی تێژ (GERD)", blurb: "سووتانی پشتی دڵ، گەڕانەوە و کۆکەڵی شەو — لەکاتی بەردەوامی بە ئیندۆسکۆپ هەڵسەنگاندن دەکرێت.", guide: "hiatal-hernia" },
+        { name: "فتقی پەردەی دیافراگم", blurb: "زەردو لە ڕێگەی پەردەوە سەرەوە دەچێت — کێشەیەکی ئامرازییە کە دەکرێت پێویستی بە چاککردنەوەی ئامرازی بێت.", guide: "hiatal-hernia" },
+        { name: "سەختی دەرگەنان", blurb: "پێویستی بە پێداچوونەوەی ڕێکخراوە — لە تەسکبوونی سووکەوە تا ئەو دۆخانەی دەبێت بەسەر ببرێت.", guide: "gi" },
+        { name: "کێشەکانی زەردو و دوو ئەستەر", blurb: "برین، پۆلیپ و نیشانەکانی زەردو — دیاریکردن پێش چارەسەری.", guide: "gi" },
+        { name: "بەردی زەرداو کە وەک گەڕانەوە دیاری دەکات", blurb: "ئاگری سەرەوەی سک دوای خواردن دەکرێت لە تورەگەوە بێت نەک لە زەردوەوە.", guide: "gallbladder" },
+        { name: "نیشانەکانی دوای نەشتەرگەری پێشوو", blurb: "هەڵسەنگاندنی نیشانەکان دوای نەشتەرگەری سکی پێشوو." },
+      ],
+      proceduresTitle: "نەشتەرگەرییەکان",
+      procedures: [
+        { name: "ئیندۆسکۆپی دیاریکەر و چارەسەر", blurb: "ئیندۆسکۆپی سەرەوەی ئامادەکراوی FGIE — ئەو تاقیکردنەوەیەی وەڵامی پرسیار دەدات." },
+        { name: "فندۆپلیکەیشن / چاککردنەوەی فتقی پەردەی دیافراگم", blurb: "چاککردنەوەی لاپرۆسکۆپی کۆنەکە لەگەڵ دروستکردنەوەی دژی گەڕانەوە لە کاتی پێویستدا." },
+        { name: "دەرخستنی زەردو", blurb: "لابردنی بەشێک یان تەواوی زەردو بۆ شێرپەنجە یان نەخۆشیی سووکی دیاریکراو، لە ناو چارەسەریی فرە پسپۆڕیدا." },
+        { name: "هەڵسەنگاندنی نەشتەرگەری دژی گەڕانەوە", blurb: "تەنها بۆ ئەو نەخۆشانەی چارەسەری دەرمانیان سەرکەچوو نییە — تاقیکردنەوە یەکەم ئامرازی دڵنیا دەکاتەوە." },
+        { name: "قاڵب (stent) و فراوانکردن", blurb: "بۆ تەسکبوونی خواردن ڕۆژ — لەگەڵ ئیندۆسکۆپ هاووتەریب دەکرێت." },
+      ],
+      whenTitle: "کەی حەب بکەیت — و کەی بڕۆیت بۆ داروخانە",
+      when: [
+        "سووتانی تێژ یان گەڕانەوە لە زۆربەی ڕۆژەکاندا سەرەڕای چارەسەری.",
+        "سەختی یان ئاگر لەکاتی دەرگەناندا، یان وەستانی خواردن.",
+        "فتقی پەردەی دیافراگمی ناسراو لە وێنەوە لەگەڵ نیشانەی بەردەوام.",
+        "لەدەستدانی کێش یان کەمی خوێن یان پیسایی ڕەنگ کال لەگەڵ نیشانە سەرەوەکان — هەڵسەنگاندنی خێرا.",
+      ],
+      emergencyNote:
+        "ئاگری دڵ لەگەڵ کەمی هەناسەدان یان خەریک یان بڵاوبوونەوە بۆ باڵ یان ئاژنڵ داروخانەی دڵە تا ئەوەی پێسەند نەکرێت — ئێستا بڕۆ بۆ نزیکترین بەشی داروخانە. ئاگری دڵ مەگۆرە بۆ گەڕانەوەی تێژ پێش پشکنینی دڵ.",
+      journeyTitle: "گەشەی چارەسەریت",
+      journey: [
+        "هەڵسەنگاندنی دڵی یەکەم: ئاگری دڵ بە دروستی ڕێگا دەکرێت پێش هەر قسەیەک دەربارەی گەڕانەوە.",
+        "ئیندۆسکۆپ و تاقیکردنەوە: التنظيرية، وێنە و تاقیکردنەوەی ئەندامی تەنها کە پلان بگۆڕێت.",
+        "پلانی هەنگاوی: ژیان و دەرمان یەکەم؛ نەشتەرگەری کاتێک هەنگاوەکە سەرکەچوو نییە — بە ڕاستەقینەیی لە هەر هەنگاوێکدا ڕوون دەکرێتەوە.",
+      ],
+      recoveryTitle: "چاکبوونەوە و بەدواداچوون",
+      recovery: [
+        "نەشتەرگەری گەڕانەوەی تێژی لاپرۆسکۆپ بە زۆری دوو تا سێ ڕۆژ لە نەخۆشخانە واتا لەگەڵ خواردنی پۆلی؛ و زۆربەی نەخۆشان لە یەک تا دوو هەفتەیەوە بۆ کاری دانیشتوو دەگەڕێنەوە.",
+        "ئاگری توندی نوێ، رشانەوەی دووبارە، تا یان نەبوونی توانای دەرگەنان دوای نەشتەرگەری سەرەوە واتای پەیوەندیکردن بە کلینیکە یان چوون بۆ نزیکترین داروخانە.",
+      ],
+      faqTitle: "پرسیارە باوەکان — سەرەوەی گەشەپێدەر",
+      faqs: [
+        { q: "چۆن بزانم ئاگری دڵم نییە؟", a: "نازانیت — و پەڕەیەکی وەک ئەمەش نازانێت. ئاگری دڵ یەکەم وەک کێشەیەکی دڵ هەڵسەنگاندن دەکرێت، بە تاقیکردنەوەی دڵ. تەنها دوای لابردنی دڵە کە گەڕانەوەی تێژ دیاریکەری کرداری دەبێت." },
+        { q: "ئایا پێویستم بە نەشتەرگەری بۆ گەڕانەوەی تێژە؟", a: "زۆربەی گەڕانەوەی تێژ بە ژیان و دەرمان دەکرێت. نەشتەرگەری بۆ ئەو نەخۆشانەی لە چارەسەری دەرمانی سەرکەچوو نییە یان پێویستیان بە کێشەیەکی ئامرازییە." },
+        { q: "ئایا ئیندۆسکۆپ پێویستە؟", a: "کاتێک نیشانەکان بەردەوامن یان دووبارە دەبن یان ئاماژەکانی ئاگداری گرتن (لەدەستدانی کێش، کەمی خوێن، سەختی دەرگەنان)، التنظيرية ئەو تاقیکردنەوەیەی وەڵام دەدات. هۆکارەکان یەکەم جار ڕوون دەکرێنەوە." },
+        { q: "فتقی پەردەی دیافراگم چییە؟", a: "فراوانبوونی کۆنەی پەردەی دیافراگم کە بەشێکی زەردو بەرز دەچێتە سەرەوە — دەکرێت گەڕانەوەی تێژ یان ئاگر یان نیشانەی دەرگەنان دروست بکات. وردەکان چاودێری دەکرێن؛ گرنگەکان دەکرێت چاک بکرێنەوە." },
+        { q: "ئایا بەردی زەرداو دەکرێت وەک گەڕانەوە حس بکات؟", a: "بەڵێ — ئاگری سەرەوەی سک دوای خواردن، تایبەت خواردنی چەور، دەکرێت لە تورەگەوە بێت. هەڵسەنگاندن دوایان جیا دەکاتەوە پێش دەستپێکردنی چارەسەری." },
+      ],
+      authorityTitle: "نەشتەرگەرەکەت",
+      authority:
+        "د. هەرمان صابر نانەکەلی — پزیشکی گشتی، تەواوی نەشتەرگەری گشتی (2016)، FICS (2021)، FMAS و DMAS (2023)، FGIE (هاوەری ئیندۆسکۆپی سەرەوە و خوارەوەی گەشەپێدەر، 2023)، FLBS (2023). پسپۆڕی سەرەکی لە نەخۆشخانەی تایبەتی CMC، هەولێر.",
+      ctaTitle: "چاوپێکەوتنی سەرەوەی گەشەپێدەر حەب بکە",
+      ctaBody:
+        "شەممە تا چوارشەممە، ٤:٠٠–٧:٣٠ ئێوارە بە کاتی عێراق، نەخۆشخانەی تایبەتی CMC ڕێگای کۆیە، هەولێر. ڕاپۆرتەکانی ئیندۆسکۆپ یان وێنەی پێشوو بهێنە.",
+      whatsappPrefill: "سڵاو دکتۆر هەرمان، دەمەوێت چاوپێکەوتنی سەرەوەی گەشەپێدەر داوا بکەم.",
+      disclaimer:
+        "ئەم پەڕەیە ڕێنمایییە و جێگای چاوپێکەوتن ناکات و دیاریکەر ناساز ناکات. بڕیاری کەسی لە کاتی هەڵسەنگاندندا دەکرێت. لە دۆخی داروخانەییەوە، بڕۆ بۆ نزیکترین بەشی داروخانە.",
+    },
+  },
+
+  // ─────────────────────────── HPB SURGERY ───────────────────────────
+  "hpb-surgery": {
+    schemaName: "Hepatobiliary and Pancreatic Surgery",
+    guides: ["gallbladder", "hpb"],
+    bookService: "hpb",
+    en: {
+      metaTitle: "HPB Surgery in Erbil — Liver, Bile Duct & Pancreas | Dr. Harman Nanekeli",
+      metaDescription:
+        "Liver, bile duct and pancreas surgery in Erbil: gallstones, bile duct obstruction, jaundice, liver cysts and pancreatic disease at CMC Hospital. Multidisciplinary care. Book.",
+      eyebrow: "Specialty",
+      h1: "Liver, Bile Duct & Pancreas (HPB) Surgery in Erbil",
+      lead: "Surgery of the liver, gallbladder, bile ducts and pancreas — gallstones, jaundice, cysts and tumours — assessed and treated within a multidisciplinary plan.",
+      credentialNote: "FICMS-GS · FICS · FMAS · DMAS · FGIE (endoscopy & ERCP pathway) · CMC Private Hospital, Erbil",
+      overviewTitle: "HPB conditions, explained clearly",
+      overview: [
+        "HPB surgery covers the liver (hepatic), bile ducts (biliary) and pancreas. The commonest problems by far are gallstones and their complications — inflammation of the gallbladder, a blocked bile duct, or pancreatitis. Jaundice (yellow eyes or skin) is a sign that always needs prompt, structured assessment.",
+        "Care is organised multidisciplinarily: surgery, endoscopy and imaging plan together. Dr. Harman performs gallbladder and bile-duct surgery open and laparoscopically, and coordinates endoscopic assessment (FGIE) for duct problems — including ERCP-stent pathways where indicated.",
+      ],
+      conditionsTitle: "Conditions assessed & treated",
+      conditionsLead:
+        "The gallbladder and HPB guides carry the full patient detail. Yellow eyes, severe pain with fever, or pale stools = urgent assessment now.",
+      conditions: [
+        { name: "Gallstones & cholecystitis", blurb: "Pain after meals, inflammation, or complications — the classic HPB problem.", guide: "gallbladder" },
+        { name: "Bile duct stones & obstruction", blurb: "A blocked bile duct causes jaundice and infection — it needs urgent decompression.", guide: "hpb" },
+        { name: "Jaundice (yellow eyes/skin)", blurb: "A sign, not a disease — the cause is found step by step, from stones to tumours.", guide: "hpb" },
+        { name: "Liver cysts & benign tumours", blurb: "Many are watched; some need surgery — imaging decides.", guide: "hpb" },
+        { name: "Pancreatitis & pancreatic cysts", blurb: "Acute attacks are emergencies; cysts are assessed with a structured protocol.", guide: "hpb" },
+        { name: "Bile duct injury & strictures", blurb: "Careful assessment and repair planning, often with endoscopic stenting (qalb / دعامة)." },
+      ],
+      proceduresTitle: "Procedures performed",
+      procedures: [
+        { name: "Laparoscopic & open cholecystectomy", blurb: "Gallbladder removal with bile-duct safety as the first principle." },
+        { name: "Bile duct exploration", blurb: "Clearing stones from the bile duct — open or with endoscopic support." },
+        { name: "ERCP & stent (qalb / دعامة)", blurb: "Endoscopic decompression of blocked ducts — coordinated in the same care plan." },
+        { name: "Liver resection (selected)", blurb: "Removal of liver segments for tumours or cysts in multidisciplinary settings." },
+        { name: "Pancreatic surgery (selected)", blurb: "For pancreatic tumours or chronic disease — planned with the whole team." },
+        { name: "Drainage & emergency HPB care", blurb: "Gallbladder infection, duct infection and pancreatitis attacks treated as the emergencies they are." },
+      ],
+      whenTitle: "When to book — and when to go to ER",
+      when: [
+        "Repeated pain after meals in the right upper abdomen.",
+        "Yellow eyes or skin, pale stools, or dark urine.",
+        "Known gallstones with fever, vomiting or continuous pain.",
+        "A liver or pancreatic cyst or mass found on imaging.",
+      ],
+      emergencyNote:
+        "Jaundice with fever and shivering (cholangitis), severe continuous upper abdominal pain, or vomiting that will not stop means the nearest emergency department now — these are time-critical HPB emergencies.",
+      journeyTitle: "Your care journey",
+      journey: [
+        "Assessment & imaging: ultrasound (sonar) first, then CT/MRI and blood tests that map the anatomy and the cause.",
+        "Multidisciplinary planning: surgery, endoscopy and medicine plan the sequence — decompression first when infection is present.",
+        "Treatment & follow-up: keyhole or open surgery, endoscopic steps when needed, and structured follow-up including liver and pancreas checks.",
+      ],
+      recoveryTitle: "Recovery & follow-up",
+      recovery: [
+        "Keyhole gallbladder surgery usually means one night in hospital and a quick return to daily life; bile-duct and liver surgery recoveries vary with the procedure and are planned with you.",
+        "New severe pain, jaundice that deepens, fever, or repeated vomiting after HPB surgery means contact the clinic or go to the nearest emergency department.",
+      ],
+      faqTitle: "HPB — common questions",
+      faqs: [
+        { q: "What does HPB mean?", a: "Hepato-Pancreato-Biliary — surgery of the liver, pancreas and bile ducts. The gallbladder and its ducts are the most common part of this specialty." },
+        { q: "Why do my eyes turn yellow?", a: "Yellowing (jaundice) means bile is not draining normally — from a stone, stricture or mass. It needs prompt tests to find the level and the cause; it is never 'just a stone' without proof." },
+        { q: "What is ERCP?", a: "An endoscopic procedure that opens or drains blocked bile ducts — often with a temporary stent (qalb). It is coordinated with the surgical plan so the sequence is right." },
+        { q: "Can gallstones cause pancreatitis?", a: "Yes — a stone passing down the bile duct can trigger pancreatitis, which is why gallstone pancreatitis is assessed and treated promptly, often with the gallbladder removed in the same admission or soon after." },
+        { q: "Will I need a big operation?", a: "Most HPB patients need only gallbladder surgery. Larger liver or pancreatic operations are reserved for specific conditions — and the plan, size and recovery are explained before consent." },
+      ],
+      authorityTitle: "Your surgeon",
+      authority:
+        "Dr. Harman Saber Nanekeli — MBChB, FICMS-GS (Iraqi Board, 2016), FICS (2021), FMAS & DMAS (2023), FGIE (GI Endoscopy, 2023). Senior Specialist at CMC Private Hospital, Erbil, with hepatobiliary surgical experience and published research.",
+      ctaTitle: "Book an HPB consultation",
+      ctaBody:
+        "Saturday to Wednesday, 16:00–19:30 (Iraq time), CMC Private Hospital, Koya Street, Erbil. Bring previous ultrasound, CT or blood-test results.",
+      whatsappPrefill: "Hello Dr. Harman, I would like to request an HPB (liver/gallbladder) consultation.",
+      disclaimer:
+        "This page is educational and does not replace a personal consultation or establish a diagnosis. Individual decisions are made at assessment. In an emergency, go to the nearest emergency department.",
+    },
+    ar: {
+      metaTitle: "جراحة الكبد والقنوات الصفراوية والبنكرياس في أربيل — د. هرمان نانكيلي",
+      metaDescription:
+        "جراحة الكبد والقنوات الصفراوية والبنكرياس في أربيل: حصوات المرارة، انسداد القناة الصفراوية، اليرقان، كيسات الكبد وأمراض البنكرياس في مستشفى CMC. رعاية متعددة التخصصات. احجز.",
+      eyebrow: "التخصص",
+      h1: "جراحة الكبد والقنوات الصفراوية والبنكرياس في أربيل",
+      lead: "جراحة الكبد والمرارة والقنوات الصفراوية والبنكرياس — حصوات، يرقان، كيسات وأورام — تُقيَّم وتُعالج ضمن خطة متعددة التخصصات.",
+      credentialNote: "البورد العراقي · FICS · FMAS · DMAS · FGIE (مسار التنظير وERCP) · مستشفى CMC الخاص، أربيل",
+      overviewTitle: "أمراض الكبد والقنوات، مشروحة بوضوح",
+      overview: [
+        "تشمل جراحة الكبد والقنوات الصفراوية والبنكرياس (HPB) الكبد والقنوات والبنكرياس. أكثر المشاكل شيوعاً بوضوح هي حصوات المرارة ومضاعفاتها — التهاب المرارة، انسداد القناة الصفراوية، أو التهاب البنكرياس. اليرقان (اصفرار العينين أو الجلد) علامة تستدعي دائماً تقييماً سريعاً ومنظماً.",
+        "الرعاية تُنظَّم بتعدد التخصصات: الجراحة والتنظير والتصوير يخططون معاً. يجرى الدكتور هرمان جراحة المرارة والقنوات مفتوحة وبالتنظيرية، وينسق التقييم التنظيري (FGIE) لمشاكل القنوات — بما فيها مسار ERCP والدعامة عند الاستطاعة.",
+      ],
+      conditionsTitle: "الحالات المقيَّمة والمعالجة",
+      conditionsLead:
+        "دليل المرارة وأمراض HPB يحمل تفاصيل المريض كاملة. اصفرار العينين، ألم شديد مع حمى، أو براز فاتح = تقييم عاجل الآن.",
+      conditions: [
+        { name: "حصوات المرارة والتهابها", blurb: "ألم بعد الأكل، التهاب، أو مضاعفات — مشكلة HPB الكلاسيكية.", guide: "gallbladder" },
+        { name: "حصوات القناة الصفراوية والانسداد", blurb: "انسداد القناة الصفراوية يسبب اليرقان والعدوى — يحتاج تخفيفاً عاجلاً.", guide: "hpb" },
+        { name: "اليرقان", blurb: "علامة لا مرض — السبب يُكتشف خطوة بخطوة، من الحصوات إلى الأورام.", guide: "hpb" },
+        { name: "كيسات الكبد والأورام الحميدة", blurb: "كثير منها يُراقَب؛ وبعضها يحتاج جراحة — التصوير يقرر.", guide: "hpb" },
+        { name: "التهاب البنكرياس والكيسات", blurb: "النوبات الحادة طوارئ؛ والكيسات تُقيَّم ببروتوكول منظم.", guide: "hpb" },
+        { name: "إصابات وتضييق القنوات الصفراوية", blurb: "تقييم دقيق وتخطيط إصلاح، غالباً مع دعامة تنظيرية." },
+      ],
+      proceduresTitle: "الإجراءات",
+      procedures: [
+        { name: "استئصال المرارة بالتنظيرية والمفتوح", blurb: "إزالة المرارة مع سلامة القناة الصفراوية كمبدأ أول." },
+        { name: "استكشاف القناة الصفراوية", blurb: "إخراج الحصوات من القناة — مفتوح أو بدعم تنظيري." },
+        { name: "ERCP والدعامة", blurb: "تخفيف تنظيري للقنوات المسدودة — منسق ضمن خطة الرعاية نفسها." },
+        { name: "استئصال الكبد (حالات مختارة)", blurb: "إزالة مقاطع كبدية للأورام أو الكيسات ضمن فرق متعددة التخصصات." },
+        { name: "جراحة البنكرياس (مختارة)", blurb: "لأورام البنكرياس أو المرض المزمن — تُخطط مع الفريق كله." },
+        { name: "التصريف ورعاية الطوارئ", blurb: "عدوى المرارة وقناة المرارة ونوبات التهاب البنكرياس تُعالج كالطوارئ التي هي عليها." },
+      ],
+      whenTitle: "متى تحجز — ومتى تذهب للطوارئ",
+      when: [
+        "ألم متكرر بعد الأكل في أعلى البطن يميناً.",
+        "اصفرار العينين أو الجلد، براز فاتح، أو بول داكن.",
+        "حصوات مرارة معروفة مع حمى أو تقيؤ أو ألم مستمر.",
+        "كيسة أو كتلة كبد أو بنكرياس مكتشفة بالتصوير.",
+      ],
+      emergencyNote:
+        "اليرقان مع حمى ورعشة (التهاب القنوات)، أو ألم علوي شديد مستمر، أو تقيؤ لا يتوقف يعني أقرب قسم طوارئ الآن — هذه طوارئ HPB حرجة زمنياً.",
+      journeyTitle: "رحلة العلاج",
+      journey: [
+        "التقييم والتصوير: السونار أولاً، ثم الأشعة والتحاليل التي ترسم التشريح والسبب.",
+        "التخطيط متعدد التخصصات: الجراحة والتنظير والطب يخططون التسلسل — التخفيف أولاً عند وجود العدوى.",
+        "العلاج والمتابعة: جراحة بالتنظيرية أو المفتوحة، خطوات تنظيرية عند الحاجة، ومتابعة منظمة تشمل فحوصات الكبد والبنكرياس.",
+      ],
+      recoveryTitle: "التعافي والمتابعة",
+      recovery: [
+        "جراحة المرارة بالتنظيرية تعني عادة ليلة واحدة في المستشفى وعودة سريعة للحياة اليومية؛ وتعافي جراحة القنوات والكبد يختلف حسب الإجراء ويُخطط معك.",
+        "ألم شديد جديد، يرقان يشتد، حمى، أو تقيؤ متكرر بعد جراحة HPB تعني الاتصال بالعيادة أو الذهاب لأقرب طوارئ.",
+      ],
+      faqTitle: "أسئلة شائعة — HPB",
+      faqs: [
+        { q: "ماذا يعني HPB؟", a: "جراحة الكبد والبنكرياس والقنوات الصفراوية. المرارة وقنواتها هي الجزء الأكثر شيوعاً من هذا التخصص." },
+        { q: "لماذا تصفر عيناي؟", a: "الاصفرار (اليرقان) يعني أن العصارة الصفراوية لا تصرّف بشكل طبيعي — بسبب حصوة أو تضييق أو كتلة. يحتاج فحوصات سريعة لإيجاد المستوى والسبب؛ وليس 'حصوة فقط' أبداً دون دليل." },
+        { q: "ما ERCP؟", a: "إجراء تنظيري يفتح أو يصرّف القنوات الصفراوية المسدودة — غالباً مع دعامة مؤقتة. يُنسق مع الخطة الجراحية ليكون التسلسل صحيحاً." },
+        { q: "هل حصوات المرارة تسبب التهاب البنكرياس؟", a: "نعم — حصوة تنزل عبر القناة الصفراوية قد تطلق التهاب البنكرياس، ولذلك يُقيَّم ويعالج حصوى البنكرياس سريعاً، غالباً مع إزالة المرارة في الدخول نفسه أو بعده قليلاً." },
+        { q: "هل سأحتاج عملية كبيرة؟", a: "معظم مرضى HPB يحتاجون فقط جراحة المرارة. عمليات الكبد والبنكرياس الأكبر محجوزة لحالات محددة — والخطة والحجم والتعافي تُشرح قبل الموافقة." },
+      ],
+      authorityTitle: "الجراح الخاص بك",
+      authority:
+        "الدكتور هرمان صابر نانكيلي — بكالوريوس طب وجراحة، البورد العراقي (2016)، FICS (2021)، FMAS و DMAS (2023)، FGIE (تنظير الجهاز الهضمي، 2023). أخصائي أول في مستشفى CMC الخاص، أربيل، بخبرة جراحية كبدية صفراوية وأبحاث منشورة.",
+      ctaTitle: "احجز استشارة HPB",
+      ctaBody:
+        "السبت إلى الأربعاء، 16:00–19:30 بتوقيت العراق، مستشفى CMC الخاص، شارع كويه، أربيل. أحضر نتائج السونار أو الأشعة أو التحاليل السابقة.",
+      whatsappPrefill: "مرحباً دكتور هرمان، أود طلب استشارة في كبد/مرارة (HPB).",
+      disclaimer:
+        "هذه الصفحة للتثقيف ولا تغني عن الاستشارة ولا تُنشئ تشخيصاً. القرار الفردي يُتخذ عند التقييم. في الطوارئ توجه إلى أقرب قسم طوارئ.",
+    },
+    ku: {
+      metaTitle: "نەشتەرگەری جگەر، بۆری زەرداو و پانکریاس لە هەولێر — د. هەرمان نانەکەلی",
+      metaDescription:
+        "نەشتەرگەری جگەر، بۆری زەرداو و پانکریاس لە هەولێر: بەردی زەرداو، گیرانی بۆری زەرداو، زەردبوونی چاو یان پێست، کیسەی جگەر و کێشەکانی پانکریاس لە نەخۆشخانەی CMC. چارەسەری فرە پسپۆڕی. حەب بکە.",
+      eyebrow: "پسپۆڕی",
+      h1: "نەشتەرگەری جگەر، بۆری زەرداو و پانکریاس لە هەولێر",
+      lead: "نەشتەرگەری جگەر، تورەگە، بۆری زەرداو و پانکریاس — بەرد، زەردبوونی چاو یان پێست، کیسە و ورم — لە ناو پلانێکی فرە پسپۆڕیدا هەڵسەنگاندن و چارەسەری دەکرێن.",
+      credentialNote: "تەواوی نەشتەرگەری گشتی · FICS · FMAS · DMAS · FGIE (ڕێگای ئیندۆسکۆپ و ERCP) · نەخۆشخانەی تایبەتی CMC، هەولێر",
+      overviewTitle: "کێشەکانی جگەر و بۆرەکان، بە ڕوونی",
+      overview: [
+        "نەشتەرگەری جگەر، بۆری زەرداو و پانکریاس (HPB) جگەر و بۆرەکان و پانکریاس دەگرێتەوە. باوەکترین کێشەکان بە ڕوونی بەردی زەرداو و لووتکەکانیەتی — هەوکردنی تورەگە، گیرانی بۆری زەرداو، یان هەوکردنی پانکریاس. زەردبوونی چاو یان پێست ئاماژەیەکە کە هەمیشە پێویستی بە هەڵسەنگاندنی خێرا و ڕێکخراوە.",
+        "چارەسەری بە فرە پسپۆڕی ڕێک دەخرێت: نەشتەرگەری، ئیندۆسکۆپ و وێنە پلان دەکەن. د. هەرمان نەشتەرگەری تورەگە و بۆرەکان کراوە و لاپرۆسکۆپ دەکات، و هەڵسەنگاندنی ئیندۆسکۆپی (FGIE) بۆ کێشەکانی بۆر هاووتەریب دەکات — بەتایبەتی ڕێگای ERCP و قاڵب (stent) لە کاتی پێویستدا.",
+      ],
+      conditionsTitle: "کێشەکانی هەڵسەنگاندن و چارەسەری",
+      conditionsLead:
+        "ڕێنمایی تورەگە و HPB وردەکاریی تەواوی نەخۆشی هەیە. زەردبوونی چاو یان پێست، ژانی توند لەگەڵ تا، یان پیسایی ڕەنگ تۆخ = هەڵسەنگاندنی خێرا ئێستا.",
+      conditions: [
+        { name: "بەردی زەرداو و هەوکردنی تورەگە", blurb: "ئاگری دوای خواردن، هەوکردن، یان لووتکەکان — کێشەی کلاسیکی HPB.", guide: "gallbladder" },
+        { name: "بەرد و گیرانی بۆری زەرداو", blurb: "گیرانی بۆری زەرداو زەردبوونی چاو یان پێست و تاکەوتن دروست دەکات — پێویستی بە کارەبەری خێرا هەیە.", guide: "hpb" },
+        { name: "زەردبوونی چاو یان پێست", blurb: "ئاماژەیەکە نەک نەخۆشی — هۆکارەکە هەنگاو بە هەنگاو دەدۆزرێتەوە، لە بەردەوە تا ورم.", guide: "hpb" },
+        { name: "کیسەی جگەر و ورمی سووک", blurb: "زۆربەیان چاودێری دەکرێن؛ هەندێک پێویستیان بە نەشتەرگەرییە — وێنە دەکات بڕیار.", guide: "hpb" },
+        { name: "هەوکردنی پانکریاس و کیسەکان", blurb: "هەڕەشەکانی توند داروخانەن؛ کیسەکان بە پرۆتۆکۆلێکی ڕێکخراو هەڵسەنگاندن دەکرێن.", guide: "hpb" },
+        { name: "زیان و تەسکبوونی بۆری زەرداو", blurb: "هەڵسەنگاندنی ورد و پلانی چاککردنەوە، زۆرجار لەگەڵ قاڵب (stent)ی ئیندۆسکۆپی." },
+      ],
+      proceduresTitle: "نەشتەرگەرییەکان",
+      procedures: [
+        { name: "دەرخستنی تورەگە لاپرۆسکۆپ و کراوە", blurb: "لابردنی تورەگە لەگەڵ پاراستنی بۆری زەرداو وەک بنەمای یەکەم." },
+        { name: "گەڕانەوەی بۆری زەرداو", blurb: "بەرکردنەوەی بەرد لە بۆری زەرداوەوە — کراوە یان بە پشتگیری ئیندۆسکۆپ." },
+        { name: "ERCP و قاڵب (stent)", blurb: "کارەبەری ئیندۆسکۆپی بۆ بۆرە گیراوەکان — لە ناو هەمان پلانی چارەسەریدا هاووتەریب دەکرێت." },
+        { name: "لەشبردنی جگەر (دیاریکراو)", blurb: "لابردنی بەشەکانی جگەر بۆ ورم یان کیسە لە ناو تیمی فرە پسپۆڕیدا." },
+        { name: "نەشتەرگەری پانکریاس (دیاریکراو)", blurb: "بۆ ورمی پانکریاس یان نەخۆشیی مەزناو — لەگەڵ تیمەکەی تەواو دەپلەندرێت." },
+        { name: "دەرچوونی شلە و چارەسەری داروخانەیی", blurb: "تادانی تورەگە و بۆر و هەڕەشەکانی هەوکردنی پانکریاس وەک ئەو داروخانەیانە دەچارەسەرێت." },
+      ],
+      whenTitle: "کەی حەب بکەیت — و کەی بڕۆیت بۆ داروخانە",
+      when: [
+        "ئاگری دووبارە دوای خواردن لە سەرەوەی سکی ڕاست.",
+        "زەردبوونی چاو یان پێست، پیسایی ڕەنگ تۆخ، یان میزی تاریک.",
+        "بەردی زەرداوی ناسراو لەگەڵ تا یان رشانەوە یان ژانی بەردەوام.",
+        "کیسە یان کڵکی جگەر یان پانکریاس کە لە وێنەوە دۆزرایەتەوە.",
+      ],
+      emergencyNote:
+        "زەردبوونی چاو یان پێست لەگەڵ تا و لەرزین (تادانی بۆرەکان)، یان ئاگری توندی سەرەوەی بەردەوام، یان رشانەوەی ناوازە واتای نزیکترین بەشی داروخانە ئێستایە — ئەمانە داروخانەی HPB ـن کە کاتیان تێدەچێت.",
+      journeyTitle: "گەشەی چارەسەریت",
+      journey: [
+        "هەڵسەنگاندن و وێنە: سۆنار یەکەم، پاشان CT/MRI و تاقیکردنەوەکانی خوێن کە ئەناتۆمی و هۆکار دەپێشکەش دەکەن.",
+        "پلانی فرە پسپۆڕی: نەشتەرگەری، ئیندۆسکۆپ و پزیشکی ڕیز دەکەن — کارەبەری یەکەم کاتێک تادان هەبێت.",
+        "چارەسەری و بەدواداچوون: نەشتەرگەری کلیلچی یان کراوە، هەنگاوەکانی ئیندۆسکۆپ لە کاتی پێویستدا، و بەدواداچوونی ڕێکخراو لەگەڵ پشکنینی جگەر و پانکریاس.",
+      ],
+      recoveryTitle: "چاکبوونەوە و بەدواداچوون",
+      recovery: [
+        "نەشتەرگەری تورەگەی کلیلچی بە زۆری شەویەک لە نەخۆشخانە و گەڕانەوەی خێرا بۆ ژیانی ڕۆژانە واتا؛ چاکبوونەوەی نەشتەرگەری بۆر و جگەر بەپێی نەشتەرگەرییەکە جیاوازە و لەگەڵت دەپلەندرێت.",
+        "ئاگری توندی نوێ، زەردبوونی چاو یان پێستی زیاتر، تا، یان رشانەوەی دووبارە دوای نەشتەرگەری HPB واتای پەیوەندیکردن بە کلینیکە یان چوون بۆ نزیکترین داروخانە.",
+      ],
+      faqTitle: "پرسیارە باوەکان — HPB",
+      faqs: [
+        { q: "HPB چی واتا دەکات؟", a: "نەشتەرگەری جگەر، پانکریاس و بۆری زەرداو. تورەگە و بۆرەکانی باوەکترین بەشی ئەم پسپۆڕییەن." },
+        { q: "بۆ چی چاکەکانم دەبنە زەرد؟", a: "زەردبوون (زەردبوونی چاو یان پێست) واتای ئەوەی زەرد بە ئاسایی نادەچێت — لە بەرد، تەسکبوون یان کڵکەوە. پێویستی بە تاقیکردنەوەی خێرا هەیە بۆ دۆزینەوەی ئاست و هۆکار؛ هەرگیز 'تەنها بەرد' نییە بەبێ بەڵگە." },
+        { q: "ERCP چییە؟", a: "نەشتەرگەرییەکی ئیندۆسکۆپی کە بۆری زەرداوی گیراو دەکاتەوە یان دەیکاتە خوارەوە — زۆرجار لەگەڵ قاڵب (stent)ی کاتی. لەگەڵ پلانی نەشتەرگەری هاووتەریب دەکرێت." },
+        { q: "ئایا بەردی زەرداو دەکرێت هەوکردنی پانکریاس دروست بکات؟", a: "بەڵێ — بەردێک کە لە بۆری زەرداوەوە دادەنیشێت دەکرێت هەوکردنی پانکریاس دەستپێکات، بۆیە بەردی پانکریاس بە خێرایی هەڵسەنگاندن و چارەسەری دەکرێت، زۆرجار لەگەڵ لابردنی تورەگە لە هەمان چوونەژوورەوەدا." },
+        { q: "ئایا پێویستم بە نەشتەرگەرییەکی گەورەیە؟", a: "زۆربەی نەخۆشانی HPB تەنها پێویستیان بە نەشتەرگەری تورەگەیە. نەشتەرگەریی گەورەی جگەر و پانکریاس تەنها بۆ دۆخە دیاریکراوەکان — و پلان، قەبارە و چاکبوونەوە پێش ڕازیبوون ڕوون دەکرێنەوە." },
+      ],
+      authorityTitle: "نەشتەرگەرەکەت",
+      authority:
+        "د. هەرمان صابر نانەکەلی — پزیشکی گشتی، تەواوی نەشتەرگەری گشتی (2016)، FICS (2021)، FMAS و DMAS (2023)، FGIE (ئیندۆسکۆپی گەشەپێدەر، 2023). پسپۆڕی سەرەکی لە نەخۆشخانەی تایبەتی CMC، هەولێر، لەگەڵ ئەزموونی نەشتەرگەری جگەر و بۆر و لێکۆڵینەوەی بڵاوکراوە.",
+      ctaTitle: "چاوپێکەوتنی HPB حەب بکە",
+      ctaBody:
+        "شەممە تا چوارشەممە، ٤:٠٠–٧:٣٠ ئێوارە بە کاتی عێراق، نەخۆشخانەی تایبەتی CMC ڕێگای کۆیە، هەولێر. ئەنجامەکانی سۆنار، CT یان تاقیکردنەوەی خوێنی پێشوو بهێنە.",
+      whatsappPrefill: "سڵاو دکتۆر هەرمان، دەمەوێت چاوپێکەوتنی جگەر/تورەگە (HPB) داوا بکەم.",
+      disclaimer:
+        "ئەم پەڕەیە ڕێنمایییە و جێگای چاوپێکەوتن ناکات و دیاریکەر ناساز ناکات. بڕیاری کەسی لە کاتی هەڵسەنگاندندا دەکرێت. لە دۆخی داروخانەییەوە، بڕۆ بۆ نزیکترین بەشی داروخانە.",
+    },
+  },
+
+  // ─────────────────────────── ONCOSURGERY ───────────────────────────
+  oncosurgery: {
+    schemaName: "Surgical Oncology",
+    guides: ["breast", "thyroid", "colorectal"],
+    bookService: null,
+    en: {
+      metaTitle: "Surgical Oncology in Erbil — Cancer Surgery & Second Opinion | Dr. Harman",
+      metaDescription:
+        "Cancer surgery in Erbil: breast, colorectal, thyroid and soft-tissue cancers — multidisciplinary, evidence-based, with second-opinion consultations at CMC Hospital. FICMS-GS, FICS. Book.",
+      eyebrow: "Specialty",
+      h1: "Surgical Oncology (Cancer Surgery) in Erbil",
+      lead: "Cancer surgery planned inside multidisciplinary care — clear diagnosis, honest staging, and an operation only where it changes the outcome.",
+      credentialNote: "FICMS-GS · FICS · published research · multidisciplinary approach · CMC Private Hospital, Erbil",
+      overviewTitle: "Cancer surgery, done in order",
+      overview: [
+        "Surgical oncology is the part of cancer treatment that operates — removing tumours, taking biopsies, and restoring function. But surgery never comes first in the conversation: diagnosis first (usually biopsy — خزعة / بایۆپسی), then staging, then a multidisciplinary plan where surgery is one of several tools alongside oncology and other specialties.",
+        "Dr. Harman operates on breast, colorectal, thyroid, skin and soft-tissue cancers with an evidence-based, detail-focused practice and published research behind it. If you have received a cancer diagnosis or a suspicious report elsewhere, a second-opinion consultation brings clarity — bring every document and image you have.",
+      ],
+      conditionsTitle: "Cancers assessed & treated surgically",
+      conditionsLead:
+        "A diagnosis is never made from a report page — each condition's guide has the assessment pathway. Biopsy-proven diagnosis precedes every operation.",
+      conditions: [
+        { name: "Breast cancer", blurb: "Triple assessment, breast-conserving surgery, mastectomy and axillary procedures.", guide: "breast" },
+        { name: "Colorectal cancer", blurb: "Bowel cancer surgery with staging support and stoma (چەندە) planning when needed.", guide: "colorectal" },
+        { name: "Thyroid cancer", blurb: "Thyroidectomy with nerve and calcium protection — planned on FNA/Bethesda evidence.", guide: "thyroid" },
+        { name: "Skin & soft-tissue cancers", blurb: "Excision with clear margins and histology, for melanoma and other skin tumours.", guide: "skin" },
+        { name: "Gallbladder & bile duct tumours", blurb: "HPB cancers assessed with imaging and multidisciplinary planning.", guide: "hpb" },
+        { name: "Lymph-node disease", blurb: "Biopsy and directed clearance within the cancer plan." },
+      ],
+      proceduresTitle: "Surgical procedures",
+      procedures: [
+        { name: "Diagnostic biopsy", blurb: "FNA, core or excisional biopsy (خزعة / بایۆپسی) — the step that turns worry into a plan." },
+        { name: "Curative cancer resection", blurb: "Removing the tumour with appropriate margins and lymph-node assessment." },
+        { name: "Breast-conserving surgery & mastectomy", blurb: "The full spectrum, with reconstruction options discussed honestly." },
+        { name: "Bowel resection & stoma planning", blurb: "Cancer removal with temporary or permanent stoma (چەندە) prepared for in advance." },
+        { name: "Second-opinion surgical review", blurb: "Independent review of your diagnosis, staging and proposed plan — before you commit." },
+        { name: "Palliative & supportive procedures", blurb: "Where cure is not the goal, surgery can still relieve symptoms meaningfully." },
+      ],
+      whenTitle: "When to book a surgical oncology consultation",
+      when: [
+        "A biopsy or report showing cancer or pre-cancer.",
+        "A suspicious lump, mole or imaging finding awaiting review.",
+        "A proposed cancer operation you want explained independently.",
+        "Post-cancer follow-up with a new or changing finding.",
+      ],
+      emergencyNote:
+        "This is planned care. Acute emergencies — severe bleeding, bowel obstruction, breathing difficulty — mean the nearest emergency department now.",
+      journeyTitle: "Your care journey",
+      journey: [
+        "Diagnosis & staging: pathology reviewed, imaging completed, the exact disease defined — no operation before this.",
+        "Multidisciplinary planning: surgery, oncology and the relevant specialties agree the sequence — surgery first, or after treatment, or not at all.",
+        "Surgery & recovery: the operation agreed with you, with clear expectations, and follow-up mapped from day one.",
+      ],
+      recoveryTitle: "Recovery & follow-up",
+      recovery: [
+        "Recovery varies with the operation — from day-case lumpectomy to major resections. What your specific recovery looks like is discussed before consent, in plain language.",
+        "Cancer follow-up is structured: wound checks, pathology results explained, and a surveillance plan. New lumps, weight loss or persistent symptoms between visits mean contact the clinic promptly.",
+      ],
+      faqTitle: "Surgical oncology — common questions",
+      faqs: [
+        { q: "Does a cancer diagnosis mean immediate surgery?", a: "Not always. The sequence depends on the cancer type and stage — some operations come first, some after medical treatment, and some cancers are not operated at all. The multidisciplinary plan decides." },
+        { q: "Can you tell me what my report means?", a: "Yes — interpreting pathology and imaging reports in plain language is a core part of a second-opinion consultation. Bring the originals; the diagnosis itself is re-verified, never assumed from a line in a report." },
+        { q: "What should I ask before cancer surgery?", a: "What is the goal of this operation (cure vs relief)? What are the alternatives? What will the recovery and follow-up involve? What happens if I wait? A good team answers all of these before consent." },
+        { q: "Will I need chemotherapy too?", a: "Many cancers need combined treatment. Whether chemotherapy, radiotherapy or targeted treatment joins your plan is decided by the multidisciplinary team — surgery is one part of the whole." },
+        { q: "Is a second opinion worth it?", a: "For cancer decisions, an independent review is normal, encouraged, and often reassuring — whether it confirms the plan or changes it. Bring all documents and images." },
+      ],
+      authorityTitle: "Your surgeon",
+      authority:
+        "Dr. Harman Saber Nanekeli — MBChB, FICMS-GS (Iraqi Board in General Surgery, 2016), FICS (2021), FMAS, DMAS, FGIE, FLBS. Senior Specialist at CMC Private Hospital, Erbil, with oncosurgical experience and peer-reviewed published research (DOI 10.67440/ahj.vi.3786 · 10.67440/ahj.vi.2664).",
+      ctaTitle: "Book a surgical oncology consultation",
+      ctaBody:
+        "Saturday to Wednesday, 16:00–19:30 (Iraq time), CMC Private Hospital, Koya Street, Erbil. Bring every report, biopsy result and scan you have.",
+      whatsappPrefill: "Hello Dr. Harman, I would like to request a surgical oncology / second-opinion consultation.",
+      disclaimer:
+        "This page is educational and does not replace a personal consultation or establish a diagnosis. Individual decisions are made at assessment. In an emergency, go to the nearest emergency department.",
+    },
+    ar: {
+      metaTitle: "الجراحة الأورامية في أربيل — جراحة السرطان والرأي الثاني | د. هرمان",
+      metaDescription:
+        "جراحة السرطان في أربيل: سرطان الثدي والقولون والدرقية والجلد — متعددة التخصصات قائمة على الأدلة، مع استشارات الرأي الثاني في مستشفى CMC. البورد العراقي، FICS. احجز.",
+      eyebrow: "التخصص",
+      h1: "الجراحة الأورامية (جراحة السرطان) في أربيل",
+      lead: "جراحة السرطان تُخطط داخل رعاية متعددة التخصصات — تشخيص واضح، وتدرج صادق، وعملية فقط حيث تغيّر النتيجة.",
+      credentialNote: "البورد العراقي · FICS · أبحاث منشورة · نهج متعدد التخصصات · مستشفى CMC الخاص، أربيل",
+      overviewTitle: "جراحة السرطان، بالترتيب",
+      overview: [
+        "الجراحة الأورامية هي الجزء العامل من علاج السرطان — إزالة الأورام، أخذ الخزعات (خزعة)، واستعادة الوظيفة. لكن الجراحة لا تأتي أولاً في الحديث: التشخيص أولاً (عادة خزعة)، ثم التدرج، ثم خطة متعددة التخصصات حيث الجراحة أحد عدة أدوات إلى جانب الأورام والتخصصات الأخرى.",
+        "يجري الدكتور هرمان عمليات سرطان الثدي والقولون والدرقية والجلد والأنسجة الرخوة بممارسة قائمة على الأدلة ومركزة على التفاصيل مع أبحاث منشورة خلفها. إذا كنت قد تلقيت تشخيص سرطان أو تقريراً مشبوهاً في مكان آخر، فاستشارة الرأي الثاني تجلّي الصورة — أحضر كل مستند وصورة لديك.",
+      ],
+      conditionsTitle: "السرطانات المقيَّمة والمعالجة جراحياً",
+      conditionsLead:
+        "لا يُنشأ تشخيص من صفحة تقرير — دليل كل حالة يحوي مسار التقييم. التشخيص المثبت بالخزعة يسبق كل عملية.",
+      conditions: [
+        { name: "سرطان الثدي", blurb: "تقييم ثلاثي، جراحة حفظ الثدي، الاستئصال والإجراءات الإبطية.", guide: "breast" },
+        { name: "سرطان القولون والمستقيم", blurb: "جراحة سرطان الأمعاء مع دعم التدرج وتخطيط القولون (الچەندە) عند الحاجة.", guide: "colorectal" },
+        { name: "سرطان الغدة الدرقية", blurb: "استئصال الغدة مع حماية العصب والكالسيوم — يُخطط على أدلة الخزعة/بيثيسدا.", guide: "thyroid" },
+        { name: "سرطانات الجلد والأنسجة الرخوة", blurb: "استئصال بهوامش واضحة وتحليل نسيجي، للميلانوما وأورام الجلد الأخرى.", guide: "skin" },
+        { name: "أورام المرارة والقنوات الصفراوية", blurb: "سرطانات HPB تُقيَّم بالتصوير والتخطيط متعدد التخصصات.", guide: "hpb" },
+        { name: "أمراض العقد الليمفاوية", blurb: "خزعة وإزالة موجهة ضمن خطة السرطان." },
+      ],
+      proceduresTitle: "الإجراءات الجراحية",
+      procedures: [
+        { name: "خزعة تشخيصية", blurb: "خزعة دقيقة أو نسيجية أو استئصالية — الخطوة التي تحوّل القلق إلى خطة." },
+        { name: "استئصال السرطان الشافي", blurb: "إزالة الورم بهوامش مناسبة وتقييم العقد الليمفاوية." },
+        { name: "جراحة حفظ الثدي والاستئصال", blurb: "الطيف الكامل، مع مناقشة خيارات إعادة البناء بصدق." },
+        { name: "استئصال الأمعاء وتخطيط القولون", blurb: "إزالة السرطان مع الاستعداد المسبق للقولون المؤقت أو الدائم." },
+        { name: "مراجعة الرأي الثاني", blurb: "مراجعة مستقلة لتشخيصك وتدرجك والخطة المقترحة — قبل أن تلتزم." },
+        { name: "الإجراءات المسكّنة والداعمة", blurb: "عندما لا يكون الشفاء الهدف، يمكن للجراحة أن تخفف الأعراض بشكل مفيد." },
+      ],
+      whenTitle: "متى تحجز استشارة جراحة أورام",
+      when: [
+        "خزعة أو تقرير يظهر سرطاناً أو ما قبل السرطان.",
+        "كتلة أو شامة أو نتيجة تصوير مشبوهة بانتظار المراجعة.",
+        "عملية سرطان مقترحة تريد شرحها بشكل مستقل.",
+        "متابعة ما بعد السرطان مع نتيجة جديدة أو متغيرة.",
+      ],
+      emergencyNote:
+        "هذه رعاية مخططة. الطوارئ الحادة — نزيف شديد، انسداد أمعاء، ضيق تنفس — تعني أقرب قسم طوارئ الآن.",
+      journeyTitle: "رحلة العلاج",
+      journey: [
+        "التشخيص والتدرج: مراجعة النسيج، استكمال التصوير، تعريف المرض بدقة — لا عملية قبل هذا.",
+        "التخطيط متعدد التخصصات: الجراحة والأورام والتخصصات ذات الصلة تتفق على التسلسل — الجراحة أولاً، أو بعد العلاج، أو أبداً.",
+        "الجراحة والتعافي: العملية المتفق عليها معك، بتوقعات واضحة، وخطة متابعة من اليوم الأول.",
+      ],
+      recoveryTitle: "التعافي والمتابعة",
+      recovery: [
+        "يختلف التعافي حسب العملية — من استئصال صغير في اليوم نفسه إلى الاستئصالات الكبرى. يُناقش شكل تعافيك المحدد قبل الموافقة، بلغة بسيطة.",
+        "متابعة السرطان منظمة: فحوصات الجرح، شرح نتائج النسيج، وخطة مراقبة. كتل جديدة أو فقدان وزن أو أعراض مستمرة بين الزيارات تعني الاتصال بالعيادة عاجلاً.",
+      ],
+      faqTitle: "أسئلة شائعة — الجراحة الأورامية",
+      faqs: [
+        { q: "هل تشخيص السرطان يعني جراحة فورية؟", a: "ليس دائماً. التسلسل يعتمد على نوع السرطان ومرحلته — بعض العمليات أولاً، وبعضها بعد العلاج الدوائي، وبعض السرطانات لا تُجرى لها عملية أبداً. الخطة متعددة التخصصات هي ما تقرر." },
+        { q: "هل يمكنك شرح تقريري؟", a: "نعم — تفسير تقارير النسيج والتصوير بلغة بسيطة جزء أساسي من استشارة الرأي الثاني. أحضر الأصول؛ التشخيص نفسه يُعاد التحقق منه ولا يُفترق أبداً من سطر في تقرير." },
+        { q: "ماذا أسأل قبل جراحة السرطان؟", a: "ما هدف هذه العملية (الشفاء أم التسكين)؟ ما البدائل؟ ماذا يشمل التعافي والمتابعة؟ ماذا يحدث إذا انتظرت؟ فريق جيد يجيب عن كل هذه قبل الموافقة." },
+        { q: "هل سأحتاج كيماوي أيضاً؟", a: "كثير من السرطانات تحتاج علاجاً مركباً. ما إذا كان الكيماوي أو الإشعاعي أو العلاج الموجه ينضم لخطتك يقرره الفريق متعدد التخصصات — الجراحة جزء من الكل." },
+        { q: "هل الرأي الثاني يستحق؟", a: "لقرارات السرطان، المراجعة المستقلة طبيعية ومشجَعة وغالباً مطمئنة — سواء أكدت الخطة أو غيّرتها. أحضر كل المستندات والصور." },
+      ],
+      authorityTitle: "الجراح الخاص بك",
+      authority:
+        "الدكتور هرمان صابر نانكيلي — بكالوريوس طب وجراحة، البورد العراقي في الجراحة العامة (2016)، FICS (2021)، FMAS، DMAS، FGIE، FLBS. أخصائي أول في مستشفى CMC الخاص، أربيل، بخبرة جراحية أورامية وأبحاث محكّمة منشورة (DOI 10.67440/ahj.vi.3786 · 10.67440/ahj.vi.2664).",
+      ctaTitle: "احجز استشارة جراحة أورام",
+      ctaBody:
+        "السبت إلى الأربعاء، 16:00–19:30 بتوقيت العراق، مستشفى CMC الخاص، شارع كويه، أربيل. أحضر كل تقرير ونتيجة خزعة وصورة لديك.",
+      whatsappPrefill: "مرحباً دكتور هرمان، أود طلب استشارة جراحة أورام / رأي ثانٍ.",
+      disclaimer:
+        "هذه الصفحة للتثقيف ولا تغني عن الاستشارة ولا تُنشئ تشخيصاً. القرار الفردي يُتخذ عند التقييم. في الطوارئ توجه إلى أقرب قسم طوارئ.",
+    },
+    ku: {
+      metaTitle: "نەشتەرگەری شێرپەنجە لە هەولێر — نەشتەرگەری شێرپەنجە و لێکۆڵینەوەی دووەم | د. هەرمان",
+      metaDescription:
+        "نەشتەرگەری شێرپەنجە لە هەولێر: شێرپەنجەی مەمک، کۆم، قاپی زەوی و پێست — فرە پسپۆڕی و بنەمای بەڵگە، لەگەڵ چاوپێکەوتنی لێکۆڵینەوەی دووەم لە نەخۆشخانەی CMC. تەواوی نەشتەرگەری گشتی، FICS. حەب بکە.",
+      eyebrow: "پسپۆڕی",
+      h1: "نەشتەرگەری شێرپەنجە لە هەولێر",
+      lead: "نەشتەرگەری شێرپەنجە لە ناو چارەسەریی فرە پسپۆڕیدا دەپلەندرێت — دیاریکردنی ڕوون، پۆلەبندیی ڕاستەقینە، و نەشتەرگەری تەنها کە ئەنجام بگۆڕێت.",
+      credentialNote: "تەواوی نەشتەرگەری گشتی · FICS · لێکۆڵینەوەی بڵاوکراوە · ڕێگای فرە پسپۆڕی · نەخۆشخانەی تایبەتی CMC، هەولێر",
+      overviewTitle: "نەشتەرگەری شێرپەنجە، بە ڕیز",
+      overview: [
+        "نەشتەرگەری شێرپەنجە ئەو بەشەی چارەسەری شێرپەنجەیە کە نەشتەرگەری دەکات — لابردنی ورم، وەرگرتنی بایۆپسی، و گەڕاندنەوەی ئەندامی. بەڵام نەشتەرگەری یەکەم نییە لە قسەکەدا: یەکەم دیاریکردن (بە زۆری بایۆپسی)، پاشان پۆلەبندی، پاشان پلانێکی فرە پسپۆڕی کە نەشتەرگەری یەکێکە لە چەند ئامرازێکی تر لە تێکەڵەی پسپۆڕی شێرپەنجە.",
+        "د. هەرمان نەشتەرگەری شێرپەنجەی مەمک، کۆم، قاپی زەوی، پێست و بافتی نەرم دەکات بە ڕەفتارێکی بنەمای بەڵگە و وردەکاری لەگەڵ لێکۆڵینەوەی پێداچوونەوەکراوی بڵاوکراوە. ئەگەر دیاریکردنی شێرپەنجەت وەرگرتووە یان ڕاپۆرتێکی گومان لای تر، چاوپێکەوتنی لێکۆڵینەوەی دووەم ڕوونی دەکاتەوە — هەموو بەڵگەنامە و وێنەت بهێنە.",
+      ],
+      conditionsTitle: "شێرپەنجەکانی هەڵسەنگاندن و نەشتەرگەری",
+      conditionsLead:
+        "هەرگیز دیاریکەر لە پەڕەیەکی ڕاپۆرت نابێت — ڕێنمایی هەر کێشەیەک ڕێگای هەڵسەنگاندنی هەیە. دیاریکردنی سەلمراوە بە بایۆپسی پێش هەر نەشتەرگەرییەک.",
+      conditions: [
+        { name: "شێرپەنجەی مەمک", blurb: "هەڵسەنگاندنی سێیەم، نەشتەرگەری پاراستنی مەمک، دەرخستن و نەشتەرگەرییەکانی بەرەکەچک.", guide: "breast" },
+        { name: "شێرپەنجەی کۆم و رێکە", blurb: "نەشتەرگەری شێرپەنجەی ئەستەر لەگەڵ پشتگیری پۆلەبندی و پلانی چەندە لە کاتی پێویستدا.", guide: "colorectal" },
+        { name: "شێرپەنجەی قاپی زەوی", blurb: "دەرخستنی قاپی زەوی لەگەڵ پاراستنی ڕگە و کالسیۆم — لەسەر بنەمای بەڵگەی FNA/بیثیسدا دەپلەندرێت.", guide: "thyroid" },
+        { name: "شێرپەنجەی پێست و بافتی نەرم", blurb: "لابردن بە لێواری ڕوون و تاقیکردنەوەی نەشتەرگەری، بۆ مێلانۆما و ورمەکانی تری پێست.", guide: "skin" },
+        { name: "ورمی تورەگە و بۆری زەرداو", blurb: "شێرپەنجەی HPB بە وێنە و پلانی فرە پسپۆڕی هەڵسەنگاندن دەکرێت.", guide: "hpb" },
+        { name: "نەخۆشیی گەڵاهای خوێن", blurb: "بایۆپسی و لابردنی ڕێکخراو لە ناو پلانی شێرپەنجەدا." },
+      ],
+      proceduresTitle: "نەشتەرگەرییەکان",
+      procedures: [
+        { name: "بایۆپسی دیاریکەر", blurb: "بایۆپسی ورد یان نەشتەرگەری یان لابردنی — ئەو هەنگاوەی نیگەرانی دەگۆڕێت بۆ پلان." },
+        { name: "لابردنی شێرپەنجەی شیفابەخش", blurb: "لابردنی ورمەکە لەگەڵ لێواری گونجاو و هەڵسەنگاندنی گەڵاهای خوێن." },
+        { name: "نەشتەرگەری پاراستنی مەمک و دەرخستن", blurb: "تەواوی زنجیرە، لەگەڵ گفتوگۆی ڕاستەقینە دەربارەی هەلبژاردنی ڕیشکردنەوە." },
+        { name: "لابردنی ئەستەر و پلانی چەندە", blurb: "لابردنی شێرپەنجە لەگەڵ ئامادەکاری پێشووی چەندەی کاتی یان بەردەوام." },
+        { name: "پێداچوونەوەی لێکۆڵینەوەی دووەم", blurb: "پێداچوونەوەی سەربەخۆی دیاریکردن، پۆلەبندی و پلانی پێشنیارکراو — پێش ئەوەی بڵێت بەڵێ." },
+        { name: "نەشتەرگەرییەکانی ئارامکەر و پشتگیر", blurb: "کاتێک شیفابەخش نیشانە نییە، نەشتەرگەری هێشتا دەتوانێت نیشانەکان بە شێوەیەکی سوودمەند کەم بکاتەوە." },
+      ],
+      whenTitle: "کەی چاوپێکەوتنی نەشتەرگەری شێرپەنجە حەب بکەیت",
+      when: [
+        "بایۆپسی یان ڕاپۆرتێک کە شێرپەنجە یان پێش-شێرپەنجە نیشان دەدات.",
+        "کڵک یان خاڵێکی گومان یان ئەنجامی وێنە چاوەڕێی پێداچوونەوەیە.",
+        "نەشتەرگەرییەکی شێرپەنجە پێشنیارکراو کە دەتەوێت بە سەربەخۆیی ڕوون بکرێتەوە.",
+        "بەدواداچوونی دوای شێرپەنجە لەگەڵ دۆزینەوەیەکی نوێ یان گۆڕاو.",
+      ],
+      emergencyNote:
+        "ئەمە چارەسەریی پلانکراوە. داروخانەیەکانی توند — خوێنھەنانی زۆر، گیرانی ئەستەر، ئاستەنگی هەناسەدان — واتای نزیکترین بەشی داروخانە ئێستایە.",
+      journeyTitle: "گەشەی چارەسەریت",
+      journey: [
+        "دیاریکردن و پۆلەبندی: پێداچوونەوەی نەشتەرگەری، تەواوکردنی وێنە، دیاریکردنی نەخۆشییەکە بە وردی — هیچ نەشتەرگەرییەک پێش ئەمە نییە.",
+        "پلانی فرە پسپۆڕی: نەشتەرگەری، پسپۆڕی شێرپەنجە و پسپۆڕییە پەیوەندیدارەکان ڕیز هەڵدەبژێن — نەشتەرگەری یەکەم، یان دوای چارەسەری، یان هەرگیز.",
+        "نەشتەرگەری و چاکبوونەوە: نەشتەرگەرییەکە لەگەڵت ڕازی دەکرێت، لەگەڵ چاوەڕوانیی ڕوون، و پلانی بەدواداچوون لە ڕۆژی یەکەمەوە.",
+      ],
+      recoveryTitle: "چاکبوونەوە و بەدواداچوون",
+      recovery: [
+        "چاکبوونەوە جیاوازە بەپێی نەشتەرگەرییەکە — لە لابردنی وردی هەمان ڕۆژ تا نەشتەرگەرییە گەورەکان. چاکبوونەوەی تایبەتت پێش ڕازیبوون ڕوون دەکرێتەوە.",
+        "بەدواداچوونی شێرپەنجە ڕێکخراوە: پشکنینی برین، ڕوونکردنەوەی ئەنجامی نەشتەرگەری، و پلانی چاودێری. کڵکی نوێ، لەدەستدانی کێش یان نیشانەی بەردەوام لە نێوان سەردانەکاندا واتای پەیوەندیکردنی خێرا بە کلینیکە.",
+      ],
+      faqTitle: "پرسیارە باوەکان — نەشتەرگەری شێرپەنجە",
+      faqs: [
+        { q: "ئایا دیاریکردنی شێرپەنجە واتای نەشتەرگەریی خێرا دەکات؟", a: "نەک هەمیشە. ڕیز پشت بە جۆر و پلەی شێرپەنجەکەوەیە — هەندێک نەشتەرگەری یەکەم، هەندێک دوای چارەسەری دەرمانی، و هەندێک شێرپەنجە هەرگیز نەشتەرگەری ناکرێت. پلانی فرە پسپۆڕی دەکات بڕیار." },
+        { q: "ئایا دەتوانیت ڕاپۆرتەکەم ڕوون بکەیتەوە؟", a: "بەڵێ — وەرگێڕانی ڕاپۆرتی نەشتەرگەری و وێنە بە زمانی سادە بەشێکی سەرەکیی چاوپێکەوتنی لێکۆڵینەوەی دووەمە. ڕەسەنەکان بهێنە؛ دیاریکردنەکە خۆی دووبارە دەپێداچوونەوە دەکرێت." },
+        { q: "چی بپرسم پێش نەشتەرگەری شێرپەنجە؟", a: "ئامانجی ئەم نەشتەرگەرییە چییە (شیفابەخش یان ئارامکەر)؟ هەلبژاردنەکان چین؟ چاکبوونەوە و بەدواداچوون چی دەگرێنەوە؟ چی دەبێت ئەگەر چاوەڕێ بکەم؟ تیمێکی باش پێش ڕازیبوون وەڵامی هەمووی دەدات." },
+        { q: "ئایا کیمۆش لێم دەکرێت؟", a: "زۆر شێرپەنجە چارەسەریی تێکەڵ دەوێت. ئایا کیمۆ یان تیشک یان چارەسەری ئامانجکراو لە پلانەکەت دەکەوێتە ژوورەوە تیمی فرە پسپۆڕی دەیکات بڕیار — نەشتەرگەری بەشێکە لە تەواو." },
+        { q: "ئایا لێکۆڵینەوەی دووەم دەکاتە سەر؟", a: "بۆ بڕیارەکانی شێرپەنجە، پێداچوونەوەی سەربەخۆ ئاسایی و دڵنۆکراو و زۆرجار ئارامکەرە — چە پلانەکە پشتگیری بکات یان بیگۆڕێت. هەموو بەڵگەنامە و وێنەکان بهێنە." },
+      ],
+      authorityTitle: "نەشتەرگەرەکەت",
+      authority:
+        "د. هەرمان صابر نانەکەلی — پزیشکی گشتی، تەواوی نەشتەرگەری گشتی (2016)، FICS (2021)، FMAS، DMAS، FGIE، FLBS. پسپۆڕی سەرەکی لە نەخۆشخانەی تایبەتی CMC، هەولێر، لەگەڵ ئەزموونی نەشتەرگەری شێرپەنجە و لێکۆڵینەوەی پێداچوونەوەکراوی بڵاوکراوە (DOI 10.67440/ahj.vi.3786 · 10.67440/ahj.vi.2664).",
+      ctaTitle: "چاوپێکەوتنی نەشتەرگەری شێرپەنجە حەب بکە",
+      ctaBody:
+        "شەممە تا چوارشەممە، ٤:٠٠–٧:٣٠ ئێوارە بە کاتی عێراق، نەخۆشخانەی تایبەتی CMC ڕێگای کۆیە، هەولێر. هەموو ڕاپۆرت، ئەنجامی بایۆپسی و وێنەی هەموو بهێنە.",
+      whatsappPrefill: "سڵاو دکتۆر هەرمان، دەمەوێت چاوپێکەوتنی نەشتەرگەری شێرپەنجە / لێکۆڵینەوەی دووەم داوا بکەم.",
+      disclaimer:
+        "ئەم پەڕەیە ڕێنمایییە و جێگای چاوپێکەوتن ناکات و دیاریکەر ناساز ناکات. بڕیاری کەسی لە کاتی هەڵسەنگاندندا دەکرێت. لە دۆخی داروخانەییەوە، بڕۆ بۆ نزیکترین بەشی داروخانە.",
+    },
+  },
+
+  // ─────────────────────── TRANSPLANT SURGERY (FELLOW FRAMING) ───────────────────────
+  "transplant-surgery": {
+    schemaName: "Transplant Surgery",
+    guides: [],
+    bookService: null,
+    en: {
+      metaTitle: "Kidney Transplant & Living Donation — Fellowship-Trained Care | Dr. Harman Nanekeli",
+      metaDescription:
+        "Living-donor kidney transplant information in Erbil: donor safety, workup and recovery — education and consultation with Dr. Harman, Fellow in Intra-Abdominal Solid Organ Transplant. Published research.",
+      eyebrow: "Specialty",
+      h1: "Kidney Transplant & Living Donation",
+      lead: "Information and consultation on living-donor kidney transplantation — within a supervised fellowship programme and its multidisciplinary transplant team.",
+      credentialNote: "Fellow in Intra-Abdominal Solid Organ Transplant (Kurdistan Higher Council of Medical Specialties, 2025–present) · published donor-anatomy research (DOI 10.67440/ahj.vi.2664)",
+      overviewTitle: "About this specialty page",
+      overview: [
+        "Dr. Harman is completing a Fellowship in Intra-Abdominal Solid Organ Transplant (Kurdistan Higher Council of Medical Specialties, 2025–present). Transplant operations are performed within the fellowship programme and its transplant team under supervision — this page is educational and supports consultation and referral, not independent surgical booking.",
+        "His peer-reviewed research on the anatomical variations of living-donor renal transplant (DOI 10.67440/ahj.vi.2664) reflects a practice grounded in donor safety first. Living donation is one of the great decisions in medicine — it deserves complete information, zero pressure, and a team that protects the donor above all.",
+      ],
+      conditionsTitle: "Topics covered in consultation",
+      conditionsLead:
+        "These are discussion and education topics. Any transplant decision belongs to the transplant team's full evaluation — never to a web page.",
+      conditions: [
+        { name: "Living kidney donation", blurb: "Who can donate, how donor safety is protected, and what the evaluation involves.", },
+        { name: "Kidney transplant workup", blurb: "The tests and steps a recipient goes through before being listed.", },
+        { name: "Donor nephrectomy", blurb: "How the donor operation is performed (usually keyhole) and what recovery looks like.", },
+        { name: "Transplant complications & follow-up", blurb: "Immunosuppression, rejection awareness and lifelong follow-up explained.", },
+        { name: "Post-transplant life", blurb: "Infection prevention, medication adherence and returning to work and family life.", },
+      ],
+      proceduresTitle: "What the team does",
+      procedures: [
+        { name: "Donor evaluation (safety-first)", blurb: "A complete, independent assessment that can — and must — say no to protect the donor." },
+        { name: "Living-donor nephrectomy", blurb: "Donor operation, most often laparoscopic, performed within the fellowship team." },
+        { name: "Kidney transplantation", blurb: "Recipient operation within the supervised transplant programme." },
+        { name: "Post-transplant surgical follow-up", blurb: "Wound, vascular and urological follow-up alongside the nephrology team." },
+      ],
+      whenTitle: "When to request a consultation",
+      when: [
+        "You are considering donating a kidney to a family member.",
+        "You have kidney failure and want to understand transplant vs dialysis.",
+        "You have questions about a living-donor workup already started.",
+        "You want the published donor-anatomy research explained in plain language.",
+      ],
+      emergencyNote:
+        "Transplant patients with fever, reduced urine output, severe pain at the graft site or rapid weight change need urgent transplant-team review — contact the transplant unit or the nearest emergency department now.",
+      journeyTitle: "How consultation works",
+      journey: [
+        "Educational consultation: your questions answered honestly — including what this clinic does and does not do.",
+        "Referral & coordination: evaluation is arranged within the supervised fellowship programme and its team.",
+        "Follow-up support: pre- and post-transplant surgical follow-up coordinated with nephrology and the wider team.",
+      ],
+      recoveryTitle: "Donor & recipient recovery",
+      recovery: [
+        "Most living-donor operations are laparoscopic, with a short hospital stay and return to normal activity within a few weeks — donor long-term health is monitored for life.",
+        "Recipients need lifelong immunosuppression and follow-up. Any fever, graft pain or sudden weight change means urgent review by the transplant team.",
+      ],
+      faqTitle: "Transplant & living donation — common questions",
+      faqs: [
+        { q: "Is living kidney donation safe?", a: "For healthy, thoroughly evaluated donors, living donation has a strong international safety record — and the evaluation exists to protect the donor first. Donating is always voluntary, and the team can decline any donor to protect them." },
+        { q: "Does Dr. Harman perform transplants independently?", a: "No — Dr. Harman is a Fellow (2025–present) in Intra-Abdominal Solid Organ Transplant. Transplant operations are performed within the fellowship programme and its transplant team under supervision. This page is educational." },
+        { q: "What is the workup for a recipient?", a: "Blood and tissue matching, heart and vessel assessment, infection screening and psychosocial evaluation — the transplant team runs the full protocol before listing." },
+        { q: "How long does donor recovery take?", a: "Most donors walk within a day, leave hospital within a few days, and return to normal activity in two to four weeks after keyhole surgery." },
+        { q: "What does the published research cover?", a: "Dr. Harman's paper (DOI 10.67440/ahj.vi.2664) studies anatomical variations in living-donor renal transplant — the kind of detail that keeps donor operations safe." },
+      ],
+      authorityTitle: "About Dr. Harman",
+      authority:
+        "Dr. Harman Saber Nanekeli — MBChB, FICMS-GS (Iraqi Board, 2016), FICS (2021), FMAS, DMAS, FGIE, FLBS. Senior Specialist at CMC Private Hospital, Erbil, and Fellow in Intra-Abdominal Solid Organ Transplant (Kurdistan Higher Council of Medical Specialties, 2025–present).",
+      pubNote:
+        "Peer-reviewed publication: anatomical variations of living-donor renal transplant (DOI 10.67440/ahj.vi.2664), alongside research on post-thyroidectomy hypocalcemia (DOI 10.67440/ahj.vi.3786).",
+      ctaTitle: "Request a transplant information consultation",
+      ctaBody:
+        "Saturday to Wednesday, 16:00–19:30 (Iraq time), CMC Private Hospital, Koya Street, Erbil. Bring all prior kidney-function tests and imaging.",
+      whatsappPrefill: "Hello Dr. Harman, I would like to request an information consultation about living kidney donation.",
+      disclaimer:
+        "This page is educational and does not replace the transplant team's evaluation or establish eligibility. Transplant decisions are made only by the supervised transplant programme. In an emergency, go to the nearest emergency department.",
+    },
+    ar: {
+      metaTitle: "زراعة الكلى والتبرع الحي — رعاية زمالة مشرفة | د. هرمان نانكيلي",
+      metaDescription:
+        "معلومات زراعة الكلى من متبرع حي في أربيل: سلامة المتبرع، الفحوصات والتعافي — تثقيف واستشارة مع د. هرمان، زميل زراعة الأعضاء الصلبة داخل البطن. أبحاث منشورة.",
+      eyebrow: "التخصص",
+      h1: "زراعة الكلى والتبرع الحي",
+      lead: "معلومات واستشارة عن زراعة الكلى من متبرع حي — ضمن برنامج زمالة مشرف وفريق زراعته متعدد التخصصات.",
+      credentialNote: "زميل زراعة الأعضاء الصلبة داخل البطن (الמועצה الأعلى للتخصصات الطبية في كردستان، 2025–الآن) · بحث منشور عن تشريح المتبرع (DOI 10.67440/ahj.vi.2664)",
+      overviewTitle: "عن هذه الصفحة",
+      overview: [
+        "الدكتور هرمان يكمل زمالة في زراعة الأعضاء الصلبة داخل البطن (الמועצה الأعلى للتخصصات الطبية في كردستان، 2025–الآن). عمليات الزراعة تُجرى ضمن برنامج الزمالة وفريق الزراعة تحت الإشراف — هذه الصفحة تثقيفية وتدعم الاستشارة والإحالة، لا الحجز الجراحي المستقل.",
+        "يعكس بحثه المحكّم عن التغيرات التشريحية لزراعة الكلى من متبرع حي (DOI 10.67440/ahj.vi.2664) ممارسة تضع سلامة المتبرع أولاً. التبرع الحي أحد عظيمات الطب — يستحق معلومات كاملة، بدون ضغط، وفريقاً يحمي المتبرع فوق كل شيء.",
+      ],
+      conditionsTitle: "موضوعات الاستشارة",
+      conditionsLead:
+        "هذه موضوعات نقاش وتثقيف. أي قرار زراعة يخص تقييم فريق الزراعة الكامل — ولا يخص صفحة أبداً.",
+      conditions: [
+        { name: "التبرع الحي بالكلية", blurb: "من يمكنه التبرع، كيف تُحمى سلامة المتبرع، وماذا يشمل التقييم." },
+        { name: "فحصات زراعة الكلى", blurb: "الفحوصات والخطوات التي يمر بها المستقبل قبل إدراجه." },
+        { name: "استئصال كلية المتبرع", blurb: "كيف تُجرى عملية المتبرع (عادة بالتنظيرية) وشكل التعافي." },
+        { name: "مضاعفات الزراعة والمتابعة", blurb: "كبت المناعة، الوعي برفض الطعم والمتابعة مدى الحياة مشروحة." },
+        { name: "الحياة بعد الزراعة", blurb: "الوقاية من العدوى، الالتزام الدوائي والعودة للعمل والحياة العائلية." },
+      ],
+      proceduresTitle: "ما يفعله الفريق",
+      procedures: [
+        { name: "تقييم المتبرع (السلامة أولاً)", blurb: "تقييم كامل ومستقل يمكنه — ويجب أن — أن يرفض لحماية المتبرع." },
+        { name: "استئصال كلية المتبرع الحي", blurb: "عملية المتبرع، غالباً بالتنظيرية، ضمن فريق الزمالة." },
+        { name: "زراعة الكلى", blurb: "عملية المستقبل ضمن برنامج الزراعة المشرف." },
+        { name: "متابعة جراحية بعد الزراعة", blurb: "متابعة الجرح والأوعية والمسالك البولية إلى جانب فريق الكلى." },
+      ],
+      whenTitle: "متى تطلب استشارة",
+      when: [
+        "تفكر بالتبرع بكلية لأحد أفراد العائلة.",
+        "لديك فشل كلوي وتفهم الزراعة مقابل الغسيل.",
+        "لديك أسئلة عن فحوصات متبرع حي بدأت أصلاً.",
+        "تريد شرح البحث المنشور عن تشريح المتبرع بلغة بسيطة.",
+      ],
+      emergencyNote:
+        "مرضى الزراعة مع حمى، قلة بول، ألم شديد مكان الطعم أو تغير سريع في الوزن يحتاجون مراجعة عاجلة لفريق الزراعة — اتصلوا بوحدة الزراعة أو أقرب قسم طوارئ الآن.",
+      journeyTitle: "كيف تعمل الاستشارة",
+      journey: [
+        "استشارة تثقيفية: أسئلتك تُجاب بصدق — بما في ذلك ما تفعله هذه العيادة وما لا تفعله.",
+        "الإحالة والتنسيق: يُرتّب التقييم ضمن برنامج الزمالة المشرف وفريقه.",
+        "دعم المتابعة: متابعة جراحية قبل وبعد الزراعة منسقة مع فريق الكلى والفريق الأوسع.",
+      ],
+      recoveryTitle: "تعافي المتبرع والمستقبل",
+      recovery: [
+        "معظم عمليات المتبرع الحي بالتنظيرية، ببقاء قصير في المستشفى وعودة للنشاط الطبيعي خلال أسابيع — صحة المتبرع طويلة الأمد تُراقب مدى الحياة.",
+        "المستقبلون يحتاجون كبت مناعة ومتابعة مدى الحياة. أي حمى أو ألم الطعم أو تغير مفاجئ في الوزن يعني مراجعة عاجلة لفريق الزراعة.",
+      ],
+      faqTitle: "أسئلة شائعة — الزراعة والتبرع الحي",
+      faqs: [
+        { q: "هل التبرع الحي بالكلية آمن؟", a: "للمتبرعين الأصحاء المقيَّمين بدقة، للتبرع الحي سجل سلامة دولي قوي — والتقييم موجود لحماية المتبرع أولاً. التبرع دائماً طوعي، ويمكن للفريق رفض أي متبرع لحمايته." },
+        { q: "هل يجري د. هرمان الزراعة بشكل مستقل؟", a: "لا — د. هرمان زميل (2025–الآن) في زراعة الأعضاء الصلبة داخل البطن. عمليات الزراعة تُجرى ضمن برنامج الزمالة وفريق الزراعة تحت الإشراف. هذه الصفحة تثقيفية." },
+        { q: "ما فحوصات المستقبل؟", a: "مطابقة الدم والأنسجة، تقييم القلب والأوعية، فحص العدوى والتقييم النفسي الاجتماعي — فريق الزراعة يدير البروتوكول الكامل قبل الإدراج." },
+        { q: "كم يستغرق تعافي المتبرع؟", a: "معظم المتبرعين يمشون خلال يوم، ويغادرون المستشفى خلال أيام، ويعودون للنشاط الطبيعي في أسبوعين إلى أربعة بعد الجراحة بالتنظيرية." },
+        { q: "ماذا يغطي البحث المنشور؟", a: "ورقة الدكتور هرمان (DOI 10.67440/ahj.vi.2664) تدرس التغيرات التشريحية في زراعة الكلى من متبرع حي — ذلك النوع من التفاصيل الذي يبقي عمليات المتبرع آمنة." },
+      ],
+      authorityTitle: "عن الدكتور هرمان",
+      authority:
+        "الدكتور هرمان صابر نانكيلي — بكالوريوس طب وجراحة، البورد العراقي (2016)، FICS (2021)، FMAS، DMAS، FGIE، FLBS. أخصائي أول في مستشفى CMC الخاص، أربيل، وزميل زراعة الأعضاء الصلبة داخل البطن (الמועצה الأعلى للتخصصات الطبية في كردستان، 2025–الآن).",
+      pubNote:
+        "بحث محكّم: التغيرات التشريحية لزراعة الكلى من متبرع حي (DOI 10.67440/ahj.vi.2664)، إلى جانب بحث عن نقص الكالسيوم بعد جراحة الدرقية (DOI 10.67440/ahj.vi.3786).",
+      ctaTitle: "اطلب استشارة معلوماتية عن الزراعة",
+      ctaBody:
+        "السبت إلى الأربعاء، 16:00–19:30 بتوقيت العراق، مستشفى CMC الخاص، شارع كويه، أربيل. أحضر كل تحاليل وظائف الكلى والتصوير السابق.",
+      whatsappPrefill: "مرحباً دكتور هرمان، أود طلب استشارة معلوماتية عن التبرع الحي بالكلية.",
+      disclaimer:
+        "هذه الصفحة للتثقيف ولا تغني عن تقييم فريق الزراعة ولا تُنشئ أهلية. قرارات الزراعة تتخذها فقط برامج الزراعة المشرفة. في الطوارئ توجه إلى أقرب قسم طوارئ.",
+    },
+    ku: {
+      metaTitle: "پیوندی گورچیکە و بەخشینی زیندوو — چارەسەری هاوەری چاودێر | د. هەرمان نانەکەلی",
+      metaDescription:
+        "زانیاری پیوندی گورچیکەی زیندوو لە هەولێر: پاراستنی بەخشنده، تاقیکردنەوە و چاکبوونەوە — ڕێنمایی و چاوپێکەوتن لەگەڵ د. هەرمان، هاوەری پیوندی ئەندامی ڕەق لە ناو سک. لێکۆڵینەوەی بڵاوکراوە.",
+      eyebrow: "پسپۆڕی",
+      h1: "پیوندی گورچیکە و بەخشینی زیندوو",
+      lead: "زانیاری و چاوپێکەوتن دەربارەی پیوندی گورچیکەی زیندوو — لە ناو پرۆگرامی هاوەری چاودێر و تیمی پیوندی فرە پسپۆڕی.",
+      credentialNote: "هاوەری پیوندی ئەندامی ڕەق لە ناو سک (ئاڵای بەرزی پسپۆڕی پزیشکی کوردستان، 2025–ئێستا) · لێکۆڵینەوەی بڵاوکراوەی تەشتی بەخشنده (DOI 10.67440/ahj.vi.2664)",
+      overviewTitle: "دەربارەی ئەم پەڕەیە",
+      overview: [
+        "د. هەرمان هاوەری پیوندی ئەندامی ڕەق لە ناو سک تەواو دەکات (ئاڵای بەرزی پسپۆڕی پزیشکی کوردستان، 2025–ئێستا). نەشتەرگەرییەکانی پیوند لە ناو پرۆگرامی هاوەری و تیمی پیوندی لە ژێر چاودێریدا ئەنجام دروست دەکرێن — ئەم پەڕەیە ڕێنمایییە و چاوپێکەوتن و ڕێبەرکردن پشتگیری دەکات، نەک حەبکردنی نەشتەرگەریی سەربەخۆ.",
+        "لێکۆڵینەوەی پێداچوونەوەکراوی دەربارەی جیاوازییەکانی تەشتی پیوندی گورچیکەی زیندوو (DOI 10.67440/ahj.vi.2664) ڕەفتارێکی بنەمای پاراستنی بەخشنده یەکەمە. بەخشینی زیندوو یەکێکە لە بڕیارە گەورەکانی پزیشکی — شایستەی زانیاریی تەواوە، بەبێ فشار، و تیمێک کە بەخشنده پارە دەکات.",
+      ],
+      conditionsTitle: "بابەتەکانی چاوپێکەوتن",
+      conditionsLead:
+        "ئەمانە بابەتی گفتوگۆ و ڕێنمایین. هەر بڕیارێکی پیوند هاڵی هەڵسەنگاندنی تەواوی تیمی پیوندە — هەرگیز هاڵی پەڕەیەک نییە.",
+      conditions: [
+        { name: "بەخشینی زیندووی گورچیکە", blurb: "کە دەتوانێت ببەخشێت، چۆن پاراستنی بەخشنده دەپارێزرێت، و هەڵسەنگاندن چی دەگرێتەوە." },
+        { name: "تاقیکردنەوەکانی پیوندی گورچیکە", blurb: "تاقیکردنەوە و هەنگاوەکانی وەرگر پێش لیستکردن." },
+        { name: "دەرخستنی گورچیکەی بەخشنده", blurb: "چۆن نەشتەرگەرییەکەی بەخشنده ئەنجام دەکرێت (بە زۆری کلیلچی) و چاکبوونەوە چۆنە." },
+        { name: "لووتکە و بەدواداچوونی پیوند", blurb: "کەمکردنەوەی پاراستن، تێگەیشتن لە ڕەتکردنەوە و بەدواداچوونی ژیان درێژ ڕوونکراونەتەوە." },
+        { name: "ژیانی دوای پیوند", blurb: "پاراستن لە تادان، پابەندبوون بە دەرمان و گەڕانەوە بۆ کار و ژیانی خێزان." },
+      ],
+      proceduresTitle: "ئەوەی تیمەکە دەیکات",
+      procedures: [
+        { name: "هەڵسەنگاندنی بەخشنده (پاراستن یەکەم)", blurb: "هەڵسەنگاندنێکی تەواو و سەربەخۆ کە دەتوانێت — و دەبێت — بڵێت نەخێر بۆ پاراستنی بەخشنده." },
+        { name: "دەرخستنی گورچیکەی بەخشندهی زیندوو", blurb: "نەشتەرگەرییەکەی بەخشنده، زۆرجار لاپرۆسکۆپ، لە ناو تیمی هاوەرییەکەدا." },
+        { name: "پیوندی گورچیکە", blurb: "نەشتەرگەرییەکەی وەرگر لە ناو پرۆگرامی پیوندی چاودێریدا." },
+        { name: "بەدواداچوونی نەشتەرگەری دوای پیوند", blurb: "بەدواداچوونی برین و خوێنڕەگ و میزی لە تێکەڵەی تیمی گورچیکەدا." },
+      ],
+      whenTitle: "کەی چاوپێکەوتن داوا بکەیت",
+      when: [
+        "بیر دەکەیت لە بەخشینی گورچیکە بۆ ئەندامێکی خێزان.",
+        "سەرکەوتنی گورچیکەت هەیە و دەتەوێت پیوند بەرامبەر شوێنکەوتن تێبگەیت.",
+        "پرسیارت دەربارەی تاقیکردنەوەی بەخشندهی زیندوو هەیە کە دەستی پێکردووە.",
+        "دەتەوێت لێکۆڵینەوەی بڵاوکراوەی تەشتی بەخشنده بە زمانی سادە ڕوون بکرێتەوە.",
+      ],
+      emergencyNote:
+        "نەخۆشانی پیوند لەگەڵ تا، کەمبوونی میزی، ئاگری توندی شوێنی پیوند یان گۆڕینی خێرای کێش پێویستیان بە پێداچوونەوەی خێرای تیمی پیوندە — پەیوەندی بە یەکەی پیوند بکە یان بڕۆ بۆ نزیکترین بەشی داروخانە.",
+      journeyTitle: "چاوپێکەوتن چۆن کار دەکات",
+      journey: [
+        "چاوپێکەوتنی ڕێنمایی: پرسیارەکانت بە ڕاستەقینەیی وەڵام دەدرێن — بە تایبەتی ئەوەی ئەم کلینیکە دەیکات و ناکات.",
+        "ڕێبەرکردن و هاووتەریبی: هەڵسەنگاندن لە ناو پرۆگرامی هاوەری چاودێر و تیمەکەی ڕێک دەخرێت.",
+        "پشتگیری بەدواداچوون: بەدواداچوونی نەشتەرگەری پێش و دوای پیوند لەگەڵ تیمی گورچیکە و تیمە گەورەکە هاووتەریب دەکرێت.",
+      ],
+      recoveryTitle: "چاکبوونەوەی بەخشنده و وەرگر",
+      recovery: [
+        "زۆربەی نەشتەرگەرییەکانی بەخشندهی زیندوو لاپرۆسکۆپن، لەگەڵ ماندنی کورت لە نەخۆشخانە و گەڕانەوە بۆ چالاکیی ئاسایی لە ماوەی چەند هەفتەیەوە — تەندروستی درێژخایەنی بەخشنده بۆ ژیان چاودێری دەکرێت.",
+        "وەرگران پێویستیان بە کەمکردنەوەی پاراستن و بەدواداچوونی ژیان درێژە. هەر تا، ئاگری پیوند یان گۆڕینی لەناکاوی کێش واتای پێداچوونەوەی خێرای تیمی پیوندە.",
+      ],
+      faqTitle: "پرسیارە باوەکان — پیوند و بەخشینی زیندوو",
+      faqs: [
+        { q: "ئایا بەخشینی زیندووی گورچیکە پارێزراوە؟", a: "بۆ بەخشندهی تەندروست و بە وردی هەڵسەنگاندراو، بەخشینی زیندوو مێژووی پاراستنی نێودەوڵەتی بەهێزی هەیە — و هەڵسەنگاندن بۆ پاراستنی بەخشنده یەکەم هەیە. بەخشین هەمیشە خۆبەخشە، و تیمەکە دەتوانێت هەر بەخشندهیەک ڕەت بکاتەوە." },
+        { q: "ئایا د. هەرمان پیوند بە سەربەخۆیی ئەنجام دەدات؟", a: "نەخێر — د. هەرمان هاوەرە (2025–ئێستا) لە پیوندی ئەندامی ڕەق لە ناو سک. نەشتەرگەرییەکانی پیوند لە ناو پرۆگرامی هاوەری و تیمی پیوندی لە ژێر چاودێریدا ئەنجام دروست دەکرێن. ئەم پەڕەیە ڕێنمایییە." },
+        { q: "تاقیکردنەوەکانی وەرگر چین؟", a: "هاوتەریبی خوێن و نەشتەر، هەڵسەنگاندنی دڵ و خوێنڕەگ، پشکنینی تادان و هەڵسەنگاندنی دەروونی-کۆمەڵایەتی — تیمی پیوند پرۆتۆکۆلی تەواو دەباتە ڕوو پێش لیستکردن." },
+        { q: "چاکبوونەوەی بەخشنده چەند دەخایەنێت؟", a: "زۆربەی بەخشندهکان لە ڕۆژێکدا ڕادەکەن، لە چەند ڕۆژدا نەخۆشخانە دەبەنە دەرەوە، و لە دوو تا چوار هەفتەیەوە بۆ چالاکیی ئاسایی دەگەڕێنەوە." },
+        { q: "لێکۆڵینەوەی بڵاوکراوە چی دەپۆشێت؟", a: "پەڕگەی د. هەرمان (DOI 10.67440/ahj.vi.2664) جیاوازییەکانی تەشتی پیوندی گورچیکەی زیندوو دەخاتە ڕوو — ئەو جۆرە وردەکاریانەی نەشتەرگەرییەکانی بەخشنده پارێزراو دەهێڵێتەوە." },
+      ],
+      authorityTitle: "دەربارەی د. هەرمان",
+      authority:
+        "د. هەرمان صابر نانەکەلی — پزیشکی گشتی، تەواوی نەشتەرگەری گشتی (2016)، FICS (2021)، FMAS، DMAS، FGIE، FLBS. پسپۆڕی سەرەکی لە نەخۆشخانەی تایبەتی CMC، هەولێر، و هاوەری پیوندی ئەندامی ڕەق لە ناو سک (ئاڵای بەرزی پسپۆڕی پزیشکی کوردستان، 2025–ئێستا).",
+      pubNote:
+        "لێکۆڵینەوەی پێداچوونەوەکراو: جیاوازییەکانی تەشتی پیوندی گورچیکەی زیندوو (DOI 10.67440/ahj.vi.2664)، لە تێکەڵەی لێکۆڵینەوەی کەمبوونی کالسیۆمی دوای نەشتەرگەری قاپی زەوی (DOI 10.67440/ahj.vi.3786).",
+      ctaTitle: "چاوپێکەوتنی زانیاری پیوند داوا بکە",
+      ctaBody:
+        "شەممە تا چوارشەممە، ٤:٠٠–٧:٣٠ ئێوارە بە کاتی عێراق، نەخۆشخانەی تایبەتی CMC ڕێگای کۆیە، هەولێر. هەموو تاقیکردنەوەکانی کارەبەری گورچیکە و وێنەکانی پێشوو بهێنە.",
+      whatsappPrefill: "سڵاو دکتۆر هەرمان، دەمەوێت چاوپێکەوتنی زانیاری دەربارەی بەخشینی زیندووی گورچیکە داوا بکەم.",
+      disclaimer:
+        "ئەم پەڕەیە ڕێنمایییە و جێگای هەڵسەنگاندنی تیمی پیوند ناکات و شایستەیی ناساز ناکات. بڕیاری پیوند تەنها لەلایەن پرۆگرامی پیوندی چاودێرەوە دەکرێت. لە دۆخی داروخانەییەوە، بڕۆ بۆ نزیکترین بەشی داروخانە.",
+    },
+  },
+
+  // ─────────────────────────── BREAST SURGERY ───────────────────────────
+  "breast-surgery": {
+    schemaName: "Breast Surgery",
+    guides: ["breast"],
+    bookService: "breast",
+    en: {
+      metaTitle: "Breast Surgery in Erbil — Breast Lump & Cancer Care | Dr. Harman Nanekeli",
+      metaDescription:
+        "Breast surgery in Erbil: breast lumps, breast cancer, triple assessment, breast-conserving surgery and mastectomy at CMC Hospital. Assessment-first, dignity-first. Book a consultation.",
+      eyebrow: "Specialty",
+      h1: "Breast Surgery in Erbil",
+      lead: "Assessment-first breast care — lumps, pain, nipple changes and cancer surgery — with dignity, clear answers, and no diagnosis from a distance.",
+      credentialNote: "FICMS-GS · FICS · triple-assessment pathway · early detection focus · CMC Private Hospital, Erbil",
+      overviewTitle: "Breast care, without delay or drama",
+      overview: [
+        "Most breast lumps are not cancer — but every lump deserves assessment. The pathway is called triple assessment: clinical examination, imaging (ultrasound and/or mammography), and biopsy when indicated. Three elements agreeing gives certainty; any disagreement gets resolved before treatment.",
+        "Dr. Harman treats breast conditions surgically — from benign lumps and cysts to breast-conserving surgery, mastectomy and axillary procedures for cancer — with early detection as the core value. Bring your questions; the consultation is unhurried and discreet.",
+      ],
+      conditionsTitle: "Conditions assessed & treated",
+      conditionsLead:
+        "The breast patient guide has the full detail. A new lump, skin dimpling, nipple discharge or bloody nipple fluid needs assessment — not reassurance from the internet.",
+      conditions: [
+        { name: "Breast lump", blurb: "Cyst, fibroadenoma or other benign lump — assessed before any decision, removed when indicated.", guide: "breast" },
+        { name: "Breast cancer", blurb: "Triple-assessment diagnosis, then surgery within a multidisciplinary plan.", guide: "breast" },
+        { name: "Nipple discharge", blurb: "Especially bloody or one-sided discharge — reviewed with imaging and, when needed, duct assessment." },
+        { name: "Breast pain (mastalgia)", blurb: "Usually hormonal and benign — assessed when persistent or focal." },
+        { name: "Skin or nipple changes", blurb: "Dimpling, retraction, eczema-like nipple change — each needs proper review." },
+        { name: "Axillary (armpit) lumps", blurb: "Assessed as part of the breast examination pathway." },
+      ],
+      proceduresTitle: "Procedures performed",
+      procedures: [
+        { name: "Triple assessment clinic pathway", blurb: "Examination + imaging + biopsy in one coordinated sequence — the diagnosis before the treatment." },
+        { name: "FNA & core biopsy", blurb: "Needle sampling (خزعة / بایۆپسی) with image guidance when indicated." },
+        { name: "Benign lump excision", blurb: "Removal of symptomatic or worrying benign lumps with histology." },
+        { name: "Breast-conserving surgery", blurb: "Removing the cancer with the breast preserved — for suitable cancers." },
+        { name: "Mastectomy", blurb: "Full breast removal when oncologically indicated, with reconstruction options discussed." },
+        { name: "Axillary node procedures", blurb: "Sentinel node and clearance procedures within the cancer plan." },
+      ],
+      whenTitle: "When to book a breast assessment",
+      when: [
+        "A new lump you can feel — regardless of your age.",
+        "Skin dimpling, retraction or an orange-peel texture change.",
+        "Nipple discharge, especially bloody, or a new nipple inversion.",
+        "A breast concern in a family history of breast or ovarian cancer.",
+      ],
+      emergencyNote:
+        "Breast care is planned care. A rapidly inflamed, red, hot breast (which can be an infection) needs urgent assessment — contact the clinic today or go to the nearest emergency department.",
+      journeyTitle: "Your care journey",
+      journey: [
+        "Consultation & examination: your concern heard first, then a careful, chaperoned clinical examination.",
+        "Imaging & biopsy if needed: ultrasound and/or mammography, and biopsy (خزعة / بایۆپسی) when the imaging says so — results explained in person.",
+        "Treatment & support: surgery when indicated, with oncology coordination and honest discussion of every option including reconstruction.",
+      ],
+      recoveryTitle: "Recovery & follow-up",
+      recovery: [
+        "Benign lump surgery is usually day-case with quick recovery. Cancer surgery recovery depends on the procedure — drain care, arm physiotherapy and wound follow-up are organised for you.",
+        "Follow-up includes scar checks, pathology results explained clearly, and long-term surveillance. Any new lump or change between visits means contact the clinic promptly.",
+      ],
+      faqTitle: "Breast surgery — common questions",
+      faqs: [
+        { q: "I found a lump — does it mean cancer?", a: "Most breast lumps are benign. The only way to know is assessment — examination, imaging and, if indicated, biopsy. Do not wait and do not panic; book the assessment." },
+        { q: "What is triple assessment?", a: "Three parts: clinical examination, imaging, and biopsy when indicated. When all three agree, the diagnosis is certain — when they disagree, the pathway resolves it before any treatment." },
+        { q: "Will I lose my breast?", a: "Most early breast cancers are treated with breast-conserving surgery. Mastectomy is recommended only when oncologically necessary — and reconstruction options are discussed before any decision." },
+        { q: "How private is the examination?", a: "Completely professional and discreet, with a respected chaperone arrangement and only clinically necessary staff present." },
+        { q: "When should I start breast checks?", a: "Know your normal — monthly self-awareness from your twenties, and discuss clinical examination and imaging schedules with your doctor based on age and family history." },
+      ],
+      authorityTitle: "Your surgeon",
+      authority:
+        "Dr. Harman Saber Nanekeli — MBChB, FICMS-GS (Iraqi Board, 2016), FICS (2021), FMAS, DMAS, FGIE, FLBS. Senior Specialist at CMC Private Hospital, Erbil, with published peer-reviewed research and an early-detection focused breast practice.",
+      ctaTitle: "Book a breast consultation",
+      ctaBody:
+        "Saturday to Wednesday, 16:00–19:30 (Iraq time), CMC Private Hospital, Koya Street, Erbil. Bring previous breast imaging and reports if you have them.",
+      whatsappPrefill: "Hello Dr. Harman, I would like to request a breast consultation.",
+      disclaimer:
+        "This page is educational and does not replace a personal consultation or establish a diagnosis. Individual decisions are made at assessment. In an emergency, go to the nearest emergency department.",
+    },
+    ar: {
+      metaTitle: "جراحة الثدي في أربيل — كتل الثدي ورعاية السرطان | د. هرمان نانكيلي",
+      metaDescription:
+        "جراحة الثدي في أربيل: كتل الثدي، سرطان الثدي، التقييم الثلاثي، جراحة حفظ الثدي والاستئصال في مستشفى CMC. التقييم أولاً والكرامة أولاً. احجز استشارة.",
+      eyebrow: "التخصص",
+      h1: "جراحة الثدي في أربيل",
+      lead: "رعاية الثدي بالتقييم أولاً — الكتل، الألم، تغيرات الحلمة وجراحة السرطان — بالكرامة وإجابات واضحة وبدون تشخيص عن بُعد.",
+      credentialNote: "البورد العراقي · FICS · مسار التقييم الثلاثي · تركيز على الكشف المبكر · مستشفى CMC الخاص، أربيل",
+      overviewTitle: "رعاية الثدي، بلا تأخير ولا ضجة",
+      overview: [
+        "معظم كتل الثدي ليست سرطاناً — لكن كل كتلة تستحق تقييماً. المسار يسمى التقييم الثلاثي: فحص سريري، تصوير (سونار و/أو تصوير الثدي)، وخزعة عند الاستطاعة. اتفاق العناصر الثلاثة يعطي يقيناً؛ وأي خلاف يُحل قبل العلاج.",
+        "يعالج الدكتور هرمان أمراض الثدي جراحياً — من الكتل الحميدة والكيسات إلى جراحة حفظ الثدي والاستئصال والإجراءات الإبطية للسرطان — مع الكشف المبكر كقيمة أساسية. أحضر أسئلتك؛ الاستشارة غير متعجلة ومحرَّمة.",
+      ],
+      conditionsTitle: "الحالات المقيَّمة والمعالجة",
+      conditionsLead:
+        "دليل مريض الثدي يحوي التفاصيل كاملة. كتلة جديدة، انغلاف الجلد، إفرازات الحلمة أو سائل دموي يحتاج تقييماً — لا طمأنة من الإنترنت.",
+      conditions: [
+        { name: "كتلة الثدي", blurb: "كيسة ورم ليفي أو كتلة حميدة أخرى — تُقيَّم قبل أي قرار وتُزال عند الاستطاعة.", guide: "breast" },
+        { name: "سرطان الثدي", blurb: "تشخيص بالتقييم الثلاثي، ثم الجراحة ضمن خطة متعددة التخصصات.", guide: "breast" },
+        { name: "إفرازات الحلمة", blurb: "خاصة الدموي أو من جهة واحدة — تُراجع بالتصوير وعند الحاجة تقييم القنوات." },
+        { name: "ألم الثدي", blurb: "عادة هرموني وحميد — يُقيَّم عند الاستمرار أو التمركز." },
+        { name: "تغيرات الجلد أو الحلمة", blurb: "انغلاف، ارتداد، تغير شبيه بالإكزيما في الحلمة — كل منها يحتاج مراجعة سليمة." },
+        { name: "كتل الإبط", blurb: "تُقيَّم ضمن مسار فحص الثدي." },
+      ],
+      proceduresTitle: "الإجراءات",
+      procedures: [
+        { name: "مسار التقييم الثلاثي", blurb: "فحص + تصوير + خزعة في تسلسل منسق — التشخيص قبل العلاج." },
+        { name: "خزعة دقيقة ونسيجية", blurb: "أخذ عينات بالإبرة (خزعة) مع إرشاد بالصور عند الاستطاعة." },
+        { name: "استئصال الكتل الحميدة", blurb: "إزالة الكتل المسببة للأعراض أو المقلقة مع التحليل النسيجي." },
+        { name: "جراحة حفظ الثدي", blurb: "إزالة السرطان مع الحفاظ على الثدي — للسرطانات المناسبة." },
+        { name: "الاستئصال", blurb: "إزالة كاملة للثدي عند الاستطاعة الورمية، مع مناقشة خيارات إعادة البناء." },
+        { name: "إجراءات العقد الإبطية", blurb: "العقدة الحارسة والتنظيف ضمن خطة السرطان." },
+      ],
+      whenTitle: "متى تحجز تقييم ثدي",
+      when: [
+        "كتلة جديدة تلمسها — بغض النظر عن عمرك.",
+        "انغلاف الجلد، ارتداد أو تغير قشرة البرتقال.",
+        "إفرازات الحلمة خاصة الدموي، أو انعكاس جديد للحلمة.",
+        "قلق ثدي مع تاريخ عائلي لسرطان الثدي أو المبيض.",
+      ],
+      emergencyNote:
+        "رعاية الثدي رعاية مخططة. ثدي ملتهب سريعاً وأحمر وساخن (قد يكون عدوى) يحتاج تقييماً عاجلاً — اتصل بالعيادة اليوم أو توجه لأقرب طوارئ.",
+      journeyTitle: "رحلة العلاج",
+      journey: [
+        "الاستشارة والفحص: قلقك يُسمع أولاً، ثم فحص سريري دقيق مع مراعاة الخصوصية.",
+        "التصوير والخزعة عند الحاجة: سونار و/أو تصوير الثدي، وخزعة عندما يقول التصوير ذلك — والنتائج تُشرح حضورياً.",
+        "العلاج والدعم: الجراحة عند الاستطاعة، مع تنسيق الأورام ونقاش صادق لكل خيار بما فيه إعادة البناء.",
+      ],
+      recoveryTitle: "التعافي والمتابعة",
+      recovery: [
+        "جراحة الكتل الحميدة عادة في اليوم نفسه بتعافٍ سريع. تعافي جراحة السرطان يعتمد على الإجراء — عناية بالتصريف، علاج طبيعي للذراع ومتابعة الجرح تُنظم لك.",
+        "المتابعة تشمل فحوصات الندوب، شرح النتائج بوضوح، ومراقبة طويلة الأمد. أي كتلة جديدة أو تغير بين الزيارات تعني الاتصال بالعيادة عاجلاً.",
+      ],
+      faqTitle: "أسئلة شائعة — جراحة الثدي",
+      faqs: [
+        { q: "وجدت كتلة — هل يعني سرطاناً؟", a: "معظم كتل الثدي حميدة. الطريقة الوحيدة للمعرفة هي التقييم — الفحص والتصوير والخزعة عند الاستطاعة. لا تنتظر ولا تفزع؛ احجز التقييم." },
+        { q: "ما التقييم الثلاثي؟", a: "ثلاثة أجزاء: فحص سريري، تصوير، وخزعة عند الاستطاعة. عندما تتفق الثلاثة التشخيص مؤكد — وعندما يختلفون يحل المسار ذلك قبل أي علاج." },
+        { q: "هل سأفقد ثديي؟", a: "معظم سرطانات الثدي المبكرة تُعالج بجراحة حفظ الثدي. الاستئصال يُنصح به فقط عند الضرورة الورمية — وخيارات إعادة البناء تُناقش قبل أي قرار." },
+        { q: "ما مدى خصوصية الفحص؟", a: "مهني ومحرَّم تماماً، مع ترتيبات مرافق محترمة وحضور الطاقم الضروري سريرياً فقط." },
+        { q: "متى أبدأ فحوصات الثدي؟", a: "اعرف الطبيعي — وعي ذاتي شهري من العشرينات، وناقش جداول الفحص والتصوير مع طبيبك حسب العمر والتاريخ العائلي." },
+      ],
+      authorityTitle: "الجراح الخاص بك",
+      authority:
+        "الدكتور هرمان صابر نانكيلي — بكالوريوس طب وجراحة، البورد العراقي (2016)، FICS (2021)، FMAS، DMAS، FGIE، FLBS. أخصائي أول في مستشفى CMC الخاص، أربيل، مع أبحاث محكّمة منشورة وممارسة ثدي تركّز على الكشف المبكر.",
+      ctaTitle: "احجز استشارة ثدي",
+      ctaBody:
+        "السبت إلى الأربعاء، 16:00–19:30 بتوقيت العراق، مستشفى CMC الخاص، شارع كويه، أربيل. أحضر تصوير الثدي السابق والتقارير إن وُجدت.",
+      whatsappPrefill: "مرحباً دكتور هرمان، أود طلب استشارة ثدي.",
+      disclaimer:
+        "هذه الصفحة للتثقيف ولا تغني عن الاستشارة ولا تُنشئ تشخيصاً. القرار الفردي يُتخذ عند التقييم. في الطوارئ توجه إلى أقرب قسم طوارئ.",
+    },
+    ku: {
+      metaTitle: "نەشتەرگەری مەمک لە هەولێر — کڵکی مەمک و چارەسەری شێرپەنجە | د. هەرمان نانەکەلی",
+      metaDescription:
+        "نەشتەرگەری مەمک لە هەولێر: کڵکی مەمک، شێرپەنجەی مەمک، هەڵسەنگاندنی سێیەم، نەشتەرگەری پاراستنی مەمک و دەرخستن لە نەخۆشخانەی CMC. هەڵسەنگاندنی یەکەم و شەرەمەندیی یەکەم. چاوپێکەوتن حەب بکە.",
+      eyebrow: "پسپۆڕی",
+      h1: "نەشتەرگەری مەمک لە هەولێر",
+      lead: "چاودێری مەمک بە هەڵسەنگاندنی یەکەم — کڵک، ئاگر، گۆڕینی پێکەنک و نەشتەرگەری شێرپەنجە — بە شەرەمەندیی و وەڵامە ڕوونەکان و بەبێ دیاریکردنی لە دوورەوە.",
+      credentialNote: "تەواوی نەشتەرگەری گشتی · FICS · ڕێگای هەڵسەنگاندنی سێیەم · پێشکەشکردنی دۆزینەوەی زوو · نەخۆشخانەی تایبەتی CMC، هەولێر",
+      overviewTitle: "چاودێری مەمک، بەبێ دواکەوتن یان هاڕە",
+      overview: [
+        "زۆربەی کڵکەکانی مەمک شێرپەنجە نین — بەڵام هەر کڵکێک شایستەی هەڵسەنگاندنە. ڕێگاکە ناوی هەڵسەنگاندنی سێیەمە: پشکنینی کلینیکی، وێنە (سۆنار و/یان مامۆگرافی)، و بایۆپسی لە کاتی پێویستدا. هاوتەریبی سێ بەش دڵنیایی دەدات؛ هەر ناهاوتەریبێک پێش چارەسەری چارەسەری دەکرێت.",
+        "د. هەرمان کێشەکانی مەمک بە نەشتەرگەری دەچارەسەرێت — لە کڵک و کیسەی سووکەوە تا نەشتەرگەری پاراستنی مەمک، دەرخستن و نەشتەرگەرییەکانی بەرەکەچک بۆ شێرپەنجە — لەگەڵ دۆزینەوەی زوو وەک بەهای سەرەکی. پرسیارەکانت بهێنە؛ چاوپێکەوتنەکە بە ئارامی و نهێنییە.",
+      ],
+      conditionsTitle: "کێشەکانی هەڵسەنگاندن و چارەسەری",
+      conditionsLead:
+        "ڕێنمایی نەخۆشی مەمک وردەکاریی تەواوی هەیە. کڵکێکی نوێ، خلیسکی پێست، دەرچوونی پێکەنک یان شلەی خوێنین لە پێکەنک پێویستی بە هەڵسەنگاندنە — نەک ئارامکردنەوە لە ئینتەرنێت.",
+      conditions: [
+        { name: "کڵکی مەمک", blurb: "کیسە، فایبرۆادینۆما یان کڵکی سووکی تر — پێش هەر بڕیارێک هەڵسەنگاندن دەکرێت و لە کاتی پێویستدا دەکرێتە لابردن.", guide: "breast" },
+        { name: "شێرپەنجەی مەمک", blurb: "دیاریکردنی هەڵسەنگاندنی سێیەم، پاشان نەشتەرگەری لە ناو پلانێکی فرە پسپۆڕیدا.", guide: "breast" },
+        { name: "دەرچوونی پێکەنک", blurb: "تایبەت بە خوێنین یان لە لایەکەوە — بە وێنە و لە کاتی پێویستدا هەڵسەنگاندنی بۆرەکان پێداچوونەوە دەکرێت." },
+        { name: "ئاگری مەمک", blurb: "بە زۆری هۆرمۆنی و سووکە — لەکاتی بەردەوامی یان کەندراو هەڵسەنگاندن دەکرێت." },
+        { name: "گۆڕینی پێست یان پێکەنک", blurb: "خلیسک، ڕاکردنەوە، گۆڕینی وەک ئێکزیمای پێکەنک — هەریەک پێویستی بە پێداچوونەوەی دروستە." },
+        { name: "کڵکی بەرەکەچک", blurb: "وەک بەشێکی ڕێگای پشکنینی مەمک هەڵسەنگاندن دەکرێت." },
+      ],
+      proceduresTitle: "نەشتەرگەرییەکان",
+      procedures: [
+        { name: "ڕێگای هەڵسەنگاندنی سێیەم", blurb: "پشکنین + وێنە + بایۆپسی لە ڕیزێکی هاووتەریبدا — دیاریکردن پێش چارەسەری." },
+        { name: "بایۆپسی FNA و کۆر", blurb: "وەرگرتنی نموونە بە دار (بایۆپسی) لەگەڵ ڕێنمایی وێنە لە کاتی پێویستدا." },
+        { name: "لابردنی کڵکی سووک", blurb: "لابردنی کڵکی نیشانەدار یان نیگەرانکەر لەگەڵ تاقیکردنەوەی نەشتەرگەری." },
+        { name: "نەشتەرگەری پاراستنی مەمک", blurb: "لابردنی شێرپەنجە لەگەڵ پاراستنی مەمک — بۆ شێرپەنجەی گونجاو." },
+        { name: "دەرخستنی مەمک", blurb: "لابردنی تەواوی مەمک کاتێک پێویستی ورمی هەبێت، لەگەڵ گفتوگۆی هەلبژاردنی ڕیشکردنەوە." },
+        { name: "نەشتەرگەرییەکانی گەڵاهای بەرەکەچک", blurb: "گەڵای سەرەچاو و پاککردنەوە لە ناو پلانی شێرپەنجەدا." },
+      ],
+      whenTitle: "کەی هەڵسەنگاندنی مەمک حەب بکەیت",
+      when: [
+        "کڵکێکی نوێ کە دەیکەڵێنیت — بێجیا لە تەمەنت.",
+        "خلیسکی پێست، ڕاکردنەوە یان گۆڕینی پوستی پرتەقاڵ.",
+        "دەرچوونی پێکەنک، تایبەت خوێنین، یان ڕاکردنەوەی نوێی پێکەنک.",
+        "نیگەرانیی مەمک لەگەڵ مێژووی خێزانی شێرپەنجەی مەمک یان مەمکەکان.",
+      ],
+      emergencyNote:
+        "چاودێری مەمک چارەسەریی پلانکراوە. مەمکێکی خێرا هەوکراو، سوور و گەرم (دەکرێت تادان بێت) پێویستی بە هەڵسەنگاندنی خێرا هەیە — ئەمڕۆ پەیوەندی بە کلینیک بکە یان بڕۆ بۆ نزیکترین بەشی داروخانە.",
+      journeyTitle: "گەشەی چارەسەریت",
+      journey: [
+        "چاوپێکەوتن و پشکنین: نیگەرانییەکەت یەکەم دەبیسترێتەوە، پاشان پشکنینی کلینیکی ورد لەگەڵ شەرەمەندیی.",
+        "وێنە و بایۆپسی لە کاتی پێویستدا: سۆنار و/یان مامۆگرافی، و بایۆپسی کاتێک وێنەکە دەیڵێت — ئەنجامەکان بە ڕوونی ڕوون دەکرێنەوە.",
+        "چارەسەری و پشتگیری: نەشتەرگەری لە کاتی پێویستدا، لەگەڵ هاووتەریبی پسپۆڕی شێرپەنجە و گفتوگۆی ڕاستەقینەی هەموو هەلبژاردنێک لە تێکەڵەی ڕیشکردنەوە.",
+      ],
+      recoveryTitle: "چاکبوونەوە و بەدواداچوون",
+      recovery: [
+        "نەشتەرگەری کڵکی سووک بە زۆری هەمان ڕۆژە و چاکبوونەوەی خێرای هەیە. چاکبوونەوەی نەشتەرگەری شێرپەنجە پشت بە نەشتەرگەرییەکەوەیە — چاودێری زەبەر، تەندروستیی باڵ و بەدواداچوونی برین بۆت ڕێک دەخرێت.",
+        "بەدواداچوون پشکنینی برین، ڕوونکردنەوەی ئەنجامەکان، و چاودێریی درێژخایەن دەگرێتەوە. هەر کڵکێکی نوێ یان گۆڕین لە نێوان سەردانەکاندا واتای پەیوەندیکردنی خێرا بە کلینیکە.",
+      ],
+      faqTitle: "پرسیارە باوەکان — نەشتەرگەری مەمک",
+      faqs: [
+        { q: "کڵکێکم دۆزییەوە — ئایا واتای شێرپەنجە دەکات؟", a: "زۆربەی کڵکەکانی مەمک سووکن. تەنها ڕێگای زانیاری هەڵسەنگاندنە — پشکنین، وێنە و بایۆپسی لە کاتی پێویستدا. چاوەڕێ مەکە و مەترسە؛ هەڵسەنگاندن حەب بکە." },
+        { q: "هەڵسەنگاندنی سێیەم چییە؟", a: "سێ بەش: پشکنینی کلینیکی، وێنە، و بایۆپسی لە کاتی پێویستدا. کاتێک هەر سێ هاوتەریبن دیاریکردن دڵنیایە — و کاتێک ناهاوتەریبن ڕێگاکە پێش هەر چارەسەرییەک چارەسەری دەکات." },
+        { q: "ئایا مەمکەکەم دەکەمەوە؟", a: "زۆربەی شێرپەنجەی مەمکی زوو بە نەشتەرگەری پاراستنی مەمک دەچارەسەرێت. دەرخستن تەنها کاتێک پێشنیار دەکرێت کە پێویستی ورمی هەبێت — و هەلبژاردنی ڕیشکردنەوە پێش هەر بڕیارێک دەکرێتە گفتوگۆ." },
+        { q: "پشکنینەکە چەند تایبەتییە؟", a: "بە تەواوی پیشەیی و نهێنی، لەگەڵ ڕێزگرتنی هاوبەشی و بەتەنها ئەو ستافە پیشەییانەی پێویستن." },
+        { q: "کەی دەستپێکەم پشکنینی مەمک؟", a: "ناسنای خۆت — ئاگاداریی خۆماهانە لە بیست ساڵییەکانەوە، و پۆلی پشکنین و وێنە لەگەڵ دکتۆرەکەت بەپێی تەمەن و مێژووی خێزان گفتوگۆ بکە." },
+      ],
+      authorityTitle: "نەشتەرگەرەکەت",
+      authority:
+        "د. هەرمان صابر نانەکەلی — پزیشکی گشتی، تەواوی نەشتەرگەری گشتی (2016)، FICS (2021)، FMAS، DMAS، FGIE، FLBS. پسپۆڕی سەرەکی لە نەخۆشخانەی تایبەتی CMC، هەولێر، لەگەڵ لێکۆڵینەوەی پێداچوونەوەکراوی بڵاوکراوە و ڕەفتاری مەمکی پێشکەشکراو بۆ دۆزینەوەی زوو.",
+      ctaTitle: "چاوپێکەوتنی مەمک حەب بکە",
+      ctaBody:
+        "شەممە تا چوارشەممە، ٤:٠٠–٧:٣٠ ئێوارە بە کاتی عێراق، نەخۆشخانەی تایبەتی CMC ڕێگای کۆیە، هەولێر. وێنە و ڕاپۆرتەکانی مەمکی پێشوو بهێنە ئەگەر هەبن.",
+      whatsappPrefill: "سڵاو دکتۆر هەرمان، دەمەوێت چاوپێکەوتنی مەمک داوا بکەم.",
       disclaimer:
         "ئەم پەڕەیە ڕێنمایییە و جێگای چاوپێکەوتن ناکات و دیاریکەر ناساز ناکات. بڕیاری کەسی لە کاتی هەڵسەنگاندندا دەکرێت. لە دۆخی داروخانەییەوە، بڕۆ بۆ نزیکترین بەشی داروخانە.",
     },
