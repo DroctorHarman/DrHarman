@@ -34,6 +34,7 @@ jobs:
           rc=$?
           printf '%s' "$body" > /tmp/health-body.txt
           echo "curl_rc=$rc" >> "$GITHUB_OUTPUT"
+          echo "health body: $(cat /tmp/health-body.txt)"
           if [ "$rc" -eq 0 ] && grep -q '"ok":true' /tmp/health-body.txt; then
             echo "result=ok" >> "$GITHUB_OUTPUT"
           else
@@ -58,9 +59,9 @@ jobs:
           if [ -n "$existing" ]; then
             echo "Outage continues — issue #$existing already open (not re-alerting)."
           else
-            gh issue create --label uptime \
+            gh issue create --label uptime --assignee DroctorHarman \
               --title "🔴 Uptime alert: /api/health not OK — $ts" \
-              --body "$detail"
+              --body "@DroctorHarman — automatic uptime alert. $detail"
           fi
           echo "::error::/api/health check failed at $ts"
           exit 1
