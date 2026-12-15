@@ -2354,4 +2354,472 @@ export const CLUSTERS: BlogPost[] = [
         "ئەم وتارە رێنمایییە و جێگای چاوپێکەوتنی کەسی ناکات و دیاریکەر ناساز ناکات. بڕیاری کەسی لە کاتی هەڵسەنگاندندا دەکرێت. لە دۆخی داروخانەییەوە، بڕۆ بۆ نزیکترین بەشی داروخانە.",
     },
   },
+  // ── C16 · appendicitis ──
+  {
+    slug: "appendicitis-and-appendectomy",
+    publishedOn: "2026-12-15",
+    service: "gi",
+    en: {
+      metaTitle: "Appendicitis and Appendectomy: Symptoms, Surgery, Recovery",
+      metaDescription:
+        "Appendicitis starts as belly pain and becomes a surgical emergency within hours. The classic pattern, how the appendix is removed, and what recovery looks like — from Dr. Harman's practice in Erbil.",
+      title: "Appendicitis — the emergency that hides behind ordinary pain",
+      dek: "It begins like a stomach ache. The pattern it follows is what tells it apart — and the clock matters.",
+      sections: [
+        {
+          h2: "What appendicitis is",
+          paras: [
+            "The appendix is a small pouch at the start of the large intestine. When its opening blocks, it swells and inflames — appendicitis — and untreated it can burst, spreading infection through the abdomen.",
+            "The classic pattern: pain that starts around the navel and settles in the lower right abdomen, worsens with movement or coughing, and comes with nausea, low appetite, and often a mild fever. Not everyone reads the textbook — which is why new, localising belly pain deserves a real assessment.",
+          ],
+        },
+        {
+          h2: "Hours, not days",
+          paras: [
+            "Appendicitis is measured in hours. If the pattern fits, go to the emergency department — not a tomorrow appointment. A clinical exam, blood tests and usually an ultrasound or CT confirm it; some cases are watched briefly when the picture is unclear, with strict instructions on what change means return.",
+            "A burst appendix is a bigger operation, a longer stay, and a harder recovery. Early appendectomy is the simple version of this story.",
+          ],
+        },
+        {
+          h2: "The operation and recovery",
+          paras: [
+            "Appendectomy — removing the appendix — is usually done by keyhole surgery, often as a short stay with same-day or next-day mobilisation. The inflamed appendix comes out; the rest of the bowel is inspected; antibiotics cover the recovery.",
+            "Light activity resumes within days; lifting and sport build over two to four weeks. Complications are uncommon when the operation is timely — and the scar is small.",
+          ],
+        },
+      ],
+      faqs: [
+        {
+          q: "Can appendicitis be treated without surgery?",
+          a: "Selected, early uncomplicated cases may respond to antibiotics alone, but surgery remains the standard — it removes the problem and prevents the burst. The choice is made in hospital, not at home.",
+        },
+        {
+          q: "How do I tell appendicitis from a stomach bug?",
+          a: "A stomach bug hurts everywhere and comes with diarrhoea or vomiting that settles; appendicitis pain localises to the lower right, worsens with movement, and marches on. When in doubt, be assessed — the cost of a visit is small; the cost of waiting is not.",
+        },
+        {
+          q: "How long is recovery after appendectomy?",
+          a: "Most people are back to desk work within a week and to sport in two to four weeks, with individual guidance at discharge. Keyhole surgery keeps the discomfort small.",
+        },
+      ],
+      guideLinks: ["gi"],
+      ctaTitle: "Localising belly pain deserves an opinion today",
+      ctaBody:
+        "The clinic sees patients Saturday to Wednesday, 16:00–19:30 (Iraq time), at CMC Private Hospital, Koya Street, Erbil. Bring your medication list and any reports.",
+      disclaimer:
+        "This article is educational and does not replace a personal consultation or establish a diagnosis. Individual decisions are made at assessment. In an emergency, go to the nearest emergency department.",
+    },
+    ar: {
+      metaTitle: "التهاب الزائدة والاستئصال: الأعراض، الجراحة، التعافي",
+      metaDescription:
+        "التهاب الزائدة يبدأ كألم بطن ويصبح حالة طارئة جراحية خلال ساعات. النمط الكلاسيكي، كيف تُزال الزائدة، وكيف يبدو التعافي — من عيادة د. هرمان في أربيل.",
+      title: "التهاب الزائدة — الطوارئ المختبئة خلف ألم عادي",
+      dek: "يبدأ كألم معدة. النمط الذي يتبعه هو ما يفرّق عنه — والساعة تهم.",
+      sections: [
+        {
+          h2: "ما هو التهاب الزائدة",
+          paras: [
+            "الزائدة كيس صغير عند بداية القولون. عندما ينسد مدخلها تنتفخ وتلتهب — التهاب الزائدة — ودون علاج قد تنفجر وينتشر العدوى في البطن.",
+            "النمط الكلاسيكي: ألم يبدأ حول السرة ويستقر في أسفل البطن الأيمن، يزداد مع الحركة أو السعال، ويأتي مع غثيان وفقدان شهية وغالباً حمى خفيفة. ليس كل أحد يقرأ الكتاب المدرسي — ولهذا ألم بطن موضعي جديد يستحق تقييماً حقيقياً.",
+          ],
+        },
+        {
+          h2: "ساعات، لا أيام",
+          paras: [
+            "التهاب الزائدة يُقاس بالساعات. إذا طابق النمط، توجّه إلى قسم الطوارئ — لا موعداً غداً. الفحص السريري والتحاليل وعادةً الموجات أو الأشعة تؤكده؛ بعض الحالات تُراقَب باختصار عندما تكون الصورة غير واضحة، مع تعليمات صارمة.",
+            "الزائدة المتفجرة عملية أكبر، إقامة أطول، وتعافي أصعب. الاستئصال المبكر هو النسخة البسيطة من هذه القصة.",
+          ],
+        },
+        {
+          h2: "العملية والتعافي",
+          paras: [
+            "استئصال الزائدة عادةً بالمنظار، غالباً إقامة قصيرة مع حركة في نفس اليوم أو اليوم التالي. تُزال الزائدة الملتهبة؛ يُفحص باقي الأمعاء؛ والمضادات الحيوية تغطي التعافي.",
+            "النشاط الخفيف خلال أيام؛ التحول والرياضة تدريجياً خلال أسبوعين إلى أربعة. المضاعفات نادرة عند التوقيت المناسب — والندبة صغيرة.",
+          ],
+        },
+      ],
+      faqs: [
+        {
+          q: "هل يمكن علاج التهاب الزائدة دون جراحة؟",
+          a: "حالات مبكرة مختارة غير معقدة قد تستجيب للمضادات وحدها، لكن الجراحة تبقى المعيار — تزيل المشكلة وتمنع الانفجار. القرار في المستشفى، لا في المنزل.",
+        },
+        {
+          q: "كيف أميّز بين التهاب الزائدة وعُدوى معدية؟",
+          a: "العدوى المعدية تؤلم في كل مكان وتأتي بإسهال أو قيء يهدأ؛ ألم الزائدة يتحدد في أسفل الأيمن ويزداد مع الحركة ويستمر. عند الشك، اُفحص — تكلفة الزيارة صغيرة؛ تكلفة الانتظار ليست كذلك.",
+        },
+        {
+          q: "كم يستغرق التعافي بعد الاستئصال؟",
+          a: "أغلب المرضى يعودون للعمل المكتبي خلال أسبوع وللرياضة خلال أسبوعين إلى أربعة، بإرشادات فردية عند الخروج. المنظار يبقي الانزعاج صغيراً.",
+        },
+      ],
+      guideLinks: ["gi"],
+      ctaTitle: "ألم بطن موضعي يستحق رأياً اليوم",
+      ctaBody:
+        "العيادة تستقبل المرضى السبت إلى الأربعاء، 16:00–19:30 بتوقيت العراق، في مستشفى CMC الخاص، شارع كويه، أربيل. أحضر قائمة أدويك وأي تقارير.",
+      disclaimer:
+        "هذا المقال تعليمي ولا يحل محل استشارة شخصية ولا يُنشئ تشخيصاً. تُتخذ القرارات الفردية عند التقييم. في حال الطوارئ، توجّه إلى أقرب قسم طوارئ.",
+    },
+    ku: {
+      metaTitle: "هەوکردنی زائیدەی دووایی و دەرخستنی — نیشانەکان، نەشتەرگەری، چاکبوونەوە",
+      metaDescription:
+        "هەوکردنی زائیدەی دووایی بە ئاگری سک دەستپێدەکات و لە ماوەی چەند کاتژمێرێکدا دەبێتە بۆڵێتەی نەشتەرگەری. شێوازی کلاسیکی، چۆن زائیدەکە دەخرێت، و چاکبوونەوەکە چۆنە — لە کلینیکی د. هەرمان لە هەولێر.",
+      title: "هەوکردنی زائیدەی دووایی — بۆڵێتەیەکی فریاکەوتنی کە لە پشتی ئاگری ئاسایی شاردراوە",
+      dek: "وەک ئاگری گەدە دەستپێدەکات. ئەو شێوازەی شوێنی دەکات ئەوەیە کە جیای دەکاتەوە — و کات گرنگە.",
+      sections: [
+        {
+          h2: "هەوکردنی زائیدەی دووایی چییە",
+          paras: [
+            "زائیدەی دووایی کیسەیەکی بچووکە لە سەرەتای ریخۆڵەدا. کاتێک کردنەوەکەی دادەگیرێت، وەردەکات و هەو دەکات — هەوکردنی زائیدەی دووایی — و ئەگەر چارەسەری نەکرێت دەپێچێتەوە و لەناو سکدا بڵاو دەبێتەوە.",
+            "شێوازی کلاسیکی: ئاگرێک کە لە دەوروبەری ناوک دەستپێدەکات و لە خوارەوەی راستی سک دانیشێت، لەگەڵ جوڵان یان تووکە زیاد دەبێت، و لەگەڵ دڵتێکچوون و بێ ئیشەتی و زۆرجار تای بەردەوام دێت. هەموو کەسێک ئەو کتێبە نا خوێنێت — و بۆیە ئاگری سکی نوێی ناوچەیی شایانی هەڵسەنگاندنێکی راستە.",
+          ],
+        },
+        {
+          h2: "کاتژمێر، نەک رۆژ",
+          paras: [
+            "هەوکردنی زائیدەی دووایی بە کاتژمێر دیار دەکرێت. ئەگەر شێوازەکە لەگەڵی دەگونجێت، ئێستا بڕۆ بۆ بەشی فریاکەوتنی — نەک چاوپێکەوتنی بەیانی. پشکنینی پزیشکی، تاقیکردنەوەی خوێن و زۆرجار سۆنار یان CT پشتڕاستی دەکەنەوە؛ هەندێک دۆخ بە رێنماییی توند چاودێری دەکرێن کاتێک وێنەکە روون نەبێت.",
+            "زائیدەی دووایییەکی پێچراوەوە نەشتەرگەرییەکی گەورەترە، ماندنێکی درێژتر، و چاکبوونەوەیەکی قورستتر. دەرخستنی زوو پێکهاتەی سادەی ئەم چیرۆکەیە.",
+          ],
+        },
+        {
+          h2: "نەشتەرگەرییەکە و چاکبوونەوەکە",
+          paras: [
+            "دەرخستنی زائیدەی دووایی زۆرجار بە نازوور (لاپرۆسکۆپ) ئەنجام دەدرێت، زۆرجار ماندنێکی کورت لەگەڵ جوڵان لە هەمان رۆژ یان رۆژی دووەم. زائیدەی هەوکراوەکە دەخرێت؛ رودەکەکانی تر سەیر دەکرێن؛ و ئەنیتیبیۆتیک چاکبوونەوەکە دەپۆشێت.",
+            "جوڵەی سووک لە ماوەی چەند رۆژێکدا دەستپێدەکات؛ گەیاندن و وەرزش لە ماوەی دوو تا چوار هەفتەدا. کێشەکانی دوای کار کەمن کاتێک نەشتەرگەرییەکە بە کات بێت — و برینەکە بچووکە.",
+          ],
+        },
+      ],
+      faqs: [
+        {
+          q: "ئایا هەوکردنی زائیدەی دووایی دەکرێت بەبێ نەشتەرگەری چارەسەر بکرێت؟",
+          a: "هەندێک دۆخی زووی نائەنجام دەتوانن بە تەنها ئەنیتیبیۆتیک وەڵام بدەنەوە، بەڵام نەشتەرگەرییەکە ئاسۆیەکە — کێشەکە لادەبات و لە پێچاندنەوە پاراست دەکات. بڕیار لە نەخۆشخانەدا دەکرێت، نەک لە ماڵەوە.",
+        },
+        {
+          q: "چۆن جیاکردنەوەی هەوکردنی زائیدەی دووایی لە نەخۆشیی گەدە؟",
+          a: "نەخۆشیی گەدە لە هەموو شوێنێک ئاگر دەکات و لەگەڵ پیسایی یان رشانەوە دێت کە دەشارێتەوە؛ ئاگری زائیدە لە خوارەوەی راست دانیشێت، لەگەڵ جوڵان زیاد دەبێت، و بەردەوام دەبێت. کاتێک گومانت هەیە، بەرەو هەڵسەنگاندن — تێچوونی سەردانەکە بچووکە؛ تێچوونی چاوەڕێکردن نییە.",
+        },
+        {
+          q: "چاکبوونەوەکە دوای دەرخستن چەند کاتە؟",
+          a: "زۆربەی خەڵکی لە ماوەی هەفتەیەکدا بۆ کاری دانیشتوو و لە ماوەی دوو تا چوار هەفتەدا بۆ وەرزش دەگەڕێنەوە، بە رێنماییی تایبەت لە کاتی دەرچووندا. نازوور ئاگرەکە بچووک دەهێڵێتەوە.",
+        },
+      ],
+      guideLinks: ["gi"],
+      ctaTitle: "ئاگری سکی ناوچەیی شایانی بۆچۆنەی ئێستا",
+      ctaBody:
+        "کلینیک شەممە تا چوارشەممە، ٤:٠٠–٧:٣٠ ئێوارە بە کاتی عێراق، لە نەخۆشخانەی تایبەتی CMC رێگای کۆیە، هەولێر نەخۆش وەردەگرێت. لیستی دەرمانەکانت و هەر راپۆرتێک بهێنە.",
+      disclaimer:
+        "ئەم وتارە رێنمایییە و جێگای چاوپێکەوتنی کەسی ناکات و دیاریکەر ناساز ناکات. بڕیاری کەسی لە کاتی هەڵسەنگاندندا دەکرێت. لە دۆخی داروخانەییەوە، بڕۆ بۆ نزیکترین بەشی داروخانە.",
+    },
+  },
+  // ── C17 · breast self-check & early detection ──
+  {
+    slug: "breast-self-check-and-early-detection",
+    publishedOn: "2026-12-15",
+    service: "breast",
+    en: {
+      metaTitle: "Breast Self-Check and Early Detection: What to Look For",
+      metaDescription:
+        "Most breast lumps are benign — and finding change early is what keeps the options wide. How to check yourself, what changes matter, and when to get scanned. From Dr. Harman's breast practice in Erbil.",
+      title: "Breast self-check — ten minutes that keep your options wide",
+      dek: "The point of checking is not to find cancer. It is to know your normal — so that change stands out.",
+      sections: [
+        {
+          h2: "How to check",
+          paras: [
+            "Once a month, a few days after your period ends — or a fixed date if you no longer menstruate. Look in the mirror: skin dimpling, nipple retraction, new asymmetry. Then feel each breast and the armpit with flat fingers, in small circles, covering the whole area.",
+            "You are learning your normal: texture, tenderness, what changes with your cycle. Most women have lumpier texture before their period — that pattern is normal for them.",
+          ],
+        },
+        {
+          h2: "What changes deserve a visit",
+          paras: [
+            "A new lump or a lump that feels different from your usual texture; skin dimpling or an orange-peel look; nipple discharge that is spontaneous or bloody; a retracted nipple that was not retracted before; a persistent localised pain; a new lump in the armpit. Any of these — see a surgeon, not a search engine.",
+            "Most turn out benign: cysts, fibroadenomas, hormonal change. The visit is what tells which — self-check does not diagnose, it directs.",
+          ],
+        },
+        {
+          h2: "Scanning and the bigger picture",
+          paras: [
+            "After the clinical exam, imaging is chosen for your age and picture: ultrasound is the first tool in younger breasts, mammography is added with age, and a biopsy is only taken when the imaging says it is worth taking. Step by step — no leap to worst case.",
+            "Early detection is the theme of the whole breast service here: most breast cancers found early are treatable, and treatment is wider when found early. That is the entire argument for the ten minutes a month.",
+          ],
+        },
+      ],
+      faqs: [
+        {
+          q: "Do I really need to self-check if I have no family history?",
+          a: "Yes — most breast cancer patients have no family history. Knowing your normal is useful for everyone; it is not about fear, it is about familiarity.",
+        },
+        {
+          q: "A lump appeared and it hurts — is that cancer?",
+          a: "Painful lumps are usually cysts or hormonal change, and cancer is often painless — but neither rule is safe alone. New or changing findings deserve a clinical exam and, where indicated, a scan.",
+        },
+        {
+          q: "When should scanning start?",
+          a: "Screening schedules vary with age and risk; many programmes start around 40. Your surgeon sets the right schedule for your age, your breasts, and your family history at the visit.",
+        },
+      ],
+      guideLinks: ["breast"],
+      ctaTitle: "Knowing your normal is the whole strategy",
+      ctaBody:
+        "The clinic sees patients Saturday to Wednesday, 16:00–19:30 (Iraq time), at CMC Private Hospital, Koya Street, Erbil. Bring your medication list and any reports.",
+      disclaimer:
+        "This article is educational and does not replace a personal consultation or establish a diagnosis. Individual decisions are made at assessment. In an emergency, go to the nearest emergency department.",
+    },
+    ar: {
+      metaTitle: "الفحص الذاتي للثدي والكشف المبكر: ما الذي تبحث عنه",
+      metaDescription:
+        "أغلب كتل الثدي حميدة — ومعرفة التغيير مبكراً هو ما يبقي الخيارات واسعة. كيف تفحصين نفسك، أي التغييرات تهم، ومتى تُصوَّرين. من عيادة د. هرمان للثدي في أربيل.",
+      title: "الفحص الذاتي للثدي — عشر دقائق تبقي خياراتك واسعة",
+      dek: "الفحص ليس للعثور على السرطان. بل لتعرفي الطبيعي عندك — فيبرز التغيير.",
+      sections: [
+        {
+          h2: "كيف تفحصين نفسك",
+          paras: [
+            "مرة شهرياً، بعد أيام من انتهاء الدورة — أو تاريخ ثابت إن لم تعد لديك دورة. انظري في المرآة: تجعد الجلد، انحسار الحلمة، عدم تناظر جديد. ثم احسسي كل ثدي والإبط بأصابع مسطحة، بدوائر صغيرة، تغطين المنطقة كلها.",
+            "أنت تتعلمين الطبيعي لديك: القوام، الحساسية، وما يتغير مع الدورة. أغلب النساء لديهن قوام أكثر تكتلاً قبل الدورة — ذلك النمط طبيعي بالنسبة لهن.",
+          ],
+        },
+        {
+          h2: "أي التغييرات تستحق زيارة",
+          paras: [
+            "كتلة جديدة أو تختلف عن قوامك المعتاد؛ تجعد الجلد أو مظهر قشر البرتقال؛ إفرازات حلمة تلقائية أو مدمى؛ حلمة منحسرة لم تكن كذلك؛ ألم موضعي مستمر؛ كتلة جديدة في الإبط. أي منها — اِرَي الجراح، لا محرّك البحث.",
+            "أغلبها يتبين حميداً: أكياس، أورام ليفية، تغير هرموني. الزيارة هي ما يحدد أيها — الفحص الذاتي لا يشخّص، بل يوجّه.",
+          ],
+        },
+        {
+          h2: "التصوير والصورة الأكبر",
+          paras: [
+            "بعد الفحص السريري، يُختار التصوير حسب عمرك وصورتك: الموجات أول أداة في الثدي الأصغر سناً، والماموغرافيا تُضاف مع السن، والخزعة فقط عندما يقول التصوير إنها تستحق. خطوة بخطوة — لا قفزة إلى أسوأ حالة.",
+            "الكشف المبكر هو ثيمة خدمة الثدي كلها هنا: أغلب سرطانات الثدي المكتشفة مبكراً قابلة للعلاج، والعلاج أوسع عند الاكتشاف المبكر. هذا هو الحجة كلها لعشر دقائق شهرياً.",
+          ],
+        },
+      ],
+      faqs: [
+        {
+          q: "هل أحتاج الفحص الذاتي فعلاً وإن لم يكن لدي تاريخ عائلي؟",
+          a: "نعم — أغلب مرضى سرطان الثدي ليس لديهم تاريخ عائلي. معرفة الطبيعي عندك مفيدة للجميع؛ ليس خوفاً، بل ألفة.",
+        },
+        {
+          q: "ظهرت كتلة وتؤلم — هل هذا سرطان؟",
+          a: "الكتل المؤلمة عادةً أكياس أو تغير هرموني، والسرطان غالباً بلا ألم — لكن لا قاعدة وحدها آمنة. التغييرات الجديدة أو المتغيرة تستحق فحصاً سريرياً وتصويراً عند الإشارة.",
+        },
+        {
+          q: "متى يبدأ التصوير؟",
+          a: "جداول الفحص تختلف بالعمر والخطر؛ برامج كثيرة تبدأ حوالي الأربعين. جراحك يحدد الجدول المناسب لعمرك وثدييك وتاريخك العائلي عند الزيارة.",
+        },
+      ],
+      guideLinks: ["breast"],
+      ctaTitle: "معرفة الطبيعي عندك هي الاستراتيجية كلها",
+      ctaBody:
+        "العيادة تستقبل المرضى السبت إلى الأربعاء، 16:00–19:30 بتوقيت العراق، في مستشفى CMC الخاص، شارع كويه، أربيل. أحضر قائمة أدويك وأي تقارير.",
+      disclaimer:
+        "هذا المقال تعليمي ولا يحل محل استشارة شخصية ولا يُنشئ تشخيصاً. تُتخذ القرارات الفردية عند التقييم. في حال الطوارئ، توجّه إلى أقرب قسم طوارئ.",
+    },
+    ku: {
+      metaTitle: "پشکنینی خۆیی مەمک و دۆزینەوەی زوو: ئەوەی دەبەیت بیبینیت",
+      metaDescription:
+        "زۆربەی گرێی مەمک سەلامەتییەن — و دۆزینەوەی گۆڕان لە کاتی زوودا ئەوەیە کە هەڵبژاردەکان فراوان دەهێڵێتەوە. چۆن خۆت پشکنین بکەیت، کام گۆڕانەکان گرنگن، و کەی وێنەبرداری بکرێت. لە بەشی مەمکی د. هەرمان لە هەولێر.",
+      title: "پشکنینی خۆیی مەمک — دە خولەک کە هەڵبژاردەکانت فراوان دەهێڵێتەوە",
+      dek: "ئامانجی پشکنینکردن نە دۆزینەوەی شێرپەنجەیە. ئەوەیە کە ئاسایی خۆت بزانیت — بۆ ئەوەی گۆڕان کەبکەوێتە دەرەوە.",
+      sections: [
+        {
+          h2: "چۆن خۆت پشکنین بکەیت",
+          paras: [
+            "جارێک لە مانگدا، چەند رۆژێک دوای کۆتایی مانگانەکەت — یان رۆژێکی دیاریکراو ئەگەر مانگانەت نییە. لە ئاوێنەدا سەیر بکە: قورچبوونی پۆست، کەوتنەوەی سەری مەمک، ناهاوسەنگی نوێ. پاشان بە پەنجە هاوسەنگ هەموو مەمک و بەرەکەچک بە چوارپەڕەی بچووک بگەڕێ.",
+            "ئەوەی فێر دەبیت ئاسایی خۆتە: بافتا، حەساسی، ئەوەی لەگەڵ ماوەکەت دەگۆڕێت. زۆربەی ژنان پێش مانگانە بافتایان زیاتر گرێییە — ئەو شێوازەیە بۆیان ئاسایییە.",
+          ],
+        },
+        {
+          h2: "کام گۆڕانەکان شایانی سەردانن",
+          paras: [
+            "گرێیەکی نوێ یان گرێیەک کە لە بافتای ئاساییت جیاوازە؛ قورچبوونی پۆست یان دیمەنی پرتەقاڵ؛ دەرچوونی پێکەنک کە بەخۆی دەردەکەوێت یان خوێنی لەگەڵە؛ سەری مەمکێکی کەوتەوە کە پێشتر نەبووە؛ ئاگرێکی ناوچەیی بەردەوام؛ گرێیەکی نوێ لە بەرەکەچکدا. هەریەکەمان — بڕۆ نزیکی نەشتەرگەر، نەک لە گەڕانی ئێنتەرنێت.",
+            "زۆربەیان لە کۆتاییدا سەلامەتییەن: کیس، فایبرۆئادینۆما، گۆڕانی هۆرمۆن. سەردانەکە ئەوەیە کە دیاری دەکات کامییە — پشکنینی خۆیی دیاریکەر ناکات، ئاراستە دەکات.",
+          ],
+        },
+        {
+          h2: "وێنەبرداری و وێنەی گەورەتر",
+          paras: [
+            "دوای پشکنینی پزیشکی، وێنەبرداری بەپێی تەمەن و وێنەکەت هەڵدەبژێنرێت: سۆنار یەکەم ئامرازە بۆ مەمکی گەنجتر، مامۆگرام (وێنەبرداری مەمک) لەگەڵ تەمەن زیاد دەکرێت، و بایۆپسی تەنها کاتێک دەگیرێت کە وێنەکە بڵێت شایانی گرتنە. هەنگاو بە هەنگاو — نەک بازدان بۆ ترسناکترین دۆخ.",
+            "دۆزینەوەی زوو بابەتی تەواوی خزمەتگوزاری مەمکە لێرەدا: زۆربەی شێرپەنجەی مەمکی زوو دۆزراوە چارەسەریان هەیە، و چارەسەر فراوانترە کاتێک زوو دەبینرێت. ئەوە تەواوی دلیلی ئەو دە خولەکانەیە لە مانگێکدا.",
+          ],
+        },
+      ],
+      faqs: [
+        {
+          q: "ئایا بەڕاستی پێویستم بە پشکنینی خۆییە تەنانەت ئەگەر مێژووی خێزانم نەبێت؟",
+          a: "بەڵێ — زۆربەی نەخۆشانی شێرپەنجەی مەمک مێژووی خێزانیان نییە. ناسینەوەی ئاسایی خۆت بۆ هەموو کەس سوودمندە؛ نییە بۆ ترس، بۆ ئاسایییە.",
+        },
+        {
+          q: "گرێیەک دیار بوو و ئاگری دەکات — ئایا شێرپەنجەیە؟",
+          a: "گرێی ئاگردار زۆرجار کیس یان گۆڕانی هۆرمۆنە، و شێرپەنجە زۆرجار بێ ئاگرە — بەڵام هیچ یاسایەکی تەنها پارێزراو نییە. دۆزینەوەی نوێ یان گۆڕاو شایانی پشکنینی پزیشکی و، کاتێک ئاماژە بێت، وێنەبردارین.",
+        },
+        {
+          q: "کەی وێنەبرداری دەستپێدەکات؟",
+          a: "بەرنامەکانی پشکنین لەگەڵ تەمەن و مەترسی دەگۆڕێت؛ زۆربەکان لە دەوروبەری چل ساڵییەوە دەستپێدەکەن. نەشتەرگەرەکەت بەرنامەی گونجاو بۆ تەمەن و مەمکەکانت و مێژووی خێزانەکەت لە سەردانەکەدا دیار دەکات.",
+        },
+      ],
+      guideLinks: ["breast"],
+      ctaTitle: "ناسینەوەی ئاسایی خۆت تەواوی پلانەکەیە",
+      ctaBody:
+        "کلینیک شەممە تا چوارشەممە، ٤:٠٠–٧:٣٠ ئێوارە بە کاتی عێراق، لە نەخۆشخانەی تایبەتی CMC رێگای کۆیە، هەولێر نەخۆش وەردەگرێت. لیستی دەرمانەکانت و هەر راپۆرتێک بهێنە.",
+      disclaimer:
+        "ئەم وتارە رێنمایییە و جێگای چاوپێکەوتنی کەسی ناکات و دیاریکەر ناساز ناکات. بڕیاری کەسی لە کاتی هەڵسەنگاندندا دەکرێت. لە دۆخی داروخانەییەوە، بڕۆ بۆ نزیکترین بەشی داروخانە.",
+    },
+  },
+  // ── C18 · calcium after thyroid surgery ──
+  {
+    slug: "calcium-after-thyroid-surgery",
+    publishedOn: "2026-12-15",
+    service: "thyroid",
+    en: {
+      metaTitle: "Low Calcium After Thyroid Surgery: Why It Happens and What to Do",
+      metaDescription:
+        "Calcium dips after total thyroidectomy are common and usually temporary. Why the parathyroid glands get stunned, the symptoms to watch, and how it is managed — from Dr. Harman's thyroid practice in Erbil.",
+      title: "Calcium after thyroid surgery — the part of recovery worth understanding",
+      dek: "The parathyroid glands sit on the thyroid like four small regulators. After surgery they can go quiet — and knowing the signs keeps you safe.",
+      sections: [
+        {
+          h2: "Why calcium drops",
+          paras: [
+            "The parathyroid glands — behind the thyroid, the body's calcium regulators — are tiny and share their blood supply with the thyroid. During total thyroidectomy they can be bruised or stunned, and calcium falls — the most common metabolic issue after this operation.",
+            "This is exactly the question our team studied in published research (DOI 10.67440/ahj.vi.3786): who is at risk after total thyroidectomy, and how to catch it early. Prevention starts with technique — identifying and preserving the glands — and continues with monitoring.",
+          ],
+        },
+        {
+          h2: "The signs to know",
+          paras: [
+            "Tingling around the mouth, in the fingertips or toes is the earliest sign. Muscle cramps, tiredness, and a heavy feeling in the limbs follow. Severe low calcium — tightness, trouble breathing, or painful cramping — is an emergency: go to the nearest emergency department.",
+            "Most dips happen in the first days after surgery, which is why calcium is checked and supplemented before you go home. You leave with a plan, not a guess.",
+          ],
+        },
+        {
+          h2: "Management and outlook",
+          paras: [
+            "Treatment is calcium and vitamin D supplements, adjusted to your blood tests. Most cases recover as the glands wake up over weeks — the temporary form is far commoner than the permanent one. Some patients need longer-term supplementation; the dose is set by your surgeon and reviewed at follow-up.",
+            "Bringing your old blood-test results and medicine list to the visit makes the whole conversation sharper — and the follow-up schedule keeps the story honest.",
+          ],
+        },
+      ],
+      faqs: [
+        {
+          q: "Will I definitely get low calcium after thyroid surgery?",
+          a: "No — many patients never notice anything. It is the commonest metabolic issue after total thyroidectomy, not a certainty: monitoring exists precisely so it is caught and corrected early.",
+        },
+        {
+          q: "How do I recognise dangerous low calcium?",
+          a: "Mild tingling is the usual first sign and is managed with supplements. Tightness around the chest, trouble breathing, or severe painful cramping means emergency care now — do not wait for the clinic.",
+        },
+        {
+          q: "Is the supplementation forever?",
+          a: "Usually not — most patients taper off as the parathyroid glands recover. A minority needs longer-term calcium and vitamin D; your surgeon decides the taper based on your blood tests, not on a fixed calendar.",
+        },
+      ],
+      guideLinks: ["thyroid"],
+      ctaTitle: "Calcium questions settle at the follow-up visit",
+      ctaBody:
+        "The clinic sees patients Saturday to Wednesday, 16:00–19:30 (Iraq time), at CMC Private Hospital, Koya Street, Erbil. Bring your medication list and any reports.",
+      disclaimer:
+        "This article is educational and does not replace a personal consultation or establish a diagnosis. Individual decisions are made at assessment. In an emergency, go to the nearest emergency department.",
+    },
+    ar: {
+      metaTitle: "نقص الكالسيوم بعد جراحة الدرقية: لماذا يحدث وماذا نفعل",
+      metaDescription:
+        "انخفاض الكالسيوم بعد استئصال الغدة الدرقية الكامل شائع وعادةً مؤقت. لماذا تتأثر الجارات، الأعراض التي تراقبها، وكيف يُعالج — من عيادة د. هرمان للدرقية في أربيل.",
+      title: "الكالسيوم بعد جراحة الدرقية — جزء من التعافي يستحق الفهم",
+      dek: "الجارات الدرقية تجلس على الدرقية كأربعة منظمين صغار. بعد الجراحة قد تهدأ — ومعرفة العلامات تبقيك آمناً.",
+      sections: [
+        {
+          h2: "لماذا ينخفض الكالسيوم",
+          paras: [
+            "الجارات الدرقية — خلف الغدة الدرقية، منظمو الكالسيوم في الجسم — صغيرة جداً وتشارك إمدادها الدموي مع الدرقية. أثناء الاستئصال الكامل قد تُهتز أو تتعرض لصدمة، فينخفض الكالسيوم — الشائعة الأيضية الأبرز بعد هذه العملية.",
+            "هذا بالضبط سؤال درسه فريقنا في بحث منشور (DOI 10.67440/ahj.vi.3786): من المعرض للخطر بعد الاستئصال الكامل، وكيف نكتشفه مبكراً. الوقاية تبدأ بالتقنية — تحديد الجارات وحمايتها — وتستمر بالمراقبة.",
+          ],
+        },
+        {
+          h2: "العلامات التي تعرفها",
+          paras: [
+            "الوخز حول الفطرة، في أطراف الأصابع أو الأصابع هو أول علامة. تشنجات العضلات، التعب، وثقل الأطراف تلي ذلك. النقص الشديد — ضيق، ضيق تنفس، أو تشنجات مؤلمة — طارئ: توجّه إلى أقرب قسم طوارئ.",
+            "أغلب الانخفاضات تحدث في الأيام الأولى بعد الجراحة، ولهذا يُفحص الكالسيوم ويُكمل قبل الخروج. تغادر بخطة، لا بتخمين.",
+          ],
+        },
+        {
+          h2: "العلاج والنظرة المستقبلية",
+          paras: [
+            "العلاج مكملات الكالسيوم وفيتامين د، تُضبط حسب تحاليلك. أغلب الحالات تتعافى مع استيقاظ الجارات خلال أسابيع — الشكل المؤقت أشيع بكثير من الدائم. بعض المرضى يحتاجون مكملات أطول؛ الجرعة يحددها جراحك وتُراجع عند المتابعة.",
+            "إحضار نتائج تحاليلك القديمة وقائمة أدويك يجعل الحوار أوضح — وجدول المتابعة يبقي القصة صادقة.",
+          ],
+        },
+      ],
+      faqs: [
+        {
+          q: "هل سأحصل بالتأكيد على نقص كالسيوم بعد جراحة الدرقية؟",
+          a: "لا — كثير من المرضى لا يشعرون بشيء. إنه الشائعة الأيضية الأبرز بعد الاستئصال الكامل، ليس يقيناً: المراقبة موجودة لهذا بالضبط لالتقاطه وتصحيحه مبكراً.",
+        },
+        {
+          q: "كيف أميّز النقص الخطير؟",
+          a: "الوخز الخفيف أول علامة معتادة ويُعالج بالمكملات. ضيق حول الصدر، ضيق تنفس، أو تشنجات مؤلمة شديدة تعني طوارئ الآن — لا تنتظر العيادة.",
+        },
+        {
+          q: "هل المكملات مدى الحياة؟",
+          a: "عادةً لا — أغلب المرضى يخفّون الجرعة مع تعافي الجارات. أقلية تحتاج كالسيوم وفيتامين د أطول؛ جراحك يقرر التخفيض حسب تحاليلك، لا بروتوكول ثابت.",
+        },
+      ],
+      guideLinks: ["thyroid"],
+      ctaTitle: "أسئلة الكالسيوم تُحل في زيارة المتابعة",
+      ctaBody:
+        "العيادة تستقبل المرضى السبت إلى الأربعاء، 16:00–19:30 بتوقيت العراق، في مستشفى CMC الخاص، شارع كويه، أربيل. أحضر قائمة أدويك وأي تقارير.",
+      disclaimer:
+        "هذا المقال تعليمي ولا يحل محل استشارة شخصية ولا يُنشئ تشخيصاً. تُتخذ القرارات الفردية عند التقييم. في حال الطوارئ، توجّه إلى أقرب قسم طوارئ.",
+    },
+    ku: {
+      metaTitle: "کەمبوونی کالسیۆم دوای نەشتەرگەری رژێنی دەرەقی — بۆچی روودەدات و چی بکەیت",
+      metaDescription:
+        "کەمبوونی کالسیۆم دوای هەڵگرتنی تەواوی رژێنی دەرەقی ئاسایییە و زۆرجار کاتییە. بۆچی رژێنەکانی رێکخەری کالسیۆم دەشارێنەوە، نیشانەکانی چاودێری، و چۆن دەستپێدەکرێت — لە بەشی رژێنی دەرەقی د. هەرمان لە هەولێر.",
+      title: "کالسیۆم دوای نەشتەرگەری رژێنی دەرەقی — ئەو بەشەی چاکبوونەوە کە شایانی تێگەیشتنە",
+      dek: "رژێنەکانی تەنیشت رژێنی دەرەقی لەسەر رژێنی دەرەقی دانراون وەک چوار رێکخەری بچووک. دوای نەشتەرگەری دەتوانن بەجێ بکەونەوە — و ناسینەوەی نیشانەکان پاراستت دەکات.",
+      sections: [
+        {
+          h2: "بۆچی کالسیۆم دادەبەزێت",
+          paras: [
+            "رژێنەکانی تەنیشت رژێنی دەرەقی — یان بە ناوی تر رژێنەکانی رێکخەری کالسیۆم — زۆر بچووکن و خوێنیان لەگەڵ رژێنی دەرەقیدا هاوبەشە. لە کاتی هەڵگرتنی تەواوی رژێنی دەرەقیدا دەتوانرێت بەرکەوتن بکەن یان بەجێ بکەونەوە، و کالسیۆم دادەبەزێت — گرنگترین کێشەی میتابۆلیک دوای ئەم نەشتەرگەرییەیە.",
+            "ئەمە راستەوخۆ ئەو پرسیارەیە کە تیمەکەمان لە لێکۆڵینەوەیەکی بڵاوکراوەتەوەدا لێکۆڵیوەتەوە (DOI 10.67440/ahj.vi.3786): کەیان مەترسیان زیاترە دوای هەڵگرتنی تەواوی، و چۆن زوو دیاری بکرێت. پاراستن لە تەکنیکەوە دەستپێدەکات — دیارکردن و پاراستنی رژێنەکان — و بە چاودێری بەردەوام دەبێت.",
+          ],
+        },
+        {
+          h2: "ئەو نیشانانەی دەبێت بیانناسیت",
+          paras: [
+            "سوزسوز لە دەوروبەری دەم، لە پەنجە و پا یەکەم نیشانەیە. پچڕانی ماسولکە، ماندووبون، و کاری سەنگین لە دەست و پا دوای دێن. کەمبوونی توندی کالسیۆم — تەنگی، تەنگە نەفەسی، یان پچڕانی ئاگردار — فریاکەوتنییە: ئێستا بڕۆ بۆ نزیکترین بەشی فریاکەوتنی.",
+            "زۆربەی کەمبوونەکان لە یەکەم رۆژەکانی دوای نەشتەرگەریدا روودەدەن، و بۆیە کالسیۆم پێش دەرچوون پشکنین و تەواو دەکرێت. بە پلانێک دەردەچیت، نەک بە گومانێک.",
+          ],
+        },
+        {
+          h2: "چارەسەر و ئایندە",
+          paras: [
+            "چارەسەرەکە تەواوکەرەوەی کالسیۆم و ڤیتامین D ـە، بەپێی تاقیکردنەوەکانی خوێنەکەت رێکدەخرێت. زۆربەی دۆخەکان چاک دەبنەوە کاتێک رژێنەکان لە ماوەی چەند هەفتەیەکدا هەڵسەنگێن — جۆری کاتیی زۆرتر لە جۆری بەردەوامە. هەندێک نەخۆش پێویستیان بە تەواوکەرەوەی درێژترە؛ دەزەکە نەشتەرگەرەکەت دیاری دەکات و لە شوێنکەوتندا دووبارە سەیر دەکرێت.",
+            "هێنانی ئەنجامە کۆنەکانی خوێن و لیستی دەرمانەکانت بۆ سەردانەکە تەواو قسەکە روونتر دەکات — و بەرنامەی شوێنکەوتن چیرۆکەکە راستەقینە دەهێڵێتەوە.",
+          ],
+        },
+      ],
+      faqs: [
+        {
+          q: "ئایا بە دڵنیایی کالسیۆمەکەم کەم دەبێت دوای نەشتەرگەری رژێنی دەرەقی؟",
+          a: "نەخێر — زۆربەی نەخۆشان هیچ هەستیان ناکات. ئەمە گرنگترین کێشەی میتابۆلیکە دوای هەڵگرتنی تەواوی، نەک دڵنیاییەک: چاودێری بۆ ئەوەیە کە زوو بگیرێتەوە و راست بکرێتەوە.",
+        },
+        {
+          q: "چۆن کەمبوونی توند بناسمەوە؟",
+          a: "سوزسوزی هێنەش یەکەم نیشانەی ئاسایییە و بە تەواوکەرەوە دەستپێدەکرێت. تەنگی لە دەوروبەری سنگ، تەنگە نەفەسی، یان پچڕانی توند و ئاگردار واتای فریاکەوتنی ئێستایە — چاوەڕێی کلینیک مەکە.",
+        },
+        {
+          q: "ئایا تەواوکەرەوەکان بۆ هەمیشەن؟",
+          a: "زۆرجار نەخێر — زۆربەی نەخۆشان لەگەڵ چاکبوونەوەی رژێنەکان دەزەکە کەم دەکەنەوە. کەمێک پێویستیان بە کالسیۆم و ڤیتامین D ـی درێژترە؛ نەشتەرگەرەکەت کەمکردنەوەکە بەپێی تاقیکردنەوەکانت دیار دەکات، نەک بە رۆژنامەیەکی جێگیر.",
+        },
+      ],
+      guideLinks: ["thyroid"],
+      ctaTitle: "پرسیارەکانی کالسیۆم لە سەردانی شوێنکەوتندا چارەسەر دەکرێن",
+      ctaBody:
+        "کلینیک شەممە تا چوارشەممە، ٤:٠٠–٧:٣٠ ئێوارە بە کاتی عێراق، لە نەخۆشخانەی تایبەتی CMC رێگای کۆیە، هەولێر نەخۆش وەردەگرێت. لیستی دەرمانەکانت و هەر راپۆرتێک بهێنە.",
+      disclaimer:
+        "ئەم وتارە رێنمایییە و جێگای چاوپێکەوتنی کەسی ناکات و دیاریکەر ناساز ناکات. بڕیاری کەسی لە کاتی هەڵسەنگاندندا دەکرێت. لە دۆخی داروخانەییەوە، بڕۆ بۆ نزیکترین بەشی داروخانە.",
+    },
+  },
 ];
