@@ -1437,10 +1437,12 @@ function BookingForm({
                 name="notes"
                 rows={3}
                 maxLength={1000}
+                aria-describedby="bk-notes-hint"
                 className={`min-h-24 ${inputClass()}`}
                 value={form.notes}
                 onChange={(e) => update("notes", e.target.value)}
               />
+              <p id="bk-notes-hint" className="mt-1.5 text-xs leading-relaxed text-ink-2">{t.book.notesHint}</p>
             </div>
           </fieldset>
 
@@ -1660,6 +1662,7 @@ function ContactForm({ lang }: { lang: Lang }) {
               name="body"
               rows={4}
               maxLength={4000}
+              aria-describedby="ct-body-hint"
               value={form.body}
               onChange={(e) => {
                 setForm({ ...form, body: e.target.value });
@@ -1667,6 +1670,7 @@ function ContactForm({ lang }: { lang: Lang }) {
               }}
               className="min-h-28 w-full rounded-xl border border-white/30 bg-white/10 px-4 py-3 text-base text-on-dark outline-none focus:border-pine-100"
             />
+            <p id="ct-body-hint" className="mt-1.5 text-xs leading-relaxed text-on-dark/70">{t.contact.messageHint}</p>
           </div>
           <button
             type="submit"
