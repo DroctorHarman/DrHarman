@@ -102,7 +102,7 @@ export const FELLOWSHIPS: CredentialItem[] = [
     abbr: "Transplant",
     title: {
       en: "Fellowship in Intra-Abdominal Solid Organ Transplant",
-      ku: "هاوەل - چاندنی ئەندامەکانی ناو سک",
+      ku: "هاوەل - چاندنی ئەندامە پتەوەکانی ناو سک",
       ar: "زمالة زراعة الأعضاء الصلبة داخل البطن",
     },
     org: {
@@ -140,7 +140,7 @@ export const FELLOWSHIPS: CredentialItem[] = [
     end: "2021",
     note: {
       en: "Fellow member since November 2020; FICS distinction awarded November 2021",
-      ku: "ئەندامی هاوەڵ لە تشرینی دووەمی 2020ەوە؛ نازناوی FICS لە تشرینی دووەمی 2021",
+      ku: "ئەندامی هاوەڵ لە تشرینی دووەمی 2020ـەوە؛ نازناوی FICS لە تشرینی دووەمی 2021",
       ar: "عضو زميل منذ تشرين الثاني 2020؛ مُنح لقب FICS في تشرين الثاني 2021",
     },
   },
@@ -274,7 +274,7 @@ export const MEMBERSHIPS: MembershipItem[] = [
   {
     org: {
       en: "Kurdistan Doctors Syndicate",
-      ku: "نقابەی پزیشکانی کوردستان",
+      ku: "سەندیکای پزیشکانی کوردستان",
       ar: "نقابة أطباء كردستان",
     },
     role: {
@@ -315,7 +315,7 @@ export const APPOINTMENTS: AppointmentItem[] = [
   {
     role: {
       en: "Fellow · Intra-Abdominal Solid Organ Transplant",
-      ku: "هاوەل - چاندنی ئەندامەکانی ناو سک",
+      ku: "هاوەل - چاندنی ئەندامە پتەوەکانی ناو سک",
       ar: "زميل · زراعة الأعضاء الصلبة داخل البطن",
     },
     org: {
@@ -358,7 +358,7 @@ export const APPOINTMENTS: AppointmentItem[] = [
     },
     org: {
       en: "CMC Private Hospital · Surgical Departments & Operating Theater",
-      ku: "نەخۆشخانەی تایبەتی CMC · بەشە نەشتەرگەرییەکان و هۆڵی جۆر",
+      ku: "نەخۆشخانەی تایبەتی CMC · بەشە نەشتەرگەرییەکان و هۆڵی نەشتەرگەری",
       ar: "مستشفى CMC الأهلي · الأقسام الجراحية وصالة العمليات",
     },
     location: {

@@ -21,7 +21,7 @@ below and the review process.
 | Credential line (intro statements) | **پزیشکی پسپۆری نەشتەرگەری، خاوەن بۆردی عێراقی (FICMS-GS)، و هاوەڵی کۆلێژی نێودەوڵەتی نەشتەرگەران (FICS)** | نەشتەرگەری خاوەنی بۆردی عێراقی… (old opening) | 2026-12-13 | Round-3 verbatim. He typed «FICMS - GS»; kept **FICMS-GS** (the form in the endorsed design + all credential records) — one tap to switch |
 | Colorectal/anal service card — title | **چارەسەری کێشەکانی کۆم و رێکە، بە شێوازی ئاسایی و بە لەیزەر** | چارەسەری ریخۆڵەی کۆتایی بە لەیزەر | 2026-12-13 | Round-4 verbatim |
 | Colorectal/anal service card — conditions | **مایەسیری، ناسور، درزی کۆم، شەقبووونی کۆم، کیسەی مووینە (ناسور)، بە شێوازی نەشتەرگەری ئاسایه و بە لەیزەر** | بەواسیر، ناسوور، درزی قوون و کیسەی مووینە بە لەیزەر. | 2026-12-13 | Round-4 verbatim. Clinical terms: **مایەسیری** = piles/hemorrhoids (in copy; «بەواسیر» = SEO keyword only), **ناسور** = fistula/sinus (his spelling, not ناسوور), **درزی کۆم** — all verbatim. **Round-5 correction:** «شەقبووونی کۆم» = **anal fissure** (NOT anal stenosis — wrong gloss removed from the guide); **تەسکبوونی کۆم** = anal stenosis (his word, for future use). EN/AR render both fissure-words (درزی/شەقبووونی) as "anal fissure" — one tap to differentiate |
-| Transplant fellowship line (KU) | **هاوەل - چاندنی ئەندامەکانی ناو سک** | هاوەڵ · پیچاندنی ئەندامە رێکخراوەکانی ناو سک | 2026-12-13 | Round-5 verbatim («هاوەل» plain ل here). FICS lines keep «هاوەڵی» (round-3 verbatim) — spelling variant flagged for one-tap unification |
+| Transplant fellowship line (KU) | **هاوەل - چاندنی ئەندامە پتەوەکانی ناو سک** | هاوەڵ · پیچاندنی ئەندامە رێکخراوەکانی ناو سک | 2026-12-13 | Round-5 verbatim («هاوەل» plain ل here). FICS lines keep «هاوەڵی» (round-3 verbatim) — spelling variant flagged for one-tap unification |
 | "Fellow" (KU spelling) | **هاوەل** in transplant context; **هاوەڵی** in the FICS credential line (both Dr. Harman's own spellings) | — | 2026-12-13 | Keep each verbatim in its context until he unifies |
 | Gastric banding (service scope) | **Not offered.** Only **band removal** (for complications or failure) — «removal of gastric bands placed elsewhere when they cause complications or fail to work» | any "we do banding" phrasing | 2026-12-13 | Dr. Harman's decision; band-removal FAQ + option line live in the bariatric guide ×3 |
 | MRCS | **Never list** — Dr. Harman does not hold MRCS; ORCID list is the complete authority | MRCS anywhere | 2026-12-13 | Confirmed by Dr. Harman |
@@ -72,7 +72,7 @@ below and the review process.
 | Concept | KU (usage) | AR (MT + review pending) | Status |
 |---|---|---|---|
 | Thyroid gland | **رژێنی دەرەقی** (his card; card spelled ڕژێن — site normalized to his 2026-12-15 ruling form ر) | الغدة الدرقية | ✅ card-established |
-| Goitre / nodule | **تەمبەڵی** · **گرێ** (his card) | الغُؤور · عقدة | ✅ card-established |
+| Goitre / nodule | **سستبوون** · **گرێ** (his card) | الغُؤور · عقدة | ✅ card-established |
 | Hyperthyroidism | **ژەهراویبوون** (his card) | فرط نشاط | ✅ card-established |
 | Hypothyroidism | کەمکاری رژێنی دەرەقی | خمول | 🟡 proposed |
 | Total thyroidectomy | **هەڵگرتنی تەواوی رژێنی دەرەقی** (his card; card spelled ڕژێن — site normalized to his 2026-12-15 ruling form ر) | استئصال كامل | ✅ card-established |
@@ -80,7 +80,7 @@ below and the review process.
 | Breast | **مەمک** (his card) | الثدي | ✅ card-established |
 | Breast cancer | **شێرپەنجەی مەمک** (his card) | سرطان الثدي | ✅ card-established |
 | Early detection | **دەستنیشانکردنی زوو** (his card) | الكشف المبكر | ✅ card-established |
-| Axilla / axillary clearance | **بن کەوش** · **خاوێنکردنەوەی بن کەوش** (his card) | الإبط · تنظيف الإبط | ✅ card-established |
+| Axilla / axillary clearance | **بن کەوش** · **پاککردنەوەی لیمفەگرێکانی بن باڵ** (his card) | الإبط · تنظيف الإبط | ✅ card-established |
 | Breast-conserving / mastectomy | پاراستنی مەمک · دەرکردنی مەمک (pair lumpectomy/mastectomy) | المحافظة على الثدي · الاستئصال | 🟡 proposed |
 | Lymphedema | وەرمکردنی دەست (descriptive) | تورم الذراع | 🟡 proposed |
 | Mammography / levothyroxine / FNA | مامۆگرافی · حەبی هۆرمۆن (levothyroxine) · بایۆپسی (FNA) | الماموغرافيا · Levothyroxine · الخزعة | 🟡 loanwords proposed |
@@ -98,7 +98,7 @@ expanded ×3 — 🟡 one-tap to approve the renamed card).
 | Small openings | **کونی بچووک** (his card) | شقوق صغيرة | ✅ card-established |
 | Wound | **برین** (his card) | جرح | ✅ card-established |
 | Acute / chronic wounds | **برینی نوێ** · **درێژخایەن** (his card) | حادة · مزمنة | ✅ card-established |
-| Diabetic foot / pressure ulcer | **پێی شەکرە** · **برینی سەرجێ** (his card) | القدم السكري · قرحة الفراش | ✅ card-established |
+| Diabetic foot / pressure ulcer | **پێی شەکرە** · **برینی جێگا (پاڵکەوتن)** (his card) | القدم السكري · قرحة الفراش | ✅ card-established |
 | Abscess / infection | **خوێنلێکراو** · هاودراوی | دمل · عدوى | 🟡 هاودراوی proposed |
 | Debridement | لابردنی بافتی مردوو (descriptive) | الجراحة الصغيرة/التنظيف | 🟡 proposed |
 | Skin / soft tissue | **پێست** · **شانەی نەرم** (his card) | الجلد · الأنسجة الرخوة | ✅ card-established |
@@ -241,7 +241,7 @@ his corrections are law, applied within one working day.
 
 | Concept | EN | KU (approved) | AR | Status |
 |---|---|---|---|---|
-| Trouble / difficulty breathing (symptom) | trouble breathing | **تەنگە نەفەسی** یان **هەناسە تەنگی** (BOTH correct) | ضيق التنفس | ✅ ruled 2026-12-15 (ROUND-12) |
+| Trouble / difficulty breathing (symptom) | trouble breathing | **تەنگەنەفەسی** یان **هەناسە تەنگی** (BOTH correct) | ضيق التنفس | ✅ ruled 2026-12-15 (ROUND-12); joined spelling «تەنگەنەفەسی» standard from 2026-12-16 correction wave (spaced «تەنگە نەفەسی» retired) |
 | Card (UI object) | card | **کارت** | بطاقة | ✅ ruled 2026-12-15 (ROUND-12) |
 | "Tap the card" (UI microcopy) | Tap the card | **«کرتە (کلیک) لە سەر بابەتەکە بکە»** (his verbatim) | — | ✅ ruled 2026-12-15 — use for carousel/social/video CTAs |
 
@@ -271,3 +271,31 @@ his corrections are law, applied within one working day.
 - **Open surgery = «نەشتەرگەری بە شێوازی کرانەوە»** (HIS verbatim). The bare surgical adjective = «بە شێوازی کرانەوە» («شێوازی کرانەوە» after a preposition). OLD «نەشتەرگەری کراوە»/«کراوە» (surgery sense) RETIRED — swept ×127 across clusters/blog/conditions/specialties. «کراوە» REMAINS VALID non-surgery: clinic open («کراوەیە شەممە»)، passive participle («دیزاین کراوە»، «نەکراوە»، «تاقیکراوە»، «بڵاوکراوە»)، general adjective («بۆرەکە کراوە دەهێڵێتەوە»، «برینەکە قووڵ و کراوەیە»).
 - **Laparoscopic surgery = «نەشتەرگەری بە نازوور» یان «نەشتەرگەری بە سکبین»** (BOTH — his verbatim). «نەشتەرگەری بە نازوور (لاپرۆسکۆپ)» site-title form stays; «کلیلچی» (keyhole) stays as colloquial.
 - **«گەڕانەوە» is the correct spelling of return/reflux** (HIS choice). «گەرانەوە» RETIRED everywhere incl. GERD term → **«گەڕانەوەی ترشەلۆکی گەدە»**. Swept ×45 (conditions 19 · blog 20 · clusters 4 · glossary 2). Supersedes the earlier "(his گەرانەوە)" note and the ROUND-13 گەڕانەوەی→گەرانەوەی sweep.
+
+
+---
+
+## 🟠 CORRECTION WAVE 2026-12-16 — Dr. Harman's 16 pairs («wrong live text» → «Standard Kurdish (Sorani) Correction») — CURRENT LAW
+
+> Given directly by Dr. Harman: "I put the wrong one, and then followed by the correct ones." Column 1 = wrong (current live text), column 2 = the standard. Everything below supersedes earlier entries where they conflict. Word-initial ر normalized per the standing orthography law (if he wants ڕ restored in any specific word, one word flips it back).
+
+| # | Wrong (retired) | Standard (CURRENT) | Applied to |
+|---|---|---|---|
+| 1 | «پیچاندنی ئەندامە ڕێکخراوەکانی ناو سک» | **«چاندنی ئەندامە پتەوەکانی ناو سک»** | everywhere (adds «پتەوەکان» = solid organs; «هاوەل» Fellow framing unchanged) |
+| 2 | «بەشە نەشتەرگەرییەکان و هۆڵی جۆر» | **«بەشە نەشتەرگەرییەکان و هۆڵی نەشتەرگەری»** | qualifications row (live) |
+| 3 | «تەنەکەکێشاندا» | **«تەنگەنەفەسی»** | dyspnea = joined «تەنگەنەفەسی» (+suffixes, e.g. «تەنگەنەفەسیدا»); spaced «تەنگە نەفەسی» retired; «هەناسە تەنگی» still BOTH-valid |
+| 4 | «کرتە لە کارڈەکە بکە» | **«کرتە لە کاردەکە بکە»** | tap-on-card CTA; foreign «کارڈ» → «کارد» in this phrase («ئەم کارتە» "this card" in design copy UNTOUCHED — flagged) |
+| 5 | «چارەسەری ڕیخۆڵەی کۆتایی بە لەیزەر» | **«نەشتەرگەری کۆڵۆن و کۆم بە لەیزەر»** | laser colorectal label (old variant); the round-4 card title «چارەسەری کێشەکانی کۆم و رێکە، بە شێوازی ئاسایی و بە لەیزەر» stands (his verbatim) |
+| 6 | «درزی قوون» | **«قڵیشی کۆم»** | that item's label; «شەقبووونی کۆم» = fissure (round-5) unchanged; «درزی کۆم» in the verbatim card list unchanged |
+| 7 | «ڕژێنی دەرەقی: گرێ، تەمبەڵی و ژەهراویبوون» | **«رژێنی دەرەقی (غودە): گرێ، سستبوون و ژەهراویبوونی غودە»** | thyroid card/page: «(غودە)» added to titles; «تەمبەڵی»→«سستبوون»; «غودە» = gland VALIDATED (the old retirement was only the «غدە/غدیی» spellings); «رژێنی دەرەقی» stays as the thyroid name |
+| 8 | «چارەسەری قەڵەوی: بچووککردنەوەی گەدە و بەستنی گەدە» | **«نەشتەرگەری قەڵەوی: بڕینی گەدە (سلیڤ) و گۆڕینی رێڕەوی گەدە (بایپاس) بە هەناوبین»** | heading «نەشتەرگەری قەڵەوی»; sleeve = «بڕینی گەدە (سلیڤ)»; bypass = «گۆڕینی رێڕەوی گەدە (بایپاس)»; «بچووککردنەوەی گەدەی بچووک» (mini-OAGB name) kept + flagged; «بەستنی گەدە» banding-removal mentions kept (removal-only law) |
+| 9 | «خاوێنکردنەوەی بن کەوش» | **«پاککردنەوەی لیمفەگرێکانی بن باڵ»** | axillary clearance («لیمفەگرێکان» = lymph nodes per this ruling) |
+| 10 | «برینی سەرجێ» | **«برینی جێگا (پاڵکەوتن)»** | wound-site label |
+| 11 | «نەشتەرگەری خاوەنی بۆردی عێراقی» | **«پزیشکی نەشتەرگەر، خاوەنی بۆردی عێراقی»** | short credential line (the round-3 hero line unchanged — he did not flag it) |
+| 12 | «داهاتووی نۆرینگە» | **«کاتی داهاتووی نۆرینگە»** | closed-now / next-clinic lines |
+| 13 | "Website" | **«فۆڕمی ئەلیکترۆنی»** | for any visible KU label; the form's hidden anti-spam honeypot label "Website" left as functional English (flagged to him) |
+| 14 | «نقابەی پزیشکانی کوردستان» | **«سەندیکای پزیشکانی کوردستان»** | memberships list |
+| 15 | «بەڕێوە دەبات» | **«بەڕێوەدەبات»** | verb prefix joins: «بەڕێوە دە…» → «بەڕێوەدە…» |
+| 16 | «لە تشرینی دووەمی 2020ەوە» | **«لە تشرینی دووەمی 2020ـەوە»** | dashed year suffix: «(digit)ەوە» → «(digit)ـەوە» |
+
+**Regression guard:** `src/lib/kurdish-corrections.test.ts` fails the suite if any retired form re-enters `src/`.

@@ -35,7 +35,7 @@
 > 3. **Webinar program = DECLINED** («No webinar»). ✅ CLOSED — remove from all plans.
 > 4. **«شەقبووونی کۆم» = anal fissure** (NOT anal stenosis — my gloss was wrong and is
 >    removed from the guide). **«تەسکبوونی کۆم» = anal stenosis** (recorded for future use).
-> 5. **Spelling:** «هاوەل - چاندنی ئەندامەکانی ناو سک» = correct transplant line (applied
+> 5. **Spelling:** «هاوەل - چاندنی ئەندامە پتەوەکانی ناو سک» = correct transplant line (applied
 >    to qualifications + about body). Note: he spells "fellow" هاوەل here vs هاوەڵی in the
 >    FICS line — both kept verbatim, one tap to unify.
 > 6. **Telegram:** bot name = **`DrHarmanClinicBot`** (not the suggested name), on his
@@ -84,7 +84,7 @@
 > sentinel node, stoma-equivalent: no surprises). Book under existing thyroid/breast
 > services; cards auto-link. 🟡 NEEDS REVIEW: all new KU + AR strings; glossary
 > Guides-#8–9 table flags proposed coinages (کەمکاری، پاراستنی مەمک، وەرمکردنی دەست،
-> loanwords) for one-tap. Card-established terms (ڕژێنی دەرەقی/تەمبەڵی/ژەهراویبوون/
+> loanwords) for one-tap. Card-established terms (ڕژێنی دەرەقی/سستبوون/ژەهراویبوون/
 > مەمک/بن کەوش) reused verbatim.
 
 > **Guides #10–12 (2026-12-13) — 🆕 COMPLETE the series (3 locales each):**
