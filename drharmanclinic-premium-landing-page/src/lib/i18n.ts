@@ -111,6 +111,7 @@ type Dict = {
     time: string;
     timeAny: string;
     notes: string;
+    notesHint: string;
     consent: string;
     submit: string;
     sending: string;
@@ -147,6 +148,7 @@ type Dict = {
     name: string;
     contact: string;
     message: string;
+    messageHint: string;
     send: string;
     sending: string;
     sent: string;
@@ -263,7 +265,7 @@ export const dict: Record<Lang, Dict> = {
       cardCta: "Request visit for this condition",
       unsureTitle: "Not sure what you need?",
       unsureBody: "Describe your symptoms in the form or call the clinic — you don't need a diagnosis before booking.",
-      showMore: "Show all 10 surgical services",
+      showMore: "Show all surgical services",
       showLess: "Show fewer services",
       items: services.en,
     },
@@ -297,6 +299,7 @@ export const dict: Record<Lang, Dict> = {
       time: "Preferred time (16:00–19:30)",
       timeAny: "Any time between 16:00 and 19:30",
       notes: "Symptoms or reports (optional)",
+      notesHint: "A short description is enough — please do not paste lab results, ID numbers, or full medical records here or into WhatsApp.",
       consent: "I agree that the clinic may contact me by phone to arrange this appointment. My details are kept confidential.",
       submit: "Send Appointment Request",
       sending: "Sending your request…",
@@ -333,6 +336,7 @@ export const dict: Record<Lang, Dict> = {
       name: "Your name",
       contact: "Phone or email",
       message: "Message",
+      messageHint: "Please don't paste lab results, ID numbers, or full medical records — a short message is enough.",
       send: "Send message",
       sending: "Sending…",
       sent: "Message sent. Thank you!",
@@ -405,7 +409,7 @@ export const dict: Record<Lang, Dict> = {
       cardCta: "داواکردنی نۆرە بۆ ئەم نەخۆشییە",
       unsureTitle: "دڵنیا نیت چی پێویستتە؟",
       unsureBody: "نیشانەکانت لە فۆڕمەکەدا بنووسە یان پەیوەندی بە نۆرینگە بکە — پێویست ناکات پێش گرتنی نۆرە دیاریکراوەکەت بزانیت.",
-      showMore: "بینینی هەموو 10 خزمەتگوزارییە نەشتەرگەرییەکان",
+      showMore: "بینینی هەموو خزمەتگوزارییە نەشتەرگەرییەکان",
       showLess: "کەمتر پیشانبدە",
       items: services.ku,
     },
@@ -439,6 +443,7 @@ export const dict: Record<Lang, Dict> = {
       time: "کاتی دڵخواز (16:00–19:30)",
       timeAny: "هەر کاتێک لە نێوان 16:00 و 19:30",
       notes: "نیشانەکان یان ئەنجامە پشکنینەکان (ئارەزوومەندانە)",
+      notesHint: "پێناسەیەکی کورت بەسە — تکایە ئەنجامی تاقیگە، ژمارەی ناسنامە یان تۆماری تەواوی پزیشکی لێرەدا و لە واتسئاپدا نانووسە.",
       consent: "رازیم نۆرینگە بە تەلەفۆن پەیوەندیم پێوە بکات بۆ رێکخستنی ئەم نۆرەیە. زانیارییەکانم بە نهێنی دەپارێزرێن.",
       submit: "ناردنی داواکاری نۆرە",
       sending: "داواکارییەکەت دەنێردرێت…",
@@ -475,6 +480,7 @@ export const dict: Record<Lang, Dict> = {
       name: "ناو",
       contact: "ژمارە یان ئیمەیل",
       message: "نامە",
+      messageHint: "تکایە ئەنجامی تاقیگە، ژمارەی ناسنامە یان تۆماری تەواوی پزیشکی نانووسە — نامەیەکی کورت بەسە.",
       send: "ناردنی نامە",
       sending: "دەنێردرێت…",
       sent: "نامەکەت نێردرا. سوپاس!",
@@ -547,7 +553,7 @@ export const dict: Record<Lang, Dict> = {
       cardCta: "اطلب موعداً لهذه الحالة",
       unsureTitle: "لست متأكداً من حالتك؟",
       unsureBody: "صف الأعراض التي تشعر بها في النموذج أو اتصل بالعيادة — لا تحتاج إلى تشخيص مسبق لحجز موعد.",
-      showMore: "عرض جميع الخدمات الجراحية العشر",
+      showMore: "عرض جميع الخدمات الجراحية",
       showLess: "عرض عدد أقل",
       items: services.ar,
     },
@@ -581,6 +587,7 @@ export const dict: Record<Lang, Dict> = {
       time: "الوقت المفضل (16:00–19:30)",
       timeAny: "أي وقت بين 16:00 و19:30",
       notes: "الأعراض أو التقارير (اختياري)",
+      notesHint: "وصف قصير يكفي — يرجى عدم لصق نتائج التحاليل أو أرقام الهوية أو السجل الطبي الكامل هنا أو في واتساب.",
       consent: "أوافق على تواصل العيادة معي هاتفياً لترتيب هذا الموعد، وأن تبقى بياناتي سرية.",
       submit: "إرسال طلب الموعد",
       sending: "جارٍ إرسال طلبك…",
@@ -617,6 +624,7 @@ export const dict: Record<Lang, Dict> = {
       name: "الاسم",
       contact: "هاتف أو بريد",
       message: "الرسالة",
+      messageHint: "يرجى عدم لصق نتائج التحاليل أو أرقام الهوية أو السجل الطبي الكامل — رسالة قصيرة تكفي.",
       send: "إرسال الرسالة",
       sending: "جارٍ الإرسال…",
       sent: "تم إرسال الرسالة. شكراً!",
