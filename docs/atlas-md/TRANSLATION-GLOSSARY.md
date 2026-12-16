@@ -297,5 +297,6 @@ his corrections are law, applied within one working day.
 | 14 | «نقابەی پزیشکانی کوردستان» | **«سەندیکای پزیشکانی کوردستان»** | memberships list |
 | 15 | «بەڕێوە دەبات» | **«بەڕێوەدەبات»** | verb prefix joins: «بەڕێوە دە…» → «بەڕێوەدە…» |
 | 16 | «لە تشرینی دووەمی 2020ەوە» | **«لە تشرینی دووەمی 2020ـەوە»** | dashed year suffix: «(digit)ەوە» → «(digit)ـەوە» |
+| 17 (2nd note) | «نانووسە» | **«مەنوسە»** | negative imperative of نووسین = «مەنوسە» (his correction, PHI-hint strings) |
 
 **Regression guard:** `src/lib/kurdish-corrections.test.ts` fails the suite if any retired form re-enters `src/`.
