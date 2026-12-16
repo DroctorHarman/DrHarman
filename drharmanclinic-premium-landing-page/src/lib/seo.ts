@@ -121,7 +121,15 @@ const POSTAL_ADDRESS = {
   streetAddress: "Koya Street, inside CMC Private Hospital",
   addressLocality: "Erbil",
   addressRegion: "Kurdistan Region",
+  postalCode: "44001",
   addressCountry: "IQ",
+} as const;
+
+/** Authoritative Google Business Profile pin (provided by Dr. Harman, 2026-12-16). */
+const GEO = {
+  "@type": "GeoCoordinates",
+  latitude: 36.1998049,
+  longitude: 44.0809287,
 } as const;
 
 const OPENING_HOURS = [
@@ -145,6 +153,7 @@ const SAME_AS = [
   clinic.instagramUrl,
   clinic.facebookUrl,
   clinic.hospitalWebsite,
+  "https://www.cmcph.net/clinic-detail?Jimara=22",
 ];
 
 /**
@@ -195,7 +204,12 @@ export function buildJsonLd(lang: Lang) {
         address: POSTAL_ADDRESS,
         location: { "@id": hospitalId },
         openingHoursSpecification: OPENING_HOURS,
-        medicalSpecialty: "https://schema.org/Surgical",
+        medicalSpecialty: [
+          "https://schema.org/Surgical",
+          "https://schema.org/Gastroenterologic",
+          "https://schema.org/Oncologic",
+        ],
+        geo: GEO,
         hasMap: clinic.googleBusinessUrl,
         sameAs: SAME_AS,
         contactPoint: [
@@ -218,6 +232,7 @@ export function buildJsonLd(lang: Lang) {
         alternateName: [
           clinic.doctor.ku,
           "Harman Saber Maaroof",
+          "دكتور هەرمان صابر معروف",
           `${clinic.doctor.en}, ${POST_NOMINALS.join(", ")}`,
         ],
         givenName: "Harman",
@@ -229,7 +244,12 @@ export function buildJsonLd(lang: Lang) {
         url: pageUrl,
         telephone: clinic.phoneHref,
         address: POSTAL_ADDRESS,
-        medicalSpecialty: "https://schema.org/Surgical",
+        medicalSpecialty: [
+          "https://schema.org/Surgical",
+          "https://schema.org/Gastroenterologic",
+          "https://schema.org/Oncologic",
+        ],
+        geo: GEO,
         identifier: {
           "@type": "PropertyValue",
           propertyID: "ORCID",
@@ -238,6 +258,7 @@ export function buildJsonLd(lang: Lang) {
         },
         worksFor: { "@id": clinicId },
         workLocation: { "@id": hospitalId },
+        hospitalAffiliation: { "@id": hospitalId },
         availableService: { "@id": clinicId },
         openingHoursSpecification: OPENING_HOURS,
         hasCredential: credentials,
@@ -369,7 +390,12 @@ export function buildConditionJsonLd(lang: Lang, slug: ConditionSlug) {
         address: POSTAL_ADDRESS,
         location: { "@id": hospitalId },
         openingHoursSpecification: OPENING_HOURS,
-        medicalSpecialty: "https://schema.org/Surgical",
+        medicalSpecialty: [
+          "https://schema.org/Surgical",
+          "https://schema.org/Gastroenterologic",
+          "https://schema.org/Oncologic",
+        ],
+        geo: GEO,
       },
       {
         "@type": ["Physician", "Person"],
@@ -380,7 +406,12 @@ export function buildConditionJsonLd(lang: Lang, slug: ConditionSlug) {
         image: `${SITE_URL}${clinic.portrait}`,
         url: homeUrl,
         telephone: clinic.phoneHref,
-        medicalSpecialty: "https://schema.org/Surgical",
+        medicalSpecialty: [
+          "https://schema.org/Surgical",
+          "https://schema.org/Gastroenterologic",
+          "https://schema.org/Oncologic",
+        ],
+        geo: GEO,
         worksFor: { "@id": clinicId },
         workLocation: { "@id": hospitalId },
         identifier: {

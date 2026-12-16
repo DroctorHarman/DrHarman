@@ -1,6 +1,6 @@
 import { describe, expect, it } from "vitest";
 
-import { buildConditionJsonLd, conditionUrl, localeUrl } from "./seo";
+import { buildConditionJsonLd, buildJsonLd, conditionUrl, localeUrl } from "./seo";
 import { CONDITIONS, type ConditionSlug } from "./conditions";
 
 const SLUGS = Object.keys(CONDITIONS) as ConditionSlug[];
@@ -33,5 +33,38 @@ describe("buildConditionJsonLd", () => {
     expect(faq.mainEntity.length).toBeGreaterThan(0);
     const condition = ld["@graph"][3] as { signOrSymptom: unknown[] };
     expect(condition.signOrSymptom.length).toBe(CONDITIONS.gallbladder.en.symptoms.length);
+  });
+});
+
+describe("buildJsonLd — GBP parity (his pin data, 2026-12-16)", () => {
+  const graph = (buildJsonLd("en") as { "@graph": Array<Record<string, unknown>> })["@graph"];
+  const clinicNode = graph.find((n) => n["@type"] === "MedicalClinic") as Record<string, unknown>;
+  const physician = graph.find((n) => Array.isArray(n["@type"]) && n["@type"].includes("Physician")) as Record<string, unknown>;
+
+  it("carries the exact GBP pin coordinates on clinic + physician", () => {
+    for (const node of [clinicNode, physician]) {
+      expect(node.geo).toEqual({
+        "@type": "GeoCoordinates",
+        latitude: 36.1998049,
+        longitude: 44.0809287,
+      });
+    }
+  });
+
+  it("lists all three GBP medical specialties", () => {
+    const expected = [
+      "https://schema.org/Surgical",
+      "https://schema.org/Gastroenterologic",
+      "https://schema.org/Oncologic",
+    ];
+    expect(clinicNode.medicalSpecialty).toEqual(expected);
+    expect(physician.medicalSpecialty).toEqual(expected);
+  });
+
+  it("carries the GBP postal code and GBP name variant + CMC clinic-detail sameAs", () => {
+    expect(JSON.stringify(graph)).toContain('"postalCode":"44001"');
+    expect(JSON.stringify(graph)).toContain("دكتور هەرمان صابر معروف");
+    expect(JSON.stringify(graph)).toContain("https://www.cmcph.net/clinic-detail?Jimara=22");
+    expect(physician.hospitalAffiliation).toBeDefined();
   });
 });
