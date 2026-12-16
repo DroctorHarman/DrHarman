@@ -15,7 +15,7 @@ const TITLES: Record<Lang, string> = {
 const LEADS: Record<Lang, string> = {
   en: "Straight answers to the questions patients ask most — per specialty.",
   ar: "إجابات مباشرة على الأسئلة التي يسألها المرضى أكثر — حسب التخصص.",
-  ku: "وەڵامی ڕاستەقینە بۆ ئەو پرسیارانەی نەخۆشان زیاتر دەیانپرسن — بەپێی پسپۆڕی.",
+  ku: "وەڵامی ڕاستەقینە بۆ ئەو پرسیارانەی نەخۆشان زیاتر دەیانپرسن — بەپێی پسپۆری.",
 };
 
 export function generateStaticParams() {

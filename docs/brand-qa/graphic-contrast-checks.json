@@ -2108,7 +2108,7 @@
       "min": 4.5
     },
     {
-      "context": "reel-cover-gallbladder: پسپۆڕی باڵای نەشتەرگەری گشتی",
+      "context": "reel-cover-gallbladder: پسپۆری باڵای نەشتەرگەری گشتی",
       "fg": "#D7EAE5",
       "bg": "#0E2A28",
       "ratio": 12.16,
@@ -2206,7 +2206,7 @@
       "min": 4.5
     },
     {
-      "context": "reel-07-cover-recovery: پسپۆڕی باڵای نەشتەرگەری گشتی",
+      "context": "reel-07-cover-recovery: پسپۆری باڵای نەشتەرگەری گشتی",
       "fg": "#D7EAE5",
       "bg": "#0E2A28",
       "ratio": 12.16,
@@ -2255,7 +2255,7 @@
       "min": 4.5
     },
     {
-      "context": "reel-08-cover-thyroid: پسپۆڕی باڵای نەشتەرگەری گشتی",
+      "context": "reel-08-cover-thyroid: پسپۆری باڵای نەشتەرگەری گشتی",
       "fg": "#D7EAE5",
       "bg": "#0E2A28",
       "ratio": 12.16,
@@ -2290,7 +2290,7 @@
       "min": 4.5
     },
     {
-      "context": "reel-09-cover-sleeve: دوای بچووککردنەوەی گەدە",
+      "context": "reel-09-cover-sleeve: دوای بڕینی گەدە (سلیڤ)",
       "fg": "#F5F8F7",
       "bg": "#0E2A28",
       "ratio": 14.24,
@@ -2304,7 +2304,7 @@
       "min": 4.5
     },
     {
-      "context": "reel-09-cover-sleeve: پسپۆڕی باڵای نەشتەرگەری گشتی",
+      "context": "reel-09-cover-sleeve: پسپۆری باڵای نەشتەرگەری گشتی",
       "fg": "#D7EAE5",
       "bg": "#0E2A28",
       "ratio": 12.16,
@@ -2353,7 +2353,7 @@
       "min": 4.5
     },
     {
-      "context": "reel-10-cover-breast: پسپۆڕی باڵای نەشتەرگەری گشتی",
+      "context": "reel-10-cover-breast: پسپۆری باڵای نەشتەرگەری گشتی",
       "fg": "#D7EAE5",
       "bg": "#0E2A28",
       "ratio": 12.16,
@@ -2409,7 +2409,7 @@
       "min": 4.5
     },
     {
-      "context": "reel-11-cover-ercp: پسپۆڕی باڵای نەشتەرگەری گشتی",
+      "context": "reel-11-cover-ercp: پسپۆری باڵای نەشتەرگەری گشتی",
       "fg": "#D7EAE5",
       "bg": "#0E2A28",
       "ratio": 12.16,
@@ -2458,7 +2458,7 @@
       "min": 4.5
     },
     {
-      "context": "reel-12-cover-qa: پسپۆڕی باڵای نەشتەرگەری گشتی",
+      "context": "reel-12-cover-qa: پسپۆری باڵای نەشتەرگەری گشتی",
       "fg": "#D7EAE5",
       "bg": "#0E2A28",
       "ratio": 12.16,
@@ -2507,7 +2507,7 @@
       "min": 4.5
     },
     {
-      "context": "reel-13-cover-mesh: پسپۆڕی باڵای نەشتەرگەری گشتی",
+      "context": "reel-13-cover-mesh: پسپۆری باڵای نەشتەرگەری گشتی",
       "fg": "#D7EAE5",
       "bg": "#0E2A28",
       "ratio": 12.16,
@@ -2556,7 +2556,7 @@
       "min": 4.5
     },
     {
-      "context": "reel-14-cover-diabetic-foot: پسپۆڕی باڵای نەشتەرگەری گشتی",
+      "context": "reel-14-cover-diabetic-foot: پسپۆری باڵای نەشتەرگەری گشتی",
       "fg": "#D7EAE5",
       "bg": "#0E2A28",
       "ratio": 12.16,
@@ -2605,7 +2605,7 @@
       "min": 4.5
     },
     {
-      "context": "reel-15-cover-first-visit: پسپۆڕی باڵای نەشتەرگەری گشتی",
+      "context": "reel-15-cover-first-visit: پسپۆری باڵای نەشتەرگەری گشتی",
       "fg": "#D7EAE5",
       "bg": "#0E2A28",
       "ratio": 12.16,
@@ -2654,7 +2654,7 @@
       "min": 4.5
     },
     {
-      "context": "reel-16-cover-reflux: پسپۆڕی باڵای نەشتەرگەری گشتی",
+      "context": "reel-16-cover-reflux: پسپۆری باڵای نەشتەرگەری گشتی",
       "fg": "#D7EAE5",
       "bg": "#0E2A28",
       "ratio": 12.16,
@@ -2703,7 +2703,7 @@
       "min": 4.5
     },
     {
-      "context": "reel-17-cover-ingrown-nail: پسپۆڕی باڵای نەشتەرگەری گشتی",
+      "context": "reel-17-cover-ingrown-nail: پسپۆری باڵای نەشتەرگەری گشتی",
       "fg": "#D7EAE5",
       "bg": "#0E2A28",
       "ratio": 12.16,
@@ -2752,7 +2752,7 @@
       "min": 4.5
     },
     {
-      "context": "reel-18-cover-endoscopy: پسپۆڕی باڵای نەشتەرگەری گشتی",
+      "context": "reel-18-cover-endoscopy: پسپۆری باڵای نەشتەرگەری گشتی",
       "fg": "#D7EAE5",
       "bg": "#0E2A28",
       "ratio": 12.16,
@@ -2801,7 +2801,7 @@
       "min": 4.5
     },
     {
-      "context": "reel-19-cover-bariatric: پسپۆڕی باڵای نەشتەرگەری گشتی",
+      "context": "reel-19-cover-bariatric: پسپۆری باڵای نەشتەرگەری گشتی",
       "fg": "#D7EAE5",
       "bg": "#0E2A28",
       "ratio": 12.16,
@@ -2850,7 +2850,7 @@
       "min": 4.5
     },
     {
-      "context": "reel-20-cover-laparoscopy: پسپۆڕی باڵای نەشتەرگەری گشتی",
+      "context": "reel-20-cover-laparoscopy: پسپۆری باڵای نەشتەرگەری گشتی",
       "fg": "#D7EAE5",
       "bg": "#0E2A28",
       "ratio": 12.16,
@@ -2899,7 +2899,7 @@
       "min": 4.5
     },
     {
-      "context": "reel-21-cover-fna: پسپۆڕی باڵای نەشتەرگەری گشتی",
+      "context": "reel-21-cover-fna: پسپۆری باڵای نەشتەرگەری گشتی",
       "fg": "#D7EAE5",
       "bg": "#0E2A28",
       "ratio": 12.16,
@@ -2948,7 +2948,7 @@
       "min": 4.5
     },
     {
-      "context": "reel-22-cover-laser: پسپۆڕی باڵای نەشتەرگەری گشتی",
+      "context": "reel-22-cover-laser: پسپۆری باڵای نەشتەرگەری گشتی",
       "fg": "#D7EAE5",
       "bg": "#0E2A28",
       "ratio": 12.16,
@@ -2997,7 +2997,7 @@
       "min": 4.5
     },
     {
-      "context": "reel-23-cover-scars: پسپۆڕی باڵای نەشتەرگەری گشتی",
+      "context": "reel-23-cover-scars: پسپۆری باڵای نەشتەرگەری گشتی",
       "fg": "#D7EAE5",
       "bg": "#0E2A28",
       "ratio": 12.16,
@@ -3046,7 +3046,7 @@
       "min": 4.5
     },
     {
-      "context": "reel-24-cover-qa2: پسپۆڕی باڵای نەشتەرگەری گشتی",
+      "context": "reel-24-cover-qa2: پسپۆری باڵای نەشتەرگەری گشتی",
       "fg": "#D7EAE5",
       "bg": "#0E2A28",
       "ratio": 12.16,
@@ -3130,7 +3130,7 @@
       "min": 4.5
     },
     {
-      "context": "cmc-reception-qr-a6: پسپۆڕی باڵای نەشتەرگەری گشتی",
+      "context": "cmc-reception-qr-a6: پسپۆری باڵای نەشتەرگەری گشتی",
       "fg": "#D7EAE5",
       "bg": "#0E2A28",
       "ratio": 12.16,

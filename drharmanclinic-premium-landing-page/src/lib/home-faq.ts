@@ -21,7 +21,7 @@ export type HomeFaqCopy = {
 const EMERGENCY_EN =
   "Not for emergencies. For severe pain, heavy bleeding or trouble breathing, go to the nearest emergency department immediately.";
 const EMERGENCY_KU =
-  "ئەم فۆڕمە بۆ فریاگوزاری نییە. لە کاتی ئازاری توند، خوێنبەربوونی زۆر یان تەنگە نەفەسیدا، دەستبەجێ بڕۆ بۆ نزیکترین بەشی فریاگوزاری.";
+  "ئەم فۆڕمە بۆ فریاگوزاری نییە. لە کاتی ئازاری توند، خوێنبەربوونی زۆر یان تەنگەنەفەسیدا، دەستبەجێ بڕۆ بۆ نزیکترین بەشی فریاگوزاری.";
 const EMERGENCY_AR =
   "هذا النموذج غير مخصص للطوارئ. عند وجود ألم شديد أو نزيف حاد أو صعوبة في التنفس، توجه فوراً إلى أقرب قسم طوارئ.";
 
