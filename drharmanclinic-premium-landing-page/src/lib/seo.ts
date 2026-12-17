@@ -1,5 +1,5 @@
 import type { Metadata } from "next";
-import { clinic } from "./clinic";
+import { clinic, specialHoursSpecs } from "./clinic";
 import { CONDITION_UI, CONDITIONS, OTHER_CONDITION, type ConditionSlug } from "./conditions";
 import { HOME_FAQ } from "./home-faq";
 import { dict, LANGS, type Lang } from "./i18n";
@@ -145,7 +145,8 @@ const OPENING_HOURS = [
     opens: "16:00",
     closes: "19:30",
   },
-] as const;
+  ...specialHoursSpecs(),
+];
 
 const SAME_AS = [
   clinic.orcidUrl,

@@ -1,4 +1,11 @@
-import { getClinicDayForDate, SERVICE_KEYS, type ServiceKey } from "./clinic";
+import {
+  getClinicDayForDate,
+  SERVICE_KEYS,
+  specialHoursFor,
+  SPECIAL_HOURS,
+  type ServiceKey,
+  type SpecialHoursEntry,
+} from "./clinic";
 import { dict } from "./i18n";
 
 export const IRAQ_TIME_ZONE = "Asia/Baghdad";
@@ -87,8 +94,21 @@ const SHORT_TO_KEY: Record<string, (typeof DAY_KEYS)[number]> = {
   Sat: "Saturday",
 };
 
-/** Live open/closed state for Sat–Wed 16:00–19:30 in Asia/Baghdad. */
-export function getClinicStatus(now: Date = new Date()): ClinicStatus {
+function toMinutes(hhmm: string): number {
+  const [h, m] = hhmm.split(":").map(Number);
+  return h * 60 + m;
+}
+
+function addDays(dateStr: string, days: number): string {
+  const [y, m, d] = dateStr.split("-").map(Number);
+  return new Date(Date.UTC(y, m - 1, d + days)).toISOString().slice(0, 10);
+}
+
+/** Live open/closed state for Sat–Wed 16:00–19:30 in Asia/Baghdad, honoring SPECIAL_HOURS overrides. */
+export function getClinicStatus(
+  now: Date = new Date(),
+  entries: SpecialHoursEntry[] = SPECIAL_HOURS,
+): ClinicStatus {
   const parts = new Intl.DateTimeFormat("en-US", {
     timeZone: IRAQ_TIME_ZONE,
     weekday: "short",
@@ -99,9 +119,19 @@ export function getClinicStatus(now: Date = new Date()): ClinicStatus {
   const get = (type: string) => parts.find((p) => p.type === type)?.value ?? "";
   const todayKey = SHORT_TO_KEY[get("weekday")] ?? "Saturday";
   const minutes = Number(get("hour")) * 60 + Number(get("minute"));
-  const openMin = 16 * 60;
-  const closeMin = 19 * 60 + 30;
-  const isOpenDay = !["Thursday", "Friday"].includes(todayKey);
+  const todayStr = todayInIraq(now);
+  const override = specialHoursFor(todayStr, todayKey, entries);
+
+  let openMin = 16 * 60;
+  let closeMin = 19 * 60 + 30;
+  let isOpenDay = !["Thursday", "Friday"].includes(todayKey);
+  if (override) {
+    isOpenDay = Boolean(override.opens && override.closes);
+    if (isOpenDay) {
+      openMin = toMinutes(override.opens as string);
+      closeMin = toMinutes(override.closes as string);
+    }
+  }
 
   if (isOpenDay && minutes >= openMin && minutes < closeMin) {
     return { isOpen: true, nextDayKey: todayKey };
@@ -112,6 +142,11 @@ export function getClinicStatus(now: Date = new Date()): ClinicStatus {
   let idx = DAY_KEYS.indexOf(todayKey);
   for (let step = 1; step <= 7; step++) {
     const key = DAY_KEYS[(idx + step) % 7];
+    const dayOverride = specialHoursFor(addDays(todayStr, step), key, entries);
+    if (dayOverride) {
+      if (dayOverride.opens && dayOverride.closes) return { isOpen: false, nextDayKey: key };
+      continue; // closed by override
+    }
     if (key !== "Thursday" && key !== "Friday") return { isOpen: false, nextDayKey: key };
   }
   return { isOpen: false, nextDayKey: "Saturday" };

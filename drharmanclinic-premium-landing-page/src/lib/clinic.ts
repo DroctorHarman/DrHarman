@@ -40,6 +40,67 @@ const WEEKDAY_BY_INDEX = [
 
 export type ClinicDay = (typeof clinic.hours)[number]["day"];
 
+export type SpecialHoursEntry = {
+  /** First YYYY-MM-DD the override applies (inclusive). */
+  validFrom: string;
+  /** Last YYYY-MM-DD the override applies (inclusive). */
+  validThrough: string;
+  /** Displayed on the site in all three languages. */
+  label: { en: string; ku: string; ar: string };
+  /** English weekday names the override covers; omit = every day in the range. */
+  days?: ClinicDay[];
+  /** null = closed on covered days; otherwise the temporary open/close times. */
+  opens: string | null;
+  closes: string | null;
+};
+
+/**
+ * Holiday / Ramadan hour overrides (P3). EMPTY = normal Sat–Wed 16:00–19:30 schedule.
+ * Add entries when Dr. Harman provides dates — on-page notice, booking validation,
+ * live open/closed status and JSON-LD all pick them up automatically.
+ */
+export const SPECIAL_HOURS: SpecialHoursEntry[] = [];
+
+/** Override in effect for a YYYY-MM-DD date + weekday, or null when the normal schedule applies. */
+export function specialHoursFor(
+  dateStr: string,
+  day: ClinicDay,
+  entries: SpecialHoursEntry[] = SPECIAL_HOURS,
+): SpecialHoursEntry | null {
+  for (const s of entries) {
+    if (dateStr < s.validFrom || dateStr > s.validThrough) continue;
+    if (s.days && !s.days.includes(day)) continue;
+    return s;
+  }
+  return null;
+}
+
+const ALL_DAYS: ClinicDay[] = [
+  "Sunday",
+  "Monday",
+  "Tuesday",
+  "Wednesday",
+  "Thursday",
+  "Friday",
+  "Saturday",
+];
+
+/** JSON-LD OpeningHoursSpecification entries for timed overrides (closures are shown on-page only). */
+export function specialHoursSpecs(entries: SpecialHoursEntry[] = SPECIAL_HOURS) {
+  return entries
+    .filter((s): s is SpecialHoursEntry & { opens: string; closes: string } =>
+      Boolean(s.opens && s.closes),
+    )
+    .map((s) => ({
+      "@type": "OpeningHoursSpecification",
+      dayOfWeek: (s.days ?? ALL_DAYS).map((d) => `https://schema.org/${d}`),
+      opens: s.opens,
+      closes: s.closes,
+      validFrom: s.validFrom,
+      validThrough: s.validThrough,
+    }));
+}
+
 /** WhatsApp deep link to the clinic number, with optional localized prefilled message. */
 export function whatsappUrl(message?: string): string {
   const base = `https://wa.me/${clinic.whatsappNumber}`;
@@ -61,10 +122,15 @@ export function getClinicDayForDate(dateStr: string): ClinicDay | null {
   return WEEKDAY_BY_INDEX[date.getUTCDay()];
 }
 
-/** True when the clinic sees patients on the given YYYY-MM-DD date (Saturday–Wednesday). */
-export function isClinicOpenOn(dateStr: string): boolean {
+/** True when the clinic sees patients on the given YYYY-MM-DD date (Saturday–Wednesday, or an override). */
+export function isClinicOpenOn(
+  dateStr: string,
+  entries: SpecialHoursEntry[] = SPECIAL_HOURS,
+): boolean {
   const day = getClinicDayForDate(dateStr);
   if (!day) return false;
+  const override = specialHoursFor(dateStr, day, entries);
+  if (override) return Boolean(override.opens && override.closes);
   return Boolean(clinic.hours.find((h) => h.day === day)?.open);
 }
 

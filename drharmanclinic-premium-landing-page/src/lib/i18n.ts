@@ -93,6 +93,7 @@ type Dict = {
     timezone: string;
     openNow: string;
     closedNext: string;
+    special: string;
   };
   book: {
     title: string;
@@ -281,6 +282,7 @@ export const dict: Record<Lang, Dict> = {
       timezone: "All times are Iraq time (GMT+3).",
       openNow: "Open now — closes at 19:30 (Iraq time)",
       closedNext: "Closed now — next clinic: {day} at 16:00 (Iraq time)",
+      special: "Special hours",
     },
     book: {
       title: "Appointments",
@@ -425,6 +427,7 @@ export const dict: Record<Lang, Dict> = {
       timezone: "هەموو کاتەکان بە کاتی عێراقن (GMT+3).",
       openNow: "ئێستا کراوەیە — لە 19:30 دادەخرێت (بە کاتی عێراق)",
       closedNext: "ئێستا داخراوە — کاتی داهاتووی نۆرینگە: {day} لە 16:00 (بە کاتی عێراق)",
+      special: "کاتی تایبەت",
     },
     book: {
       title: "نۆرەکان",
@@ -569,6 +572,7 @@ export const dict: Record<Lang, Dict> = {
       timezone: "جميع الأوقات بتوقيت العراق (GMT+3).",
       openNow: "مفتوح الآن — يغلق الساعة 19:30 (بتوقيت العراق)",
       closedNext: "مغلق الآن — الموعد القادم للعيادة: {day} الساعة 16:00 (بتوقيت العراق)",
+      special: "ساعات خاصة",
     },
     book: {
       title: "المواعيد",
