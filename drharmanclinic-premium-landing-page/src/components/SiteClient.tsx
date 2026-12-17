@@ -4,7 +4,7 @@ import Image from "next/image";
 import Link from "next/link";
 import { useEffect, useMemo, useRef, useState } from "react";
 import { initAttribution, trackEvent } from "@/lib/analytics";
-import { clinic, isClinicOpenOn, whatsappUrl } from "@/lib/clinic";
+import { clinic, isClinicOpenOn, SPECIAL_HOURS, whatsappUrl } from "@/lib/clinic";
 import { CONDITION_UI, isConditionSlug } from "@/lib/conditions";
 import { HOME_FAQ } from "@/lib/home-faq";
 import {
@@ -816,6 +816,31 @@ function HoursSection({ lang }: { lang: Lang }) {
               ))}
             </tbody>
           </table>
+
+          {SPECIAL_HOURS.length > 0 && (
+            <div className="mt-4 rounded-2xl border border-amber-200 bg-amber-50 p-5 text-sm">
+              <p className="font-semibold text-amber-900">{t.hours.special}</p>
+              {SPECIAL_HOURS.map((s) => (
+                <p key={`${s.validFrom}-${s.validThrough}`} className="mt-1.5 text-ink">
+                  {s.label[lang]} ·{" "}
+                  <bdi dir="ltr" className="ltr-isolate font-semibold">
+                    {s.validFrom} → {s.validThrough}
+                  </bdi>{" "}
+                  ·{" "}
+                  {s.opens && s.closes ? (
+                    <bdi dir="ltr" className="ltr-isolate font-semibold text-pine-800">
+                      {s.opens} – {s.closes}
+                    </bdi>
+                  ) : (
+                    <span className="font-semibold text-ink-2">{t.hours.closed}</span>
+                  )}
+                  {s.days
+                    ? ` (${s.days.map((d) => dayNames[lang][d]).join(lang === "en" ? ", " : "، ")})`
+                    : ""}
+                </p>
+              ))}
+            </div>
+          )}
         </div>
 
         <div className="on-dark flex flex-col justify-between rounded-3xl bg-pine-950 p-7 text-on-dark sm:p-8">
