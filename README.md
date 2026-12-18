@@ -9,6 +9,7 @@ trilingual (EN / KU / AR), appointment-request and contact forms backed by Postg
 |---|---|
 | `drharmanclinic-premium-landing-page/` | The Next.js app (Vercel root directory) |
 | `docs/` | Marketing / UX strategy docs (not shipped to the site) |
+| `agency-agent/` | Portable multi-agent pack extracted from `msitarzewski/agency-agents` (283 specialists, 18 divisions, master prompts) |
 
 > The old `drharmanclinic-premium-landing-page.zip` snapshot was removed — the
 > folder above is the single source of truth.
