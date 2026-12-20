@@ -41,3 +41,6 @@ After saving, click **Redeploy** on the latest doctorharmanclinic deployment.
 - Sister project node version defaults to 26.x (dr-harman = 24.x) — harmless; both build clean.
 - Sister `NEXT_PUBLIC_*` vars target production only (PR previews of the sister project fall back to the dr-harman URL in canonicals — cosmetic).
 - Two sites with identical content: Google will pick one canonical. `canonical` on both points at their own URL; watch Search Console after both are indexed.
+
+## Deployment log
+- 2026-12-20: first doctorharmanclinic deployment ERRORED — build requires `DATABASE_URL` to exist (lazy init; proven by CI dummy env). Placeholder set (`postgresql://postgres:postgres@127.0.0.1:5432/app_db`, the CI dummy — safe, connects nowhere). Booking/admin stay fail-closed until the real 6 secrets are copied (checklist above).
