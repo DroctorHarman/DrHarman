@@ -15,6 +15,8 @@
  * channel (Postgres → /admin), never in notification relays.
  */
 
+import { SITE_URL } from "@/lib/seo";
+
 export type LeadAlertPayload = {
   type: "appointment";
   reference: string;
@@ -63,7 +65,7 @@ function telegramText(p: LeadAlertPayload): string {
     : "any clinic time";
   // Plain text (no parse_mode) — robust across Telegram clients. Logistics only.
   return [
-    "New appointment request — dr-harman.vercel.app",
+    `New appointment request — ${SITE_URL.replace(/^https?:\/\//, "")}`,
     `Ref: ${p.reference}`,
     `Name: ${p.fullName}`,
     `Phone: ${p.phone}`,

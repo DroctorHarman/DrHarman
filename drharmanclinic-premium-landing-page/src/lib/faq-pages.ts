@@ -647,6 +647,61 @@ export const FAQ_PAGES: FaqPage[] = [
       ctaBody: `پشکنین و، کاتێک سوودبەخش بوو، سۆنار — لە یەک سەرداندا. ${CTA_CLINIC_KU}`,
       disclaimer: DISCLOSURE_KU
     }
+  },
+  {
+    slug: "endoscopy",
+    service: "endoscopy",
+    en: {
+      metaTitle: "Endoscopy Questions Answered | Dr. Harman Nanekeli, Erbil",
+      metaDescription: "OGD and colonoscopy — preparation, sedation, results and safety. The endoscopy questions patients ask, answered plainly. Dr. Harman Nanekeli, Erbil.",
+      title: "Endoscopy Questions, Answered",
+      dek: "The questions patients bring to the clinic about OGD and colonoscopy — answered the same way we answer them in the room.",
+      faqs: [
+        { q: "What is the difference between OGD and colonoscopy?", a: "OGD (upper endoscopy) examines the oesophagus, stomach and duodenum through the mouth; colonoscopy examines the colon and rectum. Both use a thin, flexible camera." },
+        { q: "Do I need sedation?", a: "Sedation is offered for both examinations and most patients choose it. You rest afterwards and go home the same day, with an escort — you should not drive." },
+        { q: "How should I prepare?", a: "OGD: nothing to eat or drink for about six hours beforehand. Colonoscopy: a bowel-cleaning solution the day before, with clear liquids only — the clinic gives you the exact schedule with your booking." },
+        { q: "When do I get the results?", a: "The main findings are explained right after the procedure. Biopsy or polyp results follow at the follow-up visit, usually within about a week." },
+        { q: "Which symptoms should not wait?", a: "Black or bloody stools, vomiting blood, unexplained weight loss, anaemia, or a new change in bowel habit deserve prompt assessment. Severe pain or heavy bleeding means the emergency department." },
+        { q: "Are there risks?", a: "Both examinations are very safe in trained hands. Rare risks include bleeding — especially after polyp removal — and perforation; these are explained at consent before the procedure." }
+      ],
+      ctaTitle: "Your question not on the list?",
+      ctaBody: `Ask it in person — bring any previous reports. ${CTA_CLINIC_EN}`,
+      disclaimer: DISCLOSURE_EN
+    },
+    ar: {
+      metaTitle: "أسئلة التنظير مجابة | د. هرمان نانەکەلی، أربيل",
+      metaDescription: "تنظير المعدة والقولون — الاستعداد، التهدئة، النتائج والسلامة. أسئلة التنظير التي يسألها المرضى، بإجابات واضحة. د. هرمان نانەکەلی، أربيل.",
+      title: "أسئلة التنظير، مجابة",
+      dek: "الأسئلة التي يحضرها المرضى إلى العيادة عن تنظير المعدة والقولون — بالإجابة نفسها التي نجيبها في الغرفة.",
+      faqs: [
+        { q: "ما الفرق بين تنظير المعدة وتنظير القولون؟", a: "تنظير المعدة (التنظير العلوي) يفحص المريء والمعدة والاثني عشر عبر الفم؛ وتنظير القولون يفحص القولون والمستقيم. كلاهما يستخدم كاميرا رقيقة ومرنة." },
+        { q: "هل أحتاج تهدئة؟", a: "تُعطى التهدئة في الفحصين ومعظم المرضى يختارونها. ترتاح بعدها وتعود إلى بيتك في اليوم نفسه برفقة شخص — لا تقود السيارة." },
+        { q: "كيف أستعد للفحص؟", a: "تنظير المعدة: لا طعام ولا شراب نحو ست ساعات قبله. تنظير القولون: محلول تنظيف الأمعاء في اليوم السابق مع سوائل صافية فقط — العيادة تعطيك الجدول الدقيق مع الحجز." },
+        { q: "متى أحصل على النتائج؟", a: "تُشرح النتائج الأساسية مباشرة بعد الإجراء. نتائج العينة أو البوليب تأتي في زيارة المتابعة، عادة خلال أسبوع تقريباً." },
+        { q: "أي الأعراض لا يجب أن تنتظر؟", a: "البراز الأسود أو الممزوج بالدم، تقيؤ دم، فقدان وزن بلا سبب، فقر دم، أو تغير جديد في عادة الإخراج تستحق تقييماً عاجلاً. الألم الشديد أو النزف الغزير يعني قسم الطوارئ." },
+        { q: "هل هناك مخاطر؟", a: "الفحصان آمنان جداً بأيدي متمرسة. مخاطر نادرة تشمل النزف — خاصة بعد إزالة البوليب — والثقب؛ تُشرح عند التوقيع على الموافقة قبل الإجراء." }
+      ],
+      ctaTitle: "سؤالك ليس في القائمة؟",
+      ctaBody: `اسأله حضورياً — أحضر أي تقارير سابقة. ${CTA_CLINIC_AR}`,
+      disclaimer: DISCLOSURE_AR
+    },
+    ku: {
+      metaTitle: "وەڵامی پرسیارەکانی پێبینی | د. هەرمان نانەکەلی، هەولێر",
+      metaDescription: "پێبینی گەدە و قۆلۆن — ئامادەکاری، ئارامکەرەوە، ئەنجامەکان و سەلامەتی. پرسیارەکانی پێبینی بە روونی. د. هەرمان نانەکەلی، هەولێر.",
+      title: "پرسیارەکانی پێبینی، بە وەڵام",
+      dek: "ئەو پرسیارانەی نەخۆشان بۆ کلینیک دەهێنن دەربارەی پێبینی گەدە و قۆلۆن — بە هەمان وەڵامێکی چاوەڕوانی.",
+      faqs: [
+        { q: "جیاوازی نێوان پێبینی گەدە و پێبینی قۆلۆن چییە؟", a: "پێبینی گەدە (نازووری گەدە) سۆرە، گەدە و دوازدەی کوچک دەبینێت بە ڕێگای دەم؛ پێبینی قۆلۆن (نازووری قۆلۆن) قۆلۆن و رێکتەم دەبینێت. هەردووک بە کامێرایەکی باریک و نەرم ئەنجام دەدرێن." },
+        { q: "ئایا ئارامکەرەوە پێویستە؟", a: "بۆ هەردوو تاقیکردنەوە ئارامکەرەوە پێشنیار دەکرێت و زۆربەی نەخۆشان هەی دەبژێرن. دوای ئەوە چەند کاتێک دەپژمێریت و هەمان رۆژ لەگەڵ هاوڕێیەکی خێزانی دەچیتەوە ماڵەوە — خۆت ئۆتۆمبێل مەکە." },
+        { q: "چۆن ئامادە بکەمەوە؟", a: "پێبینی گەدە: نزیکەی شەش کاتژمێر پێش ئەوە هیچ شتێک مەخۆ و مەڵی. پێبینی قۆلۆن: شوێنی ڕێنمایی کلینیک بکە بۆ پاککردنەوەی قۆلۆن لە ڕۆژی پێش — کلینیک زمانبندیی وردەکەت لەگەڵ نۆرەکەت پێدەدات." },
+        { q: "کاتی وەرگرتنی ئەنجامەکان کەییە؟", a: "ئەنجامە سەرەکییەکان ڕاستەوخۆ دوای تاقیکردنەوەکە دەخەندرێنەوە. ئەنجامی نموونە یان پۆلیپ لە سەردانی دووبارەدا دەگات، بەم تێکەڵەیەیەکی هەفتە." },
+        { q: "کوو نیشانە نابێت چاوەڕێ بکەم؟", a: "دەرچوونی ڕەش یان تێگەڵ، دەفران، کەمبوونەوەی کێش بێ هۆکار، کەمێنی خوێن، یان گۆڕینی نوێی ڕەفتاری دەرچوون پێویستیان بە هەڵسەنگاندنی خێرا هەیە. ئازاری توند یان خوێنبەربوونی زۆر = بەشی فریاگوزاری." },
+        { q: "ئایا مەترسی هەیە؟", a: "هەردوو تاقیکردنەوە لە دەستی پزیشکی ئەزموونداردا زۆر سەلامەتن. مەترسییەکانی کەم جاران تێدەپەڕن: خوێنبەربوون — بەتایبەتی دوای لابردنی پۆلیپ — و تێکچوون؛ پێش تاقیکردنەوەکە لە کاتی ڕەزامەندی ورد دەخەندرێنەوە." }
+      ],
+      ctaTitle: "پرسیارەکەت لە لیستەکەدا نییە؟",
+      ctaBody: `لە رووبەڕوودا بیپرسە — هەر راپۆرتێکی پێشوو بهێنە. ${CTA_CLINIC_KU}`,
+      disclaimer: DISCLOSURE_KU
+    }
   }
 ];
 

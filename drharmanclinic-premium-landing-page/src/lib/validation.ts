@@ -23,6 +23,7 @@ export const SERVICE_ORDER: readonly ServiceKey[] = [
   "hpb",
   "wounds",
   "skin",
+  "endoscopy",
 ] as const;
 
 export const UNSURE_KEY = "unsure" as const;

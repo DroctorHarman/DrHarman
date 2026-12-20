@@ -146,6 +146,7 @@ export const SERVICE_KEYS = [
   "bariatric",
   "wounds",
   "skin",
+  "endoscopy",
 ] as const;
 
 export type ServiceKey = (typeof SERVICE_KEYS)[number];

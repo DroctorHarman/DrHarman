@@ -23,6 +23,8 @@ import {
   POST_NOMINALS,
   PUBLICATIONS,
   type CredentialItem,
+  WLH_ALBUM_BATCH_23MAR,
+  WLH_ALBUM_ENDOSCOPY,
 } from "@/lib/qualifications";
 import {
   ANY_TIME,
@@ -381,6 +383,9 @@ export default function SiteClient({ lang }: { lang: Lang }) {
 
         {/* Services FIRST — answer "Can he treat my problem?" before the long CV */}
         <ServicesSection lang={lang} onSelect={chooseService} selected={selectedService} />
+
+        {/* Endoscopy deep-dive — OGD & colonoscopy (his ruled Sorani terms) + WLH verification links */}
+        <EndoscopySection lang={lang} />
 
         {/* About — broken clinic.jpg replaced with verified CMC appointment summary */}
         <Section id="about">
@@ -972,7 +977,55 @@ function CredentialCard({ item, lang }: { item: CredentialItem; lang: Lang }) {
       <p className="mt-2 text-sm leading-relaxed text-ink">{item.org[lang]}</p>
       <p className="mt-1 text-sm text-ink-2">{item.location[lang]}</p>
       {item.note && <p className="mt-3 border-t border-slate-100 pt-3 text-sm leading-relaxed text-ink-2">{item.note[lang]}</p>}
+      {item.verifyUrls && item.verifyUrls.length > 0 && (
+        <div className="mt-3 flex flex-wrap gap-2 border-t border-slate-100 pt-3">
+          {item.verifyUrls.map((v) => (
+            <a
+              key={v.url}
+              href={v.url}
+              target="_blank"
+              rel="noreferrer"
+              className="inline-flex items-center gap-1.5 rounded-full border border-pine-200 bg-pine-50 px-3 py-1.5 text-xs font-semibold text-pine-800 hover:border-pine-400 hover:bg-pine-100"
+            >
+              {v.label === "endo" ? t.qual.wlhLinkEndo : t.qual.wlhLinkBatch}
+              <span aria-hidden="true">↗</span>
+            </a>
+          ))}
+        </div>
+      )}
     </article>
+  );
+}
+
+function EndoscopySection({ lang }: { lang: Lang }) {
+  const t = dict[lang];
+  const d = t.endo;
+  return (
+    <Section id="endoscopy">
+      <div className="max-w-3xl">
+        <h2 className="display text-4xl text-ink sm:text-5xl">{accentize(d.title)}</h2>
+        <p className="mt-5 text-lg leading-relaxed text-ink-2">{d.lead}</p>
+      </div>
+      <div className="mt-10 grid gap-5 md:grid-cols-2">
+        <article className="card-lift rounded-2xl border border-line bg-white p-6 sm:p-7">
+          <h3 className="text-xl font-bold text-ink">{d.ogdTitle}</h3>
+          <p className="mt-1 text-sm font-medium text-pine-700">{d.ogdAlt}</p>
+          <p className="mt-4 text-base leading-relaxed text-ink-2">{d.ogdBody}</p>
+        </article>
+        <article className="card-lift rounded-2xl border border-line bg-white p-6 sm:p-7">
+          <h3 className="text-xl font-bold text-ink">{d.colTitle}</h3>
+          <p className="mt-1 text-sm font-medium text-pine-700">{d.colAlt}</p>
+          <p className="mt-4 text-base leading-relaxed text-ink-2">{d.colBody}</p>
+        </article>
+      </div>
+      <div className="mt-10 rounded-2xl border border-pine-100 bg-pine-50 p-6 sm:p-7">
+        <p className="text-base font-semibold text-pine-950">{t.qual.wlhTitle}</p>
+        <div className="mt-4 flex flex-wrap gap-3">
+          <ExternalPill href={WLH_ALBUM_ENDOSCOPY} label={t.qual.wlhLinkEndo} />
+          <ExternalPill href={WLH_ALBUM_BATCH_23MAR} label={t.qual.wlhLinkBatch} />
+        </div>
+      </div>
+    </Section>
   );
 }
 

@@ -8,6 +8,7 @@ import "@fontsource-variable/vazirmatn";
 import { isRtl } from "@/lib/i18n";
 import { SEO_META, SITE_URL } from "@/lib/seo";
 import { getRequestLang } from "@/lib/server-lang";
+import { SITE_VARIANT } from "@/lib/variant";
 import "./globals.css";
 
 export const metadata: Metadata = {
@@ -34,7 +35,7 @@ export const metadata: Metadata = {
 export default async function RootLayout({ children }: { children: ReactNode }) {
   const lang = await getRequestLang();
   return (
-    <html lang={lang} dir={isRtl(lang) ? "rtl" : "ltr"} suppressHydrationWarning>
+    <html lang={lang} dir={isRtl(lang) ? "rtl" : "ltr"} data-variant={SITE_VARIANT} suppressHydrationWarning>
       <body className="bg-canvas text-ink antialiased">
         {children}
         <Analytics />
