@@ -5,6 +5,7 @@ import { appointments } from "@/db/schema";
 import { getClinicDayForDate, isClinicOpenOn } from "@/lib/clinic";
 import { isAdminAuthenticated } from "@/lib/admin-auth";
 import { notifyNewAppointment } from "@/lib/lead-alert";
+import { SITE_URL } from "@/lib/seo";
 import { checkBodySize, getClientIp, isIpRateLimited } from "@/lib/request-guard";
 import {
   ANY_TIME,
@@ -155,7 +156,7 @@ export async function POST(request: Request) {
       preferredTime: preferredTime === ANY_TIME ? null : preferredTime,
       language,
       createdAt: new Date().toISOString(),
-      source: "dr-harman.vercel.app",
+      source: SITE_URL.replace(/^https?:\/\//, ""),
     };
     const summary = {
       serviceKey,

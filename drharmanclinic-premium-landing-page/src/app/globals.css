@@ -163,3 +163,59 @@
     }
   }
 }
+
+/* ============================================================
+   CLASSIC variant — sister site (doctorharmanclinic).
+   Same content word-for-word; design only: navy & steel on white,
+   classic Georgia display (EN), softer gold, flat cards.
+   Activated by NEXT_PUBLIC_SITE_VARIANT=classic →
+   <html data-variant="classic">. The editorial (default) values
+   above stay untouched for dr-harman.vercel.app.
+   ============================================================ */
+html[data-variant="classic"] {
+  --color-canvas: #ffffff;
+  --color-subtle: #eef2f6;
+  --color-pine-950: #0a1c2e;
+  --color-pine-900: #10263c;
+  --color-pine-800: #1a3a5c;
+  --color-pine-700: #27527d;
+  --color-pine-500: #3d6d9c;
+  --color-pine-100: #cfdcea;
+  --color-pine-50: #e9f0f7;
+  --color-ink: #12222f;
+  --color-ink-2: #41596c;
+  --color-ink-3: #5c7183;
+  --color-on-dark: #f4f7fa;
+  --color-on-dark-2: #b9c8d6;
+  --color-seal: #8a5a16;
+  --color-seal-bg: #faf4e8;
+  --color-seal-300: #d8a848;
+  --color-line: #d3dde6;
+  --color-line-input: #7e909f;
+  --font-display: Georgia, "Iowan Old Style", "Times New Roman", serif;
+}
+html[data-variant="classic"] .display {
+  font-weight: 700;
+  letter-spacing: -0.005em;
+}
+html[data-variant="classic"] .accent-word {
+  font-style: normal;
+  font-weight: 700;
+  color: var(--color-pine-700);
+}
+html[data-variant="classic"] .on-dark .accent-word {
+  color: var(--color-seal-300);
+}
+html[data-variant="classic"] [dir="rtl"] .accent-word {
+  border-bottom-color: var(--color-pine-700);
+}
+html[data-variant="classic"] [dir="rtl"] .on-dark .accent-word {
+  border-bottom-color: var(--color-seal-300);
+}
+html[data-variant="classic"] .card-lift {
+  border-radius: 10px;
+}
+html[data-variant="classic"] .card-lift:hover {
+  transform: none;
+  box-shadow: 0 10px 24px -12px rgba(18, 34, 47, 0.18);
+}

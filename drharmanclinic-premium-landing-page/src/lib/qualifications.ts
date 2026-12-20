@@ -8,6 +8,10 @@ import type { Lang } from "./i18n";
 
 type Localized = Record<Lang, string>;
 
+/** World Laparoscopy Hospital public album pages (verified 2026-12-20). */
+export const WLH_ALBUM_ENDOSCOPY = "https://www.laparoscopyhospital.com/endoscopy.php";
+export const WLH_ALBUM_BATCH_23MAR = "https://www.laparoscopyhospital.com/23mar.php";
+
 export type CredentialItem = {
   abbr: string;
   title: Localized;
@@ -17,6 +21,8 @@ export type CredentialItem = {
   end: string | "present";
   inProgress?: boolean;
   note?: Localized;
+  /** Public verification links (e.g. WLH batch/album pages) rendered as visible chips. */
+  verifyUrls?: { label: "endo" | "batch"; url: string }[];
 };
 
 export type MembershipItem = {
@@ -153,6 +159,7 @@ export const FELLOWSHIPS: CredentialItem[] = [
     },
     org: WLH_ORG,
     location: WLH_LOCATION,
+    verifyUrls: [{ label: "batch", url: WLH_ALBUM_BATCH_23MAR }],
     start: "2023",
     end: "2023",
   },
@@ -184,11 +191,15 @@ export const FELLOWSHIPS: CredentialItem[] = [
     abbr: "FGIE",
     title: {
       en: "Fellowship in Upper & Lower GI Endoscopy (FGIE)",
-      ku: "هاوبەشی ئەندۆسکۆپی گەدە و ریخۆڵەی سەروو و خواروو",
+      ku: "هاوبەشی پێبینی گەدە و قۆلۆن (سەروو و خواروو)",
       ar: "زمالة تنظير الجهاز الهضمي العلوي والسفلي",
     },
     org: WLH_ORG,
     location: WLH_LOCATION,
+    verifyUrls: [
+      { label: "endo", url: WLH_ALBUM_ENDOSCOPY },
+      { label: "batch", url: WLH_ALBUM_BATCH_23MAR },
+    ],
     start: "2023",
     end: "2023",
   },

@@ -70,6 +70,9 @@ type Dict = {
     orcidSource: string;
     readArticle: string;
     viewAll: string;
+    wlhTitle: string;
+    wlhLinkEndo: string;
+    wlhLinkBatch: string;
   };
   services: {
     title: string;
@@ -157,6 +160,16 @@ type Dict = {
     required: string;
     error: string;
   };
+  endo: {
+    title: string;
+    lead: string;
+    ogdTitle: string;
+    ogdAlt: string;
+    ogdBody: string;
+    colTitle: string;
+    colAlt: string;
+    colBody: string;
+  };
   footer: { rights: string; disclaimer: string };
 };
 
@@ -173,6 +186,7 @@ const services = {
     bariatric: { title: "Weight-Loss Surgery", desc: "Metabolic & weight-loss surgery: sleeve, gastric bypass and more — tailored to each patient." },
     wounds: { title: "Wound Care", desc: "Acute and chronic wounds, diabetic foot and pressure ulcers." },
     skin: { title: "Skin, Soft Tissue & Nail Surgery", desc: "Diagnosis and removal of skin lumps, cysts, lipomas and tumours, plus ingrown toenail and nail surgery." },
+    endoscopy: { title: "OGD & Colonoscopy", desc: "Camera examination of the stomach (OGD) and the colon (colonoscopy): reflux, bleeding, polyps and bowel changes — with biopsy or polyp removal in the same session when needed." },
   },
   ku: {
     laparoscopy: { title: "نەشتەرگەری بە نازوور", desc: "نەشتەرگەری کەم ئازار بە کونی بچووک، چاکبوونەوەی خێراتر." },
@@ -186,6 +200,7 @@ const services = {
     bariatric: { title: "نەشتەرگەری قەڵەوی", desc: "بڕینی گەدە (سلیڤ) و گۆڕینی رێڕەوی گەدە (بایپاس) بە هەناوبین" },
     wounds: { title: "چاودێری برین", desc: "برینی نوێ و درێژخایەن، پێی شەکرە و برینی جێگا (پاڵکەوتن)." },
     skin: { title: "پێست، شانەی نەرم و نینۆک", desc: "دەستنیشانکردن و لابردنی گرێ، کیسە و شێرپەنجەی پێست، لەگەڵ نەشتەرگەری نینۆک و نینۆک-چەقیوی ناو گۆشت (ingrown toenail)." },
+    endoscopy: { title: "پێبینی گەدە و قۆلۆن", desc: "پێبینی بە کامێرا بۆ گەدە (نازووری گەدە) و قۆلۆن (نازووری قۆلۆن): گەڕانەوەی ترشەلۆکی گەدە، خوێن، پۆلیپ و گۆڕینی ڕەفتاری دەرچوون — لەگەڵ وەرگرتنی نموونە یان لابردنی پۆلیپ لە هەمان دانیشتندا کاتێک پێویست بێ." },
   },
   ar: {
     laparoscopy: { title: "الجراحة التنظيرية", desc: "جراحة بالمنظار بجروح صغيرة وشفاء أسرع." },
@@ -199,6 +214,7 @@ const services = {
     bariatric: { title: "علاج السمنة", desc: "جراحة الاستقلاب والسمنة: تكميم المعدة، تحويل مسار المعدة والمزيد — مختارة لكل مريض." },
     wounds: { title: "العناية بالجروح", desc: "الجروح الحادة والمزمنة، القدم السكري وقرحة الفراش." },
     skin: { title: "الجلد والأنسجة الرخوة والأظافر", desc: "تشخيص ورفع الأورام والأكياس الجلدية، مع جراحة الأظافر والظفر النامي (ingrown toenail)." },
+    endoscopy: { title: "تنظير المعدة والقولون", desc: "فحص بالكاميرا للمعدة (تنظير المعدة) والقولون (تنظير القولون): الارتجاع، النزف، البوليب وتغيرات الإخراج — مع أخذ عينة أو إزالة البوليب في الجلسة نفسها عند الحاجة." },
   },
 };
 
@@ -259,6 +275,9 @@ export const dict: Record<Lang, Dict> = {
       orcidSource: "Verified against public ORCID record",
       readArticle: "Read article (DOI)",
       viewAll: "View all qualifications & fellowships",
+      wlhTitle: "Verified training — World Laparoscopy Hospital",
+      wlhLinkEndo: "Endoscopy Fellowship album (March 2023)",
+      wlhLinkBatch: "F.MAS & D.MAS batch album (March 2023)",
     },
     services: {
       title: "How Dr. Harman can help",
@@ -346,6 +365,16 @@ export const dict: Record<Lang, Dict> = {
       required: "Please fill in your name, contact details and message.",
       error: "Your message wasn't sent — please try again or call +964 750 357 7951.",
     },
+    endo: {
+      title: "Endoscopy",
+      lead: "Upper and lower camera examinations — clear answers about the stomach and colon.",
+      ogdTitle: "OGD — Upper Endoscopy",
+      ogdAlt: "Gastroscopy",
+      ogdBody: "A thin camera examines the oesophagus and stomach: reflux and heartburn, difficulty swallowing, upper abdominal discomfort, anaemia or weight-loss work-up — with biopsy when needed. Sedation is given; the exam usually takes 10–15 minutes.",
+      colTitle: "Colonoscopy — Lower Endoscopy",
+      colAlt: "Lower GI endoscopy",
+      colBody: "A thin camera examines the colon and rectum: bleeding, a change in bowel habit, long-standing diarrhoea or constipation, family-history and screening checks — with polyp removal and biopsy in the same session when needed.",
+    },
     footer: { rights: "All rights reserved.", disclaimer: "This website is for information only and does not replace a medical consultation." },
   },
   ku: {
@@ -404,6 +433,9 @@ export const dict: Record<Lang, Dict> = {
       orcidSource: "بەپێی تۆماری گشتی ORCID",
       readArticle: "خوێندنەوەی وتارەکە (DOI)",
       viewAll: "بینینی هەموو بڕوانامە و هاوبەشییەکان",
+      wlhTitle: "خولی پشتڕاستکراو — نەخۆشخانەی جیهانی نەشتەرگەری بە نازوور",
+      wlhLinkEndo: "ئەلبەمی خولی پێبینی (مارچ ٢٠٢٣)",
+      wlhLinkBatch: "ئەلبەمی کۆمەڵەی F.MAS و D.MAS (مارچ ٢٠٢٣)",
     },
     services: {
       title: "د. هەرمان چۆن یارمەتیت دەدات",
@@ -491,6 +523,16 @@ export const dict: Record<Lang, Dict> = {
       required: "تکایە ناو، ژمارە/ئیمەیل و نامەکە پڕ بکەرەوە.",
       error: "نامەکەت نەنێردرا — تکایە دووبارە هەوڵبدەرەوە یان پەیوەندی بکە بە +964 750 357 7951.",
     },
+    endo: {
+      title: "پێبینی گەدە و پێبینی قۆلۆن",
+      lead: "پێبینی سەروو و خواروو بە کامێرا — وەڵامی ڕوون بۆ گەدە و قۆلۆن.",
+      ogdTitle: "پێبینی گەدە (نازووری گەدە)",
+      ogdAlt: "OGD · گاستروسکۆپی",
+      ogdBody: "کامێرایەکی باریک سۆرە و گەدە دەبینێت: گەڕانەوەی ترشەلۆکی گەدە، قورسی دەرگە خواردن، ناراحتی سکی سەروو، کەمێنی خوێن یان کەمبوونەوەی کێش — و وەرگرتنی نموونە کاتێک پێویست بێ. ئارامکەرەوە دەدرێت و تاقیکردنەوەکە دەبێتە نزیکەی ١٠–١٥ خولەک.",
+      colTitle: "پێبینی قۆلۆن (نازووری قۆلۆن)",
+      colAlt: "کۆلۆنۆسکۆپی",
+      colBody: "کامێرایەکی باریک قۆلۆن و رێکتەم دەبینێت: خوێن، گۆڕینی ڕەفتاری دەرچوون، دەرچوونی درێژخایەن یان قورسی دەرچوون، مێژووی خێزانی یان پشکنینی پێشگیرانە — لەگەڵ لابردنی پۆلیپ و وەرگرتنی نموونە لە هەمان دانیشتندا کاتێک پێویست بێ.",
+    },
     footer: { rights: "هەموو مافەکان پارێزراون.", disclaimer: "ئەم ماڵپەڕە تەنها بۆ زانیارییە و جێگرەوەی پشکنینی پزیشکی نییە." },
   },
   ar: {
@@ -549,6 +591,9 @@ export const dict: Record<Lang, Dict> = {
       orcidSource: "وفقاً لسجل ORCID العلني",
       readArticle: "قراءة البحث (DOI)",
       viewAll: "عرض جميع المؤهلات والزمالات",
+      wlhTitle: "تدريب موثّق — مستشفى وورلد لاباروسكوبي",
+      wlhLinkEndo: "ألبوم زمالة التنظير (آذار 2023)",
+      wlhLinkBatch: "ألبوم دفعة F.MAS و D.MAS (آذار 2023)",
     },
     services: {
       title: "كيف يمكن لد. هەرمان مساعدتك",
@@ -635,6 +680,16 @@ export const dict: Record<Lang, Dict> = {
       sendAnother: "إرسال رسالة أخرى",
       required: "يرجى إدخال الاسم وبيانات التواصل والرسالة.",
       error: "لم يتم إرسال رسالتك — يرجى المحاولة مجدداً أو الاتصال على +964 750 357 7951.",
+    },
+    endo: {
+      title: "تنظير المعدة والقولون",
+      lead: "فحص بالكاميرا للعلوي والسفلي — إجابات واضحة عن المعدة والقولون.",
+      ogdTitle: "تنظير المعدة (التنظير العلوي)",
+      ogdAlt: "OGD · تنظير الجهاز الهضمي العلوي",
+      ogdBody: "يفحص كاميرا رقيقة المريء والمعدة: الارتجاع والحريق، صعوبة البلع، انزعاج أعلى البطن، فقر الدم أو فقدان الوزن — مع أخذ عينة عند الحاجة. يُعطى التهدئة؛ ويستغرق الفحص عادة 10–15 دقيقة.",
+      colTitle: "تنظير القولون (التنظير السفلي)",
+      colAlt: "Colonoscopy · تنظير القولون",
+      colBody: "يفحص كاميرا رقيقة القولون والمستقيم: النزف، تغير عادة الإخراج، إسهال أو إمساك مزمن، الفحص الوقائي والتاريخ العائلي — مع إزالة البوليب وأخذ العينة في الجلسة نفسها عند الحاجة.",
     },
     footer: { rights: "جميع الحقوق محفوظة.", disclaimer: "هذا الموقع للمعلومات فقط ولا يغني عن الاستشارة الطبية." },
   },

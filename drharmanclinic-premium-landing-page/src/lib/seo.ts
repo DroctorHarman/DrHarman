@@ -155,6 +155,8 @@ const SAME_AS = [
   clinic.facebookUrl,
   clinic.hospitalWebsite,
   "https://www.cmcph.net/clinic-detail?Jimara=22",
+  // World Laparoscopy Hospital — official Endoscopy Fellowship album listing Dr. Harman
+  "https://www.laparoscopyhospital.com/endoscopy.php",
 ];
 
 /**
