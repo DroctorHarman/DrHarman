@@ -54,16 +54,23 @@ function Arrow({ className = "" }: { className?: string }) {
   );
 }
 
-/** ZRD-style editorial heading: wraps the final word in an italic-serif accent span.
- *  Strings stay verbatim — only styling is split out (i18n guards untouched). */
+/** ZRD-style editorial heading: wraps a key word in an italic-serif accent span.
+ *  Picks the final word; skips trailing EN function words ("for it." → accent
+ *  "appointment"). Strings stay verbatim — only styling is split out. */
 function accentize(text: string) {
   const trimmed = text.trimEnd();
-  const idx = trimmed.lastIndexOf(" ");
-  if (idx <= 0) return trimmed;
+  const words = [...trimmed.matchAll(/\S+/g)];
+  if (words.length < 2) return trimmed;
+  const weak = /^(it|the|an?|of|to|in|on|at|for|and|or|you|your|our|we|is|are|with)[.?!:,;]?$/i;
+  let i = words.length - 1;
+  while (i > 0 && weak.test(words[i][0])) i--;
+  const chosen = words[i];
+  const start = chosen.index ?? 0;
   return (
     <>
-      {trimmed.slice(0, idx + 1)}
-      <em className="accent-word">{trimmed.slice(idx + 1)}</em>
+      {trimmed.slice(0, start)}
+      <em className="accent-word">{chosen[0]}</em>
+      {trimmed.slice(start + chosen[0].length)}
     </>
   );
 }
