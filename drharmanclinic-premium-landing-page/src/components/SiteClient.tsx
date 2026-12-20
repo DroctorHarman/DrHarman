@@ -54,6 +54,20 @@ function Arrow({ className = "" }: { className?: string }) {
   );
 }
 
+/** ZRD-style editorial heading: wraps the final word in an italic-serif accent span.
+ *  Strings stay verbatim — only styling is split out (i18n guards untouched). */
+function accentize(text: string) {
+  const trimmed = text.trimEnd();
+  const idx = trimmed.lastIndexOf(" ");
+  if (idx <= 0) return trimmed;
+  return (
+    <>
+      {trimmed.slice(0, idx + 1)}
+      <em className="accent-word">{trimmed.slice(idx + 1)}</em>
+    </>
+  );
+}
+
 function persistLangCookie(code: Lang) {
   const secure = window.location.protocol === "https:" ? "; secure" : "";
   document.cookie = `${LANG_COOKIE}=${encodeURIComponent(code)}; path=/; max-age=31536000; samesite=lax${secure}`;
@@ -252,8 +266,8 @@ export default function SiteClient({ lang }: { lang: Lang }) {
               <p className="inline-flex items-center rounded-full border border-pine-100/30 bg-white/5 px-4 py-2 text-sm font-medium text-pine-100">
                 {t.hero.badge}
               </p>
-              <h1 className="mt-6 text-3xl font-bold leading-tight text-on-dark sm:text-5xl sm:leading-[1.15]">
-                {t.hero.title}
+              <h1 className="display mt-6 text-4xl leading-[1.08] text-on-dark sm:text-6xl sm:leading-[1.05]">
+                {accentize(t.hero.title)}
               </h1>
               <p className="mt-6 max-w-2xl text-base leading-relaxed text-on-dark-2 sm:text-lg">{t.hero.subtitle}</p>
 
@@ -338,6 +352,26 @@ export default function SiteClient({ lang }: { lang: Lang }) {
           </div>
         </div>
 
+        {/* Credential strip — ZRD "built for the tools" band, surgical edition */}
+        <div className="border-b border-line bg-white">
+          <div className="mx-auto flex max-w-6xl flex-col items-center gap-4 px-5 py-8 sm:px-8">
+            <p className="text-xs font-semibold uppercase tracking-[0.22em] text-ink-3">
+              <bdi dir="ltr" className="ltr-isolate">Board-certified · Fellowship-trained</bdi>
+            </p>
+            <ul className="flex flex-wrap items-center justify-center gap-2.5">
+              {POST_NOMINALS.map((p) => (
+                <li
+                  key={p}
+                  dir="ltr"
+                  className="ltr-isolate rounded-full border border-line bg-subtle px-4 py-2 text-sm font-semibold tracking-wide text-pine-900"
+                >
+                  {p}
+                </li>
+              ))}
+            </ul>
+          </div>
+        </div>
+
         {/* Services FIRST — answer "Can he treat my problem?" before the long CV */}
         <ServicesSection lang={lang} onSelect={chooseService} selected={selectedService} />
 
@@ -366,10 +400,18 @@ export default function SiteClient({ lang }: { lang: Lang }) {
 
             <div>
               <p className="eyebrow text-sm font-semibold uppercase tracking-widest text-pine-700">{t.about.title}</p>
-              <h2 className="mt-3 text-3xl font-bold text-ink sm:text-4xl">{t.about.lead}</h2>
-              <p dir="ltr" className="ltr-isolate mt-3 block text-sm font-semibold text-pine-700">
-                {POST_NOMINALS.join(" · ")}
-              </p>
+              <h2 className="display mt-3 text-4xl text-ink sm:text-5xl">{accentize(t.about.lead)}</h2>
+              <ul className="mt-3 flex flex-wrap gap-2">
+                {POST_NOMINALS.map((p) => (
+                  <li
+                    key={p}
+                    dir="ltr"
+                    className="ltr-isolate rounded-full border border-pine-200 bg-white px-3 py-1.5 text-xs font-semibold tracking-wide text-pine-800"
+                  >
+                    {p}
+                  </li>
+                ))}
+              </ul>
               <p className="mt-5 leading-relaxed text-ink-2">{t.about.body}</p>
               <ul className="mt-6 space-y-3">
                 {t.about.creds.map((c) => (
@@ -398,6 +440,20 @@ export default function SiteClient({ lang }: { lang: Lang }) {
             </div>
           </div>
         </Section>
+
+        {/* Editorial band — surgical precision still life (ZRD cover-image rhythm) */}
+        <div className="mx-auto w-full max-w-6xl px-5 pb-2 sm:px-8">
+          <figure className="overflow-hidden rounded-3xl border border-line">
+            <Image
+              src="/images/surgical-instruments.jpg"
+              alt=""
+              aria-hidden="true"
+              width={2400}
+              height={1024}
+              className="h-48 w-full object-cover sm:h-64 lg:h-72"
+            />
+          </figure>
+        </div>
 
         {/* Hours & Location */}
         <div className="border-y border-line bg-subtle">
@@ -435,7 +491,7 @@ export default function SiteClient({ lang }: { lang: Lang }) {
         <div className="mx-auto max-w-6xl px-5 sm:px-8">
           <div className="grid gap-8 md:grid-cols-3">
             <div>
-              <p className="text-base font-semibold text-on-dark">{clinic.doctor[lang]}</p>
+              <p className="display text-xl text-on-dark">{accentize(clinic.doctor[lang])}</p>
               <p dir="ltr" className="ltr-isolate mt-2 block text-sm text-pine-100">
                 {POST_NOMINALS.join(" · ")}
               </p>
@@ -665,7 +721,7 @@ function ServicesSection({
     <div className="border-b border-line bg-white">
       <Section id="services">
         <p className="eyebrow text-sm font-semibold uppercase tracking-widest text-pine-700">{t.services.title}</p>
-        <h2 className="mt-3 max-w-3xl text-3xl font-bold text-ink sm:text-4xl">{t.services.lead}</h2>
+        <h2 className="display mt-3 max-w-3xl text-4xl text-ink sm:text-5xl">{accentize(t.services.lead)}</h2>
         <div className="mt-8 grid gap-4 sm:grid-cols-2 lg:grid-cols-3">
           {serviceList.map((s, idx) => {
             const isSelected = selected === s.key;
@@ -673,11 +729,11 @@ function ServicesSection({
             return (
               <article
                 key={s.key}
-                className={`group flex h-full flex-col rounded-2xl border bg-white p-6 transition-colors hover:border-pine-500 hover:bg-pine-50/50 ${
+                className={`group card-lift flex h-full flex-col rounded-2xl border bg-white p-6 transition-colors hover:border-pine-500 hover:bg-pine-50/50 ${
                   isSelected ? "border-pine-700 ring-2 ring-pine-100" : "border-line"
                 } ${!showAll && idx >= 6 ? "hidden sm:flex" : "flex"}`}
               >
-                <h3 className="text-lg font-semibold text-ink group-hover:text-pine-800">{s.title}</h3>
+                <h3 className="text-lg font-semibold text-ink group-hover:text-pine-800">{accentize(s.title)}</h3>
                 <p className="mt-2 flex-1 text-[15px] leading-relaxed text-ink-2">{s.desc}</p>
                 <div className="mt-4 flex flex-wrap items-center gap-x-4 gap-y-1">
                   <a
@@ -721,7 +777,7 @@ function ServicesSection({
 
         <div className="mt-6 flex flex-col gap-4 rounded-2xl border border-pine-100 bg-pine-50 p-6 sm:flex-row sm:items-center sm:justify-between">
           <div>
-            <h3 className="text-lg font-semibold text-pine-950">{t.services.unsureTitle}</h3>
+            <h3 className="text-lg font-semibold text-pine-950">{accentize(t.services.unsureTitle)}</h3>
             <p className="mt-1 max-w-2xl text-[15px] leading-relaxed text-ink-2">{t.services.unsureBody}</p>
           </div>
           <a
@@ -745,10 +801,10 @@ function FaqSection({ lang }: { lang: Lang }) {
       <p className="eyebrow text-sm font-semibold uppercase tracking-widest text-pine-700">
         {copy.eyebrow}
       </p>
-      <h2 className="mt-3 max-w-2xl text-3xl font-bold text-ink">{copy.heading}</h2>
+      <h2 className="display mt-3 max-w-2xl text-4xl text-ink">{accentize(copy.heading)}</h2>
       <dl className="mt-8 grid gap-4 sm:grid-cols-2">
         {copy.items.map((item) => (
-          <div key={item.q} className="rounded-2xl border border-line bg-white p-5 sm:p-6">
+          <div key={item.q} className="card-lift rounded-2xl border border-line bg-white p-5 sm:p-6">
             <dt className="text-base font-semibold text-ink">{item.q}</dt>
             <dd className="mt-2 text-sm leading-relaxed text-ink-2">{item.a}</dd>
           </div>
@@ -780,7 +836,7 @@ function HoursSection({ lang }: { lang: Lang }) {
       <div className="grid gap-10 lg:grid-cols-2">
         <div>
           <p className="eyebrow text-sm font-semibold uppercase tracking-widest text-pine-700">{t.hours.title}</p>
-          <h2 className="mt-3 text-3xl font-bold text-ink">{t.hours.lead}</h2>
+          <h2 className="display mt-3 text-4xl text-ink sm:text-5xl">{accentize(t.hours.lead)}</h2>
           <p className="mt-3 text-base font-semibold text-pine-800">{t.hours.daysSummary}</p>
           <p className="mt-1 text-sm text-ink-2">{t.hours.timezone}</p>
 
@@ -921,7 +977,7 @@ function QualificationsSection({ lang }: { lang: Lang }) {
       <div className="flex flex-col gap-6 lg:flex-row lg:items-end lg:justify-between">
         <div className="max-w-3xl">
           <p className="eyebrow text-sm font-semibold uppercase tracking-widest text-pine-700">{t.qual.title}</p>
-          <h2 className="mt-3 text-3xl font-bold text-ink sm:text-4xl">{t.qual.lead}</h2>
+          <h2 className="display mt-3 text-4xl text-ink sm:text-5xl">{accentize(t.qual.lead)}</h2>
         </div>
         <ExternalPill href={clinic.orcidUrl} label={`ORCID ${clinic.orcid}`} ltr />
       </div>
@@ -1258,7 +1314,7 @@ function BookingForm({
   return (
     <div className="relative rounded-3xl border border-line bg-white p-6 shadow-sm sm:p-8">
       <p className="eyebrow text-sm font-semibold uppercase tracking-widest text-pine-700">{t.book.title}</p>
-      <h2 className="mt-2 text-2xl font-bold leading-snug text-ink sm:text-3xl">{t.book.lead}</h2>
+      <h2 className="display mt-2 text-3xl leading-snug text-ink sm:text-4xl">{accentize(t.book.lead)}</h2>
 
       {state === "done" && confirmation ? (
         <div className="mt-6 rounded-2xl border border-emerald-200 bg-emerald-50 p-6 text-emerald-950">
@@ -1587,7 +1643,7 @@ function ContactForm({ lang }: { lang: Lang }) {
   return (
     <div className="on-dark relative rounded-3xl bg-pine-950 p-6 text-on-dark sm:p-8">
       <p className="eyebrow text-sm font-semibold uppercase tracking-widest text-pine-100">{t.contact.title}</p>
-      <h2 className="mt-2 text-2xl font-bold leading-snug text-on-dark">{t.contact.lead}</h2>
+      <h2 className="display mt-2 text-3xl leading-snug text-on-dark sm:text-4xl">{accentize(t.contact.lead)}</h2>
 
       <div className="mt-5 rounded-2xl border border-white/15 bg-white/5 p-4">
         <p className="text-sm font-semibold text-pine-100">{t.contact.directTitle}</p>

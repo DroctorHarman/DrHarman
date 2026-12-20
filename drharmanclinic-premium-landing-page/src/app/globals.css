@@ -20,6 +20,11 @@
   --color-seal-bg: #fbf5e9;
   --color-line: #d8e0dd;
   --color-line-input: #8a9995;
+  --color-seal-300: #e2b455;
+
+  /* Editorial type system (ZRD-style display + sans, surgical palette) */
+  --font-sans: "Inter Variable", ui-sans-serif, system-ui, -apple-system, "Segoe UI", sans-serif;
+  --font-display: "Fraunces Variable", "Iowan Old Style", Georgia, "Times New Roman", serif;
 }
 
 @layer base {
@@ -30,6 +35,16 @@
   }
   body {
     background-color: var(--color-canvas);
+    font-family: var(--font-sans);
+    -webkit-font-smoothing: antialiased;
+  }
+  [dir="rtl"] body {
+    font-family: "Vazirmatn Variable", var(--font-sans);
+  }
+  h1,
+  h2,
+  h3 {
+    text-wrap: balance;
   }
   [dir="rtl"] {
     line-height: 1.8;
@@ -80,6 +95,50 @@
 }
 
 @layer utilities {
+  /* ZRD-style editorial display type */
+  .display {
+    font-family: var(--font-display);
+    font-optical-sizing: auto;
+    font-weight: 580;
+    letter-spacing: -0.015em;
+    line-height: 1.12;
+  }
+  .accent-word {
+    font-family: var(--font-display);
+    font-style: italic;
+    font-weight: 540;
+    color: var(--color-pine-800);
+  }
+  .on-dark .accent-word {
+    color: var(--color-seal-300);
+  }
+  [dir="rtl"] .display {
+    font-family: "Vazirmatn Variable", var(--font-sans);
+    font-weight: 800;
+    letter-spacing: 0;
+    line-height: 1.35;
+  }
+  [dir="rtl"] .accent-word {
+    font-family: "Vazirmatn Variable", var(--font-sans);
+    font-style: normal;
+    font-weight: 800;
+    color: inherit;
+    border-bottom: 2px solid var(--color-seal);
+    padding-bottom: 0.05em;
+  }
+  [dir="rtl"] .on-dark .accent-word {
+    color: var(--color-seal-300);
+    border-bottom-color: var(--color-seal-300);
+  }
+  .card-lift {
+    transition: transform 180ms cubic-bezier(0.2, 0, 0, 1), box-shadow 180ms cubic-bezier(0.2, 0, 0, 1);
+  }
+  @media (hover: hover) {
+    .card-lift:hover {
+      transform: translateY(-3px);
+      box-shadow: 0 16px 40px -16px rgba(14, 42, 40, 0.22);
+    }
+  }
   .ltr-isolate {
     direction: ltr;
     unicode-bidi: isolate;
