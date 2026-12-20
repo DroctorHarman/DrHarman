@@ -1,6 +1,10 @@
 import type { Metadata } from "next";
 import type { ReactNode } from "react";
 import { Analytics } from "@vercel/analytics/next";
+import "@fontsource-variable/fraunces/wght.css";
+import "@fontsource-variable/fraunces/wght-italic.css";
+import "@fontsource-variable/inter";
+import "@fontsource-variable/vazirmatn";
 import { isRtl } from "@/lib/i18n";
 import { SEO_META, SITE_URL } from "@/lib/seo";
 import { getRequestLang } from "@/lib/server-lang";

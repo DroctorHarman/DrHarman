@@ -30,9 +30,22 @@ jobs:
         id: probe
         run: |
           set +e
-          body=$(curl -sS --max-time 30 https://dr-harman.vercel.app/api/health 2>&1)
-          rc=$?
-          printf '%s' "$body" > /tmp/health-body.txt
+          # Hardened probe: 3 attempts spaced 10s apart — only ALL-failing counts as
+          # down (GitHub runners ↔ Vercel occasionally drop a TLS handshake; a single
+          # 6-second blip is not an outage).
+          body=""
+          rc=1
+          for attempt in 1 2 3; do
+            body=$(curl -sS --max-time 30 https://dr-harman.vercel.app/api/health 2>&1)
+            rc=$?
+            printf '%s' "$body" > /tmp/health-body.txt
+            if [ "$rc" -eq 0 ] && grep -q '"ok":true' /tmp/health-body.txt; then
+              echo "probe attempt $attempt: OK"
+              break
+            fi
+            echo "probe attempt $attempt failed (curl rc=$rc)"
+            if [ "$attempt" -lt 3 ]; then sleep 10; fi
+          done
           echo "curl_rc=$rc" >> "$GITHUB_OUTPUT"
           echo "health body: $(cat /tmp/health-body.txt)"
           echo "::notice::health body: $(cat /tmp/health-body.txt)"
