@@ -138,6 +138,7 @@ type Dict = {
     phoneInvalid: string;
     serviceRequired: string;
     pastDate: string;
+    dateTooFar: string;
     rateLimited: string;
     closedDay: string;
     emergency: string;
@@ -158,6 +159,7 @@ type Dict = {
     sent: string;
     sendAnother: string;
     required: string;
+    errorUnavailable: string;
     error: string;
   };
   endo: {
@@ -343,6 +345,7 @@ export const dict: Record<Lang, Dict> = {
       phoneInvalid: "Enter a valid mobile number (e.g. 0750 123 4567 or +964 750 123 4567).",
       serviceRequired: "Please choose a reason for your visit (or 'Not sure yet').",
       pastDate: "Please choose today or a future clinic day.",
+      dateTooFar: "Please choose a date within the next 90 days.",
       rateLimited: "Too many requests from this number today. Please call +964 750 357 7951 instead.",
       closedDay: "The clinic is closed on Thursdays and Fridays. Please choose a date from Saturday to Wednesday.",
       emergency: "Not for emergencies. For severe pain, heavy bleeding or trouble breathing, go to the nearest emergency department immediately.",
@@ -364,6 +367,7 @@ export const dict: Record<Lang, Dict> = {
       sendAnother: "Send another message",
       required: "Please fill in your name, contact details and message.",
       error: "Your message wasn't sent — please try again or call +964 750 357 7951.",
+      errorUnavailable: "Your message couldn't be saved right now — please call +964 750 357 7951 or reach us on WhatsApp.",
     },
     endo: {
       title: "Endoscopy",
@@ -501,6 +505,7 @@ export const dict: Record<Lang, Dict> = {
       phoneInvalid: "ژمارەیەکی دروستی مۆبایل بنووسە (بۆ نموونە: 0750 123 4567 یان +964 750 123 4567).",
       serviceRequired: "تکایە هۆکاری سەردان هەڵبژێرە (یان 'هێشتا دڵنیا نیم').",
       pastDate: "تکایە ئەمڕۆ یان رۆژێکی کاتی داهاتووی نۆرینگە هەڵبژێرە.",
+      dateTooFar: "تکایە ڕۆژێک لە ناوەندی 90 ڕۆژی داهاتوودا هەڵبژێرە.",
       rateLimited: "ژمارەی داواکارییەکان لەم ژمارەیەوە بۆ ئەمڕۆ زۆرە. تکایە پەیوەندی بکە بە +964 750 357 7951.",
       closedDay: "نۆرینگە رۆژانی پێنجشەممە و هەینی داخراوە. تکایە رێکەوتێک لە شەممە بۆ چوارشەممە هەڵبژێرە.",
       emergency: "ئەم فۆڕمە بۆ فریاگوزاری نییە. لە کاتی ئازاری توند، خوێنبەربوونی زۆر یان تەنگەنەفەسیدا، دەستبەجێ بڕۆ بۆ نزیکترین بەشی فریاگوزاری.",
@@ -522,6 +527,7 @@ export const dict: Record<Lang, Dict> = {
       sendAnother: "ناردنی نامەیەکی تر",
       required: "تکایە ناو، ژمارە/ئیمەیل و نامەکە پڕ بکەرەوە.",
       error: "نامەکەت نەنێردرا — تکایە دووبارە هەوڵبدەرەوە یان پەیوەندی بکە بە +964 750 357 7951.",
+      errorUnavailable: "نامەکەت نەتوانرا هەڵبگیرێت — تکایە پەیوەندی بکە بە +964 750 357 7951 یان لە ڕێگای واتسابەوە.",
     },
     endo: {
       title: "پێبینی گەدە و پێبینی قۆلۆن",
@@ -659,6 +665,7 @@ export const dict: Record<Lang, Dict> = {
       phoneInvalid: "أدخل رقم موبايل صحيحاً (مثال: 0750 123 4567 أو +964 750 123 4567).",
       serviceRequired: "يرجى اختيار سبب الزيارة (أو 'لست متأكداً بعد').",
       pastDate: "يرجى اختيار اليوم أو يوم قادم من أيام العيادة.",
+      dateTooFar: "يرجى اختيار موعد خلال الـ 90 يوماً القادمة.",
       rateLimited: "طلبات كثيرة من هذا الرقم اليوم. يرجى الاتصال على +964 750 357 7951 بدلاً من ذلك.",
       closedDay: "العيادة مغلقة يومي الخميس والجمعة. يرجى اختيار تاريخ من السبت إلى الأربعاء.",
       emergency: "هذا النموذج غير مخصص للطوارئ. عند وجود ألم شديد أو نزيف حاد أو صعوبة في التنفس، توجه فوراً إلى أقرب قسم طوارئ.",
@@ -680,6 +687,7 @@ export const dict: Record<Lang, Dict> = {
       sendAnother: "إرسال رسالة أخرى",
       required: "يرجى إدخال الاسم وبيانات التواصل والرسالة.",
       error: "لم يتم إرسال رسالتك — يرجى المحاولة مجدداً أو الاتصال على +964 750 357 7951.",
+      errorUnavailable: "تعذّر حفظ رسالتك الآن — يرجى الاتصال على +964 750 357 7951 أو التواصل عبر واتساب.",
     },
     endo: {
       title: "تنظير المعدة والقولون",

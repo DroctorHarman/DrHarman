@@ -16,13 +16,18 @@ npm run dev                  # http://localhost:3000 → redirects to /en
 | `ADMIN_PASSWORD` | Yes (for /admin) | Min 12 chars. Without it, /admin and patient-data APIs deny access (fail-closed). |
 | `ADMIN_SESSION_SECRET` | Strongly recommended | Separate cookie-signing secret. If unset, the password itself signs cookies (see `src/lib/admin-auth.ts`). |
 | `NEXT_PUBLIC_SITE_URL` | Yes in production | Canonical domain, e.g. `https://drharman.example.com`. Without it, canonicals/sitemap/JSON-LD point at the Vercel URL. |
+| `NEXT_PUBLIC_SITE_VARIANT` | No (default `editorial`) | Design variant for the dual-site setup: `editorial` (dr-harman) or `classic` (doctorharmanclinic). Content is identical — design only. |
+| `TELEGRAM_BOT_TOKEN` / `TELEGRAM_CHAT_ID` | Recommended | Instant lead alerts (logistics only, never PHI). `TELEGRAM_CHAT_ID` may be comma-separated for fan-out. See `docs/atlas-md/phase-1/TELEGRAM-ALERT-SETUP.md`. |
+| `LEAD_WEBHOOK_URL` | No | Optional generic JSON webhook relay (Make.com / n8n / GHL) for lead alerts. |
+| `PG_POOL_MAX` | No (default 5) | Postgres pool size for the serverless driver. |
 
 ## Database
 
 Schema lives in `src/db/schema.ts`. Initial migration: `drizzle/0000_initial.sql`.
 
 ```bash
-# Create tables from the migration (or: npx drizzle-kit push)
+# Create tables from the migration (migrations only — never `drizzle-kit push`
+# against production: it diffs live DB state and can silently mutate schema)
 psql "$DATABASE_URL" -f drizzle/0000_initial.sql
 ```
 

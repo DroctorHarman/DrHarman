@@ -37,3 +37,9 @@ The monitor's very first run caught the real thing: `/api/health` returned `{"ok
 
 - **Phone/SMS-grade:** UptimeRobot free (5-min checks) on Dr. Harman's own account — check must assert the body contains `"ok":true`. Adds an external vantage point independent of GitHub.
 - **Telegram relay** via @DrHarmanClinicBot: possible later through the existing vaulted token path (token stays ONLY in the Vercel vault — standing rule).
+
+## 6. Update (2026-12-21)
+
+- **Both production sites are now monitored** (dr-harman.vercel.app + doctorharmanclinic.vercel.app) — the sister site is equally production per `docs/atlas-md/phase-2/11-DUAL-SITE-OPS.md`.
+- **60-day auto-disable:** GitHub disables `schedule` workflows after 60 days of repository inactivity. Any commit re-enables them — this is a quiet-death risk for a silent-outage monitor; keep the repo touched at least monthly (the Friday report workflow already does).
+- **Monitor history note:** as of 2026-12-21 the health probe has been failing since 2026-12-15 (`db: unknown-host` — the DATABASE_URL hostname does not resolve). The monitor did its job: this is the open `uptime` issue, not a monitor defect.

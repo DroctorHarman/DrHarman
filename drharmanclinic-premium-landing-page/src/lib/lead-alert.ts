@@ -77,11 +77,34 @@ function telegramText(p: LeadAlertPayload): string {
 }
 
 /**
- * Returns true when at least one alert channel accepted the payload — the
- * degraded (DB-down) booking path uses this to prove the lead was captured
- * before acknowledging the patient's request.
+ * Contact-message alert — same PHI minimization as appointments: logistics
+ * ONLY (name + contact channel), NEVER the free-text message body.
  */
-export async function notifyNewAppointment(payload: LeadAlertPayload): Promise<boolean> {
+export type LeadMessageAlertPayload = {
+  type: "message";
+  reference: string;
+  fullName: string;
+  contact: string;
+  createdAt: string;
+  source: string;
+  /** True when the text could NOT be stored (DB outage) — clinic must call back. */
+  degraded?: boolean;
+};
+
+function messageTelegramText(p: LeadMessageAlertPayload): string {
+  // Plain text (no parse_mode) — logistics only, never the message body.
+  return [
+    `New contact message — ${p.source}`,
+    `Ref: ${p.reference}`,
+    `Name: ${p.fullName}`,
+    `Contact: ${p.contact}`,
+    p.degraded
+      ? "⚠ NOT saved to database — please call the patient back for the message."
+      : "Message saved — open /admin to read it.",
+  ].join("\n");
+}
+
+async function deliverAlert(text: string, payload: unknown): Promise<boolean> {
   const token = process.env.TELEGRAM_BOT_TOKEN;
   const chatId = process.env.TELEGRAM_CHAT_ID;
   const webhook = process.env.LEAD_WEBHOOK_URL;
@@ -92,7 +115,7 @@ export async function notifyNewAppointment(payload: LeadAlertPayload): Promise<b
       jobs.push(
         postJson(`https://api.telegram.org/bot${token}/sendMessage`, {
           chat_id: id,
-          text: telegramText(payload),
+          text,
         }),
       );
     }
@@ -102,4 +125,21 @@ export async function notifyNewAppointment(payload: LeadAlertPayload): Promise<b
   }
   const results = await Promise.all(jobs);
   return results.some(Boolean);
+}
+
+/**
+ * Returns true when at least one alert channel accepted the payload — the
+ * degraded (DB-down) booking path uses this to prove the lead was captured
+ * before acknowledging the patient's request.
+ */
+export async function notifyNewAppointment(payload: LeadAlertPayload): Promise<boolean> {
+  return deliverAlert(telegramText(payload), payload);
+}
+
+/**
+ * Returns true when at least one alert channel accepted the message alert —
+ * the degraded (DB-down) contact path uses this the same way.
+ */
+export async function notifyNewMessage(payload: LeadMessageAlertPayload): Promise<boolean> {
+  return deliverAlert(messageTelegramText(payload), payload);
 }

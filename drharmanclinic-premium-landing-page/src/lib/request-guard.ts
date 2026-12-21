@@ -20,6 +20,43 @@ export function checkBodySize(request: Request): string | null {
   return null;
 }
 
+export type ParsedJsonBody =
+  | { ok: true; data: Record<string, unknown> }
+  | { ok: false; error: "body_too_large" | "invalid_content_type" | "invalid_json" };
+
+/**
+ * Read and parse a JSON request body with a REAL size check.
+ *
+ * `checkBodySize` alone trusts the Content-Length header — a chunked request
+ * without one, or a lying one, bypasses it. This reads the actual body first
+ * (cheap pre-check via the header when present) and enforces
+ * MAX_JSON_BODY_BYTES on the decoded byte length.
+ */
+export async function readJsonBody(request: Request): Promise<ParsedJsonBody> {
+  const headerError = checkBodySize(request);
+  if (headerError === "invalid_content_type" || headerError === "body_too_large") {
+    return { ok: false, error: headerError };
+  }
+  let text: string;
+  try {
+    text = await request.text();
+  } catch {
+    return { ok: false, error: "invalid_json" };
+  }
+  if (new TextEncoder().encode(text).length > MAX_JSON_BODY_BYTES) {
+    return { ok: false, error: "body_too_large" };
+  }
+  try {
+    const data: unknown = JSON.parse(text);
+    if (!data || typeof data !== "object" || Array.isArray(data)) {
+      return { ok: false, error: "invalid_json" };
+    }
+    return { ok: true, data: data as Record<string, unknown> };
+  } catch {
+    return { ok: false, error: "invalid_json" };
+  }
+}
+
 /**
  * Best-effort client IP.
  * Prefer `x-real-ip` (set by Vercel's edge, not client-controlled).

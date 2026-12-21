@@ -11,7 +11,9 @@ export const dynamic = "force-static";
 
 // Fixed last-modified: using `new Date()` on every build falsely signals
 // fresh content to Google on every deploy. Bump this when page content changes.
-const LAST_MODIFIED = new Date("2026-12-26T00:00:00.000Z");
+// Never a future date — search engines treat future lastmod as invalid.
+// (Last content change: 2026-12-20 endoscopy + WLH links wave.)
+const LAST_MODIFIED = new Date("2026-12-20T00:00:00.000Z");
 
 export default function sitemap(): MetadataRoute.Sitemap {
   const homeLanguages = hreflangLanguages();
@@ -46,12 +48,21 @@ export default function sitemap(): MetadataRoute.Sitemap {
     }));
   });
 
-  const blogIndexEntries: MetadataRoute.Sitemap = LANGS.map(({ code }) => ({
-    url: blogUrl(code),
-    lastModified: LAST_MODIFIED,
-    changeFrequency: "weekly" as const,
-    priority: code === "ku" ? 0.7 : 0.6,
-  }));
+  const blogIndexEntries: MetadataRoute.Sitemap = LANGS.map(({ code }) => {
+    const languages: Record<string, string> = {
+      en: blogUrl("en"),
+      ku: blogUrl("ku"),
+      ar: blogUrl("ar"),
+      "x-default": blogUrl("en"),
+    };
+    return {
+      url: blogUrl(code),
+      lastModified: LAST_MODIFIED,
+      changeFrequency: "weekly" as const,
+      priority: code === "ku" ? 0.7 : 0.6,
+      alternates: { languages },
+    };
+  });
 
   const blogPostEntries: MetadataRoute.Sitemap = [...BLOG_POSTS, ...CLUSTERS].flatMap((post) => {
     const languages = blogPostHreflang(post.slug);
@@ -64,12 +75,21 @@ export default function sitemap(): MetadataRoute.Sitemap {
     }));
   });
 
-  const faqIndexEntries: MetadataRoute.Sitemap = LANGS.map(({ code }) => ({
-    url: `${localeUrl(code)}/faq`,
-    lastModified: LAST_MODIFIED,
-    changeFrequency: "weekly" as const,
-    priority: code === "ku" ? 0.7 : 0.6,
-  }));
+  const faqIndexEntries: MetadataRoute.Sitemap = LANGS.map(({ code }) => {
+    const languages: Record<string, string> = {
+      en: `${localeUrl("en")}/faq`,
+      ku: `${localeUrl("ku")}/faq`,
+      ar: `${localeUrl("ar")}/faq`,
+      "x-default": `${localeUrl("en")}/faq`,
+    };
+    return {
+      url: `${localeUrl(code)}/faq`,
+      lastModified: LAST_MODIFIED,
+      changeFrequency: "weekly" as const,
+      priority: code === "ku" ? 0.7 : 0.6,
+      alternates: { languages },
+    };
+  });
 
   const faqPageEntries: MetadataRoute.Sitemap = FAQ_PAGES.flatMap((page) => {
     const languages = faqPageHreflang(page.slug);

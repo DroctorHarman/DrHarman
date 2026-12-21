@@ -29,7 +29,15 @@ export function isAdminConfigured(): boolean {
 }
 
 function sign(expires: number, key: string): string {
-  return createHmac("sha256", key).update(`admin:${expires}`).digest("hex");
+  // Mix a fingerprint of the current password into the signed payload so that
+  // changing ADMIN_PASSWORD invalidates existing sessions even when
+  // ADMIN_SESSION_SECRET is unchanged (the "password change = lockout" trap).
+  // The password itself is never embedded — only an HMAC fingerprint.
+  const pwFingerprint = createHmac("sha256", "dh-pw-fp")
+    .update(process.env.ADMIN_PASSWORD ?? "")
+    .digest("hex")
+    .slice(0, 16);
+  return createHmac("sha256", key).update(`admin:${expires}:${pwFingerprint}`).digest("hex");
 }
 
 export function verifyAdminPassword(candidate: string): boolean {

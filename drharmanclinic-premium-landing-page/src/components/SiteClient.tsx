@@ -1319,8 +1319,11 @@ function BookingForm({
         if (data?.error === "closed_day") {
           setFieldErrors({ preferredDate: t.book.closedDay });
           focusField("preferredDate");
-        } else if (data?.error === "past_date" || data?.error === "invalid_date") {
+        } else if (data?.error === "past_date") {
           setFieldErrors({ preferredDate: t.book.pastDate });
+          focusField("preferredDate");
+        } else if (data?.error === "invalid_date") {
+          setFieldErrors({ preferredDate: t.book.dateTooFar });
           focusField("preferredDate");
         } else if (data?.error === "invalid_phone") {
           setFieldErrors({ phone: t.book.phoneInvalid });
@@ -1686,7 +1689,13 @@ function ContactForm({ lang }: { lang: Lang }) {
       const data = (await res.json().catch(() => null)) as { error?: string } | null;
       if (!res.ok) {
         trackEvent("message_error", { locale: lang, code: data?.error ?? `http_${res.status}` });
-        setError(data?.error === "rate_limited" ? t.book.rateLimited : t.contact.error);
+        setError(
+          data?.error === "rate_limited"
+            ? t.book.rateLimited
+            : data?.error === "unavailable"
+              ? t.contact.errorUnavailable
+              : t.contact.error,
+        );
         setState("idle");
         return;
       }
