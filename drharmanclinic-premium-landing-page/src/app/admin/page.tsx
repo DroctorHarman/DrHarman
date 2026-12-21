@@ -32,6 +32,7 @@ export default async function AdminPage() {
 
   let appts: (typeof appointments.$inferSelect)[] = [];
   let msgs: (typeof messages.$inferSelect)[] = [];
+  let dbError = false;
   try {
     appts = await getDb().select().from(appointments).orderBy(desc(appointments.createdAt)).limit(100);
     msgs = await getDb().select().from(messages).orderBy(desc(messages.createdAt)).limit(50);
@@ -39,6 +40,7 @@ export default async function AdminPage() {
     // Do not silently swallow: log server-side so a missing migration /
     // wrong DATABASE_URL is visible in Vercel logs, not a blank dashboard.
     console.error("admin dashboard query failed", err);
+    dbError = true;
   }
 
   return (
@@ -54,6 +56,16 @@ export default async function AdminPage() {
           </button>
         </form>
       </div>
+
+      {dbError && (
+        <div role="alert" className="mt-6 rounded-2xl border border-red-200 bg-red-50 p-5 text-red-900">
+          <p className="font-semibold">Could not load data — the database is unreachable.</p>
+          <p className="mt-1 text-sm">
+            This is NOT an empty dashboard: recent requests may exist but cannot be shown here. Check the Telegram
+            alerts for new leads and verify the DATABASE_URL configuration in Vercel.
+          </p>
+        </div>
+      )}
 
       <h2 className="mt-10 text-xl font-semibold">Appointments ({appts.length})</h2>
       <div className="mt-4 overflow-x-auto rounded-2xl border border-slate-200">
@@ -79,8 +91,11 @@ export default async function AdminPage() {
                 <td className="whitespace-nowrap px-4 py-3 text-slate-600">{formatIraqTime(a.createdAt)}</td>
               </tr>
             ))}
-            {appts.length === 0 && (
+            {appts.length === 0 && !dbError && (
               <tr><td colSpan={7} className="px-4 py-8 text-center text-slate-600">No requests yet.</td></tr>
+            )}
+            {appts.length === 0 && dbError && (
+              <tr><td colSpan={7} className="px-4 py-8 text-center font-medium text-red-800">Unavailable — database unreachable.</td></tr>
             )}
           </tbody>
         </table>
@@ -96,7 +111,8 @@ export default async function AdminPage() {
             <p className="mt-3 text-xs text-slate-600">{formatIraqTime(m.createdAt)} (Iraq)</p>
           </div>
         ))}
-        {msgs.length === 0 && <p className="text-slate-500">No messages yet.</p>}
+        {msgs.length === 0 && !dbError && <p className="text-slate-500">No messages yet.</p>}
+        {msgs.length === 0 && dbError && <p className="font-medium text-red-800">Unavailable — database unreachable.</p>}
       </div>
     </main>
   );

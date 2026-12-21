@@ -1,0 +1,26 @@
+name: IndexNow — ping after deploy
+
+# "Ping on deploy": every merge to main deploys BOTH production sites on Vercel
+# (builds take ~2–3 min), then this workflow pings the IndexNow endpoint so
+# Bing/IndexNow-adopting engines re-crawl. Read-only GET — safe to repeat.
+
+on:
+  push:
+    branches: [main]
+
+permissions: {}
+
+jobs:
+  ping:
+    runs-on: ubuntu-latest
+    steps:
+      - name: Wait for Vercel production deploys, then ping IndexNow (both sites)
+        run: |
+          sleep 180
+          for site in https://dr-harman.vercel.app https://doctorharmanclinic.vercel.app; do
+            if curl -sS --max-time 30 "$site/api/indexnow"; then
+              echo " — pinged $site"
+            else
+              echo " — ping FAILED for $site (non-fatal)"
+            fi
+          done

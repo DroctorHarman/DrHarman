@@ -102,7 +102,10 @@ def main() -> int:
     ok("private, no-cache" in hdr.get("cache-control", ""), "/ redirect Cache-Control private, no-cache")
 
     for lang, d in [("en", "ltr"), ("ku", "rtl"), ("ar", "rtl")]:
-        for slug, other in [("gallbladder", "bariatric"), ("bariatric", "gallbladder")]:
+        # Sibling pairing must mirror OTHER_CONDITION in src/lib/conditions.ts
+        # (regression note: these pairs were "gallbladder<->bariatric" when only
+        # two pillar guides existed; the site now cross-links 12 guides).
+        for slug, other in [("gallbladder", "hpb"), ("bariatric", "gallbladder")]:
             st, _, body = get(f"/{lang}/{slug}")
             ok(st == 200, f"/{lang}/{slug} HTTP 200")
             ok(f'<html lang="{lang}" dir="{d}"' in body, f"/{lang}/{slug} SSR <html lang={lang} dir={d}>")
@@ -138,7 +141,8 @@ def main() -> int:
                 "MedicalWebPage",
                 "BreadcrumbList",
             }
-            ok(need.issubset(types) and faq_count == 5, f"/{lang}/{slug} JSON-LD graph complete + 5 FAQs")
+            # >= 5: each guide ships a populated FAQPage (exact counts grow with content)
+            ok(need.issubset(types) and faq_count >= 5, f"/{lang}/{slug} JSON-LD graph complete + FAQs (>=5)")
             for fragment in [
                 f"/{lang}?service={slug}#book",
                 f"/{lang}/{other}",
@@ -148,6 +152,27 @@ def main() -> int:
                 "red-flags-heading",
             ]:
                 ok(fragment in body, f"/{lang}/{slug} contains {fragment}")
+
+    # Sibling-guide cross-links across ALL 12 condition guides
+    # (keep this map in sync with OTHER_CONDITION in src/lib/conditions.ts).
+    other_condition = {
+        "gallbladder": "hpb",
+        "bariatric": "gallbladder",
+        "colorectal": "gi",
+        "hernia": "hiatal-hernia",
+        "hpb": "gallbladder",
+        "hiatal-hernia": "hernia",
+        "gi": "colorectal",
+        "thyroid": "breast",
+        "breast": "thyroid",
+        "laparoscopy": "gallbladder",
+        "wounds": "skin",
+        "skin": "wounds",
+    }
+    for lang in ("en", "ku", "ar"):
+        for slug, other in other_condition.items():
+            st, _, body = get(f"/{lang}/{slug}")
+            ok(st == 200 and f"/{lang}/{other}" in body, f"/{lang}/{slug} cross-links /{lang}/{other}")
 
     for lang in ("en", "ku", "ar"):
         st, _, body = get(f"/{lang}")
@@ -161,8 +186,9 @@ def main() -> int:
         )
 
     st, _, sm = get("/sitemap.xml")
-    ok(st == 200 and sm.count("<url>") == 9, f"sitemap.xml 200 with {sm.count('<url>')} URLs")
-    ok(sm.count("xhtml:link") == 9 * 4, "sitemap.xml 4 hreflang alternates per URL")
+    url_count = sm.count("<url>")
+    ok(st == 200 and url_count >= 100, f"sitemap.xml 200 with {url_count} URLs (count grows with content)")
+    ok(sm.count("xhtml:link") == url_count * 4, "sitemap.xml 4 hreflang alternates per URL")
     for slug in ("gallbladder", "bariatric"):
         ok(f'href="{SITE}/en/{slug}"' in sm, f"sitemap x-default English for {slug}")
 
@@ -172,8 +198,10 @@ def main() -> int:
     ok(st == 200 and "sitemap.xml" in rb and "/admin" in rb and "/api/" in rb, "robots.txt intact")
     st, _, _ = get("/api/appointments")
     ok(st == 401, "GET /api/appointments -> 401 (read-only, no DB write)")
-    st, _, _ = get("/en/hernia")
-    ok(st == 404, "/en/hernia -> 404")
+    # Unknown slugs and unsupported languages must 404 (hernia is now a real
+    # guide — this check used a real page back when only two guides existed).
+    st, _, _ = get("/en/not-a-real-guide")
+    ok(st == 404, "/en/not-a-real-guide -> 404")
     st, _, _ = get("/fr/gallbladder")
     ok(st == 404, "/fr/gallbladder -> 404")
 

@@ -1,11 +1,14 @@
 name: Uptime — production health
 
-# Silent-outage monitor for https://dr-harman.vercel.app (Dr. Harman's clinic site).
+# Silent-outage monitor for the TWO production sites (dr-harman.vercel.app and
+# doctorharmanclinic.vercel.app — see docs/atlas-md/phase-2/11-DUAL-SITE-OPS.md).
 # Probes GET /api/health every 5 minutes and asserts the BODY contains "ok":true —
 # a status-code-only check would slip through a hypothetical 200-with-ok:false.
 # On failure: a GitHub Issue (label: uptime) is opened AND the run fails, which
 # triggers GitHub's workflow-failure email to the repository owner.
 # On recovery: the open issue is closed with a comment.
+# NOTE: GitHub auto-disables scheduled workflows after 60 days without repo
+# activity — a commit keeps this silent-outage monitor alive.
 
 on:
   schedule:
@@ -26,34 +29,39 @@ jobs:
           if echo '{"status":200,"ok":false}' | grep -q '"ok":true'; then echo "assert broken: 200-with-ok:false must FAIL"; exit 1; fi
           echo 'assert OK: only an explicit "ok":true body passes'
 
-      - name: Probe GET /api/health
+      - name: Probe GET /api/health (both production sites)
         id: probe
         run: |
           set +e
-          # Hardened probe: 3 attempts spaced 10s apart — only ALL-failing counts as
-          # down (GitHub runners ↔ Vercel occasionally drop a TLS handshake; a single
-          # 6-second blip is not an outage).
-          body=""
-          rc=1
-          for attempt in 1 2 3; do
-            body=$(curl -sS --max-time 30 https://dr-harman.vercel.app/api/health 2>&1)
-            rc=$?
-            printf '%s' "$body" > /tmp/health-body.txt
-            if [ "$rc" -eq 0 ] && grep -q '"ok":true' /tmp/health-body.txt; then
-              echo "probe attempt $attempt: OK"
-              break
-            fi
-            echo "probe attempt $attempt failed (curl rc=$rc)"
-            if [ "$attempt" -lt 3 ]; then sleep 10; fi
-          done
-          echo "curl_rc=$rc" >> "$GITHUB_OUTPUT"
+          # Hardened probe: 3 attempts spaced 10s apart per site — only ALL-failing
+          # counts as down (GitHub runners ↔ Vercel occasionally drop a TLS handshake;
+          # a single blip is not an outage). Both production sites are monitored.
+          : > /tmp/health-body.txt
+          echo "curl_rc=0" >> "$GITHUB_OUTPUT"
+          result=ok
+          probe_site() {
+            local site="$1"
+            local body="" rc=1
+            for attempt in 1 2 3; do
+              body=$(curl -sS --max-time 30 "$site/api/health" 2>&1)
+              rc=$?
+              if [ "$rc" -eq 0 ] && grep -q '"ok":true' <<<"$body"; then
+                echo "$site probe attempt $attempt: OK"
+                echo "$site: OK — $body" >> /tmp/health-body.txt
+                return 0
+              fi
+              echo "$site probe attempt $attempt failed (curl rc=$rc)"
+              if [ "$attempt" -lt 3 ]; then sleep 10; fi
+            done
+            echo "curl_rc=$rc" >> "$GITHUB_OUTPUT"
+            echo "$site: DOWN (curl rc=$rc) — $body" >> /tmp/health-body.txt
+            return 1
+          }
+          probe_site https://dr-harman.vercel.app || result=down
+          probe_site https://doctorharmanclinic.vercel.app || result=down
           echo "health body: $(cat /tmp/health-body.txt)"
           echo "::notice::health body: $(cat /tmp/health-body.txt)"
-          if [ "$rc" -eq 0 ] && grep -q '"ok":true' /tmp/health-body.txt; then
-            echo "result=ok" >> "$GITHUB_OUTPUT"
-          else
-            echo "result=down" >> "$GITHUB_OUTPUT"
-          fi
+          echo "result=$result" >> "$GITHUB_OUTPUT"
 
       - name: Alert on outage (issue + failed run email)
         if: steps.probe.outputs.result == 'down'
@@ -68,7 +76,7 @@ jobs:
           Body (first 500 bytes): \`$body\`
 
           The check asserts the body contains \`\"ok\":true\` — not just HTTP 200.
-          Booking traffic may be affected: https://dr-harman.vercel.app"
+          Both production sites are monitored (dr-harman.vercel.app + doctorharmanclinic.vercel.app). Booking traffic may be affected"
           existing=$(gh issue list --label uptime --state open --json number --jq '.[0].number')
           if [ -n "$existing" ]; then
             echo "Outage continues — issue #$existing already open (not re-alerting)."

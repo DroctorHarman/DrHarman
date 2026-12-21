@@ -25,6 +25,16 @@ jobs:
       - run: npm run build
         env:
           # Build must pass without a real DB (lazy DB init). Dummy values only.
+          # SITE_URL is the real canonical so the SEO smoke test can assert it.
           DATABASE_URL: postgresql://postgres:postgres@127.0.0.1:5432/app_db
           ADMIN_PASSWORD: ci-only-dummy-password-123
-          NEXT_PUBLIC_SITE_URL: https://example.com
+          NEXT_PUBLIC_SITE_URL: https://dr-harman.vercel.app
+
+      - name: SEO smoke test (read-only, scripts/qa/http_smoke.py)
+        run: |
+          (npm run start &)
+          for i in $(seq 1 30); do
+            curl -sf http://localhost:3000/en > /dev/null && break
+            sleep 2
+          done
+          BASE_URL=http://localhost:3000 python3 ../scripts/qa/http_smoke.py

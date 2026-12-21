@@ -6,7 +6,7 @@ import { getClinicDayForDate, isClinicOpenOn } from "@/lib/clinic";
 import { isAdminAuthenticated } from "@/lib/admin-auth";
 import { notifyNewAppointment } from "@/lib/lead-alert";
 import { SITE_URL } from "@/lib/seo";
-import { checkBodySize, getClientIp, isIpRateLimited } from "@/lib/request-guard";
+import { getClientIp, isIpRateLimited, readJsonBody } from "@/lib/request-guard";
 import {
   ANY_TIME,
   canonicalServiceLabel,
@@ -43,16 +43,18 @@ export async function GET() {
 
 export async function POST(request: Request) {
   try {
-    const bodyError = checkBodySize(request);
-    if (bodyError) return json({ error: bodyError }, 413);
+    const parsed = await readJsonBody(request);
+    if (!parsed.ok) return json({ error: parsed.error }, parsed.error === "body_too_large" ? 413 : 400);
     if (isIpRateLimited(getClientIp(request.headers), MAX_PER_IP_HOUR, 60 * 60 * 1000)) {
       return json({ error: "rate_limited" }, 429);
     }
-    const body = (await request.json()) as Record<string, unknown>;
+    const body = parsed.data;
     const str = (v: unknown) => (typeof v === "string" ? v.trim() : "");
 
     // Honeypot / sub-2.5s bot submissions: acknowledge without persisting anything.
+    // Discards are silent to the client (by design) but visible in server logs.
     if (looksLikeBot(body)) {
+      console.warn("[guard] appointment submission discarded (bot heuristic)", getClientIp(request.headers));
       return json({ ok: true, reference: null }, 201);
     }
 
