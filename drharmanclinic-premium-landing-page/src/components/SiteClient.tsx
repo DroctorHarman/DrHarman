@@ -6,6 +6,7 @@ import { useEffect, useMemo, useRef, useState } from "react";
 import { initAttribution, trackEvent } from "@/lib/analytics";
 import { clinic, isClinicOpenOn, SPECIAL_HOURS, whatsappUrl } from "@/lib/clinic";
 import { CONDITION_UI, isConditionSlug } from "@/lib/conditions";
+import CutMode from "@/components/CutMode";
 import { HOME_FAQ } from "@/lib/home-faq";
 import {
   dayNames,
@@ -42,7 +43,7 @@ import {
 
 function Section({ id, children, className = "" }: { id?: string; children: React.ReactNode; className?: string }) {
   return (
-    <section id={id} className={`mx-auto w-full max-w-6xl px-5 py-16 sm:px-8 sm:py-20 lg:py-24 ${className}`}>
+    <section id={id} data-cut-section={id} className={`mx-auto w-full max-w-6xl px-5 py-16 sm:px-8 sm:py-20 lg:py-24 ${className}`}>
       {children}
     </section>
   );
@@ -149,6 +150,9 @@ export default function SiteClient({ lang }: { lang: Lang }) {
       >
         {t.a11y.skip}
       </a>
+
+      {/* Cut Mode motion layer (progressive enhancement; skipped for ?static=1 / reduced motion) */}
+      <CutMode lang={lang} />
 
       {/* Emergency disclaimer — top of every page (compliance: not an emergency channel) */}
       <aside
@@ -275,10 +279,12 @@ export default function SiteClient({ lang }: { lang: Lang }) {
               <p className="inline-flex items-center rounded-full border border-pine-100/30 bg-white/5 px-4 py-2 text-sm font-medium text-pine-100">
                 {t.hero.badge}
               </p>
-              <h1 className="display mt-6 text-4xl leading-[1.08] text-on-dark sm:text-6xl sm:leading-[1.05]">
-                {accentize(t.hero.title)}
-              </h1>
-              <p className="mt-6 max-w-2xl text-base leading-relaxed text-on-dark-2 sm:text-lg">{t.hero.subtitle}</p>
+              <div data-cut-hero className="cut-hero-plane">
+                <h1 className="display mt-6 text-4xl leading-[1.08] text-on-dark sm:text-6xl sm:leading-[1.05]">
+                  {accentize(t.hero.title)}
+                </h1>
+                <p className="mt-6 max-w-2xl text-base leading-relaxed text-on-dark-2 sm:text-lg">{t.hero.subtitle}</p>
+              </div>
 
               <div className="mt-8 grid grid-cols-2 gap-3 sm:flex sm:flex-wrap">
                 <a
@@ -734,13 +740,14 @@ function ServicesSection({
       <Section id="services">
         <p className="eyebrow text-sm font-semibold uppercase tracking-widest text-pine-700">{t.services.title}</p>
         <h2 className="display mt-3 max-w-3xl text-4xl text-ink sm:text-5xl">{accentize(t.services.lead)}</h2>
-        <div className="mt-8 grid gap-4 sm:grid-cols-2 lg:grid-cols-3">
+        <div data-cut-grid className="mt-8 grid gap-4 sm:grid-cols-2 lg:grid-cols-3">
           {serviceList.map((s, idx) => {
             const isSelected = selected === s.key;
             const guideSlug = isConditionSlug(s.key) ? s.key : null;
             return (
               <article
                 key={s.key}
+                data-cut-card
                 className={`group card-lift flex h-full flex-col rounded-2xl border bg-white p-6 transition-colors hover:border-pine-500 hover:bg-pine-50/50 ${
                   isSelected ? "border-pine-700 ring-2 ring-pine-100" : "border-line"
                 } ${!showAll && idx >= 6 ? "hidden sm:flex" : "flex"}`}
@@ -1007,12 +1014,12 @@ function EndoscopySection({ lang }: { lang: Lang }) {
         <p className="mt-5 text-lg leading-relaxed text-ink-2">{d.lead}</p>
       </div>
       <div className="mt-10 grid gap-5 md:grid-cols-2">
-        <article className="card-lift rounded-2xl border border-line bg-white p-6 sm:p-7">
+        <article data-cut-iris="ogd" className="card-lift rounded-2xl border border-line bg-white p-6 sm:p-7">
           <h3 className="text-xl font-bold text-ink">{d.ogdTitle}</h3>
           <p className="mt-1 text-sm font-medium text-pine-700">{d.ogdAlt}</p>
           <p className="mt-4 text-base leading-relaxed text-ink-2">{d.ogdBody}</p>
         </article>
-        <article className="card-lift rounded-2xl border border-line bg-white p-6 sm:p-7">
+        <article data-cut-iris="colonoscopy" className="card-lift rounded-2xl border border-line bg-white p-6 sm:p-7">
           <h3 className="text-xl font-bold text-ink">{d.colTitle}</h3>
           <p className="mt-1 text-sm font-medium text-pine-700">{d.colAlt}</p>
           <p className="mt-4 text-base leading-relaxed text-ink-2">{d.colBody}</p>
