@@ -73,8 +73,8 @@ export default function HeroField() {
 
       // Vignette of light at the vanishing point.
       const glow = ctx.createRadialGradient(vpx, vpy, 0, vpx, vpy, Math.max(w, h) * 0.55);
-      glow.addColorStop(0, "rgba(163, 226, 209, 0.16)");
-      glow.addColorStop(0.45, "rgba(122, 199, 181, 0.05)");
+      glow.addColorStop(0, "rgba(163, 226, 209, 0.10)");
+      glow.addColorStop(0.45, "rgba(122, 199, 181, 0.035)");
       glow.addColorStop(1, "rgba(0, 0, 0, 0)");
       ctx.fillStyle = glow;
       ctx.fillRect(0, 0, w, h);
@@ -88,7 +88,7 @@ export default function HeroField() {
         const y = vpy + Math.pow(p, 2.5) * depth * 1.25;
         if (y > h + 2) continue;
         const fade = 1 - Math.abs(y - vpy) / (depth * 1.4);
-        ctx.strokeStyle = `rgba(190, 236, 224, ${Math.max(0, 0.02 + p * 0.16 * fade)})`;
+        ctx.strokeStyle = `rgba(190, 236, 224, ${Math.max(0, 0.02 + p * 0.12 * fade)})`;
         ctx.beginPath();
         ctx.moveTo(0, y);
         ctx.lineTo(w, y);
@@ -101,7 +101,7 @@ export default function HeroField() {
         if (i === 0) continue;
         const xTop = vpx + (i / rails) * w * 0.055;
         const xBottom = vpx + (i / rails) * w * 1.15;
-        ctx.strokeStyle = `rgba(170, 226, 212, ${0.05 + 0.04 * (1 - Math.abs(i) / rails)})`;
+        ctx.strokeStyle = `rgba(170, 226, 212, ${0.04 + 0.03 * (1 - Math.abs(i) / rails)})`;
         ctx.beginPath();
         ctx.moveTo(xTop, vpy);
         ctx.lineTo(xBottom, h + 60);
