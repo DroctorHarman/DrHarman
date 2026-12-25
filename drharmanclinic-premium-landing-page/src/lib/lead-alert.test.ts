@@ -1,5 +1,10 @@
 import { afterEach, describe, expect, it, vi } from "vitest";
-import { alertChannelsConfigured, notifyNewAppointment, type LeadAlertPayload } from "./lead-alert";
+import {
+  alertChannelsConfigured,
+  notifyFollowUpReminder,
+  notifyNewAppointment,
+  type LeadAlertPayload,
+} from "./lead-alert";
 
 const payload: LeadAlertPayload = {
   type: "appointment",
@@ -117,5 +122,48 @@ describe("notifyNewAppointment delivery result (degraded booking path)", () => {
       source: "test",
     });
     expect(ok).toBe(false);
+  });
+});
+
+describe("notifyFollowUpReminder", () => {
+  it("sends callback essentials without clinical notes", async () => {
+    const fetchMock = vi.fn(async (_url: unknown, _init?: unknown): Promise<Response> => new Response("{}"));
+    vi.stubGlobal("fetch", fetchMock);
+
+    await withEnv({ TELEGRAM_BOT_TOKEN: "test-token", TELEGRAM_CHAT_ID: "111" }, () =>
+      notifyFollowUpReminder({
+        type: "follow_up",
+        reference: "FU-77",
+        patientRef: "PT-4821",
+        fullName: "Hana Test",
+        phone: "+9647500000000",
+        dueDate: "2026-12-24",
+        createdAt: "2026-12-24T07:00:00.000Z",
+        source: "dr-harman.vercel.app",
+      }),
+    );
+
+    expect(fetchMock).toHaveBeenCalledTimes(1);
+    const body = String((fetchMock.mock.calls[0][1] as RequestInit).body);
+    expect(body).toContain("Follow-up due");
+    expect(body).toContain("PT-4821");
+    expect(body).toContain("2026-12-24");
+    expect(body).not.toMatch(/notes|diagnosis/i);
+  });
+
+  it("returns false when no channel is configured", async () => {
+    await withEnv({ TELEGRAM_BOT_TOKEN: "", TELEGRAM_CHAT_ID: "", LEAD_WEBHOOK_URL: "" }, async () => {
+      const delivered = await notifyFollowUpReminder({
+        type: "follow_up",
+        reference: "FU-1",
+        patientRef: "PT-1",
+        fullName: "Test",
+        phone: "+9647500000000",
+        dueDate: "2026-12-24",
+        createdAt: "2026-12-24T07:00:00.000Z",
+        source: "test",
+      });
+      expect(delivered).toBe(false);
+    });
   });
 });
