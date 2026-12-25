@@ -1,0 +1,321 @@
+@import "tailwindcss";
+
+/* ============================================================================
+   DR. HARMAN — CLINICAL OPERATIONS DESIGN TOKENS
+   ----------------------------------------------------------------------------
+   Single source of truth for the dashboard's light + clinical-dark surfaces.
+   Tailwind v4 reads these @theme values and emits utilities that reference the
+   CSS variables (e.g. `bg-dash-surface` -> `var(--color-dash-surface)`), so the
+   dark palette below is applied by overriding the variables on <html data-theme>
+   — no duplicated `dark:` class strings anywhere in the component tree.
+
+   All dashboard tokens are namespaced `dash-*` so they can never leak into the
+   public landing page's `canvas` / `pine-*` / `ink` palette.
+   ========================================================================== */
+
+@theme {
+  /* — Surfaces (light / clinical white) — */
+  --color-dash-bg: #f8fafc;
+  --color-dash-bg-deep: #f1f5f9;
+  --color-dash-surface: #ffffff;
+  --color-dash-surface-2: #f8fafc;
+  --color-dash-surface-3: #f1f5f9;
+  --color-dash-sidebar: #ffffff;
+  --color-dash-topbar: rgba(255, 255, 255, 0.82);
+
+  /* — Ink — */
+  --color-dash-ink: #0f172a;
+  --color-dash-ink-2: #334155;
+  --color-dash-muted: #556580; /* 5.4:1 on white, 5.4:1 on surface-3 */
+  --color-dash-faint: #5f6f85; /* 5.1:1 on white, 4.7:1 on surface-3 */
+
+  /* — Lines — */
+  --color-dash-line: #e2e8f0;
+  --color-dash-line-strong: #cbd5e1;
+
+  /* — Clinical status accents — */
+  --color-dash-primary: #0d9488; /* medical teal — brand primary */
+  --color-dash-primary-strong: #0f766e;
+  --color-dash-primary-soft: #ccfbf1;
+  --color-dash-primary-ink: #115e59;
+  --color-dash-on-primary: #ffffff;
+
+  --color-dash-sky: #0284c7; /* endoscopy — 4.1:1 on white, so indicators pass 1.4.11 */
+  --color-dash-sky-soft: #e0f2fe;
+  --color-dash-sky-ink: #075985;
+
+  --color-dash-indigo: #4f46e5; /* surgery */
+  --color-dash-indigo-soft: #e0e7ff;
+  --color-dash-indigo-ink: #3730a3;
+
+  --color-dash-emerald: #059669; /* confirmed / success */
+  --color-dash-emerald-soft: #d1fae5;
+  --color-dash-emerald-ink: #065f46;
+
+  --color-dash-amber: #d97706; /* pending */
+  --color-dash-amber-soft: #fef3c7;
+  --color-dash-amber-ink: #92400e;
+
+  --color-dash-rose: #e11d48; /* urgent / no-show */
+  --color-dash-rose-soft: #ffe4e6;
+  --color-dash-rose-ink: #9f1239;
+
+  --color-dash-violet: #7c3aed;
+  --color-dash-violet-soft: #ede9fe;
+  --color-dash-violet-ink: #5b21b6;
+
+  --color-dash-slate-soft: #f1f5f9;
+  --color-dash-slate-ink: #475569;
+
+  /* — Geometry — */
+  --radius-dash-card: 18px;
+  --radius-dash-control: 12px;
+
+  /* — Elevation — */
+  --shadow-dash-card: 0 1px 2px rgba(15, 23, 42, 0.04), 0 14px 34px -24px rgba(15, 23, 42, 0.28);
+  --shadow-dash-pop: 0 24px 60px -24px rgba(15, 23, 42, 0.35), 0 2px 8px rgba(15, 23, 42, 0.06);
+  --shadow-dash-glow: 0 0 0 1px rgba(13, 148, 136, 0.18), 0 10px 30px -14px rgba(13, 148, 136, 0.45);
+
+  /* — Type — */
+  --font-dash-sans: "Inter Variable", ui-sans-serif, system-ui, -apple-system, "Segoe UI", sans-serif;
+  --font-dash-display: "Fraunces Variable", "Iowan Old Style", Georgia, "Times New Roman", serif;
+}
+
+/* ---------------------------------------------------------------------------
+   PREMIUM CLINICAL DARK — deep surgical slate, elevated card surfaces,
+   translucent hairlines, glowing accent states. WCAG AA text contrast.
+   ------------------------------------------------------------------------ */
+[data-theme="dark"] {
+  --color-dash-bg: #0b1220;
+  --color-dash-bg-deep: #080e18;
+  --color-dash-surface: #111827;
+  --color-dash-surface-2: #16202f;
+  --color-dash-surface-3: #1e293b;
+  --color-dash-sidebar: #0b1220;
+  --color-dash-topbar: rgba(11, 18, 32, 0.82);
+
+  --color-dash-ink: #f1f5f9;
+  --color-dash-ink-2: #cbd5e1;
+  --color-dash-muted: #94a3b8;
+  --color-dash-faint: #8494a9; /* 5.7:1 on surface, 4.7:1 on surface-3 */
+
+  --color-dash-line: rgba(255, 255, 255, 0.08);
+  --color-dash-line-strong: rgba(255, 255, 255, 0.16);
+
+  --color-dash-primary: #2dd4bf;
+  --color-dash-primary-strong: #5eead4;
+  --color-dash-primary-soft: rgba(45, 212, 191, 0.13);
+  --color-dash-primary-ink: #99f6e4;
+  --color-dash-on-primary: #04211d;
+
+  --color-dash-sky: #38bdf8;
+  --color-dash-sky-soft: rgba(56, 189, 248, 0.13);
+  --color-dash-sky-ink: #bae6fd;
+
+  --color-dash-indigo: #818cf8;
+  --color-dash-indigo-soft: rgba(129, 140, 248, 0.15);
+  --color-dash-indigo-ink: #c7d2fe;
+
+  --color-dash-emerald: #34d399;
+  --color-dash-emerald-soft: rgba(52, 211, 153, 0.13);
+  --color-dash-emerald-ink: #a7f3d0;
+
+  --color-dash-amber: #fbbf24;
+  --color-dash-amber-soft: rgba(251, 191, 36, 0.14);
+  --color-dash-amber-ink: #fde68a;
+
+  --color-dash-rose: #fb7185;
+  --color-dash-rose-soft: rgba(251, 113, 133, 0.14);
+  --color-dash-rose-ink: #fecdd3;
+
+  --color-dash-violet: #a78bfa;
+  --color-dash-violet-soft: rgba(167, 139, 250, 0.15);
+  --color-dash-violet-ink: #ddd6fe;
+
+  --color-dash-slate-soft: rgba(148, 163, 184, 0.12);
+  --color-dash-slate-ink: #cbd5e1;
+
+  --shadow-dash-card: 0 1px 0 rgba(255, 255, 255, 0.04) inset, 0 20px 44px -28px rgba(0, 0, 0, 0.9);
+  --shadow-dash-pop: 0 28px 70px -26px rgba(0, 0, 0, 0.85), 0 0 0 1px rgba(255, 255, 255, 0.05);
+  --shadow-dash-glow: 0 0 0 1px rgba(45, 212, 191, 0.28), 0 12px 34px -16px rgba(45, 212, 191, 0.5);
+
+  color-scheme: dark;
+}
+
+/* ---------------------------------------------------------------------------
+   Base + scoped utilities
+   ------------------------------------------------------------------------ */
+@layer base {
+  .dash-root {
+    background-color: var(--color-dash-bg);
+    color: var(--color-dash-ink);
+    font-family: var(--font-dash-sans);
+    min-height: 100dvh;
+    -webkit-font-smoothing: antialiased;
+  }
+
+  .dash-root :focus-visible {
+    outline: 2px solid var(--color-dash-primary);
+    outline-offset: 2px;
+  }
+
+  .dash-root ::selection {
+    background: var(--color-dash-primary-soft);
+    color: var(--color-dash-primary-ink);
+  }
+
+  .dash-root * {
+    scrollbar-width: thin;
+    scrollbar-color: var(--color-dash-line-strong) transparent;
+  }
+
+  .dash-root ::-webkit-scrollbar {
+    width: 8px;
+    height: 8px;
+  }
+  .dash-root ::-webkit-scrollbar-thumb {
+    background: var(--color-dash-line-strong);
+    border-radius: 999px;
+  }
+  .dash-root ::-webkit-scrollbar-track {
+    background: transparent;
+  }
+}
+
+@layer utilities {
+  .dash-tabular {
+    font-variant-numeric: tabular-nums;
+    font-feature-settings: "tnum" 1;
+  }
+
+  .dash-display {
+    font-family: var(--font-dash-display);
+    font-weight: 560;
+    letter-spacing: -0.022em;
+    line-height: 1.08;
+  }
+
+  .dash-eyebrow {
+    font-size: 11px;
+    font-weight: 650;
+    letter-spacing: 0.14em;
+    text-transform: uppercase;
+    color: var(--color-dash-muted);
+  }
+
+  .dash-card {
+    background-color: var(--color-dash-surface);
+    border: 1px solid var(--color-dash-line);
+    border-radius: var(--radius-dash-card);
+    box-shadow: var(--shadow-dash-card);
+  }
+
+  .dash-scroll-x {
+    overflow-x: auto;
+    overscroll-behavior-x: contain;
+  }
+
+  .dash-shimmer {
+    position: relative;
+    overflow: hidden;
+    background-color: var(--color-dash-surface-3);
+  }
+  .dash-shimmer::after {
+    content: "";
+    position: absolute;
+    inset: 0;
+    transform: translateX(-100%);
+    background-image: linear-gradient(
+      90deg,
+      transparent,
+      color-mix(in srgb, var(--color-dash-surface) 72%, transparent),
+      transparent
+    );
+    animation: dash-shimmer 1.6s infinite;
+  }
+
+  .dash-live-dot::before {
+    content: "";
+    position: absolute;
+    inset: -4px;
+    border-radius: 999px;
+    border: 1px solid currentColor;
+    opacity: 0.55;
+    animation: dash-pulse 2.4s cubic-bezier(0.4, 0, 0.6, 1) infinite;
+  }
+
+  .dash-fade-in {
+    animation: dash-fade-in 260ms cubic-bezier(0.2, 0, 0, 1) both;
+  }
+
+  .dash-fade-up {
+    animation: dash-fade-up 380ms cubic-bezier(0.2, 0, 0, 1) both;
+  }
+
+  .dash-grid-lines {
+    background-image: linear-gradient(to right, var(--color-dash-line) 1px, transparent 1px);
+    background-size: 25% 100%;
+  }
+
+  .dash-no-scrollbar {
+    scrollbar-width: none;
+  }
+  .dash-no-scrollbar::-webkit-scrollbar {
+    display: none;
+  }
+}
+
+@keyframes dash-shimmer {
+  100% {
+    transform: translateX(100%);
+  }
+}
+
+@keyframes dash-pulse {
+  0% {
+    transform: scale(0.9);
+    opacity: 0.6;
+  }
+  70% {
+    transform: scale(1.9);
+    opacity: 0;
+  }
+  100% {
+    transform: scale(1.9);
+    opacity: 0;
+  }
+}
+
+@keyframes dash-fade-in {
+  from {
+    opacity: 0;
+  }
+  to {
+    opacity: 1;
+  }
+}
+
+@keyframes dash-fade-up {
+  from {
+    opacity: 0;
+    transform: translateY(6px);
+  }
+  to {
+    opacity: 1;
+    transform: translateY(0);
+  }
+}
+
+@media (prefers-reduced-motion: reduce) {
+  .dash-shimmer::after,
+  .dash-live-dot::before,
+  .dash-fade-in,
+  .dash-fade-up {
+    animation: none !important;
+  }
+  .dash-root *,
+  .dash-root *::before,
+  .dash-root *::after {
+    transition-duration: 0.01ms !important;
+  }
+}

@@ -143,3 +143,35 @@ export async function notifyNewAppointment(payload: LeadAlertPayload): Promise<b
 export async function notifyNewMessage(payload: LeadMessageAlertPayload): Promise<boolean> {
   return deliverAlert(messageTelegramText(payload), payload);
 }
+
+/**
+ * Follow-up reminder alert — sent by the scheduled cron route when a patient's
+ * follow-up date is due. Carries the callback essentials (name + phone) that
+ * the clinic needs to act, and never the clinical note.
+ */
+export type FollowUpReminderPayload = {
+  type: "follow_up";
+  reference: string;
+  patientRef: string;
+  fullName: string;
+  phone: string;
+  dueDate: string;
+  createdAt: string;
+  source: string;
+};
+
+function followUpTelegramText(p: FollowUpReminderPayload): string {
+  // Plain text, callback essentials only.
+  return [
+    `Follow-up due — ${p.source}`,
+    `Ref: ${p.reference}`,
+    `Patient: ${p.fullName} (${p.patientRef})`,
+    `Phone: ${p.phone}`,
+    `Due: ${p.dueDate}`,
+    "Open /patients to log the call.",
+  ].join("\n");
+}
+
+export async function notifyFollowUpReminder(payload: FollowUpReminderPayload): Promise<boolean> {
+  return deliverAlert(followUpTelegramText(payload), payload);
+}
