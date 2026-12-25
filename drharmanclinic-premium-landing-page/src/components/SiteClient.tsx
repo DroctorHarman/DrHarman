@@ -3,10 +3,11 @@
 import Image from "next/image";
 import Link from "next/link";
 import { useEffect, useMemo, useRef, useState } from "react";
+import HeroField from "@/components/HeroField";
+import MotionBoot from "@/components/MotionBoot";
 import { initAttribution, trackEvent } from "@/lib/analytics";
 import { clinic, isClinicOpenOn, SPECIAL_HOURS, whatsappUrl } from "@/lib/clinic";
 import { CONDITION_UI, isConditionSlug } from "@/lib/conditions";
-import CutMode from "@/components/CutMode";
 import { HOME_FAQ } from "@/lib/home-faq";
 import {
   dayNames,
@@ -43,7 +44,7 @@ import {
 
 function Section({ id, children, className = "" }: { id?: string; children: React.ReactNode; className?: string }) {
   return (
-    <section id={id} data-cut-section={id} className={`mx-auto w-full max-w-6xl px-5 py-16 sm:px-8 sm:py-20 lg:py-24 ${className}`}>
+    <section id={id} className={`mx-auto w-full max-w-6xl px-5 py-16 sm:px-8 sm:py-20 lg:py-24 ${className}`}>
       {children}
     </section>
   );
@@ -144,15 +145,13 @@ export default function SiteClient({ lang }: { lang: Lang }) {
 
   return (
     <div dir={rtl ? "rtl" : "ltr"} className="pb-safe-sticky text-ink">
+      <MotionBoot />
       <a
         href="#main"
         className="sr-only focus:not-sr-only focus:fixed focus:start-4 focus:top-4 focus:z-[70] focus:rounded-xl focus:bg-white focus:px-4 focus:py-3 focus:text-sm focus:font-semibold focus:text-pine-800 focus:shadow-lg"
       >
         {t.a11y.skip}
       </a>
-
-      {/* Cut Mode motion layer (progressive enhancement; skipped for ?static=1 / reduced motion) */}
-      <CutMode lang={lang} />
 
       {/* Emergency disclaimer — top of every page (compliance: not an emergency channel) */}
       <aside
@@ -273,13 +272,14 @@ export default function SiteClient({ lang }: { lang: Lang }) {
       <main id="main">
         {/* Hero — deep-pine panel + real verified portrait & credential seal */}
         <div id="top" className="on-dark relative overflow-hidden bg-gradient-to-br from-pine-950 via-pine-900 to-pine-800">
+          <HeroField />
           <div aria-hidden="true" className="pointer-events-none absolute -end-24 -top-24 h-80 w-80 rounded-full bg-pine-500/20 blur-3xl" />
           <div className="relative mx-auto grid max-w-6xl gap-12 px-5 py-14 sm:px-8 sm:py-18 lg:grid-cols-12 lg:items-center lg:py-20">
-            <div className="lg:col-span-7">
+            <div data-hero-copy className="lg:col-span-7">
               <p className="inline-flex items-center rounded-full border border-pine-100/30 bg-white/5 px-4 py-2 text-sm font-medium text-pine-100">
                 {t.hero.badge}
               </p>
-              <div data-cut-hero className="cut-hero-plane">
+              <div>
                 <h1 className="display mt-6 text-4xl leading-[1.08] text-on-dark sm:text-6xl sm:leading-[1.05]">
                   {accentize(t.hero.title)}
                 </h1>
@@ -336,7 +336,7 @@ export default function SiteClient({ lang }: { lang: Lang }) {
               </dl>
             </div>
 
-            <div className="lg:col-span-5">
+            <div data-hero-portrait className="lg:col-span-5">
               <figure className="mx-auto w-full max-w-[340px] sm:max-w-[360px]">
                 <div className="relative rounded-t-[10.5rem] rounded-b-3xl border border-white/25 bg-white/10 p-2 shadow-2xl shadow-black/25">
                   <Image
@@ -738,16 +738,17 @@ function ServicesSection({
   return (
     <div className="border-b border-line bg-white">
       <Section id="services">
-        <p className="eyebrow text-sm font-semibold uppercase tracking-widest text-pine-700">{t.services.title}</p>
-        <h2 className="display mt-3 max-w-3xl text-4xl text-ink sm:text-5xl">{accentize(t.services.lead)}</h2>
-        <div data-cut-grid className="mt-8 grid gap-4 sm:grid-cols-2 lg:grid-cols-3">
+        <p data-reveal className="eyebrow text-sm font-semibold uppercase tracking-widest text-pine-700">{t.services.title}</p>
+        <h2 data-reveal style={{ "--reveal-i": 1 } as React.CSSProperties} className="display mt-3 max-w-3xl text-4xl text-ink sm:text-5xl">{accentize(t.services.lead)}</h2>
+        <div className="mt-8 grid gap-4 sm:grid-cols-2 lg:grid-cols-3">
           {serviceList.map((s, idx) => {
             const isSelected = selected === s.key;
             const guideSlug = isConditionSlug(s.key) ? s.key : null;
             return (
               <article
                 key={s.key}
-                data-cut-card
+                data-reveal
+                style={{ "--reveal-i": idx % 3 } as React.CSSProperties}
                 className={`group card-lift flex h-full flex-col rounded-2xl border bg-white p-6 transition-colors hover:border-pine-500 hover:bg-pine-50/50 ${
                   isSelected ? "border-pine-700 ring-2 ring-pine-100" : "border-line"
                 } ${!showAll && idx >= 6 ? "hidden sm:flex" : "flex"}`}
@@ -1014,12 +1015,12 @@ function EndoscopySection({ lang }: { lang: Lang }) {
         <p className="mt-5 text-lg leading-relaxed text-ink-2">{d.lead}</p>
       </div>
       <div className="mt-10 grid gap-5 md:grid-cols-2">
-        <article data-cut-iris="ogd" className="card-lift rounded-2xl border border-line bg-white p-6 sm:p-7">
+        <article data-reveal className="card-lift rounded-2xl border border-line bg-white p-6 sm:p-7">
           <h3 className="text-xl font-bold text-ink">{d.ogdTitle}</h3>
           <p className="mt-1 text-sm font-medium text-pine-700">{d.ogdAlt}</p>
           <p className="mt-4 text-base leading-relaxed text-ink-2">{d.ogdBody}</p>
         </article>
-        <article data-cut-iris="colonoscopy" className="card-lift rounded-2xl border border-line bg-white p-6 sm:p-7">
+        <article data-reveal style={{ "--reveal-i": 1 } as React.CSSProperties} className="card-lift rounded-2xl border border-line bg-white p-6 sm:p-7">
           <h3 className="text-xl font-bold text-ink">{d.colTitle}</h3>
           <p className="mt-1 text-sm font-medium text-pine-700">{d.colAlt}</p>
           <p className="mt-4 text-base leading-relaxed text-ink-2">{d.colBody}</p>
